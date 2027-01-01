@@ -1,0 +1,727 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cross-Compatible Gunslinger Subclasses</name>
+		<description>Subclasses from other Mage Hand Press classes, adjusted for the Gunslinger.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-cross-compatible-gunslinger.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-gunslinger.xml" />
+		</update>
+	</info>
+
+	<element name="Daggermark" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_DAGGERMARK">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Your crew knows the sign of the dagger, and your enemies rarely live to learn it. (Class Update, p. 43)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Use stealth and subterfuge to achieve victory</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_COVERT_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EFFORTLESS_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_FLANKING_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EVASION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_PREEMPTIVE_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_COVERT_TACTICS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EFFORTLESS_DODGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_FLANKING_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EVASION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_PREEMPTIVE_STRIKE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Covert Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_COVERT_TACTICS">
+		<description>
+			<p>You gain proficiency in Sleight of Hand and Stealth, add your Charisma modifier (minimum +1) to Initiative, and can Hide as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Covert Tactics">
+			<description>You can take the Hide action as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<stat name="covert tactics:initiative" value="1" bonus="base" />
+			<stat name="covert tactics:initiative" value="charisma:modifier" bonus="base" />
+			<stat name="initiative" value="covert tactics:initiative" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Effortless Dodge [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EFFORTLESS_DODGE">
+		<description>
+			<p>Take the Disengage or Dodge action. You can’t be wearing Medium or Heavy armor.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Effortless Dodge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EFFORTLESS_DODGE_RISK">
+		<supports>MHP Risk Daggermark Effortless Dodge</supports>
+		<compendium display="false" />
+		<description>
+			<p>Take the Disengage or Dodge action. You can’t be wearing Medium or Heavy armor.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Risk Die">
+			<description>Take the Disengage or Dodge action. You can’t be wearing Medium or Heavy armor.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Daggermark Effortless Dodge" supports="MHP Risk Daggermark Effortless Dodge" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EFFORTLESS_DODGE_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EFFORTLESS_DODGE" />
+		</rules>
+	</append>
+
+	<element name="Level 6: Flanking Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_FLANKING_STRIKE">
+		<description>
+			<p>When you hit a creature with a weapon, the next attack an ally makes against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet alt="Flanking Strike">
+			<description>When you hit a creature with a weapon, the next attack an ally makes against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Evasion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_EVASION">
+		<description>
+			<p>You have Advantage on Dexterity saves.</p>
+		</description>
+		<sheet alt="Evasion">
+			<description>You have Advantage on Dexterity saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Preemptive Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DAGGERMARK_PREEMPTIVE_STRIKE">
+		<description>
+			<p>When a creature within 30 feet attacks you, make one weapon attack against it first. Once per Short or Long Rest, or spend a Risk Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Preemptive Strike">
+			<description>When a creature within 30 feet attacks you, make one weapon attack against it first. Once per Short or Long Rest, or spend a Risk Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Dragon Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_DRAGON_BANNER">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You cut through the front line before your banner has finished unfurling. (Class Update, p. 43)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Defeat your foes with an arsenal of maneuvers</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_CRITICAL_FOCUS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_RAMPAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_MARTIAL_RECOVERY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_BLOODY_SPECTACLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_COUP_DE_GR_CE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_CRITICAL_FOCUS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_MARTIAL_RECOVERY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_BLOODY_SPECTACLE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_COUP_DE_GR_CE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Critical Focus" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_CRITICAL_FOCUS">
+		<description>
+			<p>Your attacks with weapons and Unarmed Strikes score a Critical Hit on a 19 or 20.</p>
+			<p class="indent">Each time you drop an enemy to 0 HP or score a Critical Hit on one, the range grows: 18–20, then 17–20, then 16–20. It resets after 1 minute or when you are Incapacitated.</p>
+		</description>
+		<sheet alt="Critical Focus">
+			<description>Your attacks with weapons and Unarmed Strikes score a Critical Hit on a 19 or 20. Each time you drop an enemy to 0 HP or score a Critical Hit on one, the range grows: 18–20, then 17–20, then 16–20. It resets after 1 minute or when you are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Rampage [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_RAMPAGE">
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, spend a Risk Die to move up to your Speed and make a melee attack. Add the Risk Die to its damage.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Rampage" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_RAMPAGE_RISK">
+		<supports>MHP Risk Dragon Banner Rampage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, spend a Risk Die to move up to your Speed and make a melee attack. Add the Risk Die to its damage.</p>
+		</description>
+		<sheet usage="Risk Die">
+			<description>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, spend a Risk Die to move up to your Speed and make a melee attack. Add the 1d{{tgcvss:risk:dice}} to its damage.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Dragon Banner Rampage" supports="MHP Risk Dragon Banner Rampage" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_RAMPAGE_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_RAMPAGE" />
+		</rules>
+	</append>
+
+	<element name="Level 6: Martial Recovery" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_MARTIAL_RECOVERY">
+		<description>
+			<p>Regain three spent Risk Dice.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Martial Recovery">
+			<description>Regain three spent Risk Dice.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bloody Spectacle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_BLOODY_SPECTACLE">
+		<description>
+			<p>When you drop an enemy to 0 HP or score a Critical Hit on one, creatures you choose within 30 feet make a Wisdom save (your maneuver save DC) or are Frightened for 1 minute. They save again at the end of each of their turns. Once per Short or Long Rest, or spend a Risk Die to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Bloody Spectacle">
+			<description>When you drop an enemy to 0 HP or score a Critical Hit on one, creatures you choose within 30 feet make a Wisdom save (DC {{tgcvss:risk:dc}}) or are Frightened for 1 minute. They save again at the end of each of their turns. Once per Short or Long Rest, or spend a Risk Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Coup de Grâce [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_COUP_DE_GR_CE">
+		<description>
+			<p>When you hit with a weapon or Unarmed Strike, spend two Risk Dice and add both to the damage. If this drops the target to 0 HP, you don’t lose the dice.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Coup de Grâce" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_COUP_DE_GR_CE_RISK">
+		<supports>MHP Risk Dragon Banner Coup de Grâce</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you hit with a weapon or Unarmed Strike, spend two Risk Dice and add both to the damage. If this drops the target to 0 HP, you don’t lose the dice.</p>
+		</description>
+		<sheet action="Bonus Action" usage="2 Risk Dice">
+			<description>When you hit with a weapon or Unarmed Strike, spend two Risk Dice and add both to the damage. If this drops the target to 0 HP, you don’t lose the dice.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Dragon Banner Coup de Grâce" supports="MHP Risk Dragon Banner Coup de Grâce" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_COUP_DE_GR_CE_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_DRAGON_BANNER_COUP_DE_GR_CE" />
+		</rules>
+	</append>
+
+	<element name="Eagle Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_EAGLE_BANNER">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>From a rooftop or across a table, you don’t miss. (Class Update, p. 44)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Deliver shots with pinpoint accuracy</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_EAGLE_EYE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_VANTAGE_POINT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_COUNTER_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_EAGLE_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_VANTAGE_POINT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_COUNTER_SHOT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eagle Eye [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_EAGLE_EYE">
+		<description>
+			<p>Once per turn when you miss with a ranged attack, add a Risk Die to the roll.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Eagle Eye" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_EAGLE_EYE_RISK">
+		<supports>MHP Risk Eagle Banner Eagle Eye</supports>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn when you miss with a ranged attack, add a Risk Die to the roll.</p>
+		</description>
+		<sheet usage="Risk Die">
+			<description>Once per turn when you miss with a ranged attack, add a 1d{{tgcvss:risk:dice}} to the roll.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Eagle Banner Eagle Eye" supports="MHP Risk Eagle Banner Eagle Eye" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_EAGLE_EYE_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_EAGLE_EYE" />
+		</rules>
+	</append>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on ranged attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on ranged attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Vantage Point" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_VANTAGE_POINT">
+		<description>
+			<p>You have a Climb Speed equal to your Speed. Ranged attacks against targets at least 15 feet below you have Advantage.</p>
+		</description>
+		<sheet alt="Vantage Point">
+			<description>You have a Climb Speed equal to your Speed. Ranged attacks against targets at least 15 feet below you have Advantage.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Counter-Shot [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_COUNTER_SHOT">
+		<description>
+			<p>When an enemy you can see hits with a ranged attack, subtract a Risk Die from its roll. You must be holding a Ranged weapon with the enemy in range.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Counter-Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_COUNTER_SHOT_RISK">
+		<supports>MHP Risk Eagle Banner Counter-Shot</supports>
+		<compendium display="false" />
+		<description>
+			<p>When an enemy you can see hits with a ranged attack, subtract a Risk Die from its roll. You must be holding a Ranged weapon with the enemy in range.</p>
+		</description>
+		<sheet action="Reaction" usage="Risk Die">
+			<description>When an enemy you can see hits with a ranged attack, subtract a 1d{{tgcvss:risk:dice}} from its roll. You must be holding a Ranged weapon with the enemy in range.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Eagle Banner Counter-Shot" supports="MHP Risk Eagle Banner Counter-Shot" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_COUNTER_SHOT_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_COUNTER_SHOT" />
+		</rules>
+	</append>
+
+	<element name="Level 14: Hundred-Arrow Volley" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY">
+		<description>
+			<p>When you take the Attack action with a Ranged weapon, replace one attack with a volley. Roll a separate attack against each target in the area.</p>
+			<p class="indent"><b><i>Arrow Rain.</i></b> A 10-foot-radius, 40-foot-high Cylinder on a point in range.</p>
+			<p class="indent"><b><i>Scatter Shot.</i></b> A 20-foot Cone.</p>
+		</description>
+		<sheet alt="Hundred-Arrow Volley">
+			<description>When you take the Attack action with a Ranged weapon, replace one attack with a volley. Roll a separate attack against each target in the area. Arrow Rain. A 10-foot-radius, 40-foot-high Cylinder on a point in range. Scatter Shot. A 20-foot Cone.</description>
+		</sheet>
+	</element>
+
+	<element name="Jolly Roger" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_JOLLY_ROGER">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You fight dirty, sail fast and always have a crew behind you. (Class Update, p. 46)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Command your crew on the high seas</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SKIRMISH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SCALLYWAG" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_FANCY_FOOTWORK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_DIRTY_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_ALL_HANDS_ON_DECK" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SKIRMISH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SCALLYWAG" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_FANCY_FOOTWORK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_DIRTY_TACTICS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_ALL_HANDS_ON_DECK" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skirmish [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SKIRMISH">
+		<description>
+			<p>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Skirmish" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SKIRMISH_RISK">
+		<supports>MHP Risk Jolly Roger Skirmish</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Risk Die">
+			<description>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Jolly Roger Skirmish" supports="MHP Risk Jolly Roger Skirmish" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SKIRMISH_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SKIRMISH" />
+		</rules>
+	</append>
+
+	<element name="Level 3: Scallywag" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_SCALLYWAG">
+		<description>
+			<p>You have a Swim Speed equal to your Speed.</p>
+		</description>
+		<sheet alt="Scallywag">
+			<description>You have a Swim Speed equal to your Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Fancy Footwork" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_FANCY_FOOTWORK">
+		<description>
+			<p>When you hit a Large or smaller creature with a Melee weapon, you can shift it to an empty space within 5 feet of it and move 5 feet yourself. Neither provokes Opportunity Attacks.</p>
+		</description>
+		<sheet alt="Fancy Footwork">
+			<description>When you hit a Large or smaller creature with a Melee weapon, you can shift it to an empty space within 5 feet of it and move 5 feet yourself. Neither provokes Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Dirty Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_DIRTY_TACTICS">
+		<description>
+			<p>Once per turn when you hit with a Melee weapon, choose one.</p>
+			<p class="indent"><b><i>Flank.</i></b> The next melee attack an ally makes against the target before the end of your next turn has Advantage, if you are within 5 feet of it.</p>
+			<p class="indent"><b><i>Pocket Sand.</i></b> Through your next turn, the target’s next attack has Disadvantage.</p>
+			<p class="indent"><b><i>Trip.</i></b> A Large or smaller target falls Prone.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Dirty Tactics">
+			<description>Once per turn when you hit with a Melee weapon, choose one. Flank. The next melee attack an ally makes against the target before the end of your next turn has Advantage, if you are within 5 feet of it. Pocket Sand. Through your next turn, the target’s next attack has Disadvantage. Trip. A Large or smaller target falls Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: All Hands on Deck" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_JOLLY_ROGER_ALL_HANDS_ON_DECK">
+		<description>
+			<p>Allies within 30 feet that can see or hear you have Advantage on their next D20 Test before your next turn starts.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{all hands on deck:usage}}/Long Rest" alt="All Hands on Deck">
+			<description>Allies within 30 feet that can see or hear you have Advantage on their next D20 Test before your next turn starts.</description>
+		</sheet>
+		<rules>
+			<stat name="all hands on deck:usage" value="1" bonus="base" />
+			<stat name="all hands on deck:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Houndmaster" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_HOUNDMASTER">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>The road is long, but you never walk it alone. (MageHandPress.com)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Travel with a good dog at your side</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_FAITHFUL_HOUND" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_SICK_EM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_DESPERATE_COMPANION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_HOUNDS_INSTINCTS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_LOYAL_REDIRECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_OLD_DOG_NEW_TRICKS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_FAITHFUL_HOUND" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_SICK_EM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_DESPERATE_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_HOUNDS_INSTINCTS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_LOYAL_REDIRECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_OLD_DOG_NEW_TRICKS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Faithful Hound" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_FAITHFUL_HOUND">
+		<description>
+			<p>A loyal dog travels with you. In combat it acts on your turn. It moves and uses its Reaction by itself, but it only Dodges unless you use a Bonus Action to command another action. If you are Incapacitated, it chooses for itself.</p>
+			<p class="indent">At 0 HP it is Unconscious until it regains HP or you finish a Long Rest. A Short or Long Rest restores all its HP. Talk with your GM about what losing your dog would mean.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Faithful Hound">
+			<description>A loyal dog travels with you. In combat it acts on your turn. It moves and uses its Reaction by itself, but it only Dodges unless you use a Bonus Action to command another action. If you are Incapacitated, it chooses for itself. At 0 HP it is Unconscious until it regains HP or you finish a Long Rest. A Short or Long Rest restores all its HP. Talk with your GM about what losing your dog would mean.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Hound" supports="MHP Hound Gunslinger" default="ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sick ’Em! [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_SICK_EM">
+		<description>
+			<p>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your Risk Die to both its attack and damage.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Sick ’Em!" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_SICK_EM_RISK">
+		<supports>MHP Risk Houndmaster Sick ’Em!</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your Risk Die to both its attack and damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Risk Die">
+			<description>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your 1d{{tgcvss:risk:dice}} to both its attack and damage.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Houndmaster Sick ’Em!" supports="MHP Risk Houndmaster Sick ’Em!" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_SICK_EM_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_SICK_EM" />
+		</rules>
+	</append>
+
+	<element name="Level 3: Desperate Companion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_DESPERATE_COMPANION">
+		<description>
+			<p>Your hound has Advantage on attacks while you are Bloodied.</p>
+		</description>
+		<sheet alt="Desperate Companion">
+			<description>Your hound has Advantage on attacks while you are Bloodied.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Hound’s Instincts" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_HOUNDS_INSTINCTS">
+		<description>
+			<p>Your hound has Blindsight with a range of 30 feet, and can smell when a creature is possessed, shape-shifted or disguised by magic.</p>
+		</description>
+		<sheet alt="Hound’s Instincts">
+			<description>Your hound has Blindsight with a range of 30 feet, and can smell when a creature is possessed, shape-shifted or disguised by magic.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Loyal Redirection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_LOYAL_REDIRECTION">
+		<description>
+			<p>When a creature you can see hits your hound within 5 feet of you, you can take the hit instead. Your hound can use its own Reaction to do the same for you.</p>
+		</description>
+		<sheet action="Reaction" alt="Loyal Redirection">
+			<description>When a creature you can see hits your hound within 5 feet of you, you can take the hit instead. Your hound can use its own Reaction to do the same for you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Old Dog, New Tricks" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_HOUNDMASTER_OLD_DOG_NEW_TRICKS">
+		<description>
+			<p>Your hound has two d10 Risk Dice of its own, regained when it rolls Initiative or finishes a Short or Long Rest. It knows two of your maneuvers that have no prerequisite. Its Bite counts as a Melee weapon for them, and saves use your Maneuver save DC.</p>
+		</description>
+		<sheet alt="Old Dog, New Tricks">
+			<description>Your hound has two d10 Risk Dice of its own, regained when it rolls Initiative or finishes a Short or Long Rest. It knows two of your maneuvers that have no prerequisite. Its Bite counts as a Melee weapon for them, and saves use your Maneuver save DC.</description>
+		</sheet>
+	</element>
+
+	<element name="Mage Brand" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_MAGE_BRAND">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>No book and no god taught you this. It was done with a hot iron. (MageHandPress.com)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Burn magic into your flesh</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_SPELLBRANDING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_ARCANE_SYNESTHESIA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_ARCANE_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_DESPERATE_WARD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_IMPRINTED_SPELLSCAR" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_SPELLBRANDING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_ARCANE_SYNESTHESIA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_ARCANE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_DESPERATE_WARD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_IMPRINTED_SPELLSCAR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellbranding" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_SPELLBRANDING">
+		<description>
+			<p>You cast Sorcerer spells with Charisma through runes burned into your skin. You know two Sorcerer cantrips (<i>Fire Bolt</i> and <i>True Strike</i> are recommended) and a third at Gunslinger level 10. You prepare three level 1 spells (<i>Chromatic Orb</i>, <i>Jump</i> and <i>Shield</i> are recommended) and gain more as you level. You can swap one cantrip and one spell each time you gain a Gunslinger level.</p>
+			<p class="indent"><b><i>Casting.</i></b> You have no regular spell slots. To cast a level 1+ spell, spend Risk Dice equal to the level you cast it at. The maximum is level 1, rising to 2 at Gunslinger level 7, 3 at 13 and 4 at 19.</p>
+			<p class="indent"><b><i>Early Ending.</i></b> Your ongoing spells end when you roll Initiative.</p>
+		</description>
+		<sheet usage="Risk Dice" alt="Spellbranding">
+			<description>Cast your prepared Sorcerer spells (CHA) by spending Risk Dice equal to the level cast (maximum 1). Ongoing spells end when you roll Initiative.</description>
+			<description level="7">Cast your prepared Sorcerer spells (CHA) by spending Risk Dice equal to the level cast (maximum 2). Ongoing spells end when you roll Initiative.</description>
+			<description level="13">Cast your prepared Sorcerer spells (CHA) by spending Risk Dice equal to the level cast (maximum 3). Ongoing spells end when you roll Initiative.</description>
+			<description level="19">Cast your prepared Sorcerer spells (CHA) by spending Risk Dice equal to the level cast (maximum 4). Ongoing spells end when you roll Initiative.</description>
+		</sheet>
+		<spellcasting name="Mage Brand" ability="Charisma" allowReplace="true">
+			<list>Sorcerer</list>
+		</spellcasting>
+		<rules>
+			<select type="Spell" name="Cantrip (Mage Brand 3)" supports="Sorcerer,0" level="3" number="2" spellcasting="Mage Brand" />
+			<select type="Spell" name="Cantrip (Mage Brand 10)" supports="Sorcerer,0" level="10" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 3)" supports="Sorcerer,1" level="3" number="3" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 4)" supports="Sorcerer,1" level="4" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 7)" supports="Sorcerer,(1||2)" level="7" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 8)" supports="Sorcerer,(1||2)" level="8" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 10)" supports="Sorcerer,(1||2)" level="10" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 11)" supports="Sorcerer,(1||2)" level="11" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 13)" supports="Sorcerer,(1||2||3)" level="13" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 14)" supports="Sorcerer,(1||2||3)" level="14" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 16)" supports="Sorcerer,(1||2||3)" level="16" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 19)" supports="Sorcerer,(1||2||3||4)" level="19" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 20)" supports="Sorcerer,(1||2||3||4)" level="20" spellcasting="Mage Brand" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Synesthesia" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_ARCANE_SYNESTHESIA">
+		<description>
+			<p>You smell and taste traces of magic. You know at once if a creature has cast a spell in the last 24 hours, and touching an object tells you whether it is a magic item, but not what it does.</p>
+		</description>
+		<sheet alt="Arcane Synesthesia">
+			<description>You smell and taste traces of magic. You know at once if a creature has cast a spell in the last 24 hours, and touching an object tells you whether it is a magic item, but not what it does.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Arcane Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_ARCANE_STRIKE">
+		<description>
+			<p>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</p>
+		</description>
+		<sheet alt="Arcane Strike">
+			<description>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Desperate Ward" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_DESPERATE_WARD">
+		<description>
+			<p>While Bloodied, you have Advantage on saves against spells and other magical effects.</p>
+		</description>
+		<sheet alt="Desperate Ward">
+			<description>While Bloodied, you have Advantage on saves against spells and other magical effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Imprinted Spellscar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MAGE_BRAND_IMPRINTED_SPELLSCAR">
+		<description>
+			<p>When a level 5 or lower spell damages you, burn it into your skin. You have it prepared and can cast it once by spending Risk Dice equal to its level. The imprint fades once cast or after a Long Rest. You can hold up to your Charisma modifier in imprints.</p>
+		</description>
+		<sheet action="Reaction" alt="Imprinted Spellscar">
+			<description>When a level 5 or lower spell damages you, burn it into your skin. You have it prepared and can cast it once by spending Risk Dice equal to its level. The imprint fades once cast or after a Long Rest. You can hold up to {{charisma:modifier}} imprints.</description>
+		</sheet>
+	</element>
+
+	<element name="Rōnin" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_RONIN">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Your honor is gone. Your sword still works. (MageHandPress.com)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Master the sword to survive in a harsh world</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_INFAMY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_GRUDGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_LONE_WOLF" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_KILLING_STROKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_SWORDMASTER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_INFAMY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_GRUDGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_LONE_WOLF" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_KILLING_STROKE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_SWORDMASTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Infamy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_INFAMY">
+		<description>
+			<p>You gain proficiency and Expertise in Deception or Intimidation.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Infamy" supports="MHP Ronin Infamy" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Grudge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_GRUDGE">
+		<description>
+			<p>Choose a creature you can see within 30 feet that has damaged you or an ally. Your grudge lasts 1 minute, until the creature dies, or until you choose another.</p>
+			<p class="indent">At the start of each of your turns during a grudge, you gain a d6 Grudge Risk Die. You can hold only one, and only spend it on maneuvers against that creature.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Grudge">
+			<description>Choose a creature you can see within 30 feet that has damaged you or an ally. Your grudge lasts 1 minute, until the creature dies, or until you choose another. At the start of each of your turns during a grudge, you gain a d6 Grudge Risk Die. You can hold only one, and only spend it on maneuvers against that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lone Wolf" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_LONE_WOLF">
+		<description>
+			<p>You have Advantage on Initiative when enemies outnumber allies in the order. While no ally is within 5 feet and you aren’t Incapacitated, enemies can’t have Advantage on attacks against you.</p>
+		</description>
+		<sheet alt="Lone Wolf">
+			<description>You have Advantage on Initiative when enemies outnumber allies in the order. While no ally is within 5 feet and you aren’t Incapacitated, enemies can’t have Advantage on attacks against you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Killing Stroke" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_KILLING_STROKE">
+		<description>
+			<p>When a creature you can see within 5 feet attacks you, strike first: make one Melee weapon attack against it, drawing the weapon if needed. If you hit, its attack misses you. Once per Short or Long Rest, or spend two Risk Dice to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Killing Stroke">
+			<description>When a creature you can see within 5 feet attacks you, strike first: make one Melee weapon attack against it, drawing the weapon if needed. If you hit, its attack misses you. Once per Short or Long Rest, or spend two Risk Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Swordmaster" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_RONIN_SWORDMASTER">
+		<description>
+			<p>When you miss with an attack, make that attack again against the same target.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Swordmaster">
+			<description>When you miss with an attack, make that attack again against the same target.</description>
+		</sheet>
+	</element>
+
+	<element name="Hound" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER">
+		<supports>MHP Hound Gunslinger</supports>
+		<description>
+			<p>The Houndmaster’s loyal dog (MageHandPress.com).</p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Beast</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12 + your Strength or Dexterity modifier</set>
+			<set name="hp">5 + five times your Gunslinger level (d8 Hit Dice equal to your Gunslinger level)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3, Survival +3</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">None</set>
+			<set name="challenge">None</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER_GOOD_DOG,ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER_PACK_TACTICS</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:hp:max" value="5" />
+			<stat name="companion:hp:max" value="level:gunslinger" />
+			<stat name="companion:hp:max" value="level:gunslinger" />
+			<stat name="companion:hp:max" value="level:gunslinger" />
+			<stat name="companion:hp:max" value="level:gunslinger" />
+			<stat name="companion:hp:max" value="level:gunslinger" />
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:ac" value="strength:modifier" bonus="ability" />
+			<stat name="companion:ac" value="dexterity:modifier" bonus="ability" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Good Dog" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER_GOOD_DOG">
+		<compendium display="false" />
+		<description>
+			<p>It adds your Proficiency Bonus to its ability checks and saving throws.</p>
+		</description>
+		<sheet>
+			<description>It adds your Proficiency Bonus to its ability checks and saving throws.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on attacks against a creature while an ally of the hound that isn’t Incapacitated is within 5 feet of that creature.</p>
+		</description>
+		<sheet>
+			<description>It has Advantage on attacks against a creature while an ally of the hound that isn’t Incapacitated is within 5 feet of that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_GUNSLINGER_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Strength or Dexterity modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + your Strength or Dexterity modifier Piercing damage. A Medium or smaller target falls Prone.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Strength or Dexterity modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + your Strength or Dexterity modifier Piercing damage. A Medium or smaller target falls Prone.</description>
+		</sheet>
+	</element>
+
+</elements>

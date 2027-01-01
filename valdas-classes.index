@@ -4,7 +4,7 @@
 		<name>Valda’s Classes (5.5e)</name>
 		<description>Mage Hand Press classes and subclasses for the 2024 rules that aren’t in the Partnered Content index. No Dark Matter content.</description>
 		<author url="https://github.com/ShadowLinks/Dark-Matter-Elements">ShadowLinks</author>
-		<update version="1.0.1">
+		<update version="1.0.2">
 			<file name="valdas-classes.index" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas-classes.index" />
 		</update>
 	</info>
@@ -51,6 +51,10 @@
 		<file name="valdas-craftsman-mechanauts-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-mechanauts-guild.xml" />
 		<file name="valdas-craftsman-thunderlords-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-thunderlords-guild.xml" />
 		<file name="valdas-craftsman-trappers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-trappers-guild.xml" />
+		<file name="valdas-cross-compatible-captain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-captain.xml" />
+		<file name="valdas-cross-compatible-gunslinger.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-gunslinger.xml" />
+		<file name="valdas-cross-compatible-rule.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-rule.xml" />
+		<file name="valdas-cross-compatible-vagabond.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-vagabond.xml" />
 		<file name="valdas-gunslinger-gun-ko-master.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-gun-ko-master.xml" />
 		<file name="valdas-gunslinger-gun-tank.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-gun-tank.xml" />
 		<file name="valdas-gunslinger-musketeer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-musketeer.xml" />
@@ -78,6 +82,9 @@
 		<file name="valdas-necromancer-plague-lord.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-plague-lord.xml" />
 		<file name="valdas-necromancer-reanimator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-reanimator.xml" />
 		<file name="valdas-necromancer-reaper.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-reaper.xml" />
+		<file name="valdas-vagabond-houndmaster.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-vagabond-houndmaster.xml" />
+		<file name="valdas-vagabond-mage-brand.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-vagabond-mage-brand.xml" />
+		<file name="valdas-vagabond-ronin.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-vagabond-ronin.xml" />
 		<file name="valdas-warden-beastblood-guardian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-beastblood-guardian.xml" />
 		<file name="valdas-warden-drake-blooded.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-drake-blooded.xml" />
 		<file name="valdas-warden-godsworn.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-godsworn.xml" />

@@ -33,12 +33,24 @@ Restart Aurora after the download finishes. If you tested these files by hand, f
 | Investigator | Antiquarian, Archivist, Detective, Exterminator, Inquisitor, Medium, Occultist, Spy |
 | Martyr | Burdens of Atonement, Discord, the End, Mercy, Rebirth, Revolution, Truth and Tyranny |
 | Necromancer | Blood Ascendant, Death Knight, Overlord, Pale Master, Pharaoh, Plague Lord, Reanimator, Reaper |
-| Vagabond | None. The free class page has no subclasses, and the two here are from *Dark Matter* |
+| Vagabond | Houndmaster, Mage Brand, Rōnin |
 | Warden | Beastblood Guardian, Drake-Blooded, Godsworn, Grey Watchman, Nightgaunt, Stoneheart Defender, Storm Sentinel, Verdant Protector |
 | Warmage | Houses of Bishops, Cards, Darts, Dice, Kings, Knights, Pawns and Rooks |
 | Witch | Black, Blood, Green, Purple, Red, Steel, Tea, Technicolor and White Magic |
 
 It also has the spells and class options these need, plus the monstrous grafts.
+
+### Cross-compatible subclasses
+
+Turn on the **Cross-Compatible Subclasses** optional rule to let Captains, Gunslingers and Vagabonds pick certain subclasses from each other's lists, already adjusted for the new class. Ask your GM first.
+
+| Class | Extra subclasses |
+|---|---|
+| Captain | Deadeye, Gun-Ko Master, High Roller, Houndmaster, Mage Brand, Pistolero, Rōnin, Secret Agent, Spellslinger, Trick Shot, White Hat |
+| Gunslinger | Daggermark, Dragon Banner, Eagle Banner, Houndmaster, Jolly Roger, Mage Brand, Rōnin |
+| Vagabond | Daggermark, Deadeye, Dragon Banner, Eagle Banner, Gun Tank, Gun-Ko Master, High Roller, Jolly Roger, Musketeer, Pistolero, Secret Agent, Spellslinger, Tower Banner, Trick Shot, White Hat |
+
+The Dark Matter index adds Laserist and Experiment X for the Captain, Experiment X for the Gunslinger, and Laserist and Space Cowboy for the Vagabond.
 
 ## Required content
 
@@ -48,7 +60,7 @@ It also has the spells and class options these need, plus the monstrous grafts.
 
 These come from [Partnered Content](https://github.com/FreshRoyal/elements-partnered):
 
-- **The Gunslinger Class:** needed for all Gunslinger subclasses
+- **The Gunslinger Class:** needed for all Gunslinger subclasses, and for the cantrips of the cross-compatible Secret Agent and Spellslinger
 - **Valda's Spire of Secrets Player Packs 1 and 2:** needed for some spells, including *Memorize*, *Finger Guns*, *Arc Blade*, *Burning Blade* and *Frigid Blade*. *Dark Matter* also uses them for some general feats, familiars and the Quantum Mechanic
 
 The 2024 Dungeon Master's Guide and Monster Manual files add the Alchemist's potions and some familiars.
@@ -73,6 +85,6 @@ The GM awards these. Add a **Ship Feat** or **Faction Feat** item (category: Add
 
 ## Credits
 
-*Dark Matter*, *Valda's Spire of Secrets*, *Valda's Class Update* and the Vagabond class are by [Mage Hand Press](https://magehandpress.com). Support them at [their store](https://magehandpress.com/store/). The Vagabond class is free to read [on their site](https://magehandpress.com/2025/08/vagabond-base-class-5e2024/).
+*Dark Matter*, *Valda's Spire of Secrets*, *Valda's Class Update* and the Vagabond class are by [Mage Hand Press](https://magehandpress.com). Support them at [their store](https://magehandpress.com/store/). The Vagabond class, its three subclasses here and the cross-compatible rules are free to read [on their site](https://magehandpress.com/2025/08/vagabond-base-class-5e2024/).
 
 This is a free, non-commercial fan project. Neither it nor its author is endorsed by or affiliated with Mage Hand Press, Wizards of the Coast or Aurora.

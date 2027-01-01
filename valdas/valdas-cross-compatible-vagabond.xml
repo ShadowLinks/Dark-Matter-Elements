@@ -1,0 +1,1136 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cross-Compatible Vagabond Subclasses</name>
+		<description>Subclasses from other Mage Hand Press classes, adjusted for the Vagabond.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-cross-compatible-vagabond.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-vagabond.xml" />
+		</update>
+	</info>
+
+	<element name="Daggermark" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_DAGGERMARK">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Your crew knows the sign of the dagger, and your enemies rarely live to learn it. (Class Update, p. 43)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Use stealth and subterfuge to achieve victory</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_COVERT_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_EFFORTLESS_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_FLANKING_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_EVASION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_PREEMPTIVE_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_COVERT_TACTICS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_EFFORTLESS_DODGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_FLANKING_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_EVASION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_PREEMPTIVE_STRIKE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Covert Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_COVERT_TACTICS">
+		<description>
+			<p>You gain proficiency in Sleight of Hand and Stealth, add your Charisma modifier (minimum +1) to Initiative, and can Hide as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Covert Tactics">
+			<description>You can take the Hide action as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<stat name="covert tactics:initiative" value="1" bonus="base" />
+			<stat name="covert tactics:initiative" value="charisma:modifier" bonus="base" />
+			<stat name="initiative" value="covert tactics:initiative" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Effortless Dodge [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_EFFORTLESS_DODGE">
+		<description>
+			<p>You learn the Effortless Dodge maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Daggermark)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_EFFORTLESS_DODGE" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Flanking Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_FLANKING_STRIKE">
+		<description>
+			<p>When you hit a creature with a weapon, the next attack an ally makes against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet alt="Flanking Strike">
+			<description>When you hit a creature with a weapon, the next attack an ally makes against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Evasion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_EVASION">
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated.</p>
+		</description>
+		<sheet alt="Evasion">
+			<description>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Preemptive Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DAGGERMARK_PREEMPTIVE_STRIKE">
+		<description>
+			<p>When a creature within 30 feet attacks you, make one weapon attack against it first. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Preemptive Strike">
+			<description>When a creature within 30 feet attacks you, make one weapon attack against it first. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Dragon Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_DRAGON_BANNER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You cut through the front line before your banner has finished unfurling. (Class Update, p. 43)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Defeat your foes with an arsenal of maneuvers</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_CRITICAL_FOCUS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_RAMPAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_MARTIAL_RECOVERY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_BLOODY_SPECTACLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_COUP_DE_GR_CE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_CRITICAL_FOCUS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_MARTIAL_RECOVERY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_BLOODY_SPECTACLE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_COUP_DE_GR_CE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Critical Focus" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_CRITICAL_FOCUS">
+		<description>
+			<p>Your attacks with weapons and Unarmed Strikes score a Critical Hit on a 19 or 20.</p>
+			<p class="indent">Each time you drop an enemy to 0 HP or score a Critical Hit on one, the range grows: 18–20, then 17–20, then 16–20. It resets after 1 minute or when you are Incapacitated.</p>
+		</description>
+		<sheet alt="Critical Focus">
+			<description>Your attacks with weapons and Unarmed Strikes score a Critical Hit on a 19 or 20. Each time you drop an enemy to 0 HP or score a Critical Hit on one, the range grows: 18–20, then 17–20, then 16–20. It resets after 1 minute or when you are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Rampage [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_RAMPAGE">
+		<description>
+			<p>You learn the Rampage maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Dragon Banner)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_RAMPAGE" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Martial Recovery" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_MARTIAL_RECOVERY">
+		<description>
+			<p>Regain three spent Battle Dice.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Martial Recovery">
+			<description>Regain three spent Battle Dice.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bloody Spectacle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_BLOODY_SPECTACLE">
+		<description>
+			<p>When you drop an enemy to 0 HP or score a Critical Hit on one, creatures you choose within 30 feet make a Wisdom save (your maneuver save DC) or are Frightened for 1 minute. They save again at the end of each of their turns. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Bloody Spectacle">
+			<description>When you drop an enemy to 0 HP or score a Critical Hit on one, creatures you choose within 30 feet make a Wisdom save (DC {{vagabond:maneuver dc}}) or are Frightened for 1 minute. They save again at the end of each of their turns. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Coup de Grâce [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DRAGON_BANNER_COUP_DE_GR_CE">
+		<description>
+			<p>You learn the Coup de Grâce maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Dragon Banner, Level 14)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_COUP_DE_GR_CE" />
+		</rules>
+	</element>
+
+	<element name="Eagle Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_EAGLE_BANNER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>From a rooftop or across a table, you don’t miss. (Class Update, p. 44)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Deliver shots with pinpoint accuracy</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_EAGLE_EYE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_VANTAGE_POINT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_COUNTER_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_EAGLE_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_VANTAGE_POINT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_COUNTER_SHOT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eagle Eye [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_EAGLE_EYE">
+		<description>
+			<p>You learn the Eagle Eye maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Eagle Banner)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_EAGLE_EYE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on ranged attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on ranged attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Vantage Point" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_VANTAGE_POINT">
+		<description>
+			<p>You have a Climb Speed equal to your Speed. Ranged attacks against targets at least 15 feet below you have Advantage.</p>
+		</description>
+		<sheet alt="Vantage Point">
+			<description>You have a Climb Speed equal to your Speed. Ranged attacks against targets at least 15 feet below you have Advantage.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Counter-Shot [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_COUNTER_SHOT">
+		<description>
+			<p>When an enemy you can see hits with a ranged attack, subtract a Battle Die from its roll. You must be holding a Ranged weapon with the enemy in range.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Counter-Shot">
+			<description>When an enemy you can see hits with a ranged attack, subtract a 1d{{battle dice:size}} from its roll. You must be holding a Ranged weapon with the enemy in range.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Hundred-Arrow Volley" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY">
+		<description>
+			<p>When you take the Attack action with a Ranged weapon, replace one attack with a volley. Roll a separate attack against each target in the area.</p>
+			<p class="indent"><b><i>Arrow Rain.</i></b> A 10-foot-radius, 40-foot-high Cylinder on a point in range.</p>
+			<p class="indent"><b><i>Scatter Shot.</i></b> A 20-foot Cone.</p>
+		</description>
+		<sheet alt="Hundred-Arrow Volley">
+			<description>When you take the Attack action with a Ranged weapon, replace one attack with a volley. Roll a separate attack against each target in the area. Arrow Rain. A 10-foot-radius, 40-foot-high Cylinder on a point in range. Scatter Shot. A 20-foot Cone.</description>
+		</sheet>
+	</element>
+
+	<element name="Jolly Roger" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_JOLLY_ROGER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You fight dirty, sail fast and always have a crew behind you. (Class Update, p. 46)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Command your crew on the high seas</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_SKIRMISH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_SCALLYWAG" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_FANCY_FOOTWORK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_DIRTY_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_ALL_HANDS_ON_DECK" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_SKIRMISH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_SCALLYWAG" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_FANCY_FOOTWORK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_DIRTY_TACTICS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_ALL_HANDS_ON_DECK" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skirmish [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_SKIRMISH">
+		<description>
+			<p>You learn the Skirmish maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Jolly Roger)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_SKIRMISH" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Scallywag" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_SCALLYWAG">
+		<description>
+			<p>You have a Swim Speed equal to your Speed.</p>
+		</description>
+		<sheet alt="Scallywag">
+			<description>You have a Swim Speed equal to your Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Fancy Footwork" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_FANCY_FOOTWORK">
+		<description>
+			<p>When you hit a Large or smaller creature with a Melee weapon, you can shift it to an empty space within 5 feet of it and move 5 feet yourself. Neither provokes Opportunity Attacks.</p>
+		</description>
+		<sheet alt="Fancy Footwork">
+			<description>When you hit a Large or smaller creature with a Melee weapon, you can shift it to an empty space within 5 feet of it and move 5 feet yourself. Neither provokes Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Dirty Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_DIRTY_TACTICS">
+		<description>
+			<p>Once per turn when you hit with a Melee weapon, choose one.</p>
+			<p class="indent"><b><i>Flank.</i></b> The next melee attack an ally makes against the target before the end of your next turn has Advantage, if you are within 5 feet of it.</p>
+			<p class="indent"><b><i>Pocket Sand.</i></b> Through your next turn, the target’s next attack has Disadvantage.</p>
+			<p class="indent"><b><i>Trip.</i></b> A Large or smaller target falls Prone.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Dirty Tactics">
+			<description>Once per turn when you hit with a Melee weapon, choose one. Flank. The next melee attack an ally makes against the target before the end of your next turn has Advantage, if you are within 5 feet of it. Pocket Sand. Through your next turn, the target’s next attack has Disadvantage. Trip. A Large or smaller target falls Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: All Hands on Deck" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_JOLLY_ROGER_ALL_HANDS_ON_DECK">
+		<description>
+			<p>Allies within 30 feet that can see or hear you have Advantage on their next D20 Test before your next turn starts.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{all hands on deck:usage}}/Long Rest" alt="All Hands on Deck">
+			<description>Allies within 30 feet that can see or hear you have Advantage on their next D20 Test before your next turn starts.</description>
+		</sheet>
+		<rules>
+			<stat name="all hands on deck:usage" value="1" bonus="base" />
+			<stat name="all hands on deck:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Tower Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_TOWER_BANNER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Walls fall. You don’t. (Class Update, p. 47)</p>
+			<p class="indent"><em>Cross-compatible Captain subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Fortify yourself and your allies</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_IRON_WALL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_SIEGE_DEFENSE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_ARMORED_REDIRECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_METTLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_IRON_RETRIBUTION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_IRON_WALL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_SIEGE_DEFENSE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_ARMORED_REDIRECTION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_METTLE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_IRON_RETRIBUTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Iron Wall [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_IRON_WALL">
+		<description>
+			<p>You learn the Iron Wall maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Tower Banner)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_IRON_WALL" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Siege Defense" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_SIEGE_DEFENSE">
+		<description>
+			<p><b><i>Defensive Tactics.</i></b> Any Melee weapon you have mastered can use Push or Slow in place of its own mastery property.</p>
+			<p class="indent"><b><i>Shooting from Cover.</i></b> You have +2 to ranged attacks while you have Half or Three-Quarters Cover.</p>
+		</description>
+		<sheet alt="Siege Defense">
+			<description>Defensive Tactics. Any Melee weapon you have mastered can use Push or Slow in place of its own mastery property. Shooting from Cover. You have +2 to ranged attacks while you have Half or Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Armored Redirection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_ARMORED_REDIRECTION">
+		<description>
+			<p>Step in front of an ally within 5 feet who has just been hit by an attacker you can see. The attack is checked against your AC instead. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Armored Redirection">
+			<description>Step in front of an ally within 5 feet who has just been hit by an attacker you can see. The attack is checked against your AC instead. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Mettle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_METTLE">
+		<description>
+			<p>You have Advantage on Constitution saves.</p>
+		</description>
+		<sheet alt="Mettle">
+			<description>You have Advantage on Constitution saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Iron Retribution" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TOWER_BANNER_IRON_RETRIBUTION">
+		<description>
+			<p>When a creature within 5 feet misses you with an attack and you are carrying a Shield, you can bash it for 3d6 Bludgeoning damage, no action required.</p>
+		</description>
+		<sheet alt="Iron Retribution">
+			<description>When a creature within 5 feet misses you with an attack and you are carrying a Shield, you can bash it for 3d6 Bludgeoning damage, no action required.</description>
+		</sheet>
+	</element>
+
+	<element name="Gun Tank" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_GUN_TANK">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Bigger gun, bigger armor, bigger problems for everyone else. (Class Update, p. 75)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Be huge and wield huge guns</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_HEAVY_GUNNER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_WALKING_TURRET" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_THICK_SKULLED" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_BULLETPROOF" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_GATLING_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_HEAVY_GUNNER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_WALKING_TURRET" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_THICK_SKULLED" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_BULLETPROOF" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_GATLING_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Heavy Gunner" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_HEAVY_GUNNER">
+		<description>
+			<p>You can use Strength in place of Dexterity for attack and damage rolls with Ranged weapons.</p>
+		</description>
+		<sheet alt="Heavy Gunner">
+			<description>You can use Strength in place of Dexterity for attack and damage rolls with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Walking Turret" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_WALKING_TURRET">
+		<description>
+			<p><b><i>Mounted Arsenal.</i></b> A held Ranged weapon whose mastery property you can use can use Mounted instead. While a weapon is mounted in place, its damage dice go up one step (d4, d6, d8, d10, d12; maximum d12).</p>
+			<p class="indent"><b><i>Move While Mounted.</i></b> You can move a mounted weapon along with you. Each foot costs 1 extra foot.</p>
+		</description>
+		<sheet alt="Walking Turret">
+			<description>Mounted Arsenal. A held Ranged weapon whose mastery property you can use can use Mounted instead. While a weapon is mounted in place, its damage dice go up one step (d4, d6, d8, d10, d12; maximum d12). Move While Mounted. You can move a mounted weapon along with you. Each foot costs 1 extra foot.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Thick-Skulled" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_THICK_SKULLED">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Charmed, Frightened and Stunned conditions.</p>
+		</description>
+		<sheet alt="Thick-Skulled">
+			<description>You have Advantage on saves to avoid or end the Charmed, Frightened and Stunned conditions.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bulletproof" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_BULLETPROOF">
+		<description>
+			<p>Dig Deep also gives you Resistance to Bludgeoning, Piercing and Slashing damage, lasting through your next turn.</p>
+		</description>
+		<sheet alt="Bulletproof">
+			<description>Dig Deep also gives you Resistance to Bludgeoning, Piercing and Slashing damage, lasting through your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Gatling Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_TANK_GATLING_SHOT">
+		<description>
+			<p>One Ranged weapon hit on each of your turns can become a burst: attack the same enemy again, always with Disadvantage, until you miss or reach five attacks.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Gatling Shot">
+			<description>One Ranged weapon hit on each of your turns can become a burst: attack the same enemy again, always with Disadvantage, until you miss or reach five attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Gun-Ko Master" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_GUN_KO_MASTER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>In your hands, a firearm is a club, a shield and a dance partner. (Class Update, p. 76)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Wield your gun as a total weapon</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_GUN_KO" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_LIGHTNING_DISARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_WALL_DASH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_PREDICTIVE_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_FLASH_ASSAULT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_GUN_KO" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_LIGHTNING_DISARM" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_WALL_DASH" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_PREDICTIVE_DODGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_FLASH_ASSAULT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gun-Ko" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_GUN_KO">
+		<description>
+			<p><b><i>Bludgeon with Anything.</i></b> Any Ranged weapon you have mastered can use Bludgeon in place of its own mastery property.</p>
+			<p class="indent"><b><i>Bonus Action Strike.</i></b> After you make a ranged weapon attack against an enemy within 5 feet, you can strike it with the weapon’s Bludgeon property as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Gun-Ko">
+			<description>Bludgeon with Anything. Any Ranged weapon you have mastered can use Bludgeon in place of its own mastery property. Bonus Action Strike. After you make a ranged weapon attack against an enemy within 5 feet, you can strike it with the weapon’s Bludgeon property as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lightning Disarm [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_LIGHTNING_DISARM">
+		<description>
+			<p>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (your Maneuver save DC) or you take the weapon.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Lightning Disarm">
+			<description>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (DC {{vagabond:maneuver dc}}) or you take the weapon.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Wall Dash [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_WALL_DASH">
+		<description>
+			<p>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Wall Dash">
+			<description>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Predictive Dodge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_PREDICTIVE_DODGE">
+		<description>
+			<p>Choose a creature you can see within 30 feet. Until your next turn starts, you have the benefits of Dodge against its ranged attacks and the Dexterity saves it forces.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Predictive Dodge">
+			<description>Choose a creature you can see within 30 feet. Until your next turn starts, you have the benefits of Dodge against its ranged attacks and the Dexterity saves it forces.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Flash Assault" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_GUN_KO_MASTER_FLASH_ASSAULT">
+		<description>
+			<p>Make one ranged attack with a weapon and one melee attack with its Bludgeon property, moving between them if you like. If both hit a Large or smaller creature, it falls Prone. Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Flash Assault">
+			<description>Make one ranged attack with a weapon and one melee attack with its Bludgeon property, moving between them if you like. If both hit a Large or smaller creature, it falls Prone. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Musketeer" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_MUSKETEER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>All for one, and plenty of gunpowder to go around. (Class Update, p. 77)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Lead your allies with blades and bullets</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_INFANTRY_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_SKIRMISH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_MORALE_BOOST" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_MOBILE_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_ALL_FOR_ONE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_INFANTRY_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_SKIRMISH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_MORALE_BOOST" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_MOBILE_TACTICS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_ALL_FOR_ONE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Infantry Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_INFANTRY_TRAINING">
+		<description>
+			<p><b><i>Ignore Loading.</i></b> Blunderbusses, Muskets and Pistols don’t have the Loading property for you, and you can load one without a free hand.</p>
+			<p class="indent"><b><i>Bayonets.</i></b> You are proficient with Bayonets. A Utilize action fixes one to a Two-Handed Ranged weapon or removes it. While fixed, the weapon can also be used as a Finesse Melee weapon that deals 1d8 Piercing damage. Add Bayonet (Attached) from the equipment list.</p>
+		</description>
+		<sheet alt="Infantry Training">
+			<description>Ignore Loading. Blunderbusses, Muskets and Pistols don’t have the Loading property for you, and you can load one without a free hand. Bayonets. You are proficient with Bayonets. A Utilize action fixes one to a Two-Handed Ranged weapon or removes it. While fixed, the weapon can also be used as a Finesse Melee weapon that deals 1d8 Piercing damage. Add Bayonet (Attached) from the equipment list.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Skirmish [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_SKIRMISH">
+		<description>
+			<p>You learn the Skirmish maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Musketeer)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_SKIRMISH" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Morale Boost" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_MORALE_BOOST">
+		<description>
+			<p>When you use Dig Deep, up to five allies you can see within 30 feet each gain Temporary HP equal to one roll of your Battle Die + half your Vagabond level.</p>
+		</description>
+		<sheet alt="Morale Boost">
+			<description>When you use Dig Deep, up to five allies you can see within 30 feet each gain Temporary HP equal to one roll of your 1d{{battle dice:size}} + half your Vagabond level ({{level:vagabond:half}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Mobile Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_MOBILE_TACTICS">
+		<description>
+			<p>A creature you hit with an attack can’t make Opportunity Attacks against you until its next turn starts.</p>
+		</description>
+		<sheet alt="Mobile Tactics">
+			<description>A creature you hit with an attack can’t make Opportunity Attacks against you until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: All for One" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MUSKETEER_ALL_FOR_ONE">
+		<description>
+			<p>When an attack hits an ally within 10 feet of you, make a ranged weapon attack against the attacker.</p>
+		</description>
+		<sheet action="Reaction" alt="All for One">
+			<description>When an attack hits an ally within 10 feet of you, make a ranged weapon attack against the attacker.</description>
+		</sheet>
+	</element>
+
+	<element name="Deadeye" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_DEADEYE">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>One loud crack, then a long silence. (Class Update, p. 75)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Shoot with bullseye precision</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_EAGLE_EYE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_SHARPSHOOTERS_STANCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_CONCEALED_POSITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_REPOSITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_FOCUSED_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_EAGLE_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_SHARPSHOOTERS_STANCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_CONCEALED_POSITION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_REPOSITION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_FOCUSED_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eagle Eye [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_EAGLE_EYE">
+		<description>
+			<p>You learn the Eagle Eye maneuver, or a different one if you already know it. It is one more than your class gives you.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Maneuver (Deadeye)" supports="MHP Vagabond Maneuver" default="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_EAGLE_EYE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sharpshooter’s Stance" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_SHARPSHOOTERS_STANCE">
+		<description>
+			<p>Being Prone doesn’t give you Disadvantage on ranged attacks, and standing up costs you only 5 feet of movement.</p>
+		</description>
+		<sheet alt="Sharpshooter’s Stance">
+			<description>Being Prone doesn’t give you Disadvantage on ranged attacks, and standing up costs you only 5 feet of movement.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Concealed Position" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_CONCEALED_POSITION">
+		<description>
+			<p>While Prone, you can Hide without cover or heavy obscurement, but you are only Invisible this way while you stay Prone. Missing with an attack while hidden doesn’t give away your location.</p>
+		</description>
+		<sheet alt="Concealed Position">
+			<description>While Prone, you can Hide without cover or heavy obscurement, but you are only Invisible this way while you stay Prone. Missing with an attack while hidden doesn’t give away your location.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Reposition" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_REPOSITION">
+		<description>
+			<p>When a creature misses you with an attack, stand up and move up to half your Speed.</p>
+		</description>
+		<sheet action="Reaction" alt="Reposition">
+			<description>When a creature misses you with an attack, stand up and move up to half your Speed.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Focused Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_DEADEYE_FOCUSED_SHOT">
+		<description>
+			<p>When you take the Attack action, you can make just one ranged weapon attack. It has Advantage and is a Critical Hit if it hits.</p>
+		</description>
+		<sheet alt="Focused Shot">
+			<description>When you take the Attack action, you can make just one ranged weapon attack. It has Advantage and is a Critical Hit if it hits.</description>
+		</sheet>
+	</element>
+
+	<element name="High Roller" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_HIGH_ROLLER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You push your luck until it runs out, then push harder. (Class Update, p. 76)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Gamble with life and death</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_POKER_FACE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_LIARS_DICE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_RISKY_BUSINESS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_RISK_TAKER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_DOUBLE_OR_NOTHING" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_POKER_FACE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_LIARS_DICE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_RISKY_BUSINESS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_RISK_TAKER" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_DOUBLE_OR_NOTHING" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Poker Face" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_POKER_FACE">
+		<description>
+			<p>You are proficient with all Gaming Sets, and with Deception, Insight or Perception.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Poker Face)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DICE_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DRAGONCHESS_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_PLAYING_CARD_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_THREE_DRAGON_ANTE_SET" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Liar’s Dice [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_LIARS_DICE">
+		<description>
+			<p>Roll a Ranged weapon’s damage in secret and declare any total. If the GM doesn’t call your bluff, it deals what you declared. If the GM does, it deals half the rolled damage if you lied, or double if you told the truth.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Liar’s Dice">
+			<description>Roll a Ranged weapon’s damage in secret and declare any total. If the GM doesn’t call your bluff, it deals what you declared. If the GM does, it deals half the rolled damage if you lied, or double if you told the truth.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Risky Business" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_RISKY_BUSINESS">
+		<description>
+			<p>Once per turn when you attack an enemy without Disadvantage, you can take Disadvantage to regain a Battle Die.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Risky Business">
+			<description>Once per turn when you attack an enemy without Disadvantage, you can take Disadvantage to regain a Battle Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Risk Taker" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_RISK_TAKER">
+		<description>
+			<p>You can use Dig Deep and Knack without spending a die. Roll a d6 instead.</p>
+		</description>
+		<sheet alt="Risk Taker">
+			<description>You can use Dig Deep and Knack without spending a die. Roll a d6 instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Double or Nothing" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HIGH_ROLLER_DOUBLE_OR_NOTHING">
+		<description>
+			<p>When you score a Critical Hit with a Ranged weapon, you can roll a d20. On 10 or higher, roll the damage dice four times instead of two. On 9 or lower, it is only a normal hit.</p>
+		</description>
+		<sheet alt="Double or Nothing">
+			<description>When you score a Critical Hit with a Ranged weapon, you can roll a d20. On 10 or higher, roll the damage dice four times instead of two. On 9 or lower, it is only a normal hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Pistolero" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_PISTOLERO">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>If one bullet is good, more bullets are better. (Class Update, p. 78)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Fire six-shooters with incredible speed</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_FAN_THE_HAMMER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_DISARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_SHOWDOWN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_BULLET_TIME" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_FAN_THE_HAMMER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_DISARM" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_SHOWDOWN" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_BULLET_TIME" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Fan the Hammer [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_FAN_THE_HAMMER">
+		<description>
+			<p>When you take the Attack action with a Ranged weapon that isn’t Two-Handed, make two more ranged attacks with it. They always have Disadvantage and can’t use Automatic, and you need a free hand.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Fan the Hammer">
+			<description>When you take the Attack action with a Ranged weapon that isn’t Two-Handed, make two more ranged attacks with it. They always have Disadvantage and can’t use Automatic, and you need a free hand.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Disarm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_DISARM">
+		<description>
+			<p>When you score a Critical Hit on a creature, it drops one held object of your choice, which lands up to 15 feet from it.</p>
+		</description>
+		<sheet alt="Disarm">
+			<description>When you score a Critical Hit on a creature, it drops one held object of your choice, which lands up to 15 feet from it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Showdown [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_SHOWDOWN">
+		<description>
+			<p>When you roll Initiative, draw a Ranged weapon and attack with it, adding a Battle Die to the damage. A target you hit has Disadvantage on attacks against anyone else in the first round.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Showdown">
+			<description>When you roll Initiative, draw a Ranged weapon and attack with it, adding a 1d{{battle dice:size}} to the damage. A target you hit has Disadvantage on attacks against anyone else in the first round.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Bullet Time" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_PISTOLERO_BULLET_TIME">
+		<description>
+			<p>Give yourself Advantage on one ranged weapon attack on each of your turns.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Bullet Time">
+			<description>Give yourself Advantage on one ranged weapon attack on each of your turns.</description>
+		</sheet>
+	</element>
+
+	<element name="Secret Agent" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_SECRET_AGENT">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Your cover story is airtight. Your alibi is armed. (The Gunslinger Class)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Shoot first and deny everything later</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_OPERATIVE_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_PARTING_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_FIELDCRAFT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_EXIT_STRATEGY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_LICENSE_TO_KILL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_OPERATIVE_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_PARTING_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_FIELDCRAFT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_EXIT_STRATEGY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_LICENSE_TO_KILL" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Operative Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_OPERATIVE_TRAINING">
+		<description>
+			<p>You know the <i>Concealed Shot</i> cantrip, cast with Intelligence, Wisdom or Charisma. You are proficient with the Disguise Kit and Thieves’ Tools, which you gain, and with two of Deception, Investigation, Persuasion, Sleight of Hand and Stealth.</p>
+		</description>
+		<sheet alt="Operative Training">
+			<description>You know the Concealed Shot cantrip, cast with your choice of INT, WIS or CHA.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Operative Training)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_PROFICIENCY_SKILL_STEALTH" number="2" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+			<grant type="Spell" id="ID_MHP_TGCVSS_SPELL_CONCEALED_SHOT" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Parting Shot [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_PARTING_SHOT">
+		<description>
+			<p>When you Dash, Disengage or Dodge on your turn, make a ranged weapon attack. Add a Battle Die to its damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Parting Shot">
+			<description>When you Dash, Disengage or Dodge on your turn, make a ranged weapon attack. Add a 1d{{battle dice:size}} to its damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Fieldcraft" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_FIELDCRAFT">
+		<description>
+			<p>You can make a Costume with a Disguise Kit and put it on as a Bonus Action. On Deception and Persuasion checks, treat a d20 roll of 9 or lower as a 10.</p>
+		</description>
+		<sheet alt="Fieldcraft">
+			<description>You can make a Costume with a Disguise Kit and put it on as a Bonus Action. On Deception and Persuasion checks, treat a d20 roll of 9 or lower as a 10.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Exit Strategy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_EXIT_STRATEGY">
+		<description>
+			<p>When you take damage, you are Invisible until your next turn starts, and can move up to 10 feet at once. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Exit Strategy">
+			<description>When you take damage, you are Invisible until your next turn starts, and can move up to 10 feet at once. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: License to Kill" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SECRET_AGENT_LICENSE_TO_KILL">
+		<description>
+			<p>When you deal damage with a Ranged weapon, add one or two Battle Dice to it. Each die that rolls its maximum is rolled again and added for free, until you have added as many dice as your Proficiency Bonus.</p>
+		</description>
+		<sheet usage="Battle Dice" alt="License to Kill">
+			<description>When you deal damage with a Ranged weapon, add one or two Battle Dice to it. Each die that rolls its maximum is rolled again and added for free, until you have added as many dice as your Proficiency Bonus ({{proficiency}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Spellslinger" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_SPELLSLINGER">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>A spell is a bullet with better manners. (Class Update, p. 78)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Complement your shooting with arcana</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_SPELLCASTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_BANG_YOURE_DEAD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_SPELLSHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_COUNTER_MAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_MAGIC_BULLET" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_SPELLCASTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_BANG_YOURE_DEAD" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_SPELLSHOT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_COUNTER_MAGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_MAGIC_BULLET" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_SPELLCASTING">
+		<description>
+			<p>You cast Wizard spells with Intelligence. An Arcane Focus or a Ranged weapon works as your focus. You know two Wizard cantrips (<i>Fire Bolt</i> and <i>Message</i> are recommended) and a third at Vagabond level 10, and prepare three level 1 spells (<i>Chromatic Orb</i>, <i>Jump</i> and <i>Shield</i> are recommended), gaining more as you level.</p>
+			<p class="indent">You can swap one cantrip and one spell each time you gain a Vagabond level. Slots return on a Long Rest (p. 79).</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Cast Wizard spells with INT, using a Ranged weapon or Arcane Focus. Regain slots on a Long Rest.</description>
+		</sheet>
+		<spellcasting name="Spellslinger" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="spellslinger:spellcasting:slots:1" value="2" level="3" />
+			<stat name="spellslinger:spellcasting:slots:1" value="1" level="4" />
+			<stat name="spellslinger:spellcasting:slots:1" value="1" level="7" />
+			<stat name="spellslinger:spellcasting:slots:2" value="2" level="7" />
+			<stat name="spellslinger:spellcasting:slots:2" value="1" level="10" />
+			<stat name="spellslinger:spellcasting:slots:3" value="2" level="13" />
+			<stat name="spellslinger:spellcasting:slots:3" value="1" level="16" />
+			<stat name="spellslinger:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Spellslinger 3)" supports="Wizard,0" level="3" number="2" spellcasting="Spellslinger" />
+			<select type="Spell" name="Cantrip (Spellslinger 10)" supports="Wizard,0" level="10" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 4)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 8)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 10)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 14)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 16)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Spellslinger" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bang, You’re Dead!" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_BANG_YOURE_DEAD">
+		<description>
+			<p>You know the <i>Finger Guns</i> cantrip. When you hit with it, you can use a Bonus Action and a Battle Die to add a Battle Die to the damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Bang, You’re Dead!">
+			<description>You know the Finger Guns cantrip. When you hit with it, you can use a Bonus Action and a Battle Die to add a 1d{{battle dice:size}} to the damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_TGCVSS_SPELL_FINGER_GUNS" spellcasting="Spellslinger" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Spellshot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_SPELLSHOT">
+		<description>
+			<p>When you take the Attack action, replace one attack with a Wizard cantrip that takes an action.</p>
+		</description>
+		<sheet alt="Spellshot">
+			<description>When you take the Attack action, replace one attack with a Wizard cantrip that takes an action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Counter-Mage" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_COUNTER_MAGE">
+		<description>
+			<p><b><i>Abjuration-Breaker.</i></b> Your ranged attacks suppress spells on the target, such as <i>Mage Armor</i>, and its magic items’ properties for the duration of the attack. The target can’t answer with a Reaction spell such as <i>Shield</i>.</p>
+			<p class="indent"><b><i>Antimagic Shot.</i></b> When you score a Critical Hit, the projectile lodges in the target. Until it is removed, the target can’t cast spells or take the Magic action, and has Disadvantage on Constitution saves to keep Concentration. The book ties removal to the Gunslinger’s Gut Shot, so settle how it comes out with your GM.</p>
+			<p class="indent"><b><i>Inured to Magic.</i></b> When you fail a save against a spell or magical effect, use a Reaction to add 1d6 to it.</p>
+		</description>
+		<sheet alt="Counter-Mage">
+			<description>Abjuration-Breaker. Your ranged attacks suppress spells on the target, such as Mage Armor, and its magic items’ properties for the duration of the attack. The target can’t answer with a Reaction spell such as Shield. Antimagic Shot. When you score a Critical Hit, the projectile lodges in the target. Until it is removed, the target can’t cast spells or take the Magic action, and has Disadvantage on Constitution saves to keep Concentration. The book ties removal to the Gunslinger’s Gut Shot, so settle how it comes out with your GM. Inured to Magic. When you fail a save against a spell or magical effect, use a Reaction to add 1d6 to it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Magic Bullet [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPELLSLINGER_MAGIC_BULLET">
+		<description>
+			<p>When you would make a spell attack, make a ranged weapon attack instead, adding a Battle Die to the roll. A hit deals the weapon’s damage plus the spell attack’s effects.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Magic Bullet">
+			<description>When you would make a spell attack, make a ranged weapon attack instead, adding a 1d{{battle dice:size}} to the roll. A hit deals the weapon’s damage plus the spell attack’s effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Trick Shot" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_TRICK_SHOT">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>A miss is just a hit that hasn’t finished bouncing. (Class Update, p. 80)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Ricochet bullets from every angle</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_CREATIVE_TRAJECTORY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_RICOCHET" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_FANCY_GUNPLAY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_DEFT_DEFLECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_PINBALL_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_CREATIVE_TRAJECTORY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_RICOCHET" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_FANCY_GUNPLAY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_DEFT_DEFLECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_PINBALL_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Creative Trajectory" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_CREATIVE_TRAJECTORY">
+		<description>
+			<p>Your ranged weapon attacks ignore Half and Three-Quarters Cover.</p>
+		</description>
+		<sheet alt="Creative Trajectory">
+			<description>Your ranged weapon attacks ignore Half and Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Ricochet [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_RICOCHET">
+		<description>
+			<p>When you miss with a ranged weapon attack, reroll it and add a Battle Die. You must use the new roll.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Ricochet">
+			<description>When you miss with a ranged weapon attack, reroll it and add a 1d{{battle dice:size}}. You must use the new roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Fancy Gunplay" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_FANCY_GUNPLAY">
+		<description>
+			<p>Once per turn when you make a Performance or Sleight of Hand check using a Ranged weapon, add a Battle Die without spending it. On your turn, you can reload a weapon with Reload for free.</p>
+		</description>
+		<sheet alt="Fancy Gunplay">
+			<description>Once per turn when you make a Performance or Sleight of Hand check using a Ranged weapon, add a 1d{{battle dice:size}} without spending it. On your turn, you can reload a weapon with Reload for free.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Deft Deflection [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_DEFT_DEFLECTION">
+		<description>
+			<p>When an enemy you can see hits a creature with a ranged attack, subtract a Battle Die from the attack roll. You must be holding a Ranged weapon with that creature in its range.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Deft Deflection">
+			<description>When an enemy you can see hits a creature with a ranged attack, subtract a 1d{{battle dice:size}} from the attack roll. You must be holding a Ranged weapon with that creature in its range.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Pinball Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_TRICK_SHOT_PINBALL_SHOT">
+		<description>
+			<p>Once on each of your turns when you hit with a ranged weapon attack, attack another target within 30 feet of the first. Keep going to new targets until you miss or have made five attacks. No creature can be targeted twice. Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Pinball Shot">
+			<description>Once on each of your turns when you hit with a ranged weapon attack, attack another target within 30 feet of the first. Keep going to new targets until you miss or have made five attacks. No creature can be targeted twice. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="White Hat" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_WHITE_HAT">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You would rather they came quietly. (Class Update, p. 81)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Protect your allies and uphold the law</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_LAY_DOWN_THE_LAW" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_STEELY_EYED_AURA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_REACH_FOR_THE_SKIES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_LONG_ARM_OF_THE_LAW" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_GOLD_STAR_HERO" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_LAY_DOWN_THE_LAW" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_STEELY_EYED_AURA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_REACH_FOR_THE_SKIES" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_LONG_ARM_OF_THE_LAW" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_GOLD_STAR_HERO" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Lay Down the Law [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_LAY_DOWN_THE_LAW">
+		<description>
+			<p>An ally you can see within 60 feet gains Temporary HP equal to a Battle Die. Until your next turn starts, if an attack hits that ally, you can use a Reaction to make a ranged weapon attack against the attacker.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Lay Down the Law">
+			<description>An ally you can see within 60 feet gains Temporary HP equal to a 1d{{battle dice:size}}. Until your next turn starts, if an attack hits that ally, you can use a Reaction to make a ranged weapon attack against the attacker.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Steely-Eyed Aura" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_STEELY_EYED_AURA">
+		<description>
+			<p>Unless you are Incapacitated, you and allies within 10 feet have Advantage on saves to avoid or end the Frightened condition.</p>
+		</description>
+		<sheet alt="Steely-Eyed Aura">
+			<description>Unless you are Incapacitated, you and allies within 10 feet have Advantage on saves to avoid or end the Frightened condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Reach for the Skies" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_REACH_FOR_THE_SKIES">
+		<description>
+			<p>When you score a Critical Hit on a creature, you can demand its surrender. It makes a Wisdom save (your Maneuver save DC) or is Frightened and Incapacitated for 1 minute, saving again at the end of each of its turns. This ends early if it takes damage, you are Incapacitated or you die.</p>
+		</description>
+		<sheet alt="Reach for the Skies">
+			<description>When you score a Critical Hit on a creature, you can demand its surrender. It makes a Wisdom save (DC {{vagabond:maneuver dc}}) or is Frightened and Incapacitated for 1 minute, saving again at the end of each of its turns. This ends early if it takes damage, you are Incapacitated or you die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Long Arm of the Law" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_LONG_ARM_OF_THE_LAW">
+		<description>
+			<p>Once per turn when you hit a Large or smaller creature with a ranged weapon attack, it can’t move on its next turn unless it first Disengages.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Long Arm of the Law">
+			<description>Once per turn when you hit a Large or smaller creature with a ranged weapon attack, it can’t move on its next turn unless it first Disengages.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Gold Star Hero" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_WHITE_HAT_GOLD_STAR_HERO">
+		<description>
+			<p><b><i>Improved Aura.</i></b> Your Steely-Eyed Aura reaches 30 feet.</p>
+			<p class="indent"><b><i>Iron-Clad Law.</i></b> Lay Down the Law also gives the ally Resistance to Bludgeoning, Piercing and Slashing damage until your next turn starts.</p>
+			<p class="indent"><b><i>Stunned Surrender.</i></b> Reach for the Skies makes its target Stunned rather than Incapacitated.</p>
+		</description>
+		<sheet alt="Gold Star Hero">
+			<description>Improved Aura. Your Steely-Eyed Aura reaches 30 feet. Iron-Clad Law. Lay Down the Law also gives the ally Resistance to Bludgeoning, Piercing and Slashing damage until your next turn starts. Stunned Surrender. Reach for the Skies makes its target Stunned rather than Incapacitated.</description>
+		</sheet>
+	</element>
+
+</elements>

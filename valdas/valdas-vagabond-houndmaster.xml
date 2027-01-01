@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Houndmaster</name>
+		<description>The Houndmaster Vagabond subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-vagabond-houndmaster.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-vagabond-houndmaster.xml" />
+		</update>
+	</info>
+
+	<element name="Houndmaster" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_HOUNDMASTER">
+		<supports>MHP Vagabond Subclass</supports>
+		<description>
+			<p>The road is long, but you never walk it alone. (MageHandPress.com)</p>
+			<p class="flavor">Travel with a good dog at your side</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_FAITHFUL_HOUND" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_SICK_EM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_DESPERATE_COMPANION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_HOUNDS_INSTINCTS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_LOYAL_REDIRECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_OLD_DOG_NEW_TRICKS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_FAITHFUL_HOUND" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_SICK_EM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_DESPERATE_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_HOUNDS_INSTINCTS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_LOYAL_REDIRECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_OLD_DOG_NEW_TRICKS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Faithful Hound" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_FAITHFUL_HOUND">
+		<description>
+			<p>A loyal dog travels with you. In combat it acts on your turn. It moves and uses its Reaction by itself, but it only Dodges unless you use a Bonus Action to command another action. If you are Incapacitated, it chooses for itself.</p>
+			<p class="indent">At 0 HP it is Unconscious until it regains HP or you finish a Long Rest. A Short or Long Rest restores all its HP. Talk with your GM about what losing your dog would mean.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Faithful Hound">
+			<description>A loyal dog travels with you. In combat it acts on your turn. It moves and uses its Reaction by itself, but it only Dodges unless you use a Bonus Action to command another action. If you are Incapacitated, it chooses for itself. At 0 HP it is Unconscious until it regains HP or you finish a Long Rest. A Short or Long Rest restores all its HP. Talk with your GM about what losing your dog would mean.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Hound" supports="MHP Hound" default="ID_MHP_CLS_COMPANION_HOUND" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sick ’Em! [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_SICK_EM">
+		<description>
+			<p>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your Battle Die to both its attack and damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Sick ’Em!">
+			<description>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your 1d{{battle dice:size}} to both its attack and damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Desperate Companion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_DESPERATE_COMPANION">
+		<description>
+			<p>Your hound has Advantage on attacks while you are Bloodied.</p>
+		</description>
+		<sheet alt="Desperate Companion">
+			<description>Your hound has Advantage on attacks while you are Bloodied.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Hound’s Instincts" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_HOUNDS_INSTINCTS">
+		<description>
+			<p>Your hound has Blindsight with a range of 30 feet, and can smell when a creature is possessed, shape-shifted or disguised by magic.</p>
+		</description>
+		<sheet alt="Hound’s Instincts">
+			<description>Your hound has Blindsight with a range of 30 feet, and can smell when a creature is possessed, shape-shifted or disguised by magic.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Loyal Redirection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_LOYAL_REDIRECTION">
+		<description>
+			<p>When a creature you can see hits your hound within 5 feet of you, you can take the hit instead. Your hound can use its own Reaction to do the same for you.</p>
+		</description>
+		<sheet action="Reaction" alt="Loyal Redirection">
+			<description>When a creature you can see hits your hound within 5 feet of you, you can take the hit instead. Your hound can use its own Reaction to do the same for you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Old Dog, New Tricks" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_HOUNDMASTER_OLD_DOG_NEW_TRICKS">
+		<description>
+			<p>Your hound has two d10 Battle Dice of its own, regained when it rolls Initiative or finishes a Short or Long Rest. It knows two of your maneuvers that have no prerequisite. Its Bite counts as a Melee weapon for them, and saves use your Maneuver save DC.</p>
+		</description>
+		<sheet alt="Old Dog, New Tricks">
+			<description>Your hound has two d10 Battle Dice of its own, regained when it rolls Initiative or finishes a Short or Long Rest. It knows two of your maneuvers that have no prerequisite. Its Bite counts as a Melee weapon for them, and saves use your Maneuver save DC.</description>
+		</sheet>
+	</element>
+
+	<element name="Hound" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND">
+		<supports>MHP Hound</supports>
+		<description>
+			<p>The Houndmaster’s loyal dog (MageHandPress.com).</p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Beast</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12 + your Strength or Dexterity modifier</set>
+			<set name="hp">5 + five times your Vagabond level (d8 Hit Dice equal to your Vagabond level)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3, Survival +3</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">None</set>
+			<set name="challenge">None</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_HOUND_GOOD_DOG,ID_MHP_CLS_COMPANION_HOUND_PACK_TACTICS</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_HOUND_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:hp:max" value="5" />
+			<stat name="companion:hp:max" value="level:vagabond" />
+			<stat name="companion:hp:max" value="level:vagabond" />
+			<stat name="companion:hp:max" value="level:vagabond" />
+			<stat name="companion:hp:max" value="level:vagabond" />
+			<stat name="companion:hp:max" value="level:vagabond" />
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:ac" value="strength:modifier" bonus="ability" />
+			<stat name="companion:ac" value="dexterity:modifier" bonus="ability" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Good Dog" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_GOOD_DOG">
+		<compendium display="false" />
+		<description>
+			<p>It adds your Proficiency Bonus to its ability checks and saving throws.</p>
+		</description>
+		<sheet>
+			<description>It adds your Proficiency Bonus to its ability checks and saving throws.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on attacks against a creature while an ally of the hound that isn’t Incapacitated is within 5 feet of that creature.</p>
+		</description>
+		<sheet>
+			<description>It has Advantage on attacks against a creature while an ally of the hound that isn’t Incapacitated is within 5 feet of that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Strength or Dexterity modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + your Strength or Dexterity modifier Piercing damage. A Medium or smaller target falls Prone.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Strength or Dexterity modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + your Strength or Dexterity modifier Piercing damage. A Medium or smaller target falls Prone.</description>
+		</sheet>
+	</element>
+
+</elements>

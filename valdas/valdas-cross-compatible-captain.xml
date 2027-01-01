@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cross-Compatible Captain Subclasses</name>
+		<description>Subclasses from other Mage Hand Press classes, adjusted for the Captain.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-cross-compatible-captain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-captain.xml" />
+		</update>
+	</info>
+
+	<element name="Gun-Ko Master" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_GUN_KO_MASTER">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>In your hands, a firearm is a club, a shield and a dance partner. (Class Update, p. 76)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Wield your gun as a total weapon</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_GUN_KO" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_LIGHTNING_DISARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_WALL_DASH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_PREDICTIVE_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_FLASH_ASSAULT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_GUN_KO" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_LIGHTNING_DISARM" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_WALL_DASH" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_PREDICTIVE_DODGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_FLASH_ASSAULT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gun-Ko" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_GUN_KO">
+		<description>
+			<p><b><i>Bludgeon with Anything.</i></b> Any Ranged weapon you have mastered can use Bludgeon in place of its own mastery property.</p>
+			<p class="indent"><b><i>Bonus Action Strike.</i></b> After you make a ranged weapon attack against an enemy within 5 feet, you can strike it with the weapon’s Bludgeon property as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Gun-Ko">
+			<description>Bludgeon with Anything. Any Ranged weapon you have mastered can use Bludgeon in place of its own mastery property. Bonus Action Strike. After you make a ranged weapon attack against an enemy within 5 feet, you can strike it with the weapon’s Bludgeon property as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lightning Disarm [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_LIGHTNING_DISARM">
+		<description>
+			<p>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (your Maneuver save DC) or you take the weapon.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Lightning Disarm">
+			<description>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (DC {{captain maneuver:dc}}) or you take the weapon.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Wall Dash [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_WALL_DASH">
+		<description>
+			<p>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Wall Dash">
+			<description>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Predictive Dodge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_PREDICTIVE_DODGE">
+		<description>
+			<p>Choose a creature you can see within 30 feet. Until your next turn starts, you have the benefits of Dodge against its ranged attacks and the Dexterity saves it forces.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Predictive Dodge">
+			<description>Choose a creature you can see within 30 feet. Until your next turn starts, you have the benefits of Dodge against its ranged attacks and the Dexterity saves it forces.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Flash Assault" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_GUN_KO_MASTER_FLASH_ASSAULT">
+		<description>
+			<p>Make one ranged attack with a weapon and one melee attack with its Bludgeon property, moving between them if you like. If both hit a Large or smaller creature, it falls Prone. Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Flash Assault">
+			<description>Make one ranged attack with a weapon and one melee attack with its Bludgeon property, moving between them if you like. If both hit a Large or smaller creature, it falls Prone. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Deadeye" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_DEADEYE">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>One loud crack, then a long silence. (Class Update, p. 75)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Shoot with bullseye precision</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_EAGLE_EYE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_SHARPSHOOTERS_STANCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_CONCEALED_POSITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_REPOSITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_FOCUSED_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_EAGLE_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_SHARPSHOOTERS_STANCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_CONCEALED_POSITION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_REPOSITION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_FOCUSED_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eagle Eye [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_EAGLE_EYE">
+		<description>
+			<p>Once per turn when you miss with a ranged attack, add a Battle Die to the roll.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Eagle Eye">
+			<description>Once per turn when you miss with a ranged attack, add a 1d{{battle dice:die}} to the roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Sharpshooter’s Stance" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_SHARPSHOOTERS_STANCE">
+		<description>
+			<p>Being Prone doesn’t give you Disadvantage on ranged attacks, and standing up costs you only 5 feet of movement.</p>
+		</description>
+		<sheet alt="Sharpshooter’s Stance">
+			<description>Being Prone doesn’t give you Disadvantage on ranged attacks, and standing up costs you only 5 feet of movement.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Concealed Position" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_CONCEALED_POSITION">
+		<description>
+			<p>While Prone, you can Hide without cover or heavy obscurement, but you are only Invisible this way while you stay Prone. Missing with an attack while hidden doesn’t give away your location.</p>
+		</description>
+		<sheet alt="Concealed Position">
+			<description>While Prone, you can Hide without cover or heavy obscurement, but you are only Invisible this way while you stay Prone. Missing with an attack while hidden doesn’t give away your location.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Reposition" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_REPOSITION">
+		<description>
+			<p>When a creature misses you with an attack, stand up and move up to half your Speed.</p>
+		</description>
+		<sheet action="Reaction" alt="Reposition">
+			<description>When a creature misses you with an attack, stand up and move up to half your Speed.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Focused Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DEADEYE_FOCUSED_SHOT">
+		<description>
+			<p>When you take the Attack action, you can make just one ranged weapon attack. It has Advantage and is a Critical Hit if it hits.</p>
+		</description>
+		<sheet alt="Focused Shot">
+			<description>When you take the Attack action, you can make just one ranged weapon attack. It has Advantage and is a Critical Hit if it hits.</description>
+		</sheet>
+	</element>
+
+	<element name="High Roller" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_HIGH_ROLLER">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You push your luck until it runs out, then push harder. (Class Update, p. 76)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Gamble with life and death</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_POKER_FACE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_LIARS_DICE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_RISKY_BUSINESS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_RISK_TAKER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_DOUBLE_OR_NOTHING" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_POKER_FACE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_LIARS_DICE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_RISKY_BUSINESS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_RISK_TAKER" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_DOUBLE_OR_NOTHING" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Poker Face" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_POKER_FACE">
+		<description>
+			<p>You are proficient with all Gaming Sets, and with Deception, Insight or Perception.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Poker Face)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DICE_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DRAGONCHESS_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_PLAYING_CARD_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_THREE_DRAGON_ANTE_SET" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Liar’s Dice [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_LIARS_DICE">
+		<description>
+			<p>Roll a Ranged weapon’s damage in secret and declare any total. If the GM doesn’t call your bluff, it deals what you declared. If the GM does, it deals half the rolled damage if you lied, or double if you told the truth.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Liar’s Dice">
+			<description>Roll a Ranged weapon’s damage in secret and declare any total. If the GM doesn’t call your bluff, it deals what you declared. If the GM does, it deals half the rolled damage if you lied, or double if you told the truth.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Risky Business" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_RISKY_BUSINESS">
+		<description>
+			<p>Once per turn when you attack an enemy without Disadvantage, you can take Disadvantage to regain a Battle Die.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Risky Business">
+			<description>Once per turn when you attack an enemy without Disadvantage, you can take Disadvantage to regain a Battle Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Risk Taker" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_RISK_TAKER">
+		<description>
+			<p>You can use Born Leader and Morale Boost without spending a die. Roll a d4 instead.</p>
+		</description>
+		<sheet alt="Risk Taker">
+			<description>You can use Born Leader and Morale Boost without spending a die. Roll a d4 instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Double or Nothing" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HIGH_ROLLER_DOUBLE_OR_NOTHING">
+		<description>
+			<p>When you score a Critical Hit with a Ranged weapon, you can roll a d20. On 10 or higher, roll the damage dice four times instead of two. On 9 or lower, it is only a normal hit.</p>
+		</description>
+		<sheet alt="Double or Nothing">
+			<description>When you score a Critical Hit with a Ranged weapon, you can roll a d20. On 10 or higher, roll the damage dice four times instead of two. On 9 or lower, it is only a normal hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Pistolero" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_PISTOLERO">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>If one bullet is good, more bullets are better. (Class Update, p. 78)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Fire six-shooters with incredible speed</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_FAN_THE_HAMMER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_DISARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_SHOWDOWN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_BULLET_TIME" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_FAN_THE_HAMMER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_DISARM" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_SHOWDOWN" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_BULLET_TIME" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Fan the Hammer [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_FAN_THE_HAMMER">
+		<description>
+			<p>When you take the Attack action with a Ranged weapon that isn’t Two-Handed, make two more ranged attacks with it. They always have Disadvantage and can’t use Automatic, and you need a free hand.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Fan the Hammer">
+			<description>When you take the Attack action with a Ranged weapon that isn’t Two-Handed, make two more ranged attacks with it. They always have Disadvantage and can’t use Automatic, and you need a free hand.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Disarm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_DISARM">
+		<description>
+			<p>When you score a Critical Hit on a creature, it drops one held object of your choice, which lands up to 15 feet from it.</p>
+		</description>
+		<sheet alt="Disarm">
+			<description>When you score a Critical Hit on a creature, it drops one held object of your choice, which lands up to 15 feet from it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Showdown [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_SHOWDOWN">
+		<description>
+			<p>When you roll Initiative, draw a Ranged weapon and attack with it, adding a Battle Die to the damage. A target you hit has Disadvantage on attacks against anyone else in the first round.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Showdown">
+			<description>When you roll Initiative, draw a Ranged weapon and attack with it, adding a 1d{{battle dice:die}} to the damage. A target you hit has Disadvantage on attacks against anyone else in the first round.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Bullet Time" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_PISTOLERO_BULLET_TIME">
+		<description>
+			<p>Give yourself Advantage on one ranged weapon attack on each of your turns.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Bullet Time">
+			<description>Give yourself Advantage on one ranged weapon attack on each of your turns.</description>
+		</sheet>
+	</element>
+
+	<element name="Secret Agent" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_SECRET_AGENT">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Your cover story is airtight. Your alibi is armed. (The Gunslinger Class)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Shoot first and deny everything later</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_OPERATIVE_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_PARTING_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_FIELDCRAFT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_EXIT_STRATEGY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_LICENSE_TO_KILL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_OPERATIVE_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_PARTING_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_FIELDCRAFT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_EXIT_STRATEGY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_LICENSE_TO_KILL" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Operative Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_OPERATIVE_TRAINING">
+		<description>
+			<p>You know the <i>Concealed Shot</i> cantrip, cast with Intelligence, Wisdom or Charisma. You are proficient with the Disguise Kit and Thieves’ Tools, which you gain, and with two of Deception, Investigation, Persuasion, Sleight of Hand and Stealth.</p>
+		</description>
+		<sheet alt="Operative Training">
+			<description>You know the Concealed Shot cantrip, cast with your choice of INT, WIS or CHA.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Operative Training)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_PROFICIENCY_SKILL_STEALTH" number="2" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+			<grant type="Spell" id="ID_MHP_TGCVSS_SPELL_CONCEALED_SHOT" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Parting Shot [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_PARTING_SHOT">
+		<description>
+			<p>When you Dash, Disengage or Dodge on your turn, make a ranged weapon attack. Add a Battle Die to its damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Parting Shot">
+			<description>When you Dash, Disengage or Dodge on your turn, make a ranged weapon attack. Add a 1d{{battle dice:die}} to its damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Fieldcraft" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_FIELDCRAFT">
+		<description>
+			<p>You can make a Costume with a Disguise Kit and put it on as a Bonus Action. On Deception and Persuasion checks, treat a d20 roll of 9 or lower as a 10.</p>
+		</description>
+		<sheet alt="Fieldcraft">
+			<description>You can make a Costume with a Disguise Kit and put it on as a Bonus Action. On Deception and Persuasion checks, treat a d20 roll of 9 or lower as a 10.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Exit Strategy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_EXIT_STRATEGY">
+		<description>
+			<p>When you take damage, you are Invisible until your next turn starts, and can move up to 10 feet at once. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Exit Strategy">
+			<description>When you take damage, you are Invisible until your next turn starts, and can move up to 10 feet at once. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: License to Kill" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SECRET_AGENT_LICENSE_TO_KILL">
+		<description>
+			<p>When you deal damage with a Ranged weapon, add one or two Battle Dice to it. Each die that rolls its maximum is rolled again and added for free, until you have added as many dice as your Proficiency Bonus.</p>
+		</description>
+		<sheet usage="Battle Dice" alt="License to Kill">
+			<description>When you deal damage with a Ranged weapon, add one or two Battle Dice to it. Each die that rolls its maximum is rolled again and added for free, until you have added as many dice as your Proficiency Bonus ({{proficiency}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Spellslinger" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_SPELLSLINGER">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>A spell is a bullet with better manners. (Class Update, p. 78)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Complement your shooting with arcana</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_SPELLCASTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_BANG_YOURE_DEAD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_SPELLSHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_COUNTER_MAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_MAGIC_BULLET" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_SPELLCASTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_BANG_YOURE_DEAD" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_SPELLSHOT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_COUNTER_MAGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_MAGIC_BULLET" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_SPELLCASTING">
+		<description>
+			<p>You cast Wizard spells with Intelligence. An Arcane Focus or a Ranged weapon works as your focus. You know two Wizard cantrips (<i>Fire Bolt</i> and <i>Message</i> are recommended) and a third at Captain level 10, and prepare three level 1 spells (<i>Chromatic Orb</i>, <i>Jump</i> and <i>Shield</i> are recommended), gaining more as you level.</p>
+			<p class="indent">You can swap one cantrip and one spell each time you gain a Captain level. Slots return on a Long Rest (p. 79).</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Cast Wizard spells with INT, using a Ranged weapon or Arcane Focus. Regain slots on a Long Rest.</description>
+		</sheet>
+		<spellcasting name="Spellslinger" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="spellslinger:spellcasting:slots:1" value="2" level="3" />
+			<stat name="spellslinger:spellcasting:slots:1" value="1" level="4" />
+			<stat name="spellslinger:spellcasting:slots:1" value="1" level="7" />
+			<stat name="spellslinger:spellcasting:slots:2" value="2" level="7" />
+			<stat name="spellslinger:spellcasting:slots:2" value="1" level="10" />
+			<stat name="spellslinger:spellcasting:slots:3" value="2" level="13" />
+			<stat name="spellslinger:spellcasting:slots:3" value="1" level="16" />
+			<stat name="spellslinger:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Spellslinger 3)" supports="Wizard,0" level="3" number="2" spellcasting="Spellslinger" />
+			<select type="Spell" name="Cantrip (Spellslinger 10)" supports="Wizard,0" level="10" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 4)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 8)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 10)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 14)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 16)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Spellslinger" />
+			<select type="Spell" name="Spell (Spellslinger 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Spellslinger" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bang, You’re Dead!" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_BANG_YOURE_DEAD">
+		<description>
+			<p>You know the <i>Finger Guns</i> cantrip. When you hit with it, you can use a Bonus Action and a Battle Die to add a Battle Die to the damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Bang, You’re Dead!">
+			<description>You know the Finger Guns cantrip. When you hit with it, you can use a Bonus Action and a Battle Die to add a 1d{{battle dice:die}} to the damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_TGCVSS_SPELL_FINGER_GUNS" spellcasting="Spellslinger" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Spellshot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_SPELLSHOT">
+		<description>
+			<p>Your <i>Finger Guns</i> deal 2d10 Force damage.</p>
+		</description>
+		<sheet alt="Spellshot">
+			<description>Your Finger Guns deal 2d10 Force damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Counter-Mage" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_COUNTER_MAGE">
+		<description>
+			<p><b><i>Abjuration-Breaker.</i></b> Your ranged attacks suppress spells on the target, such as <i>Mage Armor</i>, and its magic items’ properties for the duration of the attack. The target can’t answer with a Reaction spell such as <i>Shield</i>.</p>
+			<p class="indent"><b><i>Antimagic Shot.</i></b> When you score a Critical Hit, the projectile lodges in the target. Until it is removed, the target can’t cast spells or take the Magic action, and has Disadvantage on Constitution saves to keep Concentration. The book ties removal to the Gunslinger’s Gut Shot, so settle how it comes out with your GM.</p>
+			<p class="indent"><b><i>Inured to Magic.</i></b> When you fail a save against a spell or magical effect, use a Reaction to add 1d6 to it.</p>
+		</description>
+		<sheet alt="Counter-Mage">
+			<description>Abjuration-Breaker. Your ranged attacks suppress spells on the target, such as Mage Armor, and its magic items’ properties for the duration of the attack. The target can’t answer with a Reaction spell such as Shield. Antimagic Shot. When you score a Critical Hit, the projectile lodges in the target. Until it is removed, the target can’t cast spells or take the Magic action, and has Disadvantage on Constitution saves to keep Concentration. The book ties removal to the Gunslinger’s Gut Shot, so settle how it comes out with your GM. Inured to Magic. When you fail a save against a spell or magical effect, use a Reaction to add 1d6 to it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Magic Bullet [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_SPELLSLINGER_MAGIC_BULLET">
+		<description>
+			<p>When you would make a spell attack, make a ranged weapon attack instead, adding a Battle Die to the roll. A hit deals the weapon’s damage plus the spell attack’s effects.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Magic Bullet">
+			<description>When you would make a spell attack, make a ranged weapon attack instead, adding a 1d{{battle dice:die}} to the roll. A hit deals the weapon’s damage plus the spell attack’s effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Trick Shot" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_TRICK_SHOT">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>A miss is just a hit that hasn’t finished bouncing. (Class Update, p. 80)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Ricochet bullets from every angle</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_CREATIVE_TRAJECTORY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_RICOCHET" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_FANCY_GUNPLAY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_DEFT_DEFLECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_PINBALL_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_CREATIVE_TRAJECTORY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_RICOCHET" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_FANCY_GUNPLAY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_DEFT_DEFLECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_PINBALL_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Creative Trajectory" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_CREATIVE_TRAJECTORY">
+		<description>
+			<p>Your ranged weapon attacks ignore Half and Three-Quarters Cover.</p>
+		</description>
+		<sheet alt="Creative Trajectory">
+			<description>Your ranged weapon attacks ignore Half and Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Ricochet [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_RICOCHET">
+		<description>
+			<p>When you miss with a ranged weapon attack, reroll it and add a Battle Die. You must use the new roll.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Ricochet">
+			<description>When you miss with a ranged weapon attack, reroll it and add a 1d{{battle dice:die}}. You must use the new roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Fancy Gunplay" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_FANCY_GUNPLAY">
+		<description>
+			<p>Once per turn when you make a Performance or Sleight of Hand check using a Ranged weapon, add a Battle Die without spending it. On your turn, you can reload a weapon with Reload for free.</p>
+		</description>
+		<sheet alt="Fancy Gunplay">
+			<description>Once per turn when you make a Performance or Sleight of Hand check using a Ranged weapon, add a 1d{{battle dice:die}} without spending it. On your turn, you can reload a weapon with Reload for free.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Deft Deflection [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_DEFT_DEFLECTION">
+		<description>
+			<p>When an enemy you can see hits a creature with a ranged attack, subtract a Battle Die from the attack roll. You must be holding a Ranged weapon with that creature in its range.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Deft Deflection">
+			<description>When an enemy you can see hits a creature with a ranged attack, subtract a 1d{{battle dice:die}} from the attack roll. You must be holding a Ranged weapon with that creature in its range.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Pinball Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TRICK_SHOT_PINBALL_SHOT">
+		<description>
+			<p>Once on each of your turns when you hit with a ranged weapon attack, attack another target within 30 feet of the first. Keep going to new targets until you miss or have made five attacks. No creature can be targeted twice. Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Pinball Shot">
+			<description>Once on each of your turns when you hit with a ranged weapon attack, attack another target within 30 feet of the first. Keep going to new targets until you miss or have made five attacks. No creature can be targeted twice. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="White Hat" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_WHITE_HAT">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You would rather they came quietly. (Class Update, p. 81)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Protect your allies and uphold the law</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_LAY_DOWN_THE_LAW" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_STEELY_EYED_AURA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_REACH_FOR_THE_SKIES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_LONG_ARM_OF_THE_LAW" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_GOLD_STAR_HERO" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_LAY_DOWN_THE_LAW" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_STEELY_EYED_AURA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_REACH_FOR_THE_SKIES" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_LONG_ARM_OF_THE_LAW" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_GOLD_STAR_HERO" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Lay Down the Law [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_LAY_DOWN_THE_LAW">
+		<description>
+			<p>An ally you can see within 60 feet gains Temporary HP equal to a Battle Die. Until your next turn starts, if an attack hits that ally, you can use a Reaction to make a ranged weapon attack against the attacker.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Lay Down the Law">
+			<description>An ally you can see within 60 feet gains Temporary HP equal to a 1d{{battle dice:die}}. Until your next turn starts, if an attack hits that ally, you can use a Reaction to make a ranged weapon attack against the attacker.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Steely-Eyed Aura" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_STEELY_EYED_AURA">
+		<description>
+			<p>Unless you are Incapacitated, you and allies within 10 feet have Advantage on saves to avoid or end the Frightened condition.</p>
+		</description>
+		<sheet alt="Steely-Eyed Aura">
+			<description>Unless you are Incapacitated, you and allies within 10 feet have Advantage on saves to avoid or end the Frightened condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Reach for the Skies" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_REACH_FOR_THE_SKIES">
+		<description>
+			<p>When you score a Critical Hit on a creature, you can demand its surrender. It makes a Wisdom save (your Maneuver save DC) or is Frightened and Incapacitated for 1 minute, saving again at the end of each of its turns. This ends early if it takes damage, you are Incapacitated or you die.</p>
+		</description>
+		<sheet alt="Reach for the Skies">
+			<description>When you score a Critical Hit on a creature, you can demand its surrender. It makes a Wisdom save (DC {{captain maneuver:dc}}) or is Frightened and Incapacitated for 1 minute, saving again at the end of each of its turns. This ends early if it takes damage, you are Incapacitated or you die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Long Arm of the Law" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_LONG_ARM_OF_THE_LAW">
+		<description>
+			<p>Once per turn when you hit a Large or smaller creature with a ranged weapon attack, it can’t move on its next turn unless it first Disengages.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Long Arm of the Law">
+			<description>Once per turn when you hit a Large or smaller creature with a ranged weapon attack, it can’t move on its next turn unless it first Disengages.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Gold Star Hero" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_WHITE_HAT_GOLD_STAR_HERO">
+		<description>
+			<p><b><i>Improved Aura.</i></b> Your Steely-Eyed Aura reaches 30 feet.</p>
+			<p class="indent"><b><i>Iron-Clad Law.</i></b> Lay Down the Law also gives the ally Resistance to Bludgeoning, Piercing and Slashing damage until your next turn starts.</p>
+			<p class="indent"><b><i>Stunned Surrender.</i></b> Reach for the Skies makes its target Stunned rather than Incapacitated.</p>
+		</description>
+		<sheet alt="Gold Star Hero">
+			<description>Improved Aura. Your Steely-Eyed Aura reaches 30 feet. Iron-Clad Law. Lay Down the Law also gives the ally Resistance to Bludgeoning, Piercing and Slashing damage until your next turn starts. Stunned Surrender. Reach for the Skies makes its target Stunned rather than Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Houndmaster" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_HOUNDMASTER">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>The road is long, but you never walk it alone. (MageHandPress.com)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Travel with a good dog at your side</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_FAITHFUL_HOUND" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_SICK_EM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_DESPERATE_COMPANION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_HOUNDS_INSTINCTS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_LOYAL_REDIRECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_OLD_DOG_NEW_TRICKS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_FAITHFUL_HOUND" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_SICK_EM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_DESPERATE_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_HOUNDS_INSTINCTS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_LOYAL_REDIRECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_OLD_DOG_NEW_TRICKS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Faithful Hound" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_FAITHFUL_HOUND">
+		<description>
+			<p>A loyal dog is your Cohort and follows the Cohort feature’s rules. Choose Hound as your Cohort. It uses your Charisma modifier for attack and damage rolls.</p>
+			<p class="indent"><b><i>Martial Excellence.</i></b> Its attack and damage rolls gain +1 at Captain level 5, +2 at 9 and +3 at 13.</p>
+			<p class="indent">Talk with your GM about what losing your dog would mean.</p>
+		</description>
+		<sheet alt="Faithful Hound">
+			<description>A loyal dog is your Cohort and follows the Cohort feature’s rules. Choose Hound as your Cohort. It uses your Charisma modifier for attack and damage rolls. Martial Excellence. Its attack and damage rolls gain +1 at Captain level 5, +2 at 9 and +3 at 13. Talk with your GM about what losing your dog would mean.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Sick ’Em! [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_SICK_EM">
+		<description>
+			<p>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your Battle Die to both its attack and damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Sick ’Em!">
+			<description>Your hound moves up to its Speed, provoking no Opportunity Attacks, and bites a creature you can see within 40 feet of it. Add one roll of your 1d{{battle dice:die}} to both its attack and damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Desperate Companion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_DESPERATE_COMPANION">
+		<description>
+			<p>Your hound has Advantage on attacks while you are Bloodied.</p>
+		</description>
+		<sheet alt="Desperate Companion">
+			<description>Your hound has Advantage on attacks while you are Bloodied.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Hound’s Instincts" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_HOUNDS_INSTINCTS">
+		<description>
+			<p>Your hound has Blindsight with a range of 30 feet, and can smell when a creature is possessed, shape-shifted or disguised by magic.</p>
+		</description>
+		<sheet alt="Hound’s Instincts">
+			<description>Your hound has Blindsight with a range of 30 feet, and can smell when a creature is possessed, shape-shifted or disguised by magic.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Loyal Redirection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_LOYAL_REDIRECTION">
+		<description>
+			<p>When a creature you can see hits your hound within 5 feet of you, you can take the hit instead. Your hound can use its own Reaction to do the same for you.</p>
+		</description>
+		<sheet action="Reaction" alt="Loyal Redirection">
+			<description>When a creature you can see hits your hound within 5 feet of you, you can take the hit instead. Your hound can use its own Reaction to do the same for you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Old Dog, New Tricks" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOUNDMASTER_OLD_DOG_NEW_TRICKS">
+		<description>
+			<p>Your hound has two d10 Battle Dice of its own, regained when it rolls Initiative or finishes a Short or Long Rest. It knows two of your maneuvers that have no prerequisite. Its Bite counts as a Melee weapon for them, and saves use your Maneuver save DC.</p>
+		</description>
+		<sheet alt="Old Dog, New Tricks">
+			<description>Your hound has two d10 Battle Dice of its own, regained when it rolls Initiative or finishes a Short or Long Rest. It knows two of your maneuvers that have no prerequisite. Its Bite counts as a Melee weapon for them, and saves use your Maneuver save DC.</description>
+		</sheet>
+	</element>
+
+	<element name="Mage Brand" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_MAGE_BRAND">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>No book and no god taught you this. It was done with a hot iron. (MageHandPress.com)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Burn magic into your flesh</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_SPELLBRANDING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_ARCANE_SYNESTHESIA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_ARCANE_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_DESPERATE_WARD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_IMPRINTED_SPELLSCAR" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_SPELLBRANDING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_ARCANE_SYNESTHESIA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_ARCANE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_DESPERATE_WARD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_IMPRINTED_SPELLSCAR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellbranding" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_SPELLBRANDING">
+		<description>
+			<p>You cast Sorcerer spells with Charisma through runes burned into your skin. You know two Sorcerer cantrips (<i>Fire Bolt</i> and <i>True Strike</i> are recommended) and a third at Captain level 10. You prepare three level 1 spells (<i>Chromatic Orb</i>, <i>Jump</i> and <i>Shield</i> are recommended) and gain more as you level. You can swap one cantrip and one spell each time you gain a Captain level.</p>
+			<p class="indent"><b><i>Casting.</i></b> You have no regular spell slots. To cast a level 1+ spell, spend Battle Dice equal to the level you cast it at. The maximum is level 1, rising to 2 at Captain level 7, 3 at 13 and 4 at 19.</p>
+			<p class="indent"><b><i>Early Ending.</i></b> Your ongoing spells end when you roll Initiative.</p>
+		</description>
+		<sheet usage="Battle Dice" alt="Spellbranding">
+			<description>Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 1). Ongoing spells end when you roll Initiative.</description>
+			<description level="7">Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 2). Ongoing spells end when you roll Initiative.</description>
+			<description level="13">Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 3). Ongoing spells end when you roll Initiative.</description>
+			<description level="19">Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 4). Ongoing spells end when you roll Initiative.</description>
+		</sheet>
+		<spellcasting name="Mage Brand" ability="Charisma" allowReplace="true">
+			<list>Sorcerer</list>
+		</spellcasting>
+		<rules>
+			<select type="Spell" name="Cantrip (Mage Brand 3)" supports="Sorcerer,0" level="3" number="2" spellcasting="Mage Brand" />
+			<select type="Spell" name="Cantrip (Mage Brand 10)" supports="Sorcerer,0" level="10" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 3)" supports="Sorcerer,1" level="3" number="3" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 4)" supports="Sorcerer,1" level="4" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 7)" supports="Sorcerer,(1||2)" level="7" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 8)" supports="Sorcerer,(1||2)" level="8" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 10)" supports="Sorcerer,(1||2)" level="10" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 11)" supports="Sorcerer,(1||2)" level="11" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 13)" supports="Sorcerer,(1||2||3)" level="13" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 14)" supports="Sorcerer,(1||2||3)" level="14" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 16)" supports="Sorcerer,(1||2||3)" level="16" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 19)" supports="Sorcerer,(1||2||3||4)" level="19" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 20)" supports="Sorcerer,(1||2||3||4)" level="20" spellcasting="Mage Brand" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Synesthesia" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_ARCANE_SYNESTHESIA">
+		<description>
+			<p>You smell and taste traces of magic. You know at once if a creature has cast a spell in the last 24 hours, and touching an object tells you whether it is a magic item, but not what it does.</p>
+		</description>
+		<sheet alt="Arcane Synesthesia">
+			<description>You smell and taste traces of magic. You know at once if a creature has cast a spell in the last 24 hours, and touching an object tells you whether it is a magic item, but not what it does.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Arcane Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_ARCANE_STRIKE">
+		<description>
+			<p>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</p>
+		</description>
+		<sheet alt="Arcane Strike">
+			<description>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Desperate Ward" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_DESPERATE_WARD">
+		<description>
+			<p>While Bloodied, you have Advantage on saves against spells and other magical effects.</p>
+		</description>
+		<sheet alt="Desperate Ward">
+			<description>While Bloodied, you have Advantage on saves against spells and other magical effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Imprinted Spellscar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_MAGE_BRAND_IMPRINTED_SPELLSCAR">
+		<description>
+			<p>When a level 5 or lower spell damages you, burn it into your skin. You have it prepared and can cast it once by spending Battle Dice equal to its level. The imprint fades once cast or after a Long Rest. You can hold up to your Charisma modifier in imprints.</p>
+		</description>
+		<sheet action="Reaction" alt="Imprinted Spellscar">
+			<description>When a level 5 or lower spell damages you, burn it into your skin. You have it prepared and can cast it once by spending Battle Dice equal to its level. The imprint fades once cast or after a Long Rest. You can hold up to {{charisma:modifier}} imprints.</description>
+		</sheet>
+	</element>
+
+	<element name="Rōnin" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_RONIN">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>Your honor is gone. Your sword still works. (MageHandPress.com)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Master the sword to survive in a harsh world</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_INFAMY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_GRUDGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_LONE_WOLF" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_KILLING_STROKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_SWORDMASTER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_INFAMY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_GRUDGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_LONE_WOLF" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_KILLING_STROKE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_SWORDMASTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Infamy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_INFAMY">
+		<description>
+			<p>You gain proficiency and Expertise in Deception or Intimidation.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Infamy" supports="MHP Ronin Infamy" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Grudge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_GRUDGE">
+		<description>
+			<p>Choose a creature you can see within 30 feet that has damaged you or an ally. Your grudge lasts 1 minute, until the creature dies, or until you choose another.</p>
+			<p class="indent">At the start of each of your turns during a grudge, you gain a d6 Grudge Battle Die. You can hold only one, and only spend it on maneuvers against that creature.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Grudge">
+			<description>Choose a creature you can see within 30 feet that has damaged you or an ally. Your grudge lasts 1 minute, until the creature dies, or until you choose another. At the start of each of your turns during a grudge, you gain a d6 Grudge Battle Die. You can hold only one, and only spend it on maneuvers against that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lone Wolf" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_LONE_WOLF">
+		<description>
+			<p>You have Advantage on Initiative when enemies outnumber allies in the order. While no ally is within 5 feet and you aren’t Incapacitated, enemies can’t have Advantage on attacks against you.</p>
+		</description>
+		<sheet alt="Lone Wolf">
+			<description>You have Advantage on Initiative when enemies outnumber allies in the order. While no ally is within 5 feet and you aren’t Incapacitated, enemies can’t have Advantage on attacks against you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Killing Stroke" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_KILLING_STROKE">
+		<description>
+			<p>When a creature you can see within 5 feet attacks you, strike first: make one Melee weapon attack against it, drawing the weapon if needed. If you hit, its attack misses you. Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Killing Stroke">
+			<description>When a creature you can see within 5 feet attacks you, strike first: make one Melee weapon attack against it, drawing the weapon if needed. If you hit, its attack misses you. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Swordmaster" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_RONIN_SWORDMASTER">
+		<description>
+			<p>When you miss with an attack, make that attack again against the same target.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Swordmaster">
+			<description>When you miss with an attack, make that attack again against the same target.</description>
+		</sheet>
+	</element>
+
+	<element name="Hound" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_CAPTAIN">
+		<supports>MHP Captain Cohort</supports>
+		<requirements>ID_MHP_CLS_ARCHETYPE_CAPTAIN_HOUNDMASTER</requirements>
+		<description>
+			<p>The Houndmaster’s loyal dog (MageHandPress.com).</p>
+		</description>
+		<setters>
+			<set name="size">Medium or Small</set>
+			<set name="type">Beast</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12 + your Strength or Dexterity modifier</set>
+			<set name="hp">5 + five times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3, Survival +3</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">None</set>
+			<set name="challenge">None</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_GOOD_DOG,ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_PACK_TACTICS,ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_MARTIAL_EXCELLENCE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:hp:max" value="5" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:ac" value="strength:modifier" bonus="ability" />
+			<stat name="companion:ac" value="dexterity:modifier" bonus="ability" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Good Dog" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_GOOD_DOG">
+		<compendium display="false" />
+		<description>
+			<p>It adds your Proficiency Bonus to its ability checks and saving throws.</p>
+		</description>
+		<sheet>
+			<description>It adds your Proficiency Bonus to its ability checks and saving throws.</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on attacks against a creature while an ally of the hound that isn’t Incapacitated is within 5 feet of that creature.</p>
+		</description>
+		<sheet>
+			<description>It has Advantage on attacks against a creature while an ally of the hound that isn’t Incapacitated is within 5 feet of that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>+1 to attack and damage rolls at Captain level 5, +2 at 9 and +3 at 13.</p>
+		</description>
+		<sheet>
+			<description>+1 to attack and damage rolls at Captain level 5, +2 at 9 and +3 at 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOUND_CAPTAIN_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + your Charisma modifier Piercing damage. A Medium or smaller target falls Prone.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + your Charisma modifier Piercing damage. A Medium or smaller target falls Prone.</description>
+		</sheet>
+	</element>
+
+</elements>

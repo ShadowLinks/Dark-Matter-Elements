@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cross-Compatible Subclasses</name>
+		<description>Optional rule that unlocks the cross-compatible subclasses.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-cross-compatible-rule.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cross-compatible-rule.xml" />
+		</update>
+	</info>
+
+	<element name="Cross-Compatible Subclasses" type="Option" source="Mage Hand Press Classes" id="ID_MHP_CLS_OPTION_CROSS_COMPATIBLE">
+		<description>
+			<p>Lets Captains, Gunslingers and Vagabonds choose certain subclasses from each other’s lists, adjusted for the new class. Some are stronger or weaker than a class’s own subclasses, so the GM decides if they are allowed. (MageHandPress.com)</p>
+		</description>
+		<setters>
+			<set name="short">Captains, Gunslingers and Vagabonds can take certain subclasses from each other’s lists.</set>
+		</setters>
+	</element>
+
+</elements>

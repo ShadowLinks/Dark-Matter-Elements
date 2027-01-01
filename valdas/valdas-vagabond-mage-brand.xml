@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mage Brand</name>
+		<description>The Mage Brand Vagabond subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-vagabond-mage-brand.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-vagabond-mage-brand.xml" />
+		</update>
+	</info>
+
+	<element name="Mage Brand" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_MAGE_BRAND">
+		<supports>MHP Vagabond Subclass</supports>
+		<description>
+			<p>No book and no god taught you this. It was done with a hot iron. (MageHandPress.com)</p>
+			<p class="flavor">Burn magic into your flesh</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_SPELLBRANDING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_ARCANE_SYNESTHESIA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_ARCANE_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_DESPERATE_WARD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_IMPRINTED_SPELLSCAR" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_SPELLBRANDING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_ARCANE_SYNESTHESIA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_ARCANE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_DESPERATE_WARD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_IMPRINTED_SPELLSCAR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellbranding" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_SPELLBRANDING">
+		<description>
+			<p>You cast Sorcerer spells with Charisma through runes burned into your skin. You know two Sorcerer cantrips (<i>Fire Bolt</i> and <i>True Strike</i> are recommended) and a third at Vagabond level 10. You prepare three level 1 spells (<i>Chromatic Orb</i>, <i>Jump</i> and <i>Shield</i> are recommended) and gain more as you level. You can swap one cantrip and one spell each time you gain a Vagabond level.</p>
+			<p class="indent"><b><i>Casting.</i></b> You have no regular spell slots. To cast a level 1+ spell, spend Battle Dice equal to the level you cast it at. The maximum is level 1, rising to 2 at Vagabond level 7, 3 at 13 and 4 at 19.</p>
+			<p class="indent"><b><i>Early Ending.</i></b> Your ongoing spells end when you roll Initiative.</p>
+		</description>
+		<sheet usage="Battle Dice" alt="Spellbranding">
+			<description>Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 1). Ongoing spells end when you roll Initiative.</description>
+			<description level="7">Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 2). Ongoing spells end when you roll Initiative.</description>
+			<description level="13">Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 3). Ongoing spells end when you roll Initiative.</description>
+			<description level="19">Cast your prepared Sorcerer spells (CHA) by spending Battle Dice equal to the level cast (maximum 4). Ongoing spells end when you roll Initiative.</description>
+		</sheet>
+		<spellcasting name="Mage Brand" ability="Charisma" allowReplace="true">
+			<list>Sorcerer</list>
+		</spellcasting>
+		<rules>
+			<select type="Spell" name="Cantrip (Mage Brand 3)" supports="Sorcerer,0" level="3" number="2" spellcasting="Mage Brand" />
+			<select type="Spell" name="Cantrip (Mage Brand 10)" supports="Sorcerer,0" level="10" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 3)" supports="Sorcerer,1" level="3" number="3" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 4)" supports="Sorcerer,1" level="4" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 7)" supports="Sorcerer,(1||2)" level="7" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 8)" supports="Sorcerer,(1||2)" level="8" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 10)" supports="Sorcerer,(1||2)" level="10" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 11)" supports="Sorcerer,(1||2)" level="11" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 13)" supports="Sorcerer,(1||2||3)" level="13" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 14)" supports="Sorcerer,(1||2||3)" level="14" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 16)" supports="Sorcerer,(1||2||3)" level="16" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 19)" supports="Sorcerer,(1||2||3||4)" level="19" spellcasting="Mage Brand" />
+			<select type="Spell" name="Spell (Mage Brand 20)" supports="Sorcerer,(1||2||3||4)" level="20" spellcasting="Mage Brand" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Synesthesia" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_ARCANE_SYNESTHESIA">
+		<description>
+			<p>You smell and taste traces of magic. You know at once if a creature has cast a spell in the last 24 hours, and touching an object tells you whether it is a magic item, but not what it does.</p>
+		</description>
+		<sheet alt="Arcane Synesthesia">
+			<description>You smell and taste traces of magic. You know at once if a creature has cast a spell in the last 24 hours, and touching an object tells you whether it is a magic item, but not what it does.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Arcane Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_ARCANE_STRIKE">
+		<description>
+			<p>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</p>
+		</description>
+		<sheet alt="Arcane Strike">
+			<description>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Desperate Ward" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_DESPERATE_WARD">
+		<description>
+			<p>While Bloodied, you have Advantage on saves against spells and other magical effects.</p>
+		</description>
+		<sheet alt="Desperate Ward">
+			<description>While Bloodied, you have Advantage on saves against spells and other magical effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Imprinted Spellscar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_MAGE_BRAND_IMPRINTED_SPELLSCAR">
+		<description>
+			<p>When a level 5 or lower spell damages you, burn it into your skin. You have it prepared and can cast it once by spending Battle Dice equal to its level. The imprint fades once cast or after a Long Rest. You can hold up to your Charisma modifier in imprints.</p>
+		</description>
+		<sheet action="Reaction" alt="Imprinted Spellscar">
+			<description>When a level 5 or lower spell damages you, burn it into your skin. You have it prepared and can cast it once by spending Battle Dice equal to its level. The imprint fades once cast or after a Long Rest. You can hold up to {{charisma:modifier}} imprints.</description>
+		</sheet>
+	</element>
+
+</elements>

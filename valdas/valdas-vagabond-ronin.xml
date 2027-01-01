@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Rōnin</name>
+		<description>The Rōnin Vagabond subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-vagabond-ronin.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-vagabond-ronin.xml" />
+		</update>
+	</info>
+
+	<element name="Rōnin" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_RONIN">
+		<supports>MHP Vagabond Subclass</supports>
+		<description>
+			<p>Your honor is gone. Your sword still works. (MageHandPress.com)</p>
+			<p class="flavor">Master the sword to survive in a harsh world</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_INFAMY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_GRUDGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_LONE_WOLF" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_KILLING_STROKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_SWORDMASTER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_INFAMY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_GRUDGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_LONE_WOLF" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_KILLING_STROKE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_SWORDMASTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Infamy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_INFAMY">
+		<description>
+			<p>You gain proficiency and Expertise in Deception or Intimidation.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Infamy" supports="MHP Ronin Infamy" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Grudge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_GRUDGE">
+		<description>
+			<p>Choose a creature you can see within 30 feet that has damaged you or an ally. Your grudge lasts 1 minute, until the creature dies, or until you choose another.</p>
+			<p class="indent">At the start of each of your turns during a grudge, you gain a d6 Grudge Battle Die. You can hold only one, and only spend it on maneuvers against that creature.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Grudge">
+			<description>Choose a creature you can see within 30 feet that has damaged you or an ally. Your grudge lasts 1 minute, until the creature dies, or until you choose another. At the start of each of your turns during a grudge, you gain a d6 Grudge Battle Die. You can hold only one, and only spend it on maneuvers against that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lone Wolf" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_LONE_WOLF">
+		<description>
+			<p>You have Advantage on Initiative when enemies outnumber allies in the order. While no ally is within 5 feet and you aren’t Incapacitated, enemies can’t have Advantage on attacks against you.</p>
+		</description>
+		<sheet alt="Lone Wolf">
+			<description>You have Advantage on Initiative when enemies outnumber allies in the order. While no ally is within 5 feet and you aren’t Incapacitated, enemies can’t have Advantage on attacks against you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Killing Stroke" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_KILLING_STROKE">
+		<description>
+			<p>When a creature you can see within 5 feet attacks you, strike first: make one Melee weapon attack against it, drawing the weapon if needed. If you hit, its attack misses you. Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Killing Stroke">
+			<description>When a creature you can see within 5 feet attacks you, strike first: make one Melee weapon attack against it, drawing the weapon if needed. If you hit, its attack misses you. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Swordmaster" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_RONIN_SWORDMASTER">
+		<description>
+			<p>When you miss with an attack, make that attack again against the same target.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Swordmaster">
+			<description>When you miss with an attack, make that attack again against the same target.</description>
+		</sheet>
+	</element>
+
+	<element name="Deception" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_RONIN_INFAMY_DECEPTION">
+		<supports>MHP Ronin Infamy</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency and Expertise in Deception.</p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_DECEPTION" />
+		</rules>
+	</element>
+
+	<element name="Intimidation" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_RONIN_INFAMY_INTIMIDATION">
+		<supports>MHP Ronin Infamy</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency and Expertise in Intimidation.</p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_INTIMIDATION" />
+		</rules>
+	</element>
+
+</elements>
