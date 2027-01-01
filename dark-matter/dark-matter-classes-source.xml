@@ -4,14 +4,14 @@
 		<name>Mage Hand Press Classes</name>
 		<description>Source entry for the Mage Hand Press base classes.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.1">
+		<update version="1.0.2">
 			<file name="dark-matter-classes-source.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-source.xml" />
 		</update>
 	</info>
 
 	<element name="Mage Hand Press Classes" type="Source" source="Core" id="ID_MHP_SOURCE_CLASSES">
 		<description>
-			<p>Alchemist, Captain, Craftsman, Investigator, Martyr, Necromancer, Warden, Warmage and Witch, with their subclasses and three more for the Gunslinger, from Valda’s Class Update 1.0. Vagabond is from MageHandPress.com. These files hold condensed rules summaries; see the originals for full text.</p>
+			<p>Alchemist, Captain, Craftsman, Investigator, Martyr, Necromancer, Warden, Warmage and Witch, with their subclasses and three more for the Gunslinger, from Valda’s Class Update 1.0. Vagabond, three of its subclasses and the cross-compatible subclass rules are from MageHandPress.com. These files hold condensed rules summaries; see the originals for full text.</p>
 		</description>
 		<setters>
 			<set name="abbreviation">MHPC</set>

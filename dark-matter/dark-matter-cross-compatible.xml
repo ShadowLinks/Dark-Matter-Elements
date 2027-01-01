@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cross-Compatible Subclasses (Dark Matter)</name>
+		<description>The Laserist, Space Cowboy and Experiment X, adjusted for other classes.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-cross-compatible.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-cross-compatible.xml" />
+		</update>
+	</info>
+
+	<element name="Laserist" type="Archetype" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_LASERIST">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You treat gunslinging as a science and keep refining the perfect weapon. (Dark Matter, p. 105)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Blaster scientist</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_BEAM_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_MULTI_MODE_BLASTER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_CHARGE_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_ENERGETIC_SHIELD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_REFRACTION_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_BEAM_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_MULTI_MODE_BLASTER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_CHARGE_SHOT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_ENERGETIC_SHIELD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_REFRACTION_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Beam Shot [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_BEAM_SHOT">
+		<description>
+			<p>When you take the Attack action with a Blaster weapon, you can use a Bonus Action and a Battle Die to turn one attack into a 5-foot-wide Line as long as the weapon’s normal range. Each creature in it makes a Dexterity save, taking the weapon’s normal damage plus the Battle Die, or half on a success.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Beam Shot">
+			<description>When you take the Attack action with a Blaster weapon, turn one attack into a 5-ft.-wide Line out to its normal range. DEX save (DC {{captain maneuver:dc}}): weapon damage + 1d{{battle dice:die}}, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Multi-Mode Blaster" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_MULTI_MODE_BLASTER">
+		<description>
+			<p>In 1 minute, you can merge two Blaster weapons into one, and choose which to use for each attack. You can have one at a time, and only you can attack with it.</p>
+		</description>
+		<sheet alt="Multi-Mode Blaster">
+			<description>Merge two Blaster weapons into one (1 minute), and choose which to use for each attack. One at a time; only you can attack with it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Charge Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_CHARGE_SHOT">
+		<description>
+			<p>When you take the Attack action, you can replace one attack with charging a Blaster weapon you are holding. It can’t attack until your next turn starts, and is then charged until that turn ends. Attacks with it deal two extra dice of damage on a hit.</p>
+		</description>
+		<sheet alt="Charge Shot">
+			<description>Replace one attack to charge a held Blaster weapon. It can’t attack until your next turn, when its hits deal two extra dice of damage until the turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Energetic Shield [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_ENERGETIC_SHIELD">
+		<description>
+			<p>When you take Cold, Fire, Lightning, Necrotic, Radiant or Thunder damage, you can use a Reaction and a Battle Die to gain Resistance to that damage, including the triggering damage, until your next turn starts.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Energetic Shield">
+			<description>When you take Cold, Fire, Lightning, Necrotic, Radiant or Thunder damage, gain Resistance to it (including this damage) until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Refraction Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LASERIST_REFRACTION_SHOT">
+		<description>
+			<p>When you hit with a ranged attack using a Blaster weapon, the bolt can bounce to a second creature you can see within 30 feet of the first. It takes damage of the weapon’s type equal to your Dexterity modifier (minimum 1).</p>
+		</description>
+		<sheet alt="Refraction Shot">
+			<description>When you hit with a ranged Blaster attack, a second creature within 30 ft. of the target takes {{dexterity:modifier}} damage (minimum 1) of the weapon’s type.</description>
+		</sheet>
+	</element>
+
+	<element name="Laserist" type="Archetype" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_LASERIST">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You treat gunslinging as a science and keep refining the perfect weapon. (Dark Matter, p. 105)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Blaster scientist</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_BEAM_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_MULTI_MODE_BLASTER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_CHARGE_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_ENERGETIC_SHIELD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_REFRACTION_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_BEAM_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_MULTI_MODE_BLASTER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_CHARGE_SHOT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_ENERGETIC_SHIELD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_REFRACTION_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Beam Shot [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_BEAM_SHOT">
+		<description>
+			<p>When you take the Attack action with a Blaster weapon, you can use a Bonus Action and a Battle Die to turn one attack into a 5-foot-wide Line as long as the weapon’s normal range. Each creature in it makes a Dexterity save, taking the weapon’s normal damage plus the Battle Die, or half on a success.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Beam Shot">
+			<description>When you take the Attack action with a Blaster weapon, turn one attack into a 5-ft.-wide Line out to its normal range. DEX save (DC {{vagabond:maneuver dc}}): weapon damage + 1d{{battle dice:size}}, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Multi-Mode Blaster" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_MULTI_MODE_BLASTER">
+		<description>
+			<p>In 1 minute, you can merge two Blaster weapons into one, and choose which to use for each attack. You can have one at a time, and only you can attack with it.</p>
+		</description>
+		<sheet alt="Multi-Mode Blaster">
+			<description>Merge two Blaster weapons into one (1 minute), and choose which to use for each attack. One at a time; only you can attack with it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Charge Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_CHARGE_SHOT">
+		<description>
+			<p>When you take the Attack action, you can replace one attack with charging a Blaster weapon you are holding. It can’t attack until your next turn starts, and is then charged until that turn ends. Attacks with it deal two extra dice of damage on a hit.</p>
+		</description>
+		<sheet alt="Charge Shot">
+			<description>Replace one attack to charge a held Blaster weapon. It can’t attack until your next turn, when its hits deal two extra dice of damage until the turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Energetic Shield [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_ENERGETIC_SHIELD">
+		<description>
+			<p>When you take Cold, Fire, Lightning, Necrotic, Radiant or Thunder damage, you can use a Reaction and a Battle Die to gain Resistance to that damage, including the triggering damage, until your next turn starts.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Energetic Shield">
+			<description>When you take Cold, Fire, Lightning, Necrotic, Radiant or Thunder damage, gain Resistance to it (including this damage) until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Refraction Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_LASERIST_REFRACTION_SHOT">
+		<description>
+			<p>When you hit with a ranged attack using a Blaster weapon, the bolt can bounce to a second creature you can see within 30 feet of the first. It takes damage of the weapon’s type equal to your Dexterity modifier (minimum 1).</p>
+		</description>
+		<sheet alt="Refraction Shot">
+			<description>When you hit with a ranged Blaster attack, a second creature within 30 ft. of the target takes {{dexterity:modifier}} damage (minimum 1) of the weapon’s type.</description>
+		</sheet>
+	</element>
+
+	<element name="Space Cowboy" type="Archetype" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_VAGABOND_SPACE_COWBOY">
+		<supports>MHP Vagabond Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You answer to nobody, and your blaster has a name. (Dark Matter, p. 106)</p>
+			<p class="indent"><em>Cross-compatible Gunslinger subclass. Ask your GM before using it as a Vagabond.</em></p>
+			<p class="flavor">Free spirit with a custom blaster</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_HOT_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_GUN_WITH_A_NAME" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_POWER_SLIDE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_LUCKY_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_RED_LINE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_HOT_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_GUN_WITH_A_NAME" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_POWER_SLIDE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_LUCKY_DODGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_RED_LINE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hot Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_HOT_SHOT">
+		<description>
+			<p>When you attack with a Ranged weapon whose mastery property you can use, you can swap that property for Overheat on that attack.</p>
+			<p class="indent">Overheat: on a hit, you can deal extra damage equal to your Proficiency Bonus, but the weapon can’t attack again until the end of your next turn (p. 164).</p>
+		</description>
+		<sheet alt="Hot Shot">
+			<description>Swap a Ranged weapon’s mastery property for Overheat on an attack. On a hit you can deal +{{proficiency}} damage, but the weapon can’t attack again until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gun with a Name" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_GUN_WITH_A_NAME">
+		<description>
+			<p>During a Long Rest, you can turn one Ranged weapon into your Named Weapon. You can have one at a time, and only you can attack with it. These upgrades are Blaster Mods that don’t count against its mod limit.</p>
+			<p class="indent"><b><i>Extended Barrel.</i></b> Its normal and long ranges double.</p>
+			<p class="indent"><b><i>Magnetic Mount.</i></b> As a Bonus Action, pull it to your open hand from up to 60 feet if nobody is carrying it. You can’t be disarmed of it unless Incapacitated.</p>
+			<p class="indent"><b><i>Reinforced Frame.</i></b> It also has the Bludgeon mastery property, without using up a Weapon Mastery choice. You can use one mastery property per attack. Bludgeon lets you use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage, or 1d8 two-handed (p. 163).</p>
+		</description>
+		<sheet alt="Gun with a Name">
+			<description>Named Weapon: ranges double. Bonus Action: pull it to your hand from 60 ft. if nobody carries it. You can’t be disarmed of it unless Incapacitated. Also has Bludgeon: use it as a Finesse Melee weapon (1d6 Bludgeoning, 1d8 two-handed). One mastery property per attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Power Slide" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_POWER_SLIDE">
+		<description>
+			<p>When you use the Dodge Roll maneuver, your next attack before your turn ends has Advantage.</p>
+		</description>
+		<sheet alt="Power Slide">
+			<description>After you use Dodge Roll, your next attack before your turn ends has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Lucky Dodge" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_LUCKY_DODGE">
+		<description>
+			<p>When an attack roll hits you, you can roll a d6, no action required. On a 6, it misses.</p>
+		</description>
+		<sheet alt="Lucky Dodge">
+			<description>When an attack roll hits you, roll a d6 (no action). On a 6, it misses.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Red Line" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_VAGABOND_SPACE_COWBOY_RED_LINE">
+		<description>
+			<p>When you use the Overheat mastery property, the weapon is ready again at the start of your next turn.</p>
+		</description>
+		<sheet alt="Red Line">
+			<description>A weapon you Overheat is usable again at the start of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Experiment X" type="Archetype" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_EXPERIMENT_X">
+		<supports>MHP Captain Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You escaped the laboratory that remade you, and you will never be what you were. (Dark Matter, p. 126)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Captain.</em></p>
+			<p class="flavor">Escaped experiment with strange mutations</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_BLOODY_RAMPAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_MUTATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_ARCANE_MUTATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_EXOSKELETON" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_APEX_MUTATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_BLOODY_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_MUTATION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_ARCANE_MUTATION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_EXOSKELETON" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_APEX_MUTATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bloody Rampage [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_BLOODY_RAMPAGE">
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, or when your damage makes a creature Bloodied, move up to your Speed and make a melee attack. Add a Battle Die to its damage.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Bloody Rampage">
+			<description>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, or when your damage makes a creature Bloodied, move up to your Speed and make a melee attack. Add a 1d{{battle dice:die}} to its damage.</description>
+		</sheet>
+		<rules>
+			<stat name="vagabond:maneuver dc" value="8" bonus="base" />
+			<stat name="vagabond:maneuver dc" value="strength:modifier" bonus="ability" />
+			<stat name="vagabond:maneuver dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="vagabond:maneuver dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_MUTATION">
+		<description>
+			<p>Choose a mutation. You can swap it whenever you gain a Captain level.</p>
+			<p class="indent">Where a mutation mentions a Vagabond level, use your Captain level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Mutation (Experiment X)" supports="DM Mutation" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Arcane Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_ARCANE_MUTATION">
+		<description>
+			<p>Choose an arcane mutation. You can swap it whenever you gain a Captain level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Arcane Mutation (Experiment X)" supports="DM Arcane Mutation" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Exoskeleton" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_EXOSKELETON">
+		<description>
+			<p>When an attack hits you while you are Bloodied and not in Heavy armor, reduce its Bludgeoning, Piercing and Slashing damage by your Constitution modifier (minimum 1).</p>
+		</description>
+		<sheet alt="Exoskeleton">
+			<description>While Bloodied and not in Heavy armor, reduce Bludgeoning, Piercing and Slashing damage from attacks by {{constitution:modifier}} (minimum 1).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Apex Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EXPERIMENT_X_APEX_MUTATION">
+		<description>
+			<p>Choose an apex mutation. You can swap it whenever you gain a Captain level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Apex Mutation (Experiment X)" supports="DM Apex Mutation" />
+		</rules>
+	</element>
+
+	<element name="Experiment X" type="Archetype" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_EXPERIMENT_X">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<requirements>ID_MHP_CLS_OPTION_CROSS_COMPATIBLE</requirements>
+		<description>
+			<p>You escaped the laboratory that remade you, and you will never be what you were. (Dark Matter, p. 126)</p>
+			<p class="indent"><em>Cross-compatible Vagabond subclass. Ask your GM before using it as a Gunslinger.</em></p>
+			<p class="flavor">Escaped experiment with strange mutations</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_BLOODY_RAMPAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_MUTATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_ARCANE_MUTATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_EXOSKELETON" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_APEX_MUTATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_BLOODY_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_MUTATION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_ARCANE_MUTATION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_EXOSKELETON" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_APEX_MUTATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bloody Rampage [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_BLOODY_RAMPAGE">
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, or when your damage makes a creature Bloodied, move up to your Speed and make a melee attack. Add a Risk Die to its damage.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="vagabond:maneuver dc" value="8" bonus="base" />
+			<stat name="vagabond:maneuver dc" value="strength:modifier" bonus="ability" />
+			<stat name="vagabond:maneuver dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="vagabond:maneuver dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Bloody Rampage" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_BLOODY_RAMPAGE_RISK">
+		<supports>MHP Risk Experiment X Bloody Rampage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, or when your damage makes a creature Bloodied, move up to your Speed and make a melee attack. Add a Risk Die to its damage.</p>
+		</description>
+		<sheet usage="Risk Die">
+			<description>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, or when your damage makes a creature Bloodied, move up to your Speed and make a melee attack. Add a 1d{{tgcvss:risk:dice}} to its damage.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Experiment X Bloody Rampage" supports="MHP Risk Experiment X Bloody Rampage" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_BLOODY_RAMPAGE_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_BLOODY_RAMPAGE" />
+		</rules>
+	</append>
+
+	<element name="Level 3: Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_MUTATION">
+		<description>
+			<p>Choose a mutation. You can swap it whenever you gain a Gunslinger level.</p>
+			<p class="indent">Where a mutation mentions Battle Dice or a Vagabond level, use your Risk Dice and Gunslinger level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Mutation (Experiment X)" supports="DM Mutation" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Arcane Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_ARCANE_MUTATION">
+		<description>
+			<p>Choose an arcane mutation. You can swap it whenever you gain a Gunslinger level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Arcane Mutation (Experiment X)" supports="DM Arcane Mutation" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Exoskeleton" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_EXOSKELETON">
+		<description>
+			<p>When an attack hits you while you are Bloodied and not in Heavy armor, reduce its Bludgeoning, Piercing and Slashing damage by your Constitution modifier (minimum 1).</p>
+		</description>
+		<sheet alt="Exoskeleton">
+			<description>While Bloodied and not in Heavy armor, reduce Bludgeoning, Piercing and Slashing damage from attacks by {{constitution:modifier}} (minimum 1).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Apex Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_EXPERIMENT_X_APEX_MUTATION">
+		<description>
+			<p>Choose an apex mutation. You can swap it whenever you gain a Gunslinger level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Apex Mutation (Experiment X)" supports="DM Apex Mutation" />
+		</rules>
+	</element>
+
+</elements>
