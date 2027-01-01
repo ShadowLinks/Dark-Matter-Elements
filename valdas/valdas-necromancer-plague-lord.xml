@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Plague Lord</name>
+		<description>The Plague Lord Necromancer subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-necromancer-plague-lord.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-plague-lord.xml" />
+		</update>
+	</info>
+
+	<element name="Plague Lord" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_NECROMANCER_PLAGUE_LORD">
+		<supports>MHP Necromancer Subclass</supports>
+		<description>
+			<p>Rats love you. Everyone else keeps their distance. (Class Update, p. 124)</p>
+			<p class="flavor">Harness the vile power of sickness and rot</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_CHARNEL_TOXIN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_NECROTOXIN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_VILE_CONGREGATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_PROJECTILE_SPEW" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_BLOATED_THRALLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_CORPULENT_LICH" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_CHARNEL_TOXIN" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_NECROTOXIN" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_VILE_CONGREGATION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_PROJECTILE_SPEW" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_BLOATED_THRALLS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_CORPULENT_LICH" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Charnel Toxin" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_CHARNEL_TOXIN">
+		<description>
+			<p>When Charnel Touch deals 5 or more damage, the target is Poisoned until your next turn starts.</p>
+		</description>
+		<sheet alt="Charnel Toxin">
+			<description>When Charnel Touch deals 5 or more damage, the target is Poisoned until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Necrotoxin" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_NECROTOXIN">
+		<description>
+			<p>Your Necromancer spells and features ignore Resistance to Poison damage and Immunity to the Poisoned condition.</p>
+		</description>
+		<sheet alt="Necrotoxin">
+			<description>Your Necromancer spells and features ignore Resistance to Poison damage and Immunity to the Poisoned condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Vile Congregation" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_VILE_CONGREGATION">
+		<description>
+			<p>Vermin swarm around you. When an enemy within 5 feet makes a D20 Test, you can subtract 1d4 from it.</p>
+		</description>
+		<sheet alt="Vile Congregation">
+			<description>Vermin swarm around you. When an enemy within 5 feet makes a D20 Test, you can subtract 1d4 from it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Projectile Spew" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_PROJECTILE_SPEW">
+		<description>
+			<p>Charnel Touch and your spells with a range of Touch reach 10 feet farther.</p>
+		</description>
+		<sheet alt="Projectile Spew">
+			<description>Charnel Touch and your spells with a range of Touch reach 10 feet farther.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bloated Thralls" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_BLOATED_THRALLS">
+		<description>
+			<p>When one of your thralls drops to 0 HP or you release it, it can burst. Creatures you choose within 5 feet of it make a Dexterity save (your spell save DC). On a failure, they take 4d6 Poison damage and are Poisoned until your next turn starts. On a success, they take half.</p>
+		</description>
+		<sheet alt="Bloated Thralls">
+			<description>When one of your thralls drops to 0 HP or you release it, it can burst. Creatures you choose within 5 feet of it make a Dexterity save (DC {{necromancer:spellcasting:dc}}). On a failure, they take 4d6 Poison damage and are Poisoned until your next turn starts. On a success, they take half.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Corpulent Lich [Lichdom]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PLAGUE_LORD_CORPULENT_LICH">
+		<description>
+			<p>Your Lichdom bloats you and turns your skin green. You also gain these benefits.</p>
+			<p class="indent"><b><i>Gore Burst.</i></b> When you drop to 0 HP, creatures you choose within 20 feet make a Dexterity save (your spell save DC), taking 5d10 Poison and 5d10 Necrotic damage and being Poisoned until your next turn starts, or taking half on a success.</p>
+			<p class="indent"><b><i>Master of Disease.</i></b> When Charnel Touch deals 25 or more damage, the target is Poisoned and cursed for 1 minute, with a Constitution save at the end of each of its turns to end both. Choose two: <b>Bleeding</b> (+1d6 Necrotic whenever it takes damage), <b>Disadvantage</b> (checks and saves with one ability), <b>Garbled</b> (no clear speech or Verbal components), <b>Red-Eye</b> (Blinded beyond 10 feet) or <b>Unsteady</b> (Prone at the end of each of its turns).</p>
+		</description>
+		<sheet alt="Corpulent Lich">
+			<description>Your Lichdom bloats you and turns your skin green. You also gain these benefits. Gore Burst. When you drop to 0 HP, creatures you choose within 20 feet make a Dexterity save (DC {{necromancer:spellcasting:dc}}), taking 5d10 Poison and 5d10 Necrotic damage and being Poisoned until your next turn starts, or taking half on a success. Master of Disease. When Charnel Touch deals 25 or more damage, the target is Poisoned and cursed for 1 minute, with a Constitution save at the end of each of its turns to end both. Choose two: Bleeding (+1d6 Necrotic whenever it takes damage), Disadvantage (checks and saves with one ability), Garbled (no clear speech or Verbal components), Red-Eye (Blinded beyond 10 feet) or Unsteady (Prone at the end of each of its turns).</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Medium</name>
+		<description>The Medium Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-medium.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-medium.xml" />
+		</update>
+	</info>
+
+	<element name="Medium" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_MEDIUM">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>The dead make excellent witnesses. (Class Update, p. 93)</p>
+			<p class="flavor">Foretell the future and commune with the dead</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_FORETELLING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_MEDIUM_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_FORETOLD_DEMISE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_WHISPERS_FROM_BEYOND" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_THIRD_EYE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_FORETELLING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_MEDIUM_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_FORETOLD_DEMISE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_WHISPERS_FROM_BEYOND" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_THIRD_EYE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Foretelling" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_FORETELLING">
+		<description>
+			<p>After a Long Rest, roll two d20s and record them. Before you or a creature you can see makes a D20 Test, you can replace the roll with one of them. Use each once, and only one per turn. Unused rolls are lost at your next Long Rest.</p>
+		</description>
+		<sheet usage="2/Long Rest" alt="Foretelling">
+			<description>After a Long Rest, roll two d20s and record them. Before you or a creature you can see makes a D20 Test, you can replace the roll with one of them. Use each once, and only one per turn. Unused rolls are lost at your next Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Medium Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_MEDIUM_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Dead Ringer.</i></b> Cast <i>Speak with Dead</i>, with only one question.</p>
+			<p class="indent"><b><i>Heptagonal Spectacles.</i></b> As a Bonus Action, cast <i>See Invisibility</i>.</p>
+			<p class="indent"><b><i>Lucent Mirror.</i></b> As a Bonus Action, slip partly into the Ethereal Plane for 1 minute. You have a Fly Speed of 10 feet and can pass through occupied spaces as Difficult Terrain. If your turn ends in one, you return to the last empty space you were in.</p>
+		</description>
+		<sheet alt="Medium Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Dead Ringer. Cast Speak with Dead, with only one question. Heptagonal Spectacles. As a Bonus Action, cast See Invisibility. Lucent Mirror. As a Bonus Action, slip partly into the Ethereal Plane for 1 minute. You have a Fly Speed of 10 feet and can pass through occupied spaces as Difficult Terrain. If your turn ends in one, you return to the last empty space you were in.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Foretold Demise" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_FORETOLD_DEMISE">
+		<description>
+			<p>Once per turn when you deal weapon damage, replace one damage die with a Foretelling roll.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Foretold Demise">
+			<description>Once per turn when you deal weapon damage, replace one damage die with a Foretelling roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Whispers from Beyond" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_WHISPERS_FROM_BEYOND">
+		<description>
+			<p>The GM gives you a one-word hint about your best course of action or line of inquiry. Once per Long Rest, or spend a use of Rushed Incantation to use it again.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Whispers from Beyond">
+			<description>The GM gives you a one-word hint about your best course of action or line of inquiry. Once per Long Rest, or spend a use of Rushed Incantation to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Third Eye" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_MEDIUM_THIRD_EYE">
+		<description>
+			<p>Cast <i>True Seeing</i> without a slot or components. While it lasts, your first attack on each of your turns has Advantage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Third Eye">
+			<description>Cast True Seeing without a slot or components. While it lasts, your first attack on each of your turns has Advantage.</description>
+		</sheet>
+	</element>
+
+</elements>

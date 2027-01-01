@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Forgeknights’ Guild</name>
+		<description>The Forgeknights’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-forgeknights-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-forgeknights-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Forgeknights’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_FORGEKNIGHTS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>Your forge comes with you, and it is always lit. (Class Update, p. 60)</p>
+			<p class="flavor">Superheat your weapons and strike with explosions</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_PORTABLE_FORGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_EXPLOSIVE_ARMORY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_SCORCHING_STEEL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_FIRE_BURST" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_PORTABLE_FORGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_EXPLOSIVE_ARMORY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_SCORCHING_STEEL" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_FIRE_BURST" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Portable Forge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_PORTABLE_FORGE">
+		<description>
+			<p>While you carry your forge, you gain these benefits. Repairing or replacing it takes a Long Rest and 100+ GP of materials.</p>
+			<p class="indent"><b><i>Burning Weapons.</i></b> Your weapons can deal Fire damage instead of their normal type.</p>
+			<p class="indent"><b><i>Cantrips.</i></b> You know <i>Mending</i> and <i>Produce Flame</i>, cast with Intelligence.</p>
+			<p class="indent"><b><i>Fire Resistance.</i></b> You have Resistance to Fire damage.</p>
+			<p class="indent"><b><i>Flare Damage.</i></b> When a Fire damage die rolls its maximum, roll it again and add it, repeating if it does so again. You can add up to your Intelligence modifier in extra dice (minimum 1) per roll.</p>
+		</description>
+		<sheet alt="Portable Forge">
+			<description>While you carry your forge, you gain these benefits. Repairing or replacing it takes a Long Rest and 100+ GP of materials. Burning Weapons. Your weapons can deal Fire damage instead of their normal type. Cantrips. You know Mending and Produce Flame, cast with Intelligence. Fire Resistance. You have Resistance to Fire damage. Flare Damage. When a Fire damage die rolls its maximum, roll it again and add it, repeating if it does so again. You can add up to {{flare damage:dice}} dice per roll.</description>
+		</sheet>
+		<spellcasting name="Forgeknight" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MENDING" spellcasting="Forgeknight" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRODUCE_FLAME" spellcasting="Forgeknight" />
+			<stat name="flare damage:dice" value="1" bonus="base" />
+			<stat name="flare damage:dice" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Explosive Armory" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_EXPLOSIVE_ARMORY">
+		<description>
+			<p>Customize Weapon can give Explode to any weapon that deals Fire damage, even a Melee weapon. A melee explosion is centered within your reach and doesn’t hurt you, but only you can use it. Your explosions can use DC 8 + Intelligence modifier + Proficiency Bonus.</p>
+		</description>
+		<sheet alt="Explosive Armory">
+			<description>Customize Weapon can give Explode to any weapon that deals Fire damage, even a Melee weapon. A melee explosion is centered within your reach and doesn’t hurt you, but only you can use it. Your explosions can use DC {{forgeknight:dc}}.</description>
+		</sheet>
+		<rules>
+			<stat name="forgeknight:dc" value="8" bonus="base" />
+			<stat name="forgeknight:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="forgeknight:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Scorching Steel" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_SCORCHING_STEEL">
+		<description>
+			<p>While you wear Masterwork armor, a creature within 5 feet that hits you with a melee attack takes 2d10 Fire damage.</p>
+		</description>
+		<sheet action="Reaction" alt="Scorching Steel">
+			<description>While you wear Masterwork armor, a creature within 5 feet that hits you with a melee attack takes 2d10 Fire damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Fire Burst" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_FORGEKNIGHTS_GUILD_FIRE_BURST">
+		<description>
+			<p>While holding your forge, cast <i>Fireball</i> centered on yourself (DC 8 + Intelligence modifier + Proficiency Bonus) without a slot or components. It doesn’t hurt you. Uses equal your Masterwork Bonus; regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="{{masterwork:bonus}}/Long Rest" alt="Fire Burst">
+			<description>While holding your forge, cast Fireball centered on yourself (DC {{forgeknight:dc}}) without a slot or components. It doesn’t hurt you. Uses equal your Masterwork Bonus; regain one on a Short Rest and all on a Long Rest.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" spellcasting="Forgeknight" />
+		</rules>
+	</element>
+
+</elements>

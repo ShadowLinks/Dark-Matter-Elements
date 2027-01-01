@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of Rebirth</name>
+		<description>The Burden of Rebirth Martyr subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-martyr-burden-of-rebirth.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-rebirth.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of Rebirth" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_MARTYR_BURDEN_OF_REBIRTH">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>Where you fall, a forest will grow. (Class Update, p. 106)</p>
+			<p class="flavor">Regenerate and regrow the natural world</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_BURDEN_OF_REBIRTH_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_NATURAL_COMPANION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_SUREFOOTED" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_VERDANT_RESILIENCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_TURN_OF_THE_WHEEL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_BURDEN_OF_REBIRTH_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_NATURAL_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_SUREFOOTED" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_VERDANT_RESILIENCE" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_TURN_OF_THE_WHEEL" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of Rebirth Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_BURDEN_OF_REBIRTH_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Martyr levels.</i></b> 3: <i>Entangle, Find Familiar, Goodberry, Shillelagh, Speak with Animals</i>; 5: <i>Pass without Trace, Spike Growth</i>; 9: <i>Plant Growth, Speak with Plants</i>; 13: <i>Giant Insect, Hallucinatory Terrain</i>; 17: <i>Awaken, Reincarnate</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GOODBERRY" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHILLELAGH" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIKE_GROWTH" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_PLANTS" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GIANT_INSECT" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AWAKEN" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REINCARNATE" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Natural Companion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_NATURAL_COMPANION">
+		<description>
+			<p>You can cast <i>Find Familiar</i> and <i>Speak with Animals</i> at no cost in Radiant damage or spell uses.</p>
+		</description>
+		<sheet alt="Natural Companion">
+			<description>You can cast Find Familiar and Speak with Animals at no cost in Radiant damage or spell uses.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Surefooted" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_SUREFOOTED">
+		<description>
+			<p>You and allies within 30 feet ignore the extra cost of Difficult Terrain and are immune to <i>Entangle</i>, <i>Spike Growth</i> and <i>Plant Growth</i>.</p>
+		</description>
+		<sheet alt="Surefooted">
+			<description>You and allies within 30 feet ignore the extra cost of Difficult Terrain and are immune to Entangle, Spike Growth and Plant Growth.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Verdant Resilience" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_VERDANT_RESILIENCE">
+		<description>
+			<p>For 1 minute, you have Resistance to Bludgeoning, Piercing and Slashing damage. At the start of each of your turns, if you have at least 1 HP, you regain HP equal to your Wisdom modifier (minimum 1).</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Verdant Resilience">
+			<description>For 1 minute, you have Resistance to Bludgeoning, Piercing and Slashing damage. At the start of each of your turns, if you have at least 1 HP, you regain HP equal to your Wisdom modifier (minimum 1) ({{verdant resilience:hp}}).</description>
+		</sheet>
+		<rules>
+			<stat name="verdant resilience:hp" value="1" bonus="base" />
+			<stat name="verdant resilience:hp" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Turn of the Wheel" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REBIRTH_TURN_OF_THE_WHEEL">
+		<description>
+			<p><b><i>Reincarnation.</i></b> You cast <i>Reincarnate</i> without Material components or Radiant damage, and can choose the new species.</p>
+			<p class="indent"><b><i>Reincarnated Return.</i></b> If you die without using Final Martyrdom, you return 24 hours later as if by <i>Reincarnate</i>, in a species you choose. This works once every 10 days.</p>
+		</description>
+		<sheet alt="Turn of the Wheel">
+			<description>Reincarnation. You cast Reincarnate without Material components or Radiant damage, and can choose the new species. Reincarnated Return. If you die without using Final Martyrdom, you return 24 hours later as if by Reincarnate, in a species you choose. This works once every 10 days.</description>
+		</sheet>
+	</element>
+
+</elements>

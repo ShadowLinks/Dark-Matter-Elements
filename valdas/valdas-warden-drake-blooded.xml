@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Drake-Blooded</name>
+		<description>The Drake-Blooded Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-drake-blooded.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-drake-blooded.xml" />
+		</update>
+	</info>
+
+	<element name="Drake-Blooded" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_DRAKE_BLOODED">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>A few drops of wyrm’s blood made you a champion among dragons. (Class Update, p. 136)</p>
+			<p class="flavor">Channel draconic magic with your blood</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_SPELLCASTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_MORTAL_METAMAGIC" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_ARCANE_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_DRACONIC_VENGEANCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_ASPECT_OF_THE_GREATWYRM" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_SPELLCASTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_MORTAL_METAMAGIC" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_ARCANE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_DRACONIC_VENGEANCE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_ASPECT_OF_THE_GREATWYRM" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_SPELLCASTING">
+		<description>
+			<p>You cast Sorcerer spells with Charisma. An Arcane Focus works as your focus. You know two Sorcerer cantrips (<i>Sorcerous Burst</i> and <i>True Strike</i> are recommended) and a third at Warden level 10, and prepare three level 1 spells (<i>Burning Hands</i>, <i>Detect Magic</i> and <i>Shield</i> are recommended), gaining more as you level.</p>
+			<p class="indent">You can swap one cantrip and one spell each time you gain a Warden level. Slots return on a Long Rest (p. 137).</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Cast Sorcerer spells with CHA. Regain slots on a Long Rest.</description>
+		</sheet>
+		<spellcasting name="Drakeblood" ability="Charisma" allowReplace="true">
+			<list>Sorcerer</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="drakeblood:spellcasting:slots:1" value="2" level="3" />
+			<stat name="drakeblood:spellcasting:slots:1" value="1" level="4" />
+			<stat name="drakeblood:spellcasting:slots:1" value="1" level="7" />
+			<stat name="drakeblood:spellcasting:slots:2" value="2" level="7" />
+			<stat name="drakeblood:spellcasting:slots:2" value="1" level="10" />
+			<stat name="drakeblood:spellcasting:slots:3" value="2" level="13" />
+			<stat name="drakeblood:spellcasting:slots:3" value="1" level="16" />
+			<stat name="drakeblood:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Drakeblood 3)" supports="Sorcerer,0" level="3" number="2" spellcasting="Drakeblood" />
+			<select type="Spell" name="Cantrip (Drakeblood 10)" supports="Sorcerer,0" level="10" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 4)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 8)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 10)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 14)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 16)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Drakeblood" />
+			<select type="Spell" name="Spell (Drakeblood 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Drakeblood" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mortal Metamagic" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_MORTAL_METAMAGIC">
+		<description>
+			<p>Spend Hit Point Dice to change a spell as you cast it. You can use one option per spell, except as noted.</p>
+			<p class="indent"><b><i>Empowered Spell (1 die).</i></b> Reroll up to your Charisma modifier in of the spell’s damage dice and keep the new rolls. You can combine this with another option.</p>
+			<p class="indent"><b><i>Quickened Spell (2 dice).</i></b> Cast a spell that takes an action as a Bonus Action. You can’t cast another level 1+ spell this turn.</p>
+		</description>
+		<sheet usage="Hit Point Dice" alt="Mortal Metamagic">
+			<description>Spend Hit Point Dice to change a spell as you cast it. You can use one option per spell, except as noted. Empowered Spell (1 die). Reroll up to {{mortal metamagic:dice}} of the spell’s damage dice and keep the new rolls. You can combine this with another option. Quickened Spell (2 dice). Cast a spell that takes an action as a Bonus Action. You can’t cast another level 1+ spell this turn.</description>
+		</sheet>
+		<rules>
+			<stat name="mortal metamagic:dice" value="1" bonus="base" />
+			<stat name="mortal metamagic:dice" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Arcane Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_ARCANE_STRIKE">
+		<description>
+			<p>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</p>
+		</description>
+		<sheet alt="Arcane Strike">
+			<description>When you take the Attack action, replace one attack with a Sorcerer cantrip that takes an action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Draconic Vengeance" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_DRACONIC_VENGEANCE">
+		<description>
+			<p>When a creature within 10 feet damages you, spend a Hit Point Die. Creatures you choose within 10 feet make a Dexterity save (your spell save DC), taking two rolls of the die + your Constitution modifier damage, or half on a success. Choose Acid, Cold, Fire, Lightning or Poison.</p>
+		</description>
+		<sheet action="Reaction" usage="Hit Point Die" alt="Draconic Vengeance">
+			<description>When a creature within 10 feet damages you, spend a Hit Point Die. Creatures you choose within 10 feet make a Dexterity save (DC {{drakeblood:spellcasting:dc}}), taking two rolls of the die + {{constitution:modifier}} damage, or half on a success. Choose Acid, Cold, Fire, Lightning or Poison.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Aspect of the Greatwyrm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_DRAKE_BLOODED_ASPECT_OF_THE_GREATWYRM">
+		<description>
+			<p>You wrap yourself in a dragon’s power. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Breath Weapon.</i></b> Replace an attack of your Attack action with a 30-foot Cone. Creatures in it make a Dexterity save (your spell save DC), taking 6d6 Acid, Cold, Fire, Lightning or Poison damage, or half on a success.</p>
+			<p class="indent"><b><i>Elemental Fury.</i></b> Your Melee weapons and Unarmed Strikes deal an extra 1d6 Acid, Cold, Fire, Lightning or Poison damage.</p>
+			<p class="indent"><b><i>Fly Speed.</i></b> You have a Fly Speed of 60 feet.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Aspect of the Greatwyrm">
+			<description>You wrap yourself in a dragon’s power. This lasts 1 minute or until you end it. Breath Weapon. Replace an attack of your Attack action with a 30-foot Cone. Creatures in it make a Dexterity save (DC {{drakeblood:spellcasting:dc}}), taking 6d6 Acid, Cold, Fire, Lightning or Poison damage, or half on a success. Elemental Fury. Your Melee weapons and Unarmed Strikes deal an extra 1d6 Acid, Cold, Fire, Lightning or Poison damage. Fly Speed. You have a Fly Speed of 60 feet.</description>
+		</sheet>
+	</element>
+
+</elements>

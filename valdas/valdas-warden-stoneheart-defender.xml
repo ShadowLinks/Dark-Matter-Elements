@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Stoneheart Defender</name>
+		<description>The Stoneheart Defender Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-stoneheart-defender.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-stoneheart-defender.xml" />
+		</update>
+	</info>
+
+	<element name="Stoneheart Defender" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_STONEHEART_DEFENDER">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>Mountains have moved before you did. (Class Update, p. 141)</p>
+			<p class="flavor">Become an unmovable obstacle</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_STONEWALL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_EARTHSHATTER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_ROOTS_OF_ROCK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_LEGENDARY_INTERRUPTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_STONEFORGED_CHAMPION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_STONEWALL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_EARTHSHATTER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_ROOTS_OF_ROCK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_LEGENDARY_INTERRUPTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_STONEFORGED_CHAMPION" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Stonewall" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_STONEWALL">
+		<description>
+			<p>When you use Block while holding a Shield, Bludgeoning, Piercing and Slashing damage to you and the chosen ally is reduced by your Shield’s AC bonus until your next turn starts.</p>
+		</description>
+		<sheet alt="Stonewall">
+			<description>When you use Block while holding a Shield, Bludgeoning, Piercing and Slashing damage to you and the chosen ally is reduced by your Shield’s AC bonus until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Earthshatter" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_EARTHSHATTER">
+		<description>
+			<p>When you take the Attack action, replace one attack with a stomp. Large or smaller creatures you choose on the ground within 5 feet (10 feet from Warden level 14) make a Strength save (DC 8 + Strength modifier + Proficiency Bonus) or fall Prone.</p>
+		</description>
+		<sheet alt="Earthshatter">
+			<description>When you take the Attack action, replace one attack with a stomp. Large or smaller creatures you choose on the ground within 5 feet (10 feet from Warden level 14) make a Strength save (DC {{earthshatter:dc}}) or fall Prone.</description>
+		</sheet>
+		<rules>
+			<stat name="earthshatter:dc" value="8" bonus="base" />
+			<stat name="earthshatter:dc" value="strength:modifier" bonus="ability" />
+			<stat name="earthshatter:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Roots of Rock" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_ROOTS_OF_ROCK">
+		<description>
+			<p>You can’t be pushed, pulled or teleported against your will, or knocked Prone unless you allow it or are Incapacitated.</p>
+		</description>
+		<sheet alt="Roots of Rock">
+			<description>You can’t be pushed, pulled or teleported against your will, or knocked Prone unless you allow it or are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Legendary Interruption" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_LEGENDARY_INTERRUPTION">
+		<description>
+			<p>You can use Interrupt to stop an attack made with a Legendary Action by an enemy you can see.</p>
+		</description>
+		<sheet alt="Legendary Interruption">
+			<description>You can use Interrupt to stop an attack made with a Legendary Action by an enemy you can see.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Stoneforged Champion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STONEHEART_DEFENDER_STONEFORGED_CHAMPION">
+		<description>
+			<p>Rock encases you. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Earthshatter Stomp.</i></b> Once on each of your turns, use Earthshatter without giving up an attack.</p>
+			<p class="indent"><b><i>Giant Strength.</i></b> Your Strength increases by 4, to a maximum of 25. Adjust it by hand.</p>
+			<p class="indent"><b><i>Immortal Resolve.</i></b> While Bloodied, you have Resistance to all damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Stoneforged Champion">
+			<description>Rock encases you. This lasts 1 minute or until you end it. Earthshatter Stomp. Once on each of your turns, use Earthshatter without giving up an attack. Giant Strength. Your Strength increases by 4, to a maximum of 25. Adjust it by hand. Immortal Resolve. While Bloodied, you have Resistance to all damage.</description>
+		</sheet>
+	</element>
+
+</elements>

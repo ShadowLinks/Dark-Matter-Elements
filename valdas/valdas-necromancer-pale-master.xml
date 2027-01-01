@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Pale Master</name>
+		<description>The Pale Master Necromancer subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-necromancer-pale-master.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-pale-master.xml" />
+		</update>
+	</info>
+
+	<element name="Pale Master" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_NECROMANCER_PALE_MASTER">
+		<supports>MHP Necromancer Subclass</supports>
+		<description>
+			<p>You study death the traditional way, and you resent everyone who does it better. (Class Update, p. 121)</p>
+			<p class="flavor">Achieve the archetypal powers of lichdom</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_PALE_MASTER_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_CHARNEL_EMPOWER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_CHILLING_DISPOSITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_THRALL_RUSH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_ARCHLICH" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_PALE_MASTER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_CHARNEL_EMPOWER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_CHILLING_DISPOSITION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_THRALL_RUSH" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_ARCHLICH" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Pale Master Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_PALE_MASTER_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Necromancer levels.</i></b> 3: <i>Exhume, Invisibility, Might of the Abyss, Ray of Enfeeblement</i>; 5: <i>Fear, Speak with Dead</i>; 7: <i>Black Tentacles, Blight</i>; 9: <i>Cloudkill, Scrying</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_EXHUME" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_MIGHT_OF_THE_ABYSS" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_EVARDS_BLACK_TENTACLES" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLOUDKILL" level="9" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="9" spellcasting="Necromancer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Charnel Empower" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_CHARNEL_EMPOWER">
+		<description>
+			<p>When a level 1+ Necromancy spell deals damage, spend Charnel Touch points up to your Necromancer level + Intelligence modifier. One target takes that much extra Necrotic damage.</p>
+		</description>
+		<sheet usage="Charnel Touch Points" alt="Charnel Empower">
+			<description>When a level 1+ Necromancy spell deals damage, spend Charnel Touch points up to your Necromancer level + Intelligence modifier ({{charnel empower:max}}). One target takes that much extra Necrotic damage.</description>
+		</sheet>
+		<rules>
+			<stat name="charnel empower:max" value="level:necromancer" />
+			<stat name="charnel empower:max" value="intelligence:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Chilling Disposition" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_CHILLING_DISPOSITION">
+		<description>
+			<p>You gain proficiency in Intimidation, and add your Intelligence modifier (minimum +1) to Intimidation checks.</p>
+			<p class="indent"><b><i>Frightening Gaze.</i></b> As a Bonus Action, spend 10 Charnel Touch points to stare down a creature you can see within 60 feet. It makes a Wisdom save (your spell save DC) or is Frightened for 1 minute, saving again at the end of each of its turns.</p>
+		</description>
+		<sheet action="Bonus Action" usage="10 Charnel Touch Points" alt="Chilling Disposition">
+			<description>You gain proficiency in Intimidation, and add your Intelligence modifier (minimum +1) to Intimidation checks. Frightening Gaze. As a Bonus Action, spend 10 Charnel Touch points to stare down a creature you can see within 60 feet. It makes a Wisdom save (DC {{necromancer:spellcasting:dc}}) or is Frightened for 1 minute, saving again at the end of each of its turns.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<stat name="chilling disposition:bonus" value="1" bonus="base" />
+			<stat name="chilling disposition:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="intimidation:misc" value="chilling disposition:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Thrall Rush" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_THRALL_RUSH">
+		<description>
+			<p>On rolling Initiative, you can empty your Dead Space. Your thralls can then all move up to their Speed.</p>
+		</description>
+		<sheet alt="Thrall Rush">
+			<description>On rolling Initiative, you can empty your Dead Space. Your thralls can then all move up to their Speed.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Archlich [Lichdom]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_PALE_MASTER_ARCHLICH">
+		<description>
+			<p>Your Lichdom makes you an archlich. You also gain these benefits.</p>
+			<p class="indent"><b><i>Devour Soul.</i></b> Once per Long Rest when you drop an enemy to 0 HP, devour its soul. Roll a d8 and regain spell slots with a combined level up to the result. Only <i>Wish</i> can bring that creature back.</p>
+			<p class="indent"><b><i>Magic Resistance.</i></b> You have Advantage on saves against spells and other magical effects.</p>
+			<p class="indent"><b><i>Paralyzing Touch.</i></b> When Charnel Touch deals 30 or more damage, the target is Paralyzed until your next turn starts.</p>
+		</description>
+		<sheet alt="Archlich">
+			<description>Your Lichdom makes you an archlich. You also gain these benefits. Devour Soul. Once per Long Rest when you drop an enemy to 0 HP, devour its soul. Roll a d8 and regain spell slots with a combined level up to the result. Only Wish can bring that creature back. Magic Resistance. You have Advantage on saves against spells and other magical effects. Paralyzing Touch. When Charnel Touch deals 30 or more damage, the target is Paralyzed until your next turn starts.</description>
+		</sheet>
+	</element>
+
+</elements>

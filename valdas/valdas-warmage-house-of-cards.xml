@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Cards</name>
+		<description>The House of Cards Warmage subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-of-cards.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-cards.xml" />
+		</update>
+	</info>
+
+	<element name="House of Cards" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_CARDS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>The odds are never in your favor, so you cheat them. (Class Update, p. 155)</p>
+			<p class="flavor">Push your luck with hands of cards</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_BLUFF" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_DECK_OF_FATE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_HIGH_STAKES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_DEALERS_CHOICE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_CARD_READING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_ACE_IN_THE_HOLE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_BLUFF" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_DECK_OF_FATE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_HIGH_STAKES" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_DEALERS_CHOICE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_CARD_READING" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_ACE_IN_THE_HOLE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bluff" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_BLUFF">
+		<description>
+			<p>You gain proficiency in Deception and with Playing Cards, and add your Intelligence modifier (minimum +1) to Deception checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_PLAYING_CARD_SET" />
+			<stat name="bluff:bonus" value="1" bonus="base" />
+			<stat name="bluff:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="deception:misc" value="bluff:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Deck of Fate" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_DECK_OF_FATE">
+		<description>
+			<p>You have a magic deck of cards. When you roll Initiative, shuffle a 52-card deck and draw five. When you target an enemy with a damaging Warmage spell, use a Bonus Action to play cards that exactly match a hand below. The bonus applies to you or one target of the spell. Aces count as ones. Played cards go to the bottom, and you draw back up to five.</p>
+			<p class="indent"><b>Straight</b> (any five in sequence): +12 damage.</p>
+			<p class="indent"><b>Flush</b> (five of one suit): +10 damage.</p>
+			<p class="indent"><b>Three of a Kind:</b> +6 damage.</p>
+			<p class="indent"><b>Pair:</b> +2 damage.</p>
+			<p class="indent"><b>Two Hearts:</b> Temporary HP equal to your Intelligence modifier.</p>
+			<p class="indent"><b>Two Spades:</b> +10 feet of Speed until your next turn starts.</p>
+			<p class="indent"><b>Two Diamonds:</b> +1 AC until your next turn starts.</p>
+			<p class="indent"><b>Two Clubs:</b> +1 to saves until your next turn starts.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Deck of Fate">
+			<description>You have a magic deck of cards. When you roll Initiative, shuffle a 52-card deck and draw five. When you target an enemy with a damaging Warmage spell, use a Bonus Action to play cards that exactly match a hand below. The bonus applies to you or one target of the spell. Aces count as ones. Played cards go to the bottom, and you draw back up to five. Straight (any five in sequence): +12 damage. Flush (five of one suit): +10 damage. Three of a Kind: +6 damage. Pair: +2 damage. Two Hearts: Temporary HP equal to {{intelligence:modifier}}. Two Spades: +10 feet of Speed until your next turn starts. Two Diamonds: +1 AC until your next turn starts. Two Clubs: +1 to saves until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: High Stakes" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_HIGH_STAKES">
+		<description>
+			<p>On your turn, put any number of cards from your hand on the bottom of the deck, losing 2 HP for each, then draw back up to five.</p>
+		</description>
+		<sheet alt="High Stakes">
+			<description>On your turn, put any number of cards from your hand on the bottom of the deck, losing 2 HP for each, then draw back up to five.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Dealer’s Choice" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_DEALERS_CHOICE">
+		<description>
+			<p>The GM picks one effect.</p>
+			<p class="indent"><b><i>Resistance.</i></b> You have Resistance to all damage until the end of your next turn.</p>
+			<p class="indent"><b><i>Teleportation.</i></b> Teleport to an empty space you can see within 60 feet.</p>
+			<p class="indent"><b><i>Demiplane.</i></b> Vanish to a safe demiplane, returning when your next turn starts to the same space or the nearest empty one.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Dealer’s Choice">
+			<description>The GM picks one effect. Resistance. You have Resistance to all damage until the end of your next turn. Teleportation. Teleport to an empty space you can see within 60 feet. Demiplane. Vanish to a safe demiplane, returning when your next turn starts to the same space or the nearest empty one.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Card Reading" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_CARD_READING">
+		<description>
+			<p>Once on each of your turns when you draw for your Deck of Fate, name a suit and check the top card. If you are right, take the Dash, Disengage or Utilize action as part of the same Bonus Action.</p>
+		</description>
+		<sheet alt="Card Reading">
+			<description>Once on each of your turns when you draw for your Deck of Fate, name a suit and check the top card. If you are right, take the Dash, Disengage or Utilize action as part of the same Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Ace in the Hole" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_CARDS_ACE_IN_THE_HOLE">
+		<description>
+			<p>When you draw cards, draw twice as many, keep half and put the rest on the bottom.</p>
+		</description>
+		<sheet alt="Ace in the Hole">
+			<description>When you draw cards, draw twice as many, keep half and put the rest on the bottom.</description>
+		</sheet>
+	</element>
+
+</elements>

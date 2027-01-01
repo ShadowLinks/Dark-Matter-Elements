@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of Mercy</name>
+		<description>The Burden of Mercy Martyr subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-martyr-burden-of-mercy.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-mercy.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of Mercy" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_MARTYR_BURDEN_OF_MERCY">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>You can’t mend the whole world, but you can mend whoever is in front of you. (Class Update, p. 105)</p>
+			<p class="flavor">Heal the sick and wounded</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_BURDEN_OF_MERCY_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_BALM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_MERCIFUL_HEALING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_VIRTUOUS_BLESSINGS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_CENSURING_LIGHT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_ANOINTED_HEALER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_BURDEN_OF_MERCY_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_BALM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_MERCIFUL_HEALING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_VIRTUOUS_BLESSINGS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_CENSURING_LIGHT" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_ANOINTED_HEALER" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of Mercy Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_BURDEN_OF_MERCY_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Martyr levels.</i></b> 3: <i>Cure Wounds, Protection from Evil and Good</i>; 5: <i>Lesser Restoration, Prayer of Healing</i>; 9: <i>Remove Curse, Revivify</i>; 13: <i>Aura of Life, Death Ward</i>; 17: <i>Mass Cure Wounds, Raise Dead</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVIVIFY" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Balm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_BALM">
+		<description>
+			<p>When you use Miraculous Healing, a creature you can see within 60 feet also regains 1d8 HP per Hit Point Die you spent, and you can end Blinded, Deafened or Poisoned on it.</p>
+		</description>
+		<sheet alt="Balm">
+			<description>When you use Miraculous Healing, a creature you can see within 60 feet also regains 1d8 HP per Hit Point Die you spent, and you can end Blinded, Deafened or Poisoned on it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Merciful Healing" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_MERCIFUL_HEALING">
+		<description>
+			<p>Your Burden of Mercy spells cost you no Radiant damage.</p>
+		</description>
+		<sheet alt="Merciful Healing">
+			<description>Your Burden of Mercy spells cost you no Radiant damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Virtuous Blessings" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_VIRTUOUS_BLESSINGS">
+		<description>
+			<p>After a Long Rest, give a blessing to up to your Wisdom modifier in creatures (minimum 1) you can see. Each is spent when used, with no action, and is otherwise lost at the next Long Rest.</p>
+			<p class="indent"><b><i>Alacrity.</i></b> +30 feet of Speed until the turn ends.</p>
+			<p class="indent"><b><i>Eloquence.</i></b> Advantage on a D20 Test using Wisdom or Charisma.</p>
+			<p class="indent"><b><i>Vigilance.</i></b> Advantage on an Initiative roll.</p>
+		</description>
+		<sheet alt="Virtuous Blessings">
+			<description>After a Long Rest, give a blessing to up to {{virtuous blessings:count}} creatures you can see. Each is spent when used, with no action, and is otherwise lost at the next Long Rest. Alacrity. +30 feet of Speed until the turn ends. Eloquence. Advantage on a D20 Test using Wisdom or Charisma. Vigilance. Advantage on an Initiative roll.</description>
+		</sheet>
+		<rules>
+			<stat name="virtuous blessings:count" value="1" bonus="base" />
+			<stat name="virtuous blessings:count" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Censuring Light" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_CENSURING_LIGHT">
+		<description>
+			<p>Shine light in a 30-foot Emanation for 1 minute, or until you are Incapacitated. Choose Aberrations, Celestials, Elementals, Fey, Fiends or Undead. Those creatures take 4d6 Radiant damage when the light reaches them, or when they enter it or end their turn in it, once per turn.</p>
+			<p class="indent">Creatures you choose in the light have Advantage on saves against the magic of the chosen type. Once per Short or Long Rest, or take 30 Radiant damage to use it again. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Censuring Light">
+			<description>Shine light in a 30-foot Emanation for 1 minute, or until you are Incapacitated. Choose Aberrations, Celestials, Elementals, Fey, Fiends or Undead. Those creatures take 4d6 Radiant damage when the light reaches them, or when they enter it or end their turn in it, once per turn. Creatures you choose in the light have Advantage on saves against the magic of the chosen type. Once per Short or Long Rest, or take 30 Radiant damage to use it again. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Anointed Healer" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_MERCY_ANOINTED_HEALER">
+		<description>
+			<p>Your healing spells restore extra HP equal to your Martyr level to each creature on the turn you cast them. HP beyond its maximum become Temporary HP, up to your Martyr level.</p>
+		</description>
+		<sheet alt="Anointed Healer">
+			<description>Your healing spells restore extra HP equal to your Martyr level ({{level:martyr}}) to each creature on the turn you cast them. HP beyond its maximum become Temporary HP, up to your Martyr level.</description>
+		</sheet>
+	</element>
+
+</elements>

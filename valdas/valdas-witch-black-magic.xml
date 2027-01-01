@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Black Magic</name>
+		<description>The Black Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-black-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-black-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Black Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_BLACK_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>Good manners, bad magic. (Class Update, p. 174)</p>
+			<p class="flavor">Wield the dark arts</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_BLACK_MAGIC_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_DECAY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_UNDEATH_COMMAND" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_LIFE_TETHER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_GRIM_SACRIFICE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_BLACK_MAGIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_DECAY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_UNDEATH_COMMAND" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_LIFE_TETHER" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_GRIM_SACRIFICE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Black Magic Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_BLACK_MAGIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Exhume, Gentle Repose, Hex: Decay, Inflict Wounds, Ray of Enfeeblement</i>; 5: <i>Animate Dead, Vampiric Touch</i>; 7: <i>Blight, Death Ward</i>; 9: <i>Cloudkill, Contagion</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_EXHUME" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HEX_DECAY" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLOUDKILL" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Decay" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_DECAY">
+		<description>
+			<p>You know <i>Hex: Decay</i>, which only this subclass can learn. It comes with your subclass spells.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 6: Undeath Command" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_UNDEATH_COMMAND">
+		<description>
+			<p><b><i>Quick Command.</i></b> The Bonus Action that commands your familiar can also command any Undead you control through <i>Animate Dead</i> or similar magic.</p>
+			<p class="indent"><b><i>Undead Familiar.</i></b> When you cast <i>Animate Dead</i>, one Undead can gain the benefits of a Witch’s familiar (p. 168) until it dies or you choose another with a new casting.</p>
+		</description>
+		<sheet alt="Undeath Command">
+			<description>Quick Command. The Bonus Action that commands your familiar can also command any Undead you control through Animate Dead or similar magic. Undead Familiar. When you cast Animate Dead, one Undead can gain the benefits of a Witch’s familiar (p. 168) until it dies or you choose another with a new casting.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Life Tether" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_LIFE_TETHER">
+		<description>
+			<p>When a creature you can see within 60 feet damages you, pass half of it on. You take half (round down), and the creature that is your Hex’s only target takes the rest. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Life Tether">
+			<description>When a creature you can see within 60 feet damages you, pass half of it on. You take half (round down), and the creature that is your Hex’s only target takes the rest. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Grim Sacrifice" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLACK_MAGIC_GRIM_SACRIFICE">
+		<description>
+			<p>Your familiar, within 60 feet, drops to 0 HP and bursts. Creatures you choose within 20 feet of it make a Dexterity save (your spell save DC), taking 8d10 Necrotic damage or half on a success. Once per Short or Long Rest, or spend a level 6+ spell slot to use it again.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Grim Sacrifice">
+			<description>Your familiar, within 60 feet, drops to 0 HP and bursts. Creatures you choose within 20 feet of it make a Dexterity save (DC {{witch:spellcasting:dc}}), taking 8d10 Necrotic damage or half on a success. Once per Short or Long Rest, or spend a level 6+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Hex: Decay" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_DECAY">
+		<supports>MHP Exclusive Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save or takes 1d6 Necrotic damage, and takes it again at the end of each of its turns. This ignores Resistance and Immunity. The spell ends at the end of your next turn.</p>
+			<p class="indent">Only Black Magic Witches can learn this Hex.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d6 at levels 5, 11 and 17. (Class Update, p. 174)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+</elements>

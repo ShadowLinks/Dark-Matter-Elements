@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of Tyranny</name>
+		<description>The Burden of Tyranny Martyr subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-martyr-burden-of-tyranny.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-tyranny.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of Tyranny" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_MARTYR_BURDEN_OF_TYRANNY">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>The gods promised you a throne. They didn’t say for how long. (Class Update, p. 109)</p>
+			<p class="flavor">Rule with an iron fist</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_BURDEN_OF_TYRANNY_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_DIABOLIC_PRESENCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_VENGEFUL_REPRISAL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_DEATH_STARE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_SACRIFICIAL_RESILIENCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_TOTALITARIAN_CONTROL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_BURDEN_OF_TYRANNY_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_DIABOLIC_PRESENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_VENGEFUL_REPRISAL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_DEATH_STARE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_SACRIFICIAL_RESILIENCE" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_TOTALITARIAN_CONTROL" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of Tyranny Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_BURDEN_OF_TYRANNY_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Martyr levels.</i></b> 3: <i>Bane, Command</i>; 5: <i>Hold Person, Word of Terror</i>; 9: <i>Bestow Curse, Fear</i>; 13: <i>Dominate Beast, Phantasmal Killer</i>; 17: <i>Dominate Person, Hold Monster</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_WORD_OF_TERROR" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Diabolic Presence" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_DIABOLIC_PRESENCE">
+		<description>
+			<p>You gain proficiency in Intimidation, and add your Wisdom modifier (minimum +1) to Intimidation checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<stat name="diabolic presence:bonus" value="1" bonus="base" />
+			<stat name="diabolic presence:bonus" value="wisdom:modifier" bonus="base" />
+			<stat name="intimidation:misc" value="diabolic presence:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vengeful Reprisal" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_VENGEFUL_REPRISAL">
+		<description>
+			<p>When your Reprisal deals Radiant damage to a creature, you have Advantage on attacks against it until the end of your next turn.</p>
+		</description>
+		<sheet alt="Vengeful Reprisal">
+			<description>When your Reprisal deals Radiant damage to a creature, you have Advantage on attacks against it until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Death Stare" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_DEATH_STARE">
+		<description>
+			<p>When you roll Initiative, or as a Magic action, glare at a creature you can see within 60 feet. It makes a Wisdom save (your spell save DC) or is Frightened until the end of its next turn.</p>
+		</description>
+		<sheet action="Magic Action" alt="Death Stare">
+			<description>When you roll Initiative, or as a Magic action, glare at a creature you can see within 60 feet. It makes a Wisdom save (DC {{martyr:spellcasting:dc}}) or is Frightened until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Sacrificial Resilience" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_SACRIFICIAL_RESILIENCE">
+		<description>
+			<p>Once on each of your turns after you use Sacrificial Strike, gain Temporary HP equal to the Radiant damage you took.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Sacrificial Resilience">
+			<description>Once on each of your turns after you use Sacrificial Strike, gain Temporary HP equal to the Radiant damage you took.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Totalitarian Control" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TYRANNY_TOTALITARIAN_CONTROL">
+		<description>
+			<p>Once per Long Rest, cast <i>Dominate Beast</i>, <i>Dominate Person</i> or <i>Dominate Monster</i> at no cost in Radiant damage or spell uses. The target has Disadvantage on its first save.</p>
+			<p class="indent">When the spell ends, you can deal 6d8 Psychic damage to the target. With <i>Dominate Beast</i> or <i>Dominate Person</i>, damage doesn’t let the target repeat its save.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Totalitarian Control">
+			<description>Once per Long Rest, cast Dominate Beast, Dominate Person or Dominate Monster at no cost in Radiant damage or spell uses. The target has Disadvantage on its first save. When the spell ends, you can deal 6d8 Psychic damage to the target. With Dominate Beast or Dominate Person, damage doesn’t let the target repeat its save.</description>
+		</sheet>
+	</element>
+
+</elements>

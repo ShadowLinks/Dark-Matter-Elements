@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Trappers’ Guild</name>
+		<description>The Trappers’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.1">
+			<file name="valdas-craftsman-trappers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-trappers-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Trappers’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_TRAPPERS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You let the room do the fighting. (Class Update, p. 64)</p>
+			<p class="flavor">Deploy a minefield of lethal traps</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_DANGER_SENSE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_TRAPS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_BOOBY_TRAP" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_ESCAPE_PLAN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_RAPID_DEPLOYMENT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_DANGER_SENSE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_TRAPS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_BOOBY_TRAP" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_ESCAPE_PLAN" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_RAPID_DEPLOYMENT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Danger Sense" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_DANGER_SENSE">
+		<description>
+			<p>You have Advantage on Dexterity saves unless you are Incapacitated.</p>
+		</description>
+		<sheet alt="Danger Sense">
+			<description>You have Advantage on Dexterity saves unless you are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Traps" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_TRAPS">
+		<description>
+			<p>You can craft the traps below. Setting one takes the Utilize action, or a Bonus Action a number of times equal to your Craftsman level (regain one use on a Short Rest and all on a Long Rest). Recovering one takes the Utilize action unless noted. Saves use DC 8 + Intelligence modifier + Proficiency Bonus. Trap damage uses two dice from Craftsman level 5, three from 11 and four from 17.</p>
+			<p class="indent"><b><i>Ball Bearings (1 GP).</i></b> A 10-foot square within 10 feet. Dexterity save on entering or fall Prone. 10 minutes to recover.</p>
+			<p class="indent"><b><i>Ballista Trap (10 GP).</i></b> Within 5 feet, aimed along a 30-foot Line. It attacks the first creature each turn to enter or end its turn in the Line, with your Intelligence modifier + Masterwork Bonus + Proficiency Bonus, for 1d8 Piercing damage.</p>
+			<p class="indent"><b><i>Caltrops (1 GP).</i></b> A 5-foot square within 5 feet. Dexterity save on entering, or take 1 Piercing damage and have Speed 0 until the creature’s next turn starts. 10 minutes to recover.</p>
+			<p class="indent"><b><i>Hunting Trap (2.5 GP).</i></b> Dexterity save on stepping in, or take 1d4 Piercing damage, have Speed 0 until the creature’s next turn starts, then stay chained within about 3 feet. An action and a Strength (Athletics) check against the DC frees it; each failure deals 1 Piercing damage.</p>
+			<p class="indent"><b><i>Razor Wire (5 GP).</i></b> Up to four connected 5-foot Cubes within 10 feet. Difficult Terrain that deals 1d4 Slashing damage per 5 feet moved. It can’t be recovered.</p>
+			<p class="indent"><b><i>Trigger Bomb (5 GP).</i></b> Toss it up to 30 feet. When a creature comes within 5 feet of it, use a Reaction to set it off: Dexterity save in a 5-foot Emanation for 1d6 Fire damage, or half. It ignites loose flammable objects and other Trigger Bombs.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{level:craftsman}}/Long Rest" alt="Traps">
+			<description>Set a trap (DC {{trapper:dc}}; Utilize action, or Bonus Action with limited uses, regaining one on a Short Rest). Ball Bearings: DEX or Prone. Ballista: +{{ballista trap:attack}}, {{trap:dice}}d8 Piercing in a 30-ft. Line. Caltrops: DEX or 1 damage and Speed 0. Hunting Trap: DEX or {{trap:dice}}d4 Piercing, Speed 0, chained. Razor Wire: {{trap:dice}}d4 Slashing per 5 ft. Trigger Bomb: Reaction, DEX, {{trap:dice}}d6 Fire or half. Details: p. 65.</description>
+		</sheet>
+		<rules>
+			<stat name="trapper:dc" value="8" bonus="base" />
+			<stat name="trapper:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="trapper:dc" value="proficiency" bonus="proficiency" />
+			<stat name="trap:dice" value="1" level="3" bonus="base" />
+			<stat name="trap:dice" value="2" level="5" bonus="base" />
+			<stat name="trap:dice" value="3" level="11" bonus="base" />
+			<stat name="trap:dice" value="4" level="17" bonus="base" />
+			<stat name="ballista trap:attack" value="intelligence:modifier" bonus="ability" />
+			<stat name="ballista trap:attack" value="proficiency" bonus="proficiency" />
+			<stat name="ballista trap:attack" value="masterwork:bonus" bonus="masterwork" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Booby Trap" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_BOOBY_TRAP">
+		<description>
+			<p>In 1 minute, conceal one of your traps. Finding it takes a Search or Study action and a Wisdom (Perception) or Intelligence (Investigation) check against your Traps save DC. A concealed trap deals double damage dice.</p>
+		</description>
+		<sheet alt="Booby Trap">
+			<description>In 1 minute, conceal one of your traps. Finding it takes a Search or Study action and a Wisdom (Perception) or Intelligence (Investigation) check against DC {{trapper:dc}}. A concealed trap deals double damage dice.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Escape Plan" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_ESCAPE_PLAN">
+		<description>
+			<p>When an enemy moves within 5 feet of you, move up to your Speed without provoking Opportunity Attacks, and deploy one trap along the way.</p>
+		</description>
+		<sheet action="Reaction" usage="{{masterwork:bonus}}/Long Rest" alt="Escape Plan">
+			<description>When an enemy moves within 5 feet of you, move up to your Speed without provoking Opportunity Attacks, and deploy one trap along the way.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Rapid Deployment" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_TRAPPERS_GUILD_RAPID_DEPLOYMENT">
+		<description>
+			<p>Deploy up to three traps with one Utilize action.</p>
+		</description>
+		<sheet action="Utilize" alt="Rapid Deployment">
+			<description>Deploy up to three traps with one Utilize action.</description>
+		</sheet>
+	</element>
+
+</elements>

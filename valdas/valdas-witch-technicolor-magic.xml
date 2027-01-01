@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Technicolor Magic</name>
+		<description>The Technicolor Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-technicolor-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-technicolor-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Technicolor Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_TECHNICOLOR_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>There is no such thing as a stranger, only a friend who hasn’t heard the song yet. (Class Update, p. 180)</p>
+			<p class="flavor">Make friends and sing songs</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_TECHNICOLOR_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_MUSICAL_INTERLUDE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_ANIMAL_FRIENDS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_FRIENDSHIP_BRACELET" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_POSITIVITY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_REDEMPTION_ARC" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_TECHNICOLOR_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_MUSICAL_INTERLUDE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_ANIMAL_FRIENDS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_FRIENDSHIP_BRACELET" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_POSITIVITY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_REDEMPTION_ARC" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Technicolor Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_TECHNICOLOR_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Animal Messenger, Color Spray, Hex: Musical Interlude, Speak with Animals, Warding Bond</i>; 5: <i>Fly, Sending</i>; 7: <i>Freedom of Movement, Locate Creature</i>; 9: <i>Telepathic Bond, Teleportation Circle</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COLOR_SPRAY" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HEX_MUSICAL_INTERLUDE" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WARDING_BOND" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLY" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SENDING" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RARYS_TELEPATHIC_BOND" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Musical Interlude" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_MUSICAL_INTERLUDE">
+		<description>
+			<p>You know <i>Hex: Musical Interlude</i>, which only this subclass can learn. It comes with your subclass spells.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 3: Animal Friends" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_ANIMAL_FRIENDS">
+		<description>
+			<p>You gain proficiency in Animal Handling, and add your Charisma modifier (minimum +1) to Animal Handling checks.</p>
+			<p class="indent">You can send a pet Beast to a pocket dimension and back, as you can a familiar.</p>
+		</description>
+		<sheet alt="Animal Friends">
+			<description>You can send a pet Beast to a pocket dimension and back, as you can a familiar.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<stat name="animal friends:bonus" value="1" bonus="base" />
+			<stat name="animal friends:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="animal handling:misc" value="animal friends:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Friendship Bracelet" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_FRIENDSHIP_BRACELET">
+		<description>
+			<p>Weave a magic bracelet. You can have up to your Charisma modifier (minimum 1) at a time. Anyone wearing one gains these benefits.</p>
+			<p class="indent"><b><i>Helping Hand.</i></b> As a Bonus Action, take the Help action to assist a wearer, once per wearer per Short or Long Rest.</p>
+			<p class="indent"><b><i>Sense Location.</i></b> You always know where wearers on your plane are.</p>
+			<p class="indent"><b><i>Targetable.</i></b> Your spells and effects can target a wearer in range even if you can’t see them.</p>
+		</description>
+		<sheet action="Magic Action" alt="Friendship Bracelet">
+			<description>Weave a magic bracelet. You can have up to {{friendship bracelet:count}} at a time. Anyone wearing one gains these benefits. Helping Hand. As a Bonus Action, take the Help action to assist a wearer, once per wearer per Short or Long Rest. Sense Location. You always know where wearers on your plane are. Targetable. Your spells and effects can target a wearer in range even if you can’t see them.</description>
+		</sheet>
+		<rules>
+			<stat name="friendship bracelet:count" value="1" bonus="base" />
+			<stat name="friendship bracelet:count" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Positivity" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_POSITIVITY">
+		<description>
+			<p>When an attacker you can see hits you, add 1 to your AC for each friendly creature within 5 feet of you (maximum +10), including against that attack. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Positivity">
+			<description>When an attacker you can see hits you, add 1 to your AC for each friendly creature within 5 feet of you (maximum +10), including against that attack. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Redemption Arc" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TECHNICOLOR_MAGIC_REDEMPTION_ARC">
+		<description>
+			<p>When an enemy you can see drops to 0 HP, it drops to 1 HP instead and is Unconscious until it regains any HP. On waking, it is free of magic that had it Charmed, cursed, Frightened or possessed, and it is Friendly to you and your allies.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Redemption Arc">
+			<description>When an enemy you can see drops to 0 HP, it drops to 1 HP instead and is Unconscious until it regains any HP. On waking, it is free of magic that had it Charmed, cursed, Frightened or possessed, and it is Friendly to you and your allies.</description>
+		</sheet>
+	</element>
+
+	<element name="Hex: Musical Interlude" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_MUSICAL_INTERLUDE">
+		<supports>MHP Exclusive Hex</supports>
+		<description>
+			<p>Each creature you choose within 30 feet gains 1d6 Temporary HP. They vanish at the end of your next turn, or earlier for anyone who ends a turn outside the area.</p>
+			<p class="indent">Only Technicolor Magic Witches can learn this Hex.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d6 at levels 5, 11 and 17. (Class Update, p. 180)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+</elements>

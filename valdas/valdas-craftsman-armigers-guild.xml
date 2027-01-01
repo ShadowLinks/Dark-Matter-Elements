@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Armigers’ Guild</name>
+		<description>The Armigers’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-armigers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-armigers-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Armigers’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_ARMIGERS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>Your armor is your best weapon. (Class Update, p. 58)</p>
+			<p class="flavor">Build invulnerable armor</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_ARMORED_SLAM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_MASTERWORK_SHIELD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_SHINING_STEEL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_FORTIFY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_COLOSSAL_SLAM" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_ARMORED_SLAM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_MASTERWORK_SHIELD" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_SHINING_STEEL" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_FORTIFY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_COLOSSAL_SLAM" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Armored Slam" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_ARMORED_SLAM">
+		<description>
+			<p>Once on each of your turns, replace an attack of your Attack action with a slam against a creature within 5 feet. It makes a Strength save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus), taking Bludgeoning damage equal to your AC, or half on a success. Two uses; regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet usage="2/Long Rest" alt="Armored Slam">
+			<description>Once on each of your turns, replace an attack of your Attack action with a slam against a creature within 5 feet. It makes a Strength save (DC {{armored slam:dc}}), taking Bludgeoning damage equal to your AC, or half on a success. Two uses; regain one on a Short Rest and all on a Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="armored slam:dc" value="8" bonus="base" />
+			<stat name="armored slam:dc" value="strength:modifier" bonus="ability" />
+			<stat name="armored slam:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="armored slam:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Masterwork Shield" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_MASTERWORK_SHIELD">
+		<description>
+			<p>In 2 hours, possibly during a Long Rest, turn a Shield into a Masterwork Shield. It gives you, and only you, an extra +1 AC, which doesn’t stack with a magic Shield’s own bonus.</p>
+		</description>
+		<sheet alt="Masterwork Shield">
+			<description>In 2 hours, possibly during a Long Rest, turn a Shield into a Masterwork Shield. It gives you, and only you, an extra +1 AC, which doesn’t stack with a magic Shield’s own bonus.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Shining Steel" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_SHINING_STEEL">
+		<description>
+			<p>When you roll Initiative, challenge any creatures within 30 feet that can see you. Each makes a Wisdom save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus) or has Disadvantage on attacks against anyone else until its next turn ends.</p>
+		</description>
+		<sheet alt="Shining Steel">
+			<description>When you roll Initiative, challenge any creatures within 30 feet that can see you. Each makes a Wisdom save (DC {{armored slam:dc}}) or has Disadvantage on attacks against anyone else until its next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Fortify" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_FORTIFY">
+		<description>
+			<p>Until your next turn starts, you have Resistance to all damage and add your Strength or Dexterity modifier (minimum +1) to your AC.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{masterwork:bonus}}/Long Rest" alt="Fortify">
+			<description>Until your next turn starts, you have Resistance to all damage and add your Strength or Dexterity modifier (minimum +1) to your AC.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Colossal Slam" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARMIGERS_GUILD_COLOSSAL_SLAM">
+		<description>
+			<p>Armored Slam deals an extra 2d10 Force damage and knocks a target that fails its save Prone. You regain one use when you roll Initiative.</p>
+		</description>
+		<sheet alt="Colossal Slam">
+			<description>Armored Slam deals an extra 2d10 Force damage and knocks a target that fails its save Prone. You regain one use when you roll Initiative.</description>
+		</sheet>
+	</element>
+
+</elements>

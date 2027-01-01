@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Darts</name>
+		<description>The House of Darts Warmage subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-of-darts.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-darts.xml" />
+		</update>
+	</info>
+
+	<element name="House of Darts" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_DARTS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>You could hit a coin at sixty feet, and you usually win the coin. (Class Update, p. 156)</p>
+			<p class="flavor">Make bullseye shots with ranged cantrips</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_MAGIC_DAGGERS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_TRICK_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_BULLSEYE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_DAGGER_CLIMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_INTERCEPTING_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_VANISHING_TOSS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_DART_BURST" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_MAGIC_DAGGERS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_TRICK_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_BULLSEYE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_DAGGER_CLIMB" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_INTERCEPTING_SHOT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_VANISHING_TOSS" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_DART_BURST" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Magic Daggers" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_MAGIC_DAGGERS">
+		<description>
+			<p>You know the <i>Magic Daggers</i> cantrip.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_MAGIC_DAGGERS" level="3" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Trick Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_TRICK_SHOT">
+		<description>
+			<p>When you make a ranged attack with a Warmage cantrip or Thrown weapon, add or subtract 1d4 from the d20 (to a maximum of 20 or minimum of 1), even after seeing the roll. A 20 made this way isn’t a Critical Hit. Uses equal your Intelligence modifier (minimum 1); regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet usage="{{trick shot:usage}}/Long Rest" alt="Trick Shot">
+			<description>When you make a ranged attack with a Warmage cantrip or Thrown weapon, add or subtract 1d4 from the d20 (to a maximum of 20 or minimum of 1), even after seeing the roll. A 20 made this way isn’t a Critical Hit. Uses equal your Intelligence modifier (minimum 1); regain one on a Short Rest and all on a Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="trick shot:usage" value="1" bonus="base" />
+			<stat name="trick shot:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bullseye" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_BULLSEYE">
+		<description>
+			<p>Record each d20 you roll for a Warmage cantrip’s ranged spell attack, after any Trick Shot. Each number lasts 1 minute. When you roll a recorded number again on a Warmage cantrip’s spell attack, choose one.</p>
+			<p class="indent"><b><i>Extra Damage.</i></b> +1d10 Force damage.</p>
+			<p class="indent"><b><i>Recovery.</i></b> Regain a use of Trick Shot.</p>
+			<p class="indent"><b><i>Reroll.</i></b> Reroll the d20, use the new roll and record it.</p>
+		</description>
+		<sheet alt="Bullseye">
+			<description>Record each d20 you roll for a Warmage cantrip’s ranged spell attack, after any Trick Shot. Each number lasts 1 minute. When you roll a recorded number again on a Warmage cantrip’s spell attack, choose one. Extra Damage. +1d10 Force damage. Recovery. Regain a use of Trick Shot. Reroll. Reroll the d20, use the new roll and record it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Dagger Climb" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_DAGGER_CLIMB">
+		<description>
+			<p>Cast <i>Magic Daggers</i> to fill your empty hands with climbing blades. You have a Climb Speed equal to your Speed for 10 minutes.</p>
+		</description>
+		<sheet alt="Dagger Climb">
+			<description>Cast Magic Daggers to fill your empty hands with climbing blades. You have a Climb Speed equal to your Speed for 10 minutes.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Intercepting Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_INTERCEPTING_SHOT">
+		<description>
+			<p>When an attacker you can see within 60 feet attacks you or an ally within 30 feet of you, make a ranged spell attack with <i>Magic Daggers</i>. If you roll higher, reduce the attack roll by 5.</p>
+		</description>
+		<sheet action="Reaction" alt="Intercepting Shot">
+			<description>When an attacker you can see within 60 feet attacks you or an ally within 30 feet of you, make a ranged spell attack with Magic Daggers. If you roll higher, reduce the attack roll by 5.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Vanishing Toss" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_VANISHING_TOSS">
+		<description>
+			<p>When you cast <i>Magic Daggers</i>, you can swap one attack for a teleport dagger thrown to a point in range. For 10 minutes, or until you throw another, you can use a Bonus Action to teleport to it from up to 500 feet away, using it up.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Vanishing Toss">
+			<description>When you cast Magic Daggers, you can swap one attack for a teleport dagger thrown to a point in range. For 10 minutes, or until you throw another, you can use a Bonus Action to teleport to it from up to 500 feet away, using it up.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Dart Burst" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_DARTS_DART_BURST">
+		<description>
+			<p>With ten or more different Bullseye numbers recorded, clear them all. Creatures in a 60-foot Cone make a Dexterity save (your spell save DC), taking 1d8 Force damage per number, or half on a success.</p>
+		</description>
+		<sheet action="Action" usage="1/Long Rest" alt="Dart Burst">
+			<description>With ten or more different Bullseye numbers recorded, clear them all. Creatures in a 60-foot Cone make a Dexterity save (DC {{warmage:spellcasting:dc}}), taking 1d8 Force damage per number, or half on a success.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>White Magic</name>
+		<description>The White Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-white-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-white-magic.xml" />
+		</update>
+	</info>
+
+	<element name="White Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_WHITE_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>A curse made you a Witch. Kindness was your idea. (Class Update, p. 181)</p>
+			<p class="flavor">Heal and mend a broken world</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_WHITE_MAGIC_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_REMEDY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_TALISMAN_OF_PROTECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_BENEVOLENT_SURGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_WITCHS_GIFT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_WHITE_MAGIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_REMEDY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_TALISMAN_OF_PROTECTION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_BENEVOLENT_SURGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_WITCHS_GIFT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: White Magic Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_WHITE_MAGIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Bless, Cure Wounds, Lesser Restoration, Prayer of Healing, Spare the Dying</i>; 5: <i>Beacon of Hope, Revivify</i>; 7: <i>Death Ward, Guardian of Faith</i>; 9: <i>Mass Cure Wounds, Raise Dead</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEACON_OF_HOPE" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVIVIFY" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUARDIAN_OF_FAITH" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Remedy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_REMEDY">
+		<description>
+			<p>You have a pool of d6s equal to your Witch level, regained on a Long Rest. As a Magic action or Bonus Action, heal yourself or a creature you can see within 60 feet by spending up to your Charisma modifier in dice (minimum 1). It regains the total, plus your Charisma modifier if you used a Magic action.</p>
+		</description>
+		<sheet usage="{{level:witch}}d6/Long Rest" alt="Remedy">
+			<description>You have a pool of d6s equal to your Witch level, regained on a Long Rest. As a Magic action or Bonus Action, heal yourself or a creature you can see within 60 feet by spending up to {{remedy:dice}} dice. It regains the total, plus {{charisma:modifier}} if you used a Magic action.</description>
+		</sheet>
+		<rules>
+			<stat name="remedy:dice" value="1" bonus="base" />
+			<stat name="remedy:dice" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Talisman of Protection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_TALISMAN_OF_PROTECTION">
+		<description>
+			<p>Craft a talisman in 1 hour, possibly during a Short or Long Rest. Whoever wears it adds 1d4 to all saves. You can have one at a time.</p>
+		</description>
+		<sheet alt="Talisman of Protection">
+			<description>Craft a talisman in 1 hour, possibly during a Short or Long Rest. Whoever wears it adds 1d4 to all saves. You can have one at a time.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Benevolent Surge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_BENEVOLENT_SURGE">
+		<description>
+			<p>When you, your familiar or an ally you can see within 30 feet takes damage, that creature regains 1d10 + your Charisma modifier HP. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Benevolent Surge">
+			<description>When you, your familiar or an ally you can see within 30 feet takes damage, that creature regains 1d10 + {{charisma:modifier}} HP. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Witch’s Gift" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_WHITE_MAGIC_WITCHS_GIFT">
+		<description>
+			<p>When your spell or Witch feature restores HP to a creature, it has +3 AC until the end of your next turn.</p>
+		</description>
+		<sheet alt="Witch’s Gift">
+			<description>When your spell or Witch feature restores HP to a creature, it has +3 AC until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Reanimator</name>
+		<description>The Reanimator Necromancer subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-necromancer-reanimator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-reanimator.xml" />
+		</update>
+	</info>
+
+	<element name="Reanimator" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_NECROMANCER_REANIMATOR">
+		<supports>MHP Necromancer Subclass</supports>
+		<description>
+			<p>It’s alive. Mostly. Hand me that needle. (Class Update, p. 124)</p>
+			<p class="flavor">Stitch together terrible minions</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_SKILLED_SURGEON" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_SPELL_STITCHING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_CHARNEL_VOLTAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_LAZARUS_BOLT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_QUICK_STITCH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_PATCHWORK_GOLEM" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_SKILLED_SURGEON" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_SPELL_STITCHING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_CHARNEL_VOLTAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_LAZARUS_BOLT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_QUICK_STITCH" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_PATCHWORK_GOLEM" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skilled Surgeon" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_SKILLED_SURGEON">
+		<description>
+			<p>You gain proficiency in Medicine, and add your Intelligence modifier (minimum +1) to Medicine checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<stat name="skilled surgeon:bonus" value="1" bonus="base" />
+			<stat name="skilled surgeon:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="medicine:misc" value="skilled surgeon:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spell-Stitching" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_SPELL_STITCHING">
+		<description>
+			<p>Over 1 hour, possibly during a Short or Long Rest, spend Charnel Touch points to stitch magic into your thralls. Each can have two stitches, which last until it dies or you replace them.</p>
+			<p class="indent"><b><i>Armored (15).</i></b> Its AC becomes 18 if it was lower.</p>
+			<p class="indent"><b><i>Fleet (5).</i></b> Its Speed doubles.</p>
+			<p class="indent"><b><i>Skilled (5).</i></b> It is proficient in all your skills.</p>
+			<p class="indent"><b><i>Tough (10).</i></b> Its maximum and current HP increase by twice your Necromancer level.</p>
+			<p class="indent"><b><i>Vicious (10).</i></b> Its first attack on each of its turns has Advantage.</p>
+		</description>
+		<sheet usage="Charnel Touch Points" alt="Spell-Stitching">
+			<description>Over 1 hour, possibly during a Short or Long Rest, spend Charnel Touch points to stitch magic into your thralls. Each can have two stitches, which last until it dies or you replace them. Armored (15). Its AC becomes 18 if it was lower. Fleet (5). Its Speed doubles. Skilled (5). It is proficient in all your skills. Tough (10). Its maximum and current HP increase by twice your Necromancer level. Vicious (10). Its first attack on each of its turns has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Charnel Voltage" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_CHARNEL_VOLTAGE">
+		<description>
+			<p>When Charnel Touch deals 5 or more damage, it can deal Lightning damage instead and arc to a second creature within 5 feet of the target. That creature makes a Dexterity save (your spell save DC) or takes Lightning damage equal to half the points you spent. Anyone damaged can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<sheet alt="Charnel Voltage">
+			<description>When Charnel Touch deals 5 or more damage, it can deal Lightning damage instead and arc to a second creature within 5 feet of the target. That creature makes a Dexterity save (DC {{necromancer:spellcasting:dc}}) or takes Lightning damage equal to half the points you spent. Anyone damaged can’t make Opportunity Attacks until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lazarus Bolt" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_LAZARUS_BOLT">
+		<description>
+			<p>Revive a creature within 5 feet that died in the last minute. It has 1 HP and Temporary HP equal to twice your Necromancer level. This fails without a heart or vital organs, or after death from old age. Once per Long Rest, or spend 20 Charnel Touch points to use it again.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Lazarus Bolt">
+			<description>Revive a creature within 5 feet that died in the last minute. It has 1 HP and Temporary HP equal to twice your Necromancer level ({{reanimator bolt:thp}}). This fails without a heart or vital organs, or after death from old age. Once per Long Rest, or spend 20 Charnel Touch points to use it again.</description>
+		</sheet>
+		<rules>
+			<stat name="reanimator bolt:thp" value="level:necromancer" />
+			<stat name="reanimator bolt:thp" value="level:necromancer" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Quick Stitch" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_QUICK_STITCH">
+		<description>
+			<p>Add a Spell-Stitch to one of your thralls, paying its points. It lasts 10 minutes and can go past the limit of two.</p>
+		</description>
+		<sheet action="Magic Action" usage="Charnel Touch Points" alt="Quick Stitch">
+			<description>Add a Spell-Stitch to one of your thralls, paying its points. It lasts 10 minutes and can go past the limit of two.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Patchwork Golem [Lichdom]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REANIMATOR_PATCHWORK_GOLEM">
+		<description>
+			<p>Your Lichdom moves your soul into a body you built. You also gain these benefits.</p>
+			<p class="indent"><b><i>Golem Body.</i></b> Your body is your spirit jar, with its own weakness. At 0 HP, you die for 1 hour, then rise with half your HP. Only destroying the body through its weakness stops this.</p>
+			<p class="indent"><b><i>Gruesome Physicality.</i></b> Your Strength, Dexterity and Constitution become 20 if they were lower. Raise them by hand on your sheet.</p>
+			<p class="indent"><b><i>Resistance.</i></b> You have Resistance to Bludgeoning, Piercing and Slashing damage.</p>
+			<p class="indent"><b><i>Self-Stitches.</i></b> As a Magic action, pay for any number of Spell-Stitches on yourself. They last until you finish a Long Rest.</p>
+		</description>
+		<sheet alt="Patchwork Golem">
+			<description>Your Lichdom moves your soul into a body you built. You also gain these benefits. Golem Body. Your body is your spirit jar, with its own weakness. At 0 HP, you die for 1 hour, then rise with half your HP. Only destroying the body through its weakness stops this. Gruesome Physicality. Your Strength, Dexterity and Constitution become 20 if they were lower. Raise them by hand on your sheet. Resistance. You have Resistance to Bludgeoning, Piercing and Slashing damage. Self-Stitches. As a Magic action, pay for any number of Spell-Stitches on yourself. They last until you finish a Long Rest.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_BLUDGEONING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PIERCING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_SLASHING" />
+		</rules>
+	</element>
+
+</elements>

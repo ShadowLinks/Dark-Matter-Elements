@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Storm Sentinel</name>
+		<description>The Storm Sentinel Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-storm-sentinel.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-storm-sentinel.xml" />
+		</update>
+	</info>
+
+	<element name="Storm Sentinel" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_STORM_SENTINEL">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>When the weather turns, sailors look for you. (Class Update, p. 142)</p>
+			<p class="flavor">Become imbued with a roaring storm</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_THUNDERBLAST" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_SEAFARER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_STORM_WINGS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_LIGHTNING_STEP" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_STORMLORD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_THUNDERBLAST" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_SEAFARER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_STORM_WINGS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_LIGHTNING_STEP" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_STORMLORD" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Thunderblast" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_THUNDERBLAST">
+		<description>
+			<p>When you use Grasp, each creature you choose in its area takes 1d8 Lightning damage.</p>
+		</description>
+		<sheet alt="Thunderblast">
+			<description>When you use Grasp, each creature you choose in its area takes 1d8 Lightning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Seafarer" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_SEAFARER">
+		<description>
+			<p>You have Resistance to Lightning or Thunder damage, and a Swim Speed equal to your Speed.</p>
+			<p class="indent">Outdoors, you can use a Magic action to call a harmless but impressive bolt of lightning or peal of thunder.</p>
+		</description>
+		<sheet alt="Seafarer">
+			<description>Outdoors, use a Magic action to call a harmless but impressive bolt of lightning or peal of thunder.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Storm Resistance" supports="MHP Storm Resistance" />
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Storm Wings" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_STORM_WINGS">
+		<description>
+			<p>When your turn starts, you can sprout wings of storm: a Fly Speed equal to your Speed, lasting until the turn is over.</p>
+		</description>
+		<sheet alt="Storm Wings">
+			<description>When your turn starts, you can sprout wings of storm: a Fly Speed equal to your Speed, lasting until the turn is over.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Lightning Step" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_LIGHTNING_STEP">
+		<description>
+			<p>Teleport to an empty space you can see within 60 feet. First, creatures within 5 feet of it make a Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus), taking 4d8 Lightning damage or half on a success. Once per Short or Long Rest, or spend a use of Interrupt to use it again.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Lightning Step">
+			<description>Teleport to an empty space you can see within 60 feet. First, creatures within 5 feet of it make a Dexterity save (DC {{lightning step:dc}}), taking 4d8 Lightning damage or half on a success. Once per Short or Long Rest, or spend a use of Interrupt to use it again.</description>
+		</sheet>
+		<rules>
+			<stat name="lightning step:dc" value="8" bonus="base" />
+			<stat name="lightning step:dc" value="strength:modifier" bonus="ability" />
+			<stat name="lightning step:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="lightning step:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Stormlord" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_STORM_SENTINEL_STORMLORD">
+		<description>
+			<p>The storm’s fury fills you. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Call Lightning.</i></b> Cast <i>Call Lightning</i> without a slot as part of the Bonus Action, lasting 1 minute. On later turns, you can replace an attack with calling another bolt.</p>
+			<p class="indent"><b><i>Fly Speed.</i></b> You have a Fly Speed of 60 feet.</p>
+			<p class="indent"><b><i>Improved Thunderblast.</i></b> Thunderblast deals 3d8 damage.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Stormlord">
+			<description>The storm’s fury fills you. This lasts 1 minute or until you end it. Call Lightning. Cast Call Lightning without a slot as part of the Bonus Action, lasting 1 minute. On later turns, you can replace an attack with calling another bolt. Fly Speed. You have a Fly Speed of 60 feet. Improved Thunderblast. Thunderblast deals 3d8 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Storm Resistance: Lightning" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_STORM_RESISTANCE_STORM_RESISTANCE_LIGHTNING">
+		<supports>MHP Storm Resistance</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Lightning damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Lightning damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Storm Resistance: Thunder" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_STORM_RESISTANCE_STORM_RESISTANCE_THUNDER">
+		<supports>MHP Storm Resistance</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Thunder damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Thunder damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+</elements>

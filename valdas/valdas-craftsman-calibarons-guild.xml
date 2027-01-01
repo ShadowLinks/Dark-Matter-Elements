@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Calibarons’ Guild</name>
+		<description>The Calibarons’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-calibarons-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-calibarons-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Calibarons’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_CALIBARONS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You believe in gunpowder the way others believe in gods. (Class Update, p. 59)</p>
+			<p class="flavor">Design dangerous ranged weapons</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_EXOTIC_AMMUNITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_ZEROED_SIGHTS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_MAGAZINE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_SUPPRESSIVE_FIRE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_STOPPING_POWER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_EXOTIC_AMMUNITION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_ZEROED_SIGHTS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_MAGAZINE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_SUPPRESSIVE_FIRE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_STOPPING_POWER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Exotic Ammunition" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_EXOTIC_AMMUNITION">
+		<description>
+			<p>After a Long Rest, make up to twice your Craftsman level in pieces of ammunition, or blaster batteries in futuristic settings, choosing one property for each. They last until your next Long Rest.</p>
+			<p class="indent"><b><i>Armor-Piercing.</i></b> Advantage on attacks against AC 17 or higher.</p>
+			<p class="indent"><b><i>Dragon’s Breath.</i></b> The weapon deals Fire damage, and what it hits starts Burning.</p>
+			<p class="indent"><b><i>Drilling.</i></b> After hitting a Large or smaller creature, it carries on in a 15-foot Line. The first creature there takes the attack’s ability modifier in damage.</p>
+			<p class="indent"><b><i>Flechette.</i></b> Instead of an attack roll, a target in range makes a Dexterity save (DC 8 + the attack’s ability modifier + Proficiency Bonus), taking the weapon’s damage or half on a success.</p>
+		</description>
+		<sheet alt="Exotic Ammunition">
+			<description>After a Long Rest, make up to {{exotic ammunition:count}} pieces of ammunition, or blaster batteries in futuristic settings, choosing one property for each. They last until your next Long Rest. Armor-Piercing. Advantage on attacks against AC 17 or higher. Dragon’s Breath. The weapon deals Fire damage, and what it hits starts Burning. Drilling. After hitting a Large or smaller creature, it carries on in a 15-foot Line. The first creature there takes the attack’s ability modifier in damage. Flechette. Instead of an attack roll, a target in range makes a Dexterity save (DC 8 + the attack’s ability modifier + Proficiency Bonus), taking the weapon’s damage or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="exotic ammunition:count" value="level:craftsman" />
+			<stat name="exotic ammunition:count" value="level:craftsman" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Zeroed Sights" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_ZEROED_SIGHTS">
+		<description>
+			<p>Your ranged attacks with Masterwork weapons ignore Half and Three-Quarters Cover.</p>
+		</description>
+		<sheet alt="Zeroed Sights">
+			<description>Your ranged attacks with Masterwork weapons ignore Half and Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Magazine" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_MAGAZINE">
+		<description>
+			<p>After a Long Rest, use your Crafting Tools and 50+ GP of materials to modify a Ranged weapon with Loading or Reload. Loading becomes Reload, and the weapon reloads itself from ammunition you carry, no action required.</p>
+			<p class="indent"><b><i>Attacks before reloading.</i></b> d4: 8. d6: 6. d8: 4. d10: 2. d12: 1. Anyone else reloads it with an action, or a Bonus Action if proficient.</p>
+		</description>
+		<sheet alt="Magazine">
+			<description>After a Long Rest, use your Crafting Tools and 50+ GP of materials to modify a Ranged weapon with Loading or Reload. Loading becomes Reload, and the weapon reloads itself from ammunition you carry, no action required. Attacks before reloading. d4: 8. d6: 6. d8: 4. d10: 2. d12: 1. Anyone else reloads it with an action, or a Bonus Action if proficient.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Suppressive Fire" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_SUPPRESSIVE_FIRE">
+		<description>
+			<p>Once per turn when you make a ranged attack, the target has Disadvantage on its next attack before your next turn starts.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Suppressive Fire">
+			<description>Once per turn when you make a ranged attack, the target has Disadvantage on its next attack before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Stopping Power" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_CALIBARONS_GUILD_STOPPING_POWER">
+		<description>
+			<p>On damage rolls with Masterwork Ranged weapons, treat any die that rolls below half its maximum as half its maximum (a 1–4 on a d10 counts as 5).</p>
+		</description>
+		<sheet alt="Stopping Power">
+			<description>On damage rolls with Masterwork Ranged weapons, treat any die that rolls below half its maximum as half its maximum (a 1–4 on a d10 counts as 5).</description>
+		</sheet>
+	</element>
+
+</elements>

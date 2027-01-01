@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Tea Magic</name>
+		<description>The Tea Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-tea-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-tea-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Tea Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_TEA_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>Sit down, love. The future can wait for the kettle. (Class Update, p. 179)</p>
+			<p class="flavor">Glimpse and shape the future through tea leaves</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TEA_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TASSEOGRAPHY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TEA_CEREMONY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_SHAPES_AND_OMENS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_HERBAL_REMEDY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_AS_FORETOLD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TEA_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TASSEOGRAPHY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TEA_CEREMONY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_SHAPES_AND_OMENS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_HERBAL_REMEDY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_AS_FORETOLD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tea Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TEA_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Augury, Calm Emotions, Guidance, Hideous Laughter, Sanctuary</i>; 5: <i>Clairvoyance, Sending</i>; 7: <i>Divination, Private Sanctum</i>; 9: <i>Legend Lore, Scrying</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AUGURY" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TASHAS_HIDEOUS_LAUGHTER" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SANCTUARY" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SENDING" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MORDENKAINENS_PRIVATE_SANCTUM" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEGEND_LORE" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tasseography" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TASSEOGRAPHY">
+		<description>
+			<p>Read the leaves: roll a d20 and record it. Before your next turn starts, and before you or a creature you can see within 60 feet makes a D20 Test, you can replace that roll with yours.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{tasseography:usage}}/Long Rest" alt="Tasseography">
+			<description>Read the leaves: roll a d20 and record it. Before your next turn starts, and before you or a creature you can see within 60 feet makes a D20 Test, you can replace that roll with yours.</description>
+		</sheet>
+		<rules>
+			<stat name="tasseography:usage" value="1" bonus="base" />
+			<stat name="tasseography:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tea Ceremony" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_TEA_CEREMONY">
+		<description>
+			<p>When you take a Short or Long Rest, conjure tea for yourself and up to six allies. Each drinker loses one Exhaustion level.</p>
+		</description>
+		<sheet alt="Tea Ceremony">
+			<description>When you take a Short or Long Rest, conjure tea for yourself and up to six allies. Each drinker loses one Exhaustion level.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Shapes and Omens" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_SHAPES_AND_OMENS">
+		<description>
+			<p>After a Long Rest, the GM tells you a shape in your tea leaves that hints at what is coming, such as a tower for a wizard. When you meet the event, you gain Heroic Inspiration.</p>
+		</description>
+		<sheet alt="Shapes and Omens">
+			<description>After a Long Rest, the GM tells you a shape in your tea leaves that hints at what is coming, such as a tower for a wizard. When you meet the event, you gain Heroic Inspiration.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Herbal Remedy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_HERBAL_REMEDY">
+		<description>
+			<p>Someone who drinks your Tea Ceremony tea can choose one benefit, once per Long Rest.</p>
+			<p class="indent"><b><i>Invigoration.</i></b> Temporary HP equal to your Witch level.</p>
+			<p class="indent"><b><i>Purification.</i></b> Resistance to Poison damage and Advantage on saves to avoid or end being Poisoned, until its next Long Rest.</p>
+			<p class="indent"><b><i>Restoration.</i></b> The effect of <i>Lesser Restoration</i> or <i>Greater Restoration</i>.</p>
+		</description>
+		<sheet alt="Herbal Remedy">
+			<description>Someone who drinks your Tea Ceremony tea can choose one benefit, once per Long Rest. Invigoration. Temporary HP equal to your Witch level ({{level:witch}}). Purification. Resistance to Poison damage and Advantage on saves to avoid or end being Poisoned, until its next Long Rest. Restoration. The effect of Lesser Restoration or Greater Restoration.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: As Foretold" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_TEA_MAGIC_AS_FORETOLD">
+		<description>
+			<p>You regain all uses of Tasseography when you roll Initiative.</p>
+		</description>
+		<sheet alt="As Foretold">
+			<description>You regain all uses of Tasseography when you roll Initiative.</description>
+		</sheet>
+	</element>
+
+</elements>

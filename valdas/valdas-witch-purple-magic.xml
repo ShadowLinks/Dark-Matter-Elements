@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Purple Magic</name>
+		<description>The Purple Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-purple-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-purple-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Purple Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_PURPLE_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>Nothing you see here is real. Probably. (Class Update, p. 177)</p>
+			<p class="flavor">Enchant and beguile your foes</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_PURPLE_MAGIC_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_HALLUCINATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_FALSE_AUTHORITY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_DECEITFUL_TRANSPOSITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_WAKING_NIGHTMARE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_PURPLE_MAGIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_HALLUCINATION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_FALSE_AUTHORITY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_DECEITFUL_TRANSPOSITION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_WAKING_NIGHTMARE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Purple Magic Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_PURPLE_MAGIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Disguise Self, Hex: Hallucination, Invisibility, Silent Image, Suggestion</i>; 5: <i>Hypnotic Pattern, Major Image</i>; 7: <i>Confusion, Private Sanctum</i>; 9: <i>Modify Memory, Seeming</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HEX_HALLUCINATION" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENT_IMAGE" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUGGESTION" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MORDENKAINENS_PRIVATE_SANCTUM" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MODIFY_MEMORY" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEEMING" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hallucination" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_HALLUCINATION">
+		<description>
+			<p>You know <i>Hex: Hallucination</i>, which only this subclass can learn. It comes with your subclass spells.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 6: False Authority" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_FALSE_AUTHORITY">
+		<description>
+			<p>When you cast <i>Disguise Self</i>, you can appear as a figure of authority to each observer, who sees whoever they would answer to. A soldier might see a captain, and a blacksmith a guild master.</p>
+		</description>
+		<sheet alt="False Authority">
+			<description>When you cast Disguise Self, you can appear as a figure of authority to each observer, who sees whoever they would answer to. A soldier might see a captain, and a blacksmith a guild master.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Deceitful Transposition" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_DECEITFUL_TRANSPOSITION">
+		<description>
+			<p>Two creatures within 60 feet seem to teleport and swap places, down to voice and smell, without noticing it themselves. A Study action and an Intelligence (Investigation) check against your spell save DC reveals the trick.</p>
+			<p class="indent">It lasts until the end of your next turn. It ends early if one does something the other can’t, if you are Incapacitated, or if you dismiss it.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{deceitful transposition:usage}}/Long Rest" alt="Deceitful Transposition">
+			<description>Two creatures within 60 feet seem to teleport and swap places, down to voice and smell, without noticing it themselves. A Study action and an Intelligence (Investigation) check against DC {{witch:spellcasting:dc}} reveals the trick. It lasts until the end of your next turn. It ends early if one does something the other can’t, if you are Incapacitated, or if you dismiss it.</description>
+		</sheet>
+		<rules>
+			<stat name="deceitful transposition:usage" value="1" bonus="base" />
+			<stat name="deceitful transposition:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Waking Nightmare" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_PURPLE_MAGIC_WAKING_NIGHTMARE">
+		<description>
+			<p>When a creature fails its save against <i>Hex: Hallucination</i>, it can also become Frenzied for up to 1 minute, or until the spell ends. It treats every creature it sees as an enemy, picks targets at random from those in range, and must take every Opportunity Attack it can. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Waking Nightmare">
+			<description>When a creature fails its save against Hex: Hallucination, it can also become Frenzied for up to 1 minute, or until the spell ends. It treats every creature it sees as an enemy, picks targets at random from those in range, and must take every Opportunity Attack it can. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Hex: Hallucination" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_HALLUCINATION">
+		<supports>MHP Exclusive Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save or hallucinates until the end of your next turn. When it makes a D20 Test, you can use a Reaction to give it Disadvantage.</p>
+			<p class="indent">Only Purple Magic Witches can learn this Hex. (Class Update, p. 177)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+</elements>

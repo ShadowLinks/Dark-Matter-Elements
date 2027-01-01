@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warmage: House Tricks</name>
+		<description>Warmage tricks tied to the houses in Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-tricks.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-tricks.xml" />
+		</update>
+	</info>
+
+	<element name="Blackjack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_BLACKJACK">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_CARDS||ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_DARTS||ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_DICE</requirements>
+		<description>
+			<p><em>Prerequisite: House of Cards, House of Darts or House of Dice</em></p>
+			<p class="indent">When you fail a D20 Test, roll another d20 and add it. A total above 21 fails automatically. You can do this again after you roll Initiative or finish a Short or Long Rest. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet usage="1/Initiative">
+			<description>When you fail a D20 Test, roll another d20 and add it. A total above 21 fails automatically. You can do this again after you roll Initiative or finish a Short or Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Opening Move" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_OPENING_MOVE">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_BISHOPS||ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_KINGS||ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_KNIGHTS||ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_PAWNS||ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_ROOKS</requirements>
+		<description>
+			<p><em>Prerequisite: House of Bishops, House of Kings, House of Knights, House of Pawns or House of Rooks</em></p>
+			<p class="indent">Your first spell attack in the first round of combat has Advantage, unless you had Disadvantage on Initiative. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet>
+			<description>Your first spell attack in the first round of combat has Advantage, unless you had Disadvantage on Initiative.</description>
+		</sheet>
+	</element>
+
+	<element name="Commander’s Steed" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_COMMANDERS_STEED">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_KINGS</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Kings</em></p>
+			<p class="indent">Cast <i>Find Steed</i> without a slot. Its level is your Warmage level divided by four, rounded up. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Find Steed without a slot. Its level is your Warmage level divided by four, rounded up.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_STEED" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Dartmaster" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_DARTMASTER">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_DARTS</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Darts</em></p>
+			<p class="indent">When a cantrip lets you make several ranged spell attacks and some miss, reroll all the misses and use the new rolls. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When a cantrip lets you make several ranged spell attacks and some miss, reroll all the misses and use the new rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Fold" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_FOLD">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_CARDS</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Cards</em></p>
+			<p class="indent">When an attack hits you, play your whole hand to cast <i>Shield</i> without a slot. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When an attack hits you, play your whole hand to cast Shield without a slot.</description>
+		</sheet>
+	</element>
+
+	<element name="Force Breastplate" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_FORCE_BREASTPLATE">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_KNIGHTS</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Knights</em></p>
+			<p class="indent">While you have all your HP, you have Resistance to all damage. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet>
+			<description>While you have all your HP, you have Resistance to all damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Snake Eyes" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_SNAKE_EYES">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_DICE</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Dice</em></p>
+			<p class="indent">When a Die of Fate rolls a 1 or 2, you keep it instead of giving it to the GM. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet>
+			<description>When a Die of Fate rolls a 1 or 2, you keep it instead of giving it to the GM.</description>
+		</sheet>
+	</element>
+
+	<element name="Bishop’s Maneuver" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_BISHOPS_MANEUVER">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_BISHOPS</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Bishops</em></p>
+			<p class="indent">Spend a spell slot to teleport to an empty space you can see, up to 15 feet per slot level. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet action="Bonus Action" usage="Spell Slot">
+			<description>Spend a spell slot to teleport to an empty space you can see, up to 15 feet per slot level.</description>
+		</sheet>
+	</element>
+
+	<element name="Castle" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_CASTLE">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10],ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_ROOKS</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, House of Rooks</em></p>
+			<p class="indent">Swap places with a willing Small or Medium creature you can see within 120 feet. You both teleport. (Class Update, pp. 149–153)</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>Swap places with a willing Small or Medium creature you can see within 120 feet. You both teleport.</description>
+		</sheet>
+	</element>
+
+</elements>

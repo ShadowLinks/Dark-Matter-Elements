@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Red Magic</name>
+		<description>The Red Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-red-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-red-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Red Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_RED_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>You have a temper, and it has a blast radius. (Class Update, p. 178)</p>
+			<p class="flavor">Lay your foes to waste with arcane fury</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_RED_MAGIC_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_IMPERIL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_CONVOLUTE_ENERGY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_INVULNERABILITY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_ELEMENTAL_ANNIHILATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_RED_MAGIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_IMPERIL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_CONVOLUTE_ENERGY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_INVULNERABILITY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_ELEMENTAL_ANNIHILATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Red Magic Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_RED_MAGIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Acid Arrow, Burning Hands, Hex: Imperil, Magic Missile, Scorching Ray</i>; 5: <i>Fireball, Protection from Energy</i>; 7: <i>Ice Storm, Wall of Fire</i>; 9: <i>Cone of Cold, Telekinesis</i></p>
+			<p class="indent"><b>Note.</b> The Class Update’s Red Magic table is missing from the text these files were made from. This list comes from the older <i>Valda’s Spire of Secrets</i>, so check it against your copy of p. 178.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MELFS_ACID_ARROW" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HEX_IMPERIL" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_MISSILE" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ICE_STORM" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONE_OF_COLD" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Imperil" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_IMPERIL">
+		<description>
+			<p>You know <i>Hex: Imperil</i>, which only this subclass can learn. It comes with your subclass spells.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 6: Convolute Energy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_CONVOLUTE_ENERGY">
+		<description>
+			<p>When a creature you can see within 60 feet deals Acid, Cold, Fire, Lightning or Thunder damage, you can change it to another of those types. This takes no action.</p>
+		</description>
+		<sheet usage="{{convolute energy:usage}}/Long Rest" alt="Convolute Energy">
+			<description>When a creature you can see within 60 feet deals Acid, Cold, Fire, Lightning or Thunder damage, you can change it to another of those types. This takes no action.</description>
+		</sheet>
+		<rules>
+			<stat name="convolute energy:usage" value="1" bonus="base" />
+			<stat name="convolute energy:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Invulnerability" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_INVULNERABILITY">
+		<description>
+			<p>When a creature you can see hits you with an attack, reduce the damage you take by 50. Once per Long Rest, or spend a level 4+ spell slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Invulnerability">
+			<description>When a creature you can see hits you with an attack, reduce the damage you take by 50. Once per Long Rest, or spend a level 4+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Elemental Annihilation" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_ELEMENTAL_ANNIHILATION">
+		<description>
+			<p>Spend a second slot of the same or higher level as you cast a level 1+ Witch spell of Acid, Cold, Fire, Lightning or Thunder. Its damage is maximized for that turn.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Elemental Annihilation">
+			<description>Spend a second slot of the same or higher level as you cast a level 1+ Witch spell of Acid, Cold, Fire, Lightning or Thunder. Its damage is maximized for that turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Hex: Imperil" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_IMPERIL">
+		<supports>MHP Exclusive Hex, Spell Saving Throw</supports>
+		<description>
+			<p>Name a damage type. A creature you can see makes a Constitution save. On a failure, until the end of your next turn it loses Resistance to that type, or has Resistance in place of Immunity.</p>
+			<p class="indent">Only Red Magic Witches can learn this Hex. (Class Update, p. 178)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+</elements>

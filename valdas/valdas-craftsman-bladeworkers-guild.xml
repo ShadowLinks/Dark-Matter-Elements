@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bladeworkers’ Guild</name>
+		<description>The Bladeworkers’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-bladeworkers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-bladeworkers-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Bladeworkers’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_BLADEWORKERS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You make the perfect blade, then prove it. (Class Update, p. 58)</p>
+			<p class="flavor">Craft lethal melee weapons</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_WEAPON_VERSATILIST" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_BANE_WEAPONS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_FLEX_GRIP" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_DEFENSIVE_DISARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_VICIOUS_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_WEAPON_VERSATILIST" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_BANE_WEAPONS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_FLEX_GRIP" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_DEFENSIVE_DISARM" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_VICIOUS_STRIKE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Weapon Versatilist" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_WEAPON_VERSATILIST">
+		<description>
+			<p>Once on each of your turns, give yourself Advantage on a weapon attack. You can’t do this again with the same kind of weapon until you roll Initiative or finish a Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Weapon Versatilist">
+			<description>Once on each of your turns, give yourself Advantage on a weapon attack. You can’t do this again with the same kind of weapon until you roll Initiative or finish a Short or Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Bane Weapons" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_BANE_WEAPONS">
+		<description>
+			<p>After a Long Rest, use your Crafting Tools and 50+ GP of materials to etch or change a rune on a Melee weapon. Choose Aberrations, Celestials, Dragons, Elementals, Fey, Fiends, Giants or Undead. The weapon deals an extra 1d10 Force damage to them.</p>
+		</description>
+		<sheet alt="Bane Weapons">
+			<description>After a Long Rest, use your Crafting Tools and 50+ GP of materials to etch or change a rune on a Melee weapon. Choose Aberrations, Celestials, Dragons, Elementals, Fey, Fiends, Giants or Undead. The weapon deals an extra 1d10 Force damage to them.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Flex Grip" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_FLEX_GRIP">
+		<description>
+			<p>On your turn, you have 5 feet more reach with Masterwork Melee weapons that are Two-Handed or Versatile.</p>
+		</description>
+		<sheet alt="Flex Grip">
+			<description>On your turn, you have 5 feet more reach with Masterwork Melee weapons that are Two-Handed or Versatile.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Defensive Disarm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_DEFENSIVE_DISARM">
+		<description>
+			<p>When a creature you can see within 5 feet attacks you with a weapon, it makes a Strength save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus). On a failure, it drops a held item of your choice up to 10 feet away. It can switch to another weapon or an Unarmed Strike for the attack; otherwise the attack misses.</p>
+		</description>
+		<sheet action="Reaction" alt="Defensive Disarm">
+			<description>When a creature you can see within 5 feet attacks you with a weapon, it makes a Strength save (DC {{defensive disarm:dc}}). On a failure, it drops a held item of your choice up to 10 feet away. It can switch to another weapon or an Unarmed Strike for the attack; otherwise the attack misses.</description>
+		</sheet>
+		<rules>
+			<stat name="defensive disarm:dc" value="8" bonus="base" />
+			<stat name="defensive disarm:dc" value="strength:modifier" bonus="ability" />
+			<stat name="defensive disarm:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="defensive disarm:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Vicious Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_BLADEWORKERS_GUILD_VICIOUS_STRIKE">
+		<description>
+			<p>When you have Advantage on a Melee weapon attack, you can take Disadvantage instead. If it hits, it is a Critical Hit.</p>
+		</description>
+		<sheet alt="Vicious Strike">
+			<description>When you have Advantage on a Melee weapon attack, you can take Disadvantage instead. If it hits, it is a Critical Hit.</description>
+		</sheet>
+	</element>
+
+</elements>

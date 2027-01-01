@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Gun-Ko Master</name>
+		<description>The Gun-Ko Master Gunslinger subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-gunslinger-gun-ko-master.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-gun-ko-master.xml" />
+		</update>
+	</info>
+
+	<element name="Gun-Ko Master" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_GUN_KO_MASTER">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<description>
+			<p>In your hands, a firearm is a club, a shield and a dance partner. (Class Update, p. 76)</p>
+			<p class="flavor">Wield your gun as a total weapon</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_GUN_KO" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_LIGHTNING_DISARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_WALL_DASH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_PREDICTIVE_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_FLASH_ASSAULT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_GUN_KO" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_LIGHTNING_DISARM" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_WALL_DASH" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_PREDICTIVE_DODGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_FLASH_ASSAULT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you Disadvantage on attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gun-Ko" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_GUN_KO">
+		<description>
+			<p><b><i>Bludgeon with Anything.</i></b> Any Ranged weapon you have mastered can use Bludgeon in place of its own mastery property.</p>
+			<p class="indent"><b><i>Bonus Action Strike.</i></b> After you make a ranged weapon attack against an enemy within 5 feet, you can strike it with the weapon’s Bludgeon property as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Gun-Ko">
+			<description>Bludgeon with Anything. Any Ranged weapon you have mastered can use Bludgeon in place of its own mastery property. Bonus Action Strike. After you make a ranged weapon attack against an enemy within 5 feet, you can strike it with the weapon’s Bludgeon property as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Lightning Disarm [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_LIGHTNING_DISARM">
+		<description>
+			<p>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (your Maneuver save DC) or you take the weapon.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Lightning Disarm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_LIGHTNING_DISARM_RISK">
+		<supports>MHP Risk Lightning Disarm</supports>
+		<compendium display="false" />
+		<description>
+			<p>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (your Maneuver save DC) or you take the weapon.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Risk Die">
+			<description>With a free hand, try to snatch a weapon from a creature within 5 feet. It makes a Dexterity save (DC {{tgcvss:risk:dc}}) or you take the weapon.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Lightning Disarm" supports="MHP Risk Lightning Disarm" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_LIGHTNING_DISARM_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_LIGHTNING_DISARM" />
+		</rules>
+	</append>
+
+	<element name="Level 6: Wall Dash [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_WALL_DASH">
+		<description>
+			<p>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Wall Dash" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_WALL_DASH_RISK">
+		<supports>MHP Risk Wall Dash</supports>
+		<compendium display="false" />
+		<description>
+			<p>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Risk Die">
+			<description>Take the Dash action. Until your turn ends, you have a Climb Speed equal to your Speed and can run along walls with your hands free.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Wall Dash" supports="MHP Risk Wall Dash" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_WALL_DASH_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_WALL_DASH" />
+		</rules>
+	</append>
+
+	<element name="Level 10: Predictive Dodge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_PREDICTIVE_DODGE">
+		<description>
+			<p>Choose a creature you can see within 30 feet. Until your next turn starts, you have the benefits of Dodge against its ranged attacks and the Dexterity saves it forces.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Predictive Dodge">
+			<description>Choose a creature you can see within 30 feet. Until your next turn starts, you have the benefits of Dodge against its ranged attacks and the Dexterity saves it forces.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Flash Assault" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_KO_MASTER_FLASH_ASSAULT">
+		<description>
+			<p>Make one ranged attack with a weapon and one melee attack with its Bludgeon property, moving between them if you like. If both hit a Large or smaller creature, it falls Prone. Once per Short or Long Rest, or spend two Risk Dice to use it again.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Flash Assault">
+			<description>Make one ranged attack with a weapon and one melee attack with its Bludgeon property, moving between them if you like. If both hit a Large or smaller creature, it falls Prone. Once per Short or Long Rest, or spend two Risk Dice to use it again.</description>
+		</sheet>
+	</element>
+
+</elements>

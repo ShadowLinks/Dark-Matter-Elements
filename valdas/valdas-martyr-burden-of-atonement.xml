@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of Atonement</name>
+		<description>The Burden of Atonement Martyr subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-martyr-burden-of-atonement.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-atonement.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of Atonement" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_MARTYR_BURDEN_OF_ATONEMENT">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>You have much to make up for, and the gods are keeping count. (Class Update, p. 102)</p>
+			<p class="flavor">Seek redemption through sacrifice</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_BURDEN_OF_ATONEMENT_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_REDIRECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_SIN_EATER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_SELFLESS_SACRIFICE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_EVER_VIGILANT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_BURDEN_OF_ATONEMENT_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_REDIRECTION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_SIN_EATER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_SELFLESS_SACRIFICE" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_EVER_VIGILANT" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of Atonement Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_BURDEN_OF_ATONEMENT_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Martyr levels.</i></b> 3: <i>Cure Wounds, Sanctuary</i>; 5: <i>Calm Emotions, Lesser Restoration</i>; 9: <i>Remove Curse, Speak with Dead</i>; 13: <i>Death Ward, Stoneskin</i>; 17: <i>Greater Restoration, Mass Cure Wounds</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SANCTUARY" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONESKIN" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Redirection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_REDIRECTION">
+		<description>
+			<p>When a creature you can see hits an ally within 5 feet of you, the attack hits you instead. Once per Short or Long Rest, or take 5 Radiant damage to use it again. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Redirection">
+			<description>When a creature you can see hits an ally within 5 feet of you, the attack hits you instead. Once per Short or Long Rest, or take 5 Radiant damage to use it again. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Sin Eater" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_SIN_EATER">
+		<description>
+			<p>Draw harmful effects from any number of willing creatures within 60 feet into yourself. If an effect came with a save, you make that save with Advantage; on a success it ends, and on a failure it moves to you. Several effects of the same kind affect you only once.</p>
+			<p class="indent">You can take 1 Exhaustion level, a curse (or Attunement to a cursed item), a reduced ability score or Hit Point maximum, or the Blinded, Charmed, Deafened, Paralyzed, Petrified, Poisoned or Stunned condition.</p>
+		</description>
+		<sheet action="Magic Action" alt="Sin Eater">
+			<description>Draw harmful effects from any number of willing creatures within 60 feet into yourself. If an effect came with a save, you make that save with Advantage; on a success it ends, and on a failure it moves to you. Several effects of the same kind affect you only once. You can take 1 Exhaustion level, a curse (or Attunement to a cursed item), a reduced ability score or Hit Point maximum, or the Blinded, Charmed, Deafened, Paralyzed, Petrified, Poisoned or Stunned condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Selfless Sacrifice" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_SELFLESS_SACRIFICE">
+		<description>
+			<p><b><i>Sacrificial Challenge.</i></b> When you use Sacrificial Strike, the target can have Disadvantage on attacks against anyone but you until your next turn starts.</p>
+			<p class="indent"><b><i>Sacrificial Luck.</i></b> When Sacrificial Skill turns a failure into a success, allies within 30 feet that can see you add 1d6 to their next D20 Test before your next turn starts.</p>
+		</description>
+		<sheet alt="Selfless Sacrifice">
+			<description>Sacrificial Challenge. When you use Sacrificial Strike, the target can have Disadvantage on attacks against anyone but you until your next turn starts. Sacrificial Luck. When Sacrificial Skill turns a failure into a success, allies within 30 feet that can see you add 1d6 to their next D20 Test before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Ever-Vigilant" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_ATONEMENT_EVER_VIGILANT">
+		<description>
+			<p>You have an extra Reaction each round for Reprisal or Redirection only. You can take only one Reaction per turn.</p>
+		</description>
+		<sheet alt="Ever-Vigilant">
+			<description>You have an extra Reaction each round for Reprisal or Redirection only. You can take only one Reaction per turn.</description>
+		</sheet>
+	</element>
+
+</elements>

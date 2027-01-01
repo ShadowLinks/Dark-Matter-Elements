@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Occultist</name>
+		<description>The Occultist Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-occultist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-occultist.xml" />
+		</update>
+	</info>
+
+	<element name="Occultist" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_OCCULTIST">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>To catch a warlock, you learned to think like one. (Class Update, p. 93)</p>
+			<p class="flavor">Command arcane Pact Magic</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_OCCULTIST_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_PACT_MAGIC" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_ELDRITCH_RUIN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_EYES_OF_ANOTHER_WORLD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_MALEFICIUM" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_OCCULTIST_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_PACT_MAGIC" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_ELDRITCH_RUIN" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_EYES_OF_ANOTHER_WORLD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_MALEFICIUM" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Occultist Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_OCCULTIST_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Cold Iron Pendant.</i></b> Cast <i>Detect Evil and Good</i>.</p>
+			<p class="indent"><b><i>Dead Mist Vial.</i></b> Cast <i>Fog Cloud</i>.</p>
+			<p class="indent"><b><i>Engraved Lens.</i></b> Cast <i>Identify</i>.</p>
+		</description>
+		<sheet alt="Occultist Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Cold Iron Pendant. Cast Detect Evil and Good. Dead Mist Vial. Cast Fog Cloud. Engraved Lens. Cast Identify.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Pact Magic" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_PACT_MAGIC">
+		<description>
+			<p>You cast Warlock spells with Intelligence. An Arcane Focus works as your focus. You know two Warlock cantrips (<i>Eldritch Blast</i> and <i>Minor Illusion</i> are recommended) and a third at Investigator level 10, and can swap one each time you gain an Investigator level.</p>
+			<p class="indent">You have two Pact Magic slots, regained on a Short or Long Rest. They are level 1, rising to 2 at Investigator level 7, 3 at 13 and 4 at 19. You start with two level 1 Warlock spells (<i>Charm Person</i> and <i>Hex</i> are recommended), learn more at levels 5, 7, 9, 11, 13, 15, 17, 19 and 20, and can swap one each time you gain an Investigator level.</p>
+			<p class="indent"><b>About this table.</b> The Class Update’s Occultist table doesn’t match its own rules text, so slots and spells here follow the older table in <i>Valda’s Spire of Secrets</i>, which does. Check with your GM.</p>
+		</description>
+		<sheet alt="Pact Magic">
+			<description>Cast Warlock spells with INT. Regain your Pact Magic slots on a Short or Long Rest.</description>
+		</sheet>
+		<spellcasting name="Occultist" ability="Intelligence" allowReplace="true">
+			<list>Warlock</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_SOLO" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="occultist:spellcasting:slots:1" value="2" level="3" />
+			<stat name="occultist:spellcasting:slots:1" value="-2" level="7" />
+			<stat name="occultist:spellcasting:slots:2" value="2" level="7" />
+			<stat name="occultist:spellcasting:slots:2" value="-2" level="13" />
+			<stat name="occultist:spellcasting:slots:3" value="2" level="13" />
+			<stat name="occultist:spellcasting:slots:3" value="-2" level="19" />
+			<stat name="occultist:spellcasting:slots:4" value="2" level="19" />
+			<select type="Spell" name="Cantrip (Occultist 3)" supports="Warlock,0" level="3" number="2" spellcasting="Occultist" />
+			<select type="Spell" name="Cantrip (Occultist 10)" supports="Warlock,0" level="10" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="2" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 5)" supports="$(spellcasting:list), $(spellcasting:slots)" level="5" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 9)" supports="$(spellcasting:list), $(spellcasting:slots)" level="9" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 15)" supports="$(spellcasting:list), $(spellcasting:slots)" level="15" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 17)" supports="$(spellcasting:list), $(spellcasting:slots)" level="17" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Occultist" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Eldritch Ruin" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_ELDRITCH_RUIN">
+		<description>
+			<p>Cast one of your Warlock cantrips.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{eldritch ruin:usage}}/Long Rest" alt="Eldritch Ruin">
+			<description>Cast one of your Warlock cantrips.</description>
+		</sheet>
+		<rules>
+			<stat name="eldritch ruin:usage" value="1" bonus="base" />
+			<stat name="eldritch ruin:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Eyes of Another World" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_EYES_OF_ANOTHER_WORLD">
+		<description>
+			<p>You see Invisible creatures and objects, and ghostly shapes on the Ethereal Plane. You can sense whether a creature you see can cast spells, whether it is an Aberration, Celestial, Elemental, Fey or Fiend, and which plane it comes from.</p>
+		</description>
+		<sheet alt="Eyes of Another World">
+			<description>You see Invisible creatures and objects, and ghostly shapes on the Ethereal Plane. You can sense whether a creature you see can cast spells, whether it is an Aberration, Celestial, Elemental, Fey or Fiend, and which plane it comes from.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Maleficium" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_MALEFICIUM">
+		<description>
+			<p>When you use Exploit Weakness, cast <i>Bestow Curse</i> on the target without a slot or components. Once a creature fails its save, you can’t use this again until you finish a Short or Long Rest or spend a use of Rushed Incantation.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Maleficium">
+			<description>When you use Exploit Weakness, cast Bestow Curse on the target without a slot or components. Once a creature fails its save, you can’t use this again until you finish a Short or Long Rest or spend a use of Rushed Incantation.</description>
+		</sheet>
+	</element>
+
+</elements>

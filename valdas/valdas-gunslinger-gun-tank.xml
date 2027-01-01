@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Gun Tank</name>
+		<description>The Gun Tank Gunslinger subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-gunslinger-gun-tank.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-gun-tank.xml" />
+		</update>
+	</info>
+
+	<element name="Gun Tank" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_GUN_TANK">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<description>
+			<p>Bigger gun, bigger armor, bigger problems for everyone else. (Class Update, p. 75)</p>
+			<p class="flavor">Be huge and wield huge guns</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_HEAVY_GUNNER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_WALKING_TURRET" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_THICK_SKULLED" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_BULLETPROOF" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_GATLING_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_HEAVY_GUNNER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_WALKING_TURRET" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_THICK_SKULLED" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_BULLETPROOF" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_GATLING_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Heavy Gunner" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_HEAVY_GUNNER">
+		<description>
+			<p>You have training with Medium and Heavy armor. You can use Strength in place of Dexterity for attack and damage rolls with Ranged weapons, and for your Maneuver save DC.</p>
+		</description>
+		<sheet alt="Heavy Gunner">
+			<description>You have training with Medium and Heavy armor. You can use Strength in place of Dexterity for attack and damage rolls with Ranged weapons, and for your Maneuver save DC.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<stat name="tgcvss:risk:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Walking Turret" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_WALKING_TURRET">
+		<description>
+			<p><b><i>Mounted Arsenal.</i></b> A held Ranged weapon whose mastery property you can use can use Mounted instead. While a weapon is mounted in place, its damage dice go up one step (d4, d6, d8, d10, d12; maximum d12).</p>
+			<p class="indent"><b><i>Move While Mounted.</i></b> You can move a mounted weapon along with you. Each foot costs 1 extra foot.</p>
+		</description>
+		<sheet alt="Walking Turret">
+			<description>Mounted Arsenal. A held Ranged weapon whose mastery property you can use can use Mounted instead. While a weapon is mounted in place, its damage dice go up one step (d4, d6, d8, d10, d12; maximum d12). Move While Mounted. You can move a mounted weapon along with you. Each foot costs 1 extra foot.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Thick-Skulled" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_THICK_SKULLED">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Charmed, Frightened and Stunned conditions.</p>
+		</description>
+		<sheet alt="Thick-Skulled">
+			<description>You have Advantage on saves to avoid or end the Charmed, Frightened and Stunned conditions.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bulletproof" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_BULLETPROOF">
+		<description>
+			<p>Bite the Bullet also gives you Resistance to Bludgeoning, Piercing and Slashing damage, lasting through your next turn.</p>
+		</description>
+		<sheet alt="Bulletproof">
+			<description>Bite the Bullet also gives you Resistance to Bludgeoning, Piercing and Slashing damage, lasting through your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Gatling Shot" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_GUN_TANK_GATLING_SHOT">
+		<description>
+			<p>One Ranged weapon hit on each of your turns can become a burst: attack the same enemy again, always with Disadvantage, until you miss or reach five attacks.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Gatling Shot">
+			<description>One Ranged weapon hit on each of your turns can become a burst: attack the same enemy again, always with Disadvantage, until you miss or reach five attacks.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of the End</name>
+		<description>The Burden of the End Martyr subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-martyr-burden-of-the-end.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-the-end.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of the End" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_MARTYR_BURDEN_OF_THE_END">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>Something terrible is coming, and you are the one in its way. (Class Update, p. 104)</p>
+			<p class="flavor">Prevent a looming disaster, or die trying</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_BURDEN_OF_THE_END_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_MYSTICAL_WISDOM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_SPELL_RECOVERY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_ANOINTED_ARCANA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_SACRIFICIAL_SPELL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_VINDICTIVE_SPELL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_BURDEN_OF_THE_END_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_MYSTICAL_WISDOM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_SPELL_RECOVERY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_ANOINTED_ARCANA" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_SACRIFICIAL_SPELL" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_VINDICTIVE_SPELL" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of the End Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_BURDEN_OF_THE_END_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Martyr levels.</i></b> 3: <i>Chromatic Orb, Protection from Evil and Good, Sacred Flame</i>; 5: <i>Darkness, Shatter</i>; 9: <i>Counterspell, Lightning Bolt</i>; 13: <i>Banishment, Blight</i>; 17: <i>Cone of Cold, Telekinesis</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHROMATIC_ORB" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHTNING_BOLT" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONE_OF_COLD" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mystical Wisdom" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_MYSTICAL_WISDOM">
+		<description>
+			<p>You gain proficiency in Arcana, and add your Wisdom modifier (minimum +1) to Arcana checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<stat name="mystical wisdom:bonus" value="1" bonus="base" />
+			<stat name="mystical wisdom:bonus" value="wisdom:modifier" bonus="base" />
+			<stat name="arcana:misc" value="mystical wisdom:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spell Recovery" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_SPELL_RECOVERY">
+		<description>
+			<p>When you finish a Short Rest, regain spell uses equal to your Wisdom modifier (minimum 1).</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Spell Recovery">
+			<description>When you finish a Short Rest, regain spell uses equal to your Wisdom modifier (minimum 1) ({{spell recovery:count}}).</description>
+		</sheet>
+		<rules>
+			<stat name="spell recovery:count" value="1" bonus="base" />
+			<stat name="spell recovery:count" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Anointed Arcana" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_ANOINTED_ARCANA">
+		<description>
+			<p>Casting your Burden of the End spells costs you 10 less Radiant damage, to a minimum of 5.</p>
+		</description>
+		<sheet alt="Anointed Arcana">
+			<description>Casting your Burden of the End spells costs you 10 less Radiant damage, to a minimum of 5.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Sacrificial Spell" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_SACRIFICIAL_SPELL">
+		<description>
+			<p>When you cast a level 1+ Martyr spell, take 10 Radiant damage to add one effect. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+			<p class="indent"><b><i>Heighten.</i></b> Once on each of your turns. One target has Disadvantage on saves against the spell.</p>
+			<p class="indent"><b><i>Quicken.</i></b> A spell with a casting time of an action takes a Bonus Action instead. You can’t cast another level 1+ spell this turn.</p>
+		</description>
+		<sheet alt="Sacrificial Spell">
+			<description>When you cast a level 1+ Martyr spell, take 10 Radiant damage to add one effect. This damage ignores your Resistance and Immunity and bypasses Temporary HP. Heighten. Once on each of your turns. One target has Disadvantage on saves against the spell. Quicken. A spell with a casting time of an action takes a Bonus Action instead. You can’t cast another level 1+ spell this turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Vindictive Spell" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_THE_END_VINDICTIVE_SPELL">
+		<description>
+			<p>When an enemy you can see within 30 feet damages you, cast a level 1–3 Martyr spell that deals damage and includes it. The spell’s casting time must be an action or Bonus Action. Reduce its Radiant cost by the damage you took.</p>
+		</description>
+		<sheet action="Reaction" alt="Vindictive Spell">
+			<description>When an enemy you can see within 30 feet damages you, cast a level 1–3 Martyr spell that deals damage and includes it. The spell’s casting time must be an action or Bonus Action. Reduce its Radiant cost by the damage you took.</description>
+		</sheet>
+	</element>
+
+</elements>

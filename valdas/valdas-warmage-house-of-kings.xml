@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Kings</name>
+		<description>The House of Kings Warmage subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-of-kings.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-kings.xml" />
+		</update>
+	</info>
+
+	<element name="House of Kings" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_KINGS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>You see the board. Everyone else sees the piece in front of them. (Class Update, p. 158)</p>
+			<p class="flavor">Lead your allies with brilliant stratagems</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_MARTIAL_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_BATTLE_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_BLITZ" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_CHECK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_FLASH_OF_BRILLIANCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_GAMBIT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_MORALE_BOOST" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_STALEMATE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_LEAD_FROM_THE_FRONT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_TACTICAL_MASTER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_CHECKMATE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_GRANDMASTER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_MARTIAL_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_BATTLE_TACTICS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_BLITZ" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_CHECK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_FLASH_OF_BRILLIANCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_GAMBIT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_MORALE_BOOST" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_STALEMATE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_LEAD_FROM_THE_FRONT" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_TACTICAL_MASTER" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_CHECKMATE" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_GRANDMASTER" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Martial Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_MARTIAL_TRAINING">
+		<description>
+			<p>You are proficient with Martial weapons and trained with Medium armor and Shields.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Battle Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_BATTLE_TACTICS">
+		<description>
+			<p>You have two d6 Battle Dice, spent on maneuvers and all regained when you roll Initiative or finish a Short or Long Rest. You have three at Warmage level 7 and four at 19, and they become d8s at 13.</p>
+			<p class="indent">Saves against your maneuvers use your spell save DC. You know all the maneuvers below.</p>
+		</description>
+		<sheet usage="{{kings dice:count}}/Initiative" alt="Battle Tactics">
+			<description>You have {{kings dice:count}}d{{kings dice:die}} Battle Dice for maneuvers (save DC {{warmage:spellcasting:dc}}). Regain all when you roll Initiative or finish a Short or Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="kings dice:count" value="2" level="3" bonus="base" />
+			<stat name="kings dice:count" value="3" level="7" bonus="base" />
+			<stat name="kings dice:count" value="4" level="19" bonus="base" />
+			<stat name="kings dice:die" value="6" level="3" bonus="base" />
+			<stat name="kings dice:die" value="8" level="13" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blitz [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_BLITZ">
+		<description>
+			<p>When you hit a creature with an attack, add a Battle Die to the damage. An ally within 60 feet that can see or hear you can use its Reaction to move up to its Speed without provoking Opportunity Attacks.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Blitz">
+			<description>When you hit a creature with an attack, add a 1d{{kings dice:die}} to the damage. An ally within 60 feet that can see or hear you can use its Reaction to move up to its Speed without provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Check [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_CHECK">
+		<description>
+			<p>When you hit a creature with an attack, add a Battle Die to the damage. The target is Frightened until the end of your next turn.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Check">
+			<description>When you hit a creature with an attack, add a 1d{{kings dice:die}} to the damage. The target is Frightened until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Flash of Brilliance [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_FLASH_OF_BRILLIANCE">
+		<description>
+			<p>Once per turn when you fail an Intelligence or Wisdom check, add a Battle Die to it.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Flash of Brilliance">
+			<description>Once per turn when you fail an Intelligence or Wisdom check, add a 1d{{kings dice:die}} to it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gambit [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_GAMBIT">
+		<description>
+			<p>When you hit a creature with an attack, add a Battle Die to the damage. The next other creature to attack the target adds the same die to its attack roll.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Gambit">
+			<description>When you hit a creature with an attack, add a 1d{{kings dice:die}} to the damage. The next other creature to attack the target adds the same die to its attack roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Morale Boost [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_MORALE_BOOST">
+		<description>
+			<p>When an ally you can see within 60 feet fails a save, add a Battle Die to it.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Morale Boost">
+			<description>When an ally you can see within 60 feet fails a save, add a 1d{{kings dice:die}} to it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Stalemate [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_STALEMATE">
+		<description>
+			<p>When you hit a creature with an attack, add a Battle Die to the damage. The target makes a Strength save (your spell save DC) or its Speed is 0 until the end of its next turn.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Stalemate">
+			<description>When you hit a creature with an attack, add a 1d{{kings dice:die}} to the damage. The target makes a Strength save (DC {{warmage:spellcasting:dc}}) or its Speed is 0 until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Lead from the Front" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_LEAD_FROM_THE_FRONT">
+		<description>
+			<p>Difficult Terrain costs no extra movement for you or for allies within 120 feet that can see you.</p>
+		</description>
+		<sheet alt="Lead from the Front">
+			<description>Difficult Terrain costs no extra movement for you or for allies within 120 feet that can see you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Tactical Master" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_TACTICAL_MASTER">
+		<description>
+			<p>Allies within 10 feet of you add your Intelligence modifier (minimum 1) to their saves against spells and magical effects.</p>
+		</description>
+		<sheet alt="Tactical Master">
+			<description>Allies within 10 feet of you add {{intelligence:modifier}} (minimum 1) to their saves against spells and magical effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Checkmate [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_CHECKMATE">
+		<description>
+			<p>When you hit a creature with an attack, an ally within 60 feet that can see or hear you can use its Reaction to cast a cantrip, or attack with a weapon or Unarmed Strike. It adds a Battle Die to one damage roll.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Checkmate">
+			<description>When you hit a creature with an attack, an ally within 60 feet that can see or hear you can use its Reaction to cast a cantrip, or attack with a weapon or Unarmed Strike. It adds a 1d{{kings dice:die}} to one damage roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Grandmaster" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KINGS_GRANDMASTER">
+		<description>
+			<p>When you roll Initiative, give a free Battle Die to up to your Intelligence modifier in allies (minimum 1) within 60 feet that can see or hear you. Within 1 minute, each can add it to one failed D20 Test.</p>
+		</description>
+		<sheet alt="Grandmaster">
+			<description>When you roll Initiative, give a free Battle Die to up to {{grandmaster:count}} allies within 60 feet that can see or hear you. Within 1 minute, each can add it to one failed D20 Test.</description>
+		</sheet>
+		<rules>
+			<stat name="grandmaster:count" value="1" bonus="base" />
+			<stat name="grandmaster:count" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+</elements>

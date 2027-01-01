@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Antiquarian</name>
+		<description>The Antiquarian Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-antiquarian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-antiquarian.xml" />
+		</update>
+	</info>
+
+	<element name="Antiquarian" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_ANTIQUARIAN">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>Your collection is priceless, cursed and mostly in your pockets. (Class Update, p. 88)</p>
+			<p class="flavor">Wield a museum’s worth of powerful arcane trinkets</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ARTIFACT_HOARDER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ANTIQUARIAN_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ARCANE_RELICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_MAGIC_ITEM_COLLECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_SOUL_JAR" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ARTIFACT_HOARDER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ANTIQUARIAN_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ARCANE_RELICS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_MAGIC_ITEM_COLLECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_SOUL_JAR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Artifact Hoarder" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ARTIFACT_HOARDER">
+		<description>
+			<p>You have one more use of your Trinkets per Long Rest.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="investigator trinkets:usage" value="1" bonus="antiquarian" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Antiquarian Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ANTIQUARIAN_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Hateful Arrowhead.</i></b> Cast <i>Ray of Enfeeblement</i> or <i>Scorching Ray</i>.</p>
+			<p class="indent"><b><i>Warped Prism.</i></b> Cast <i>Blur</i> or <i>Shield</i>.</p>
+			<p class="indent"><b><i>Razortooth Bandages.</i></b> Cast <i>Cure Wounds</i> or <i>Inflict Wounds</i>, adding your Investigator level to the healing or damage.</p>
+		</description>
+		<sheet alt="Antiquarian Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Hateful Arrowhead. Cast Ray of Enfeeblement or Scorching Ray. Warped Prism. Cast Blur or Shield. Razortooth Bandages. Cast Cure Wounds or Inflict Wounds, adding your Investigator level ({{level:investigator}}) to the healing or damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Arcane Relics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_ARCANE_RELICS">
+		<description>
+			<p>Use one relic per Short or Long Rest. Its spells need no slot or components.</p>
+			<p class="indent"><b><i>Antediluvian Dynamo.</i></b> Cast <i>Fireball</i> or <i>Lightning Bolt</i>.</p>
+			<p class="indent"><b><i>Lich’s Deathmask.</i></b> Cast <i>Counterspell</i> or <i>Dispel Magic</i>.</p>
+			<p class="indent"><b><i>Mortal Coil.</i></b> Cast <i>Animate Dead</i> or <i>Revivify</i>. Undead you raised with it before crumble when you raise more.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Arcane Relics">
+			<description>Use one relic per Short or Long Rest. Its spells need no slot or components. Antediluvian Dynamo. Cast Fireball or Lightning Bolt. Lich’s Deathmask. Cast Counterspell or Dispel Magic. Mortal Coil. Cast Animate Dead or Revivify. Undead you raised with it before crumble when you raise more.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Magic Item Collection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_MAGIC_ITEM_COLLECTION">
+		<description>
+			<p>After a Long Rest, conjure one of these magic items, attuning to it at once if needed: Carpet of Flying, Cloak of the Bat, Flame Tongue, Gauntlets of Ogre Power, Instant Fortress, Ring of Regeneration, Ring of Telekinesis, Sun Blade or Wand of Wonder. The last one you conjured vanishes.</p>
+		</description>
+		<sheet alt="Magic Item Collection">
+			<description>After a Long Rest, conjure one of these magic items, attuning to it at once if needed: Carpet of Flying, Cloak of the Bat, Flame Tongue, Gauntlets of Ogre Power, Instant Fortress, Ring of Regeneration, Ring of Telekinesis, Sun Blade or Wand of Wonder. The last one you conjured vanishes.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Soul Jar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ANTIQUARIAN_SOUL_JAR">
+		<description>
+			<p>You own a lich’s emptied soul jar. It is always attuned to you without counting against your limit. It has 5 charges and regains 1d4 + 1 each dawn.</p>
+			<p class="indent"><b><i>Temporary Hit Points (1).</i></b> As a Bonus Action, gain Temporary HP equal to your Investigator level.</p>
+			<p class="indent"><b><i>Trinket Recharge (1).</i></b> As a Bonus Action, regain one use of your Trinkets.</p>
+			<p class="indent"><b><i>Undead Fortitude (2).</i></b> Once per turn when you would drop to 0 HP without being killed outright, drop to 1 HP.</p>
+			<p class="indent"><b><i>Draining Touch (3).</i></b> As a Magic action, make a melee spell attack dealing 8d8 Necrotic damage, and regain that many HP. A miss costs no charges.</p>
+		</description>
+		<sheet usage="5/Dawn" alt="Soul Jar">
+			<description>You own a lich’s emptied soul jar. It is always attuned to you without counting against your limit. It has 5 charges and regains 1d4 + 1 each dawn. Temporary Hit Points (1). As a Bonus Action, gain Temporary HP equal to your Investigator level. Trinket Recharge (1). As a Bonus Action, regain one use of your Trinkets. Undead Fortitude (2). Once per turn when you would drop to 0 HP without being killed outright, drop to 1 HP. Draining Touch (3). As a Magic action, make a melee spell attack dealing 8d8 Necrotic damage, and regain that many HP. A miss costs no charges.</description>
+		</sheet>
+	</element>
+
+</elements>

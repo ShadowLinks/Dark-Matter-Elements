@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spy</name>
+		<description>The Spy Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-spy.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-spy.xml" />
+		</update>
+	</info>
+
+	<element name="Spy" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_SPY">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>The name you gave is fake, and so was the one before it. (Class Update, p. 95)</p>
+			<p class="flavor">Infiltrate, assassinate and lie with aplomb</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_BRAVADO" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_SPY_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_CLOAK_AND_DAGGER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_BODY_DOUBLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_GLIB" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_BRAVADO" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_SPY_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_CLOAK_AND_DAGGER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_BODY_DOUBLE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_GLIB" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bravado" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_BRAVADO">
+		<description>
+			<p>Add your Intelligence modifier (minimum +1) to Deception and Persuasion checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="bravado:bonus" value="1" bonus="base" />
+			<stat name="bravado:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="deception:misc" value="bravado:bonus" />
+			<stat name="persuasion:misc" value="bravado:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spy Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_SPY_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Glass Dust.</i></b> As a Bonus Action, fill a 5-foot-radius Sphere within 10 feet with glittering dust until your next turn starts. A creature that enters it or ends its turn there is Invisible until it leaves, attacks, deals damage or casts a spell.</p>
+			<p class="indent"><b><i>Horn-Rimmed Glasses.</i></b> As a Bonus Action, cast <i>Disguise Self</i>.</p>
+			<p class="indent"><b><i>Martini Glass.</i></b> As a Bonus Action, cast <i>Charm Person</i>.</p>
+		</description>
+		<sheet alt="Spy Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Glass Dust. As a Bonus Action, fill a 5-foot-radius Sphere within 10 feet with glittering dust until your next turn starts. A creature that enters it or ends its turn there is Invisible until it leaves, attacks, deals damage or casts a spell. Horn-Rimmed Glasses. As a Bonus Action, cast Disguise Self. Martini Glass. As a Bonus Action, cast Charm Person.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Cloak and Dagger" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_CLOAK_AND_DAGGER">
+		<description>
+			<p>When you deal damage in the first round of combat, deal extra Force damage equal to your Investigator level if the target hasn’t acted yet or you had Advantage on the attack.</p>
+		</description>
+		<sheet alt="Cloak and Dagger">
+			<description>When you deal damage in the first round of combat, deal extra Force damage equal to your Investigator level ({{level:investigator}}) if the target hasn’t acted yet or you had Advantage on the attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Body Double" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_BODY_DOUBLE">
+		<description>
+			<p>Touch a Humanoid, or the corpse of one dead for 24 hours or less, to look exactly like it, clothes and gear included. The corpse and the evidence of its death turn Invisible for 8 hours.</p>
+			<p class="indent">Seeing through it takes a Study action and an Intelligence (Investigation) check against your spell save DC. Once per Short or Long Rest, or spend a use of Rushed Incantation to use it again.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Body Double">
+			<description>Touch a Humanoid, or the corpse of one dead for 24 hours or less, to look exactly like it, clothes and gear included. The corpse and the evidence of its death turn Invisible for 8 hours. Seeing through it takes a Study action and an Intelligence (Investigation) check against DC {{investigator:spellcasting:dc}}. Once per Short or Long Rest, or spend a use of Rushed Incantation to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Glib" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_SPY_GLIB">
+		<description>
+			<p>Cast <i>Glibness</i> without Material components, and once per Long Rest without a slot. While it lasts, you can take the Influence action as a Bonus Action.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Glib">
+			<description>Cast Glibness without Material components, and once per Long Rest without a slot. While it lasts, you can take the Influence action as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+</elements>

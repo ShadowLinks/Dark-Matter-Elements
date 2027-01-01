@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Beastblood Guardian</name>
+		<description>The Beastblood Guardian Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-beastblood-guardian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-beastblood-guardian.xml" />
+		</update>
+	</info>
+
+	<element name="Beastblood Guardian" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_BEASTBLOOD_GUARDIAN">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>You protect the wilds the way a mother bear protects her cubs. (Class Update, p. 135)</p>
+			<p class="flavor">Command the fury of Beasts</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_PRIMAL_WARRIOR" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_ROAR" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_HUNTING_GROUNDS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_WILD_POUNCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_ASPECT_OF_THE_BEAST" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_PRIMAL_WARRIOR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_ROAR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_HUNTING_GROUNDS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_WILD_POUNCE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_ASPECT_OF_THE_BEAST" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Primal Warrior" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_PRIMAL_WARRIOR">
+		<description>
+			<p><b><i>Animal Instincts.</i></b> You gain proficiency in Animal Handling, Nature or Survival, and add your Constitution modifier (minimum +1) to checks with it.</p>
+			<p class="indent"><b><i>Bloodied Fury.</i></b> If you are Bloodied when your turn starts, you can have Advantage on attacks until it ends. You regain this when you roll Initiative or finish a Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Initiative" alt="Primal Warrior">
+			<description>If you are Bloodied when your turn starts, you can have Advantage on attacks until it ends.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Animal Instincts" supports="MHP Animal Instincts" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Roar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_ROAR">
+		<description>
+			<p>Push each Large or smaller creature you choose within 5 feet 5 feet away. They can’t make Opportunity Attacks until their next turn starts.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Roar">
+			<description>Push each Large or smaller creature you choose within 5 feet 5 feet away. They can’t make Opportunity Attacks until their next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Hunting Grounds" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_HUNTING_GROUNDS">
+		<description>
+			<p>Difficult Terrain costs you no extra movement, and you have a Climb Speed and Swim Speed equal to your Speed.</p>
+		</description>
+		<sheet alt="Hunting Grounds">
+			<description>Difficult Terrain costs you no extra movement, and you have a Climb Speed and Swim Speed equal to your Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Wild Pounce" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_WILD_POUNCE">
+		<description>
+			<p>Your Melee weapon or Unarmed Strike hit can floor a Large or smaller creature once per turn, knocking it Prone and dealing 1d8 more Slashing damage.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Wild Pounce">
+			<description>Your Melee weapon or Unarmed Strike hit can floor a Large or smaller creature once per turn, knocking it Prone and dealing 1d8 more Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Aspect of the Beast" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_GUARDIAN_ASPECT_OF_THE_BEAST">
+		<description>
+			<p>You take on the look of the Primal Beast. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Bloodied Frenzy.</i></b> While Bloodied, you have Advantage on attacks.</p>
+			<p class="indent"><b><i>Bleeding Wounds.</i></b> Your weapon and Unarmed Strike hits can leave a bleeding wound, up to six per creature. A bleeding creature can’t regain HP, and takes 1d10 Necrotic damage per wound at the start of each of its turns, ignoring Resistance and Immunity. It can use an action to close them all.</p>
+			<p class="indent"><b><i>Furious Speed.</i></b> Your Speed doubles.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Aspect of the Beast">
+			<description>You take on the look of the Primal Beast. This lasts 1 minute or until you end it. Bloodied Frenzy. While Bloodied, you have Advantage on attacks. Bleeding Wounds. Your weapon and Unarmed Strike hits can leave a bleeding wound, up to six per creature. A bleeding creature can’t regain HP, and takes 1d10 Necrotic damage per wound at the start of each of its turns, ignoring Resistance and Immunity. It can use an action to close them all. Furious Speed. Your Speed doubles.</description>
+		</sheet>
+	</element>
+
+	<element name="Animal Handling" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_INSTINCTS_ANIMAL_HANDLING">
+		<supports>MHP Animal Instincts</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Animal Handling, and add your Constitution modifier (minimum +1) to Animal Handling checks.</p>
+		</description>
+		<sheet display="false">
+			<description>You gain proficiency in Animal Handling, and add your Constitution modifier (minimum +1) to Animal Handling checks.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<stat name="animal instincts:bonus" value="1" bonus="base" />
+			<stat name="animal instincts:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="animal handling:misc" value="animal instincts:bonus" />
+		</rules>
+	</element>
+
+	<element name="Nature" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_INSTINCTS_NATURE">
+		<supports>MHP Animal Instincts</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Nature, and add your Constitution modifier (minimum +1) to Nature checks.</p>
+		</description>
+		<sheet display="false">
+			<description>You gain proficiency in Nature, and add your Constitution modifier (minimum +1) to Nature checks.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<stat name="animal instincts:bonus" value="1" bonus="base" />
+			<stat name="animal instincts:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="nature:misc" value="animal instincts:bonus" />
+		</rules>
+	</element>
+
+	<element name="Survival" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_BEASTBLOOD_INSTINCTS_SURVIVAL">
+		<supports>MHP Animal Instincts</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Survival, and add your Constitution modifier (minimum +1) to Survival checks.</p>
+		</description>
+		<sheet display="false">
+			<description>You gain proficiency in Survival, and add your Constitution modifier (minimum +1) to Survival checks.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<stat name="animal instincts:bonus" value="1" bonus="base" />
+			<stat name="animal instincts:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="survival:misc" value="animal instincts:bonus" />
+		</rules>
+	</element>
+
+</elements>

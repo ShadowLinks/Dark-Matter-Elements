@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Monstrous Grafts</name>
+		<description>Monstrous grafts from Appendix B of Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-items-grafts.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-items-grafts.xml" />
+		</update>
+	</info>
+
+	<element name="Amphibious Adaptation (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_AMPHIBIOUS_ADAPTATION">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You can breathe air and water, and have a Swim Speed equal to your Speed. Donor: a creature with Amphibious or Water Breathing. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Angelic Wings (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_ANGELIC_WINGS">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have a Fly Speed equal to your Speed. Donor: a Celestial that can fly. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Antimagic Eye, Lesser (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_ANTIMAGIC_EYE_LESSER">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> Cast <i>Dispel Magic</i> once per Long Rest, automatically ending a spell of level 1 or lower. Choose Intelligence, Wisdom or Charisma for it on installation. Donor: CR 1/8–4 with Magic Resistance. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Antimagic Eye, Greater (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_ANTIMAGIC_EYE_GREATER">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> Cast <i>Dispel Magic</i> once per Long Rest, automatically ending a spell of level 3 or lower. Choose Intelligence, Wisdom or Charisma for it on installation. Donor: CR 5–10 with Magic Resistance. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Antimagic Eye, Superior (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_ANTIMAGIC_EYE_SUPERIOR">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> Cast <i>Dispel Magic</i> once per Long Rest, automatically ending a spell of level 5 or lower. Choose Intelligence, Wisdom or Charisma for it on installation. Donor: CR 11–16 with Magic Resistance. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Antimagic Eye, Supreme (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_ANTIMAGIC_EYE_SUPREME">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> Cast <i>Dispel Magic</i> once per Long Rest, automatically ending a spell of level 7 or lower. Choose Intelligence, Wisdom or Charisma for it on installation. Donor: CR 17+ with Magic Resistance. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Synapses (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_ARCANE_SYNAPSES">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> One of the donor’s spells, chosen by the GM, is always prepared, and the graft casts it once without a slot. Choose Intelligence, Wisdom or Charisma for it on installation. Donor: a creature with the Spellcasting action. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Burrowing Adaptation (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_BURROWING_ADAPTATION">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> You have a Burrow Speed of half your Speed through sand, earth, mud or ice, but not solid rock. Donor: a creature with a Burrow Speed of 10+ feet. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Climbing Apparatus (Legs Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_CLIMBING_APPARATUS">
+		<description>
+			<p><b>Monstrous graft: Legs slot.</b> You have a Climb Speed equal to your Speed and can cling to walls and ceilings. Donor: a creature with a Climb Speed. (Class Update, p. 238)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Draconis Fundamentum, Wyrmling (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_DRACONIS_FUNDAMENTUM_WYRMLING">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> Replace an attack of your Attack action with a breath weapon: a 15-foot Cone, DC 13 Dexterity save, 2d8 damage of the donor’s breath type, or half on a success. Once per Long Rest, or spend 1 Hit Point Die to restore it. Donor: a Dragon of CR 1/8–4. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Draconis Fundamentum, Young (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_DRACONIS_FUNDAMENTUM_YOUNG">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> Replace an attack of your Attack action with a breath weapon: a 30-foot Cone, DC 15 Dexterity save, 4d8 damage of the donor’s breath type, or half on a success. Once per Long Rest, or spend 2 Hit Point Dice to restore it. Donor: a Dragon of CR 5–10. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Draconis Fundamentum, Adult (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_DRACONIS_FUNDAMENTUM_ADULT">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> Replace an attack of your Attack action with a breath weapon: a 60-foot Cone, DC 17 Dexterity save, 6d8 damage of the donor’s breath type, or half on a success. Once per Long Rest, or spend 4 Hit Point Dice to restore it. Donor: a Dragon of CR 11–16. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Draconis Fundamentum, Ancient (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_DRACONIS_FUNDAMENTUM_ANCIENT">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> Replace an attack of your Attack action with a breath weapon: a 90-foot Cone, DC 19 Dexterity save, 8d8 damage of the donor’s breath type, or half on a success. Once per Long Rest, or spend 6 Hit Point Dice to restore it. Donor: a Dragon of CR 17+. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Heart of Steel (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_HEART_OF_STEEL">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> You don’t need sleep, magic can’t put you to sleep, and 4 motionless but conscious hours count as a Long Rest. Donor: a Construct. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Heavy Legs (Legs Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_HEAVY_LEGS">
+		<description>
+			<p><b>Monstrous graft: Legs slot.</b> As a Bonus Action, kick a Large or smaller creature within 5 feet with an Unarmed Strike. A hit does no damage but pushes it 5 feet. You count as one size larger for carrying capacity. Donor: a Large or larger Monstrosity. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Hellfire Blood (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_HELLFIRE_BLOOD">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> When a creature you can see within 30 feet damages you, use a Reaction and roll a Hit Point Die, spending it. The creature takes that much Fire damage plus your Constitution modifier. Donor: a Fiend. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Leaping Legs (Legs Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_LEAPING_LEGS">
+		<description>
+			<p><b>Monstrous graft: Legs slot.</b> As a Bonus Action, spend 5 feet of movement to jump up to 15 feet. Donor: a creature with Standing Leap or a Leap Bonus Action. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Legendary Trophy (Any Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_LEGENDARY_TROPHY">
+		<description>
+			<p><b>Monstrous graft: Any slot.</b> As a Magic action, show off this trophy to give yourself and allies within 30 feet Heroic Inspiration. Once per Long Rest. Donor: a creature with Legendary Actions. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Mechanical Limb (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_MECHANICAL_LIMB">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> An extra arm that can hold a weapon or Shield, perform Somatic components and do other tasks. It gives no extra actions. Donor: a Medium or larger Construct. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Monstrous Bite (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_MONSTROUS_BITE">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> Your Unarmed Strikes can use Dexterity and deal 1d6 + Strength or Dexterity modifier Piercing damage. After a melee Critical Hit, you can bite as a Bonus Action. Donor: a creature with a Bite. (Class Update, p. 239)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Monstrous Hide (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_MONSTROUS_HIDE">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> Your base AC is 13 + Dexterity modifier. You can wear armor over it and use either AC, and a Shield still works. Donor: a creature with AC 17+ without armor. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<stat name="ac:monstrous hide" value="13" bonus="base" />
+			<stat name="ac:monstrous hide" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:monstrous hide" bonus="calculation" equipped="[armor:none]" alt="Monstrous Hide" />
+		</rules>
+	</element>
+
+	<element name="Monstrous Weapon (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_MONSTROUS_WEAPON">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> Your Unarmed Strikes can use Dexterity and deal 1d6 + Strength or Dexterity modifier Slashing damage. Donor: CR 1/8–4 with a Claw or Rend. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Dire Monstrous Weapon (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_DIRE_MONSTROUS_WEAPON">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> Your Unarmed Strikes can use Dexterity and deal 1d8 + Strength or Dexterity modifier Slashing damage. Donor: CR 5–10 with a Claw or Rend. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Colossal Monstrous Weapon (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_COLOSSAL_MONSTROUS_WEAPON">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> Your Unarmed Strikes can use Dexterity and deal 1d10 + Strength or Dexterity modifier Slashing damage. Donor: CR 11–16 with a Claw or Rend. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Primeval Monstrous Weapon (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_PRIMEVAL_MONSTROUS_WEAPON">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> Your Unarmed Strikes can use Dexterity and deal 1d12 + Strength or Dexterity modifier Slashing damage. Donor: CR 17+ with a Claw or Rend. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Nocturnal Eyes (Head Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_NOCTURNAL_EYES">
+		<description>
+			<p><b>Monstrous graft: Head slot.</b> You have Darkvision with a range of 60 feet. Donor: a creature with Darkvision. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Ooze Infusion (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_OOZE_INFUSION">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> Critical Hits against you become normal hits. Donor: an Ooze. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Oversized Arms (Arms Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_OVERSIZED_ARMS">
+		<description>
+			<p><b>Monstrous graft: Arms slot.</b> Your reach with Melee weapons and Unarmed Strikes is 5 feet longer. Donor: a Giant. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Prehensile Tail (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_PREHENSILE_TAIL">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> A flexible tail that can hold and use objects and weapons, but can’t attack or carry a Shield. Donor: a creature with a tail. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Regenerating Marrow (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_REGENERATING_MARROW">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> If your turn starts while you are Bloodied with at least 1 HP, you can use a Bonus Action to spend and roll a Hit Point Die, regaining that much + Constitution modifier. Donor: a creature with Regeneration. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Replacement (Any Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_REPLACEMENT">
+		<description>
+			<p><b>Monstrous graft: Any slot.</b> Replaces a lost limb or organ, using the matching slot. Several can share one slot. It can’t revive the dead. Donor: any. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Resistance Suture, Acid (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_RESISTANCE_SUTURE_ACID">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have Resistance to Acid damage. Donor: a creature immune to it. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Resistance Suture, Cold (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_RESISTANCE_SUTURE_COLD">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have Resistance to Cold damage. Donor: a creature immune to it. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Resistance Suture, Fire (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_RESISTANCE_SUTURE_FIRE">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have Resistance to Fire damage. Donor: a creature immune to it. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Resistance Suture, Lightning (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_RESISTANCE_SUTURE_LIGHTNING">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have Resistance to Lightning damage. Donor: a creature immune to it. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Resistance Suture, Poison (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_RESISTANCE_SUTURE_POISON">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have Resistance to Poison damage. Donor: a creature immune to it. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Resistance Suture, Thunder (External Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_RESISTANCE_SUTURE_THUNDER">
+		<description>
+			<p><b>Monstrous graft: External slot.</b> You have Resistance to Thunder damage. Donor: a creature immune to it. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Shapeshifter Blood (Internal Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_SHAPESHIFTER_BLOOD">
+		<description>
+			<p><b>Monstrous graft: Internal slot.</b> Over 1 minute, change your appearance and voice, even to another species. Your size, basic shape and statistics stay the same. Donor: a creature that can Shape-Shift. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Sprinting Legs (Legs Graft)" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_GRAFT_SPRINTING_LEGS">
+		<description>
+			<p><b>Monstrous graft: Legs slot.</b> Your Speed increases by 10 feet, and Opportunity Attacks against you have Disadvantage. Donor: a creature with a Speed of 60+ feet. (Class Update, p. 240)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:misc" value="10" />
+		</rules>
+	</element>
+
+	<element name="Monstrous Grafts" type="Rule" source="Mage Hand Press Classes" id="ID_MHP_CLS_RULE_MONSTROUS_GRAFTS">
+		<description>
+			<p>Grafts are magic items built into your body, one per body slot (Arms, External, Head, Internal or Legs).</p>
+			<p class="indent"><b><i>First graft in a slot.</i></b> Someone else needs an hour, a Healer’s Kit and a knife. You lose half your HP and all your Hit Point Dice. After that, swapping grafts in the slot takes 10 minutes and costs nothing.</p>
+			<p class="indent"><b><i>Harvesting.</i></b> Take 10 minutes to remove one graft from a corpse dead for 48 hours or less, or kept by <i>Gentle Repose</i>. Tiny and Gargantuan creatures don’t work. The donor must match the graft’s listing. (pp. 237–238)</p>
+		</description>
+	</element>
+
+</elements>

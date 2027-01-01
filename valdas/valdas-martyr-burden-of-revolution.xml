@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of Revolution</name>
+		<description>The Burden of Revolution Martyr subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-martyr-burden-of-revolution.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-revolution.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of Revolution" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_MARTYR_BURDEN_OF_REVOLUTION">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>Crowns are heavy. You help people put them down. (Class Update, p. 106)</p>
+			<p class="flavor">Liberate others and slay tyrants</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_BURDEN_OF_REVOLUTION_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_REVOLUTIONARY_SPIRIT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_AURA_OF_TENACITY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_KINGSLAYER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_RALLYING_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_BURDEN_OF_REVOLUTION_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_REVOLUTIONARY_SPIRIT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_AURA_OF_TENACITY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_KINGSLAYER" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_RALLYING_STRIKE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of Revolution Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_BURDEN_OF_REVOLUTION_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Martyr levels.</i></b> 3: <i>Command, Heroism</i>; 5: <i>Hold Person, Magic Weapon</i>; 9: <i>Divine Wrath, Protection from Energy</i>; 13: <i>Stoneskin, Wall of Fire</i>; 17: <i>Hold Monster, Telepathic Bond</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEROISM" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_DIVINE_WRATH" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONESKIN" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RARYS_TELEPATHIC_BOND" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Revolutionary Spirit" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_REVOLUTIONARY_SPIRIT">
+		<description>
+			<p><b><i>Ranged Reprisal.</i></b> Reprisal works against creatures you can see within 60 feet.</p>
+			<p class="indent"><b><i>Sacrificial Inspiration.</i></b> As a Bonus Action, suffer 5 Radiant damage so that an ally within 60 feet who sees or hears you gains Heroic Inspiration. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet alt="Revolutionary Spirit">
+			<description>Ranged Reprisal. Reprisal works against creatures you can see within 60 feet. Sacrificial Inspiration. As a Bonus Action, suffer 5 Radiant damage so that an ally within 60 feet who sees or hears you gains Heroic Inspiration. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Aura of Tenacity" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_AURA_OF_TENACITY">
+		<description>
+			<p>You and allies within 30 feet add your Wisdom modifier (minimum +1) to Initiative, unless you are Incapacitated.</p>
+		</description>
+		<sheet alt="Aura of Tenacity">
+			<description>You and allies within 30 feet add your Wisdom modifier (minimum +1) (+{{aura of tenacity:bonus}}, already in your Initiative) to Initiative, unless you are Incapacitated.</description>
+		</sheet>
+		<rules>
+			<stat name="aura of tenacity:bonus" value="1" bonus="base" />
+			<stat name="aura of tenacity:bonus" value="wisdom:modifier" bonus="base" />
+			<stat name="initiative" value="aura of tenacity:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Kingslayer" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_KINGSLAYER">
+		<description>
+			<p>Once per turn when you drop an enemy to 0 HP, choose one.</p>
+			<p class="indent"><b><i>Assault.</i></b> As a Bonus Action, move up to 15 feet and make a melee attack.</p>
+			<p class="indent"><b><i>Break Spells.</i></b> All its spells and effects end, even permanent ones, and magic that answers its death, such as <i>Contingency</i> or <i>Clone</i>, doesn’t trigger.</p>
+			<p class="indent"><b><i>Shatter Morale.</i></b> Its allies within 120 feet with a lower CR (or level, if it has no CR) are Frightened for 1 minute. They make a Wisdom save (your spell save DC) at the end of each of their turns to end this.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Kingslayer">
+			<description>Once per turn when you drop an enemy to 0 HP, choose one. Assault. As a Bonus Action, move up to 15 feet and make a melee attack. Break Spells. All its spells and effects end, even permanent ones, and magic that answers its death, such as Contingency or Clone, doesn’t trigger. Shatter Morale. Its allies within 120 feet with a lower CR (or level, if it has no CR) are Frightened for 1 minute. They make a Wisdom save (DC {{martyr:spellcasting:dc}}) at the end of each of their turns to end this.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Rallying Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_REVOLUTION_RALLYING_STRIKE">
+		<description>
+			<p>When you use Sacrificial Strike, an ally within 30 feet that can see or hear you can use its Reaction to make one weapon attack.</p>
+		</description>
+		<sheet alt="Rallying Strike">
+			<description>When you use Sacrificial Strike, an ally within 30 feet that can see or hear you can use its Reaction to make one weapon attack.</description>
+		</sheet>
+	</element>
+
+</elements>

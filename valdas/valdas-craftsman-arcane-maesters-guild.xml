@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Arcane Maesters’ Guild</name>
+		<description>The Arcane Maesters’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-arcane-maesters-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-arcane-maesters-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Arcane Maesters’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_ARCANE_MAESTERS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You hammer magic into steel. (Class Update, p. 56)</p>
+			<p class="flavor">Craft magic items</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_ARCANE_APPRENTICESHIP" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_MAGIC_ITEM_CRAFTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_ARCANE_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_SEVER_CONNECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_MAGIC_ITEM_RECHARGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_ARCANE_APPRENTICESHIP" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_MAGIC_ITEM_CRAFTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_ARCANE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_SEVER_CONNECTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_MAGIC_ITEM_RECHARGE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Apprenticeship" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_ARCANE_APPRENTICESHIP">
+		<description>
+			<p>You know <i>True Strike</i> and two other Wizard cantrips, cast with Intelligence. You can swap one of the two whenever you gain a Craftsman level.</p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Arcane Maester" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TRUE_STRIKE" spellcasting="Arcane Maester" />
+			<select type="Spell" name="Cantrip (Arcane Apprenticeship)" supports="Wizard,0" number="2" spellcasting="Arcane Maester" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Magic Item Crafting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_MAGIC_ITEM_CRAFTING">
+		<description>
+			<p>Overnight Crafting can make magic items. For these, its GP limit is 25 × your Craftsman level. An item that contains a normal weapon, armor or other purchase can be enchanted from one you have at no added cost, or made from scratch by adding half that item’s price.</p>
+			<p class="indent">You can have five items from the level 3 and 6 lists, three from level 10 and three from level 14. When you make another, you can turn an old one from the same group nonmagical. Blueprints found in play can add more options.</p>
+			<p class="indent">Saves against magic items you use can use DC 8 + Intelligence modifier + Proficiency Bonus.</p>
+			<p class="indent"><b>Craftsman level 3 (100 GP).</b> Bag of Holding, Decanter of Endless Water, Eyes of Minute Seeing, Goggles of Night, Helm of Comprehending Languages, Immovable Rod, Lantern of Revealing, Rope of Climbing, Sending Stones, Wand of Magic Detection, Wand of the War Mage +1, Weapon +1</p>
+			<p class="indent"><b>Level 6 (250 GP).</b> Armor +1, Boots of Elvenkind, Circlet of Blasting, Efficient Quiver, Eversmoking Bottle, Eyes of Charming, Hat of Disguise, Helm of Telepathy, Pipes of Haunting, Ring of Jumping, Ring of Water Walking, Wand of Magic Missiles, Wind Fan</p>
+			<p class="indent"><b>Level 10 (500 GP).</b> Boots of Striding and Springing, Eyes of the Eagle, Periapt of Proof against Poison, Periapt of Wound Closure, Portable Hole, Ring of Feather Falling, Slippers of Spider Climbing, Winged Boots</p>
+			<p class="indent"><b>Level 14 (2,500 GP).</b> Belt of Dwarvenkind, Boots of Speed, Cape of the Mountebank, Cloak of the Bat, Folding Boat, Gem of Seeing, Horn of Blasting, Instant Fortress, Ring of Evasion, Ring of Free Action, Ring of Resistance, Ring of X-Ray Vision, Wand of Fear, Weapon +2</p>
+		</description>
+		<sheet alt="Magic Item Crafting">
+			<description>Overnight Crafting can make magic items (limit 25 GP × level): five from the level 3 and 6 lists, three from 10 and three from 14. Your magic items can use save DC {{arcane maester:dc}}.</description>
+		</sheet>
+		<rules>
+			<stat name="arcane maester:dc" value="8" bonus="base" />
+			<stat name="arcane maester:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="arcane maester:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Arcane Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_ARCANE_STRIKE">
+		<description>
+			<p>When you take the Attack action, replace one attack with a Wizard cantrip that takes an action, or with the Magic action to use a magic item.</p>
+		</description>
+		<sheet alt="Arcane Strike">
+			<description>When you take the Attack action, replace one attack with a Wizard cantrip that takes an action, or with the Magic action to use a magic item.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Sever Connection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_SEVER_CONNECTION">
+		<description>
+			<p>When an attack hits you, end your Attunement to a magic item. Until your next turn starts, add your Intelligence modifier to your AC, including against that attack. You can attune to one fewer item until you finish a Short or Long Rest.</p>
+		</description>
+		<sheet action="Reaction" alt="Sever Connection">
+			<description>When an attack hits you, end your Attunement to a magic item. Until your next turn starts, add {{intelligence:modifier}} to your AC, including against that attack. You can attune to one fewer item until you finish a Short or Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Magic Item Recharge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_ARCANE_MAESTERS_GUILD_MAGIC_ITEM_RECHARGE">
+		<description>
+			<p>When you finish a Short Rest, recharge up to your Intelligence modifier in magic items that would normally recharge at dawn.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Magic Item Recharge">
+			<description>When you finish a Short Rest, recharge up to {{intelligence:modifier}} magic items that would normally recharge at dawn.</description>
+		</sheet>
+	</element>
+
+</elements>

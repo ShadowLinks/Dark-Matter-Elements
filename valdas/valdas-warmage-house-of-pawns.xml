@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Pawns</name>
+		<description>The House of Pawns Warmage subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-of-pawns.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-pawns.xml" />
+		</update>
+	</info>
+
+	<element name="House of Pawns" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_PAWNS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>Everyone underestimates the pawn, right up to the last row. (Class Update, p. 160)</p>
+			<p class="flavor">Master cantrips and Warmage tricks</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PROMOTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PAWN_STORM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_MULTIDISCIPLINE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PAWN_WALL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_FUNDAMENTAL_MASTERY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PROMOTION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PAWN_STORM" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_MULTIDISCIPLINE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PAWN_WALL" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_FUNDAMENTAL_MASTERY" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Promotion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PROMOTION">
+		<description>
+			<p>After a Long Rest, choose Adaptive Magic (an extra trick and cantrip) or Martial Training (Martial weapons, Medium armor and Shields). It lasts until you choose again.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Promotion" supports="MHP Pawn Promotion" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Pawn Storm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PAWN_STORM">
+		<description>
+			<p>Add your Intelligence modifier (minimum 1) to Initiative. When you roll Initiative, you can move up to your Speed.</p>
+		</description>
+		<sheet alt="Pawn Storm">
+			<description>When you roll Initiative, you can move up to your Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="pawn storm:initiative" value="1" bonus="base" />
+			<stat name="pawn storm:initiative" value="intelligence:modifier" bonus="base" />
+			<stat name="initiative" value="pawn storm:initiative" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Multidiscipline" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_MULTIDISCIPLINE">
+		<description>
+			<p>Add half your Proficiency Bonus (round down) to saves that don’t already use it.</p>
+		</description>
+		<sheet alt="Multidiscipline">
+			<description>Add half your Proficiency Bonus (round down) to saves you aren’t proficient in. Adjust by hand.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Pawn Wall" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_PAWN_WALL">
+		<description>
+			<p>When a Warmage cantrip of yours deals damage, you and up to two allies within 5 feet have Resistance to that damage type until the end of your next turn.</p>
+		</description>
+		<sheet alt="Pawn Wall">
+			<description>When a Warmage cantrip of yours deals damage, you and up to two allies within 5 feet have Resistance to that damage type until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Fundamental Mastery" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_PAWNS_FUNDAMENTAL_MASTERY">
+		<description>
+			<p>Once per turn when you roll damage for a Warmage cantrip, set one damage die to its maximum.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Fundamental Mastery">
+			<description>Once per turn when you roll damage for a Warmage cantrip, set one damage die to its maximum.</description>
+		</sheet>
+	</element>
+
+</elements>

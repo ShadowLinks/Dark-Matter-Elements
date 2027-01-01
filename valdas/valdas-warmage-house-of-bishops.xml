@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Bishops</name>
+		<description>The House of Bishops Warmage subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-of-bishops.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-bishops.xml" />
+		</update>
+	</info>
+
+	<element name="House of Bishops" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_BISHOPS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>You move diagonally through every problem. (Class Update, p. 154)</p>
+			<p class="flavor">Wield greater arcane magic</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SPELLCASTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_ARCANE_STUDY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_MYSTICAL_COMPANION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SIEGE_CASTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SPELL_SCULPTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_ARCANE_DOMINANCE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SPELLCASTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_ARCANE_STUDY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_MYSTICAL_COMPANION" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SIEGE_CASTING" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SPELL_SCULPTING" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_ARCANE_DOMINANCE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SPELLCASTING">
+		<description>
+			<p>You cast Wizard spells with Intelligence from your own slots, which return on a Long Rest. You prepare three level 1 spells (<i>Burning Hands</i>, <i>Grease</i> and <i>Shield</i> are recommended), gain more as you level, and can swap one each time you gain a Warmage level (p. 154).</p>
+			<p class="indent">Warmage Edge can boost these spells’ damage rolls as if they were cantrips, but only one dart of <i>Magic Missile</i>.</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Cast Wizard spells with INT. Warmage Edge can boost their damage rolls (one dart of Magic Missile). Regain slots on a Long Rest.</description>
+		</sheet>
+		<spellcasting name="Bishop" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="bishop:spellcasting:slots:1" value="2" level="3" />
+			<stat name="bishop:spellcasting:slots:1" value="1" level="4" />
+			<stat name="bishop:spellcasting:slots:1" value="1" level="7" />
+			<stat name="bishop:spellcasting:slots:2" value="2" level="7" />
+			<stat name="bishop:spellcasting:slots:2" value="1" level="10" />
+			<stat name="bishop:spellcasting:slots:3" value="2" level="13" />
+			<stat name="bishop:spellcasting:slots:3" value="1" level="16" />
+			<stat name="bishop:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Spell (Bishop 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 4)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 8)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 10)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 14)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 16)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Bishop" />
+			<select type="Spell" name="Spell (Bishop 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Bishop" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Study" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_ARCANE_STUDY">
+		<description>
+			<p>You gain proficiency in two of Arcana, History, Investigation, Medicine and Religion.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Arcane Study)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_RELIGION" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Mystical Companion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_MYSTICAL_COMPANION">
+		<description>
+			<p><i>Find Familiar</i> is always prepared and doesn’t count against your spells. Your familiar can also be an Imp, Pseudodragon, Quasit or Sprite.</p>
+		</description>
+		<sheet alt="Mystical Companion">
+			<description>Find Familiar is always prepared and doesn’t count against your spells. Your familiar can also be an Imp, Pseudodragon, Quasit or Sprite.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" level="7" spellcasting="Bishop" prepared="true" />
+			<select type="Companion" name="Special Familiar (House of Bishops)" supports="ID_WOTC_MM25_COMPANION_IMP||ID_WOTC_MM25_COMPANION_PSEUDODRAGON||ID_WOTC_MM25_COMPANION_QUASIT||ID_WOTC_MM25_COMPANION_SPRITE" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Siege Casting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SIEGE_CASTING">
+		<description>
+			<p>Your Warmage and Wizard spells deal double damage to objects and structures. Your spell attacks against targets 100 or more feet away have Advantage.</p>
+		</description>
+		<sheet alt="Siege Casting">
+			<description>Your Warmage and Wizard spells deal double damage to objects and structures. Your spell attacks against targets 100 or more feet away have Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Spell Sculpting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_SPELL_SCULPTING">
+		<description>
+			<p>When a spell you cast with a slot affects others you can see, choose up to your Intelligence modifier in them (minimum 1). They succeed on their saves, and take nothing if a success would halve the damage.</p>
+		</description>
+		<sheet alt="Spell Sculpting">
+			<description>When a spell you cast with a slot affects others you can see, choose up to {{spell sculpting:count}} of them. They succeed on their saves, and take nothing if a success would halve the damage.</description>
+		</sheet>
+		<rules>
+			<stat name="spell sculpting:count" value="1" bonus="base" />
+			<stat name="spell sculpting:count" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Arcane Dominance" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_BISHOPS_ARCANE_DOMINANCE">
+		<description>
+			<p>Spend spell slots with a combined level of 6 or more to regain a use of Arcane Surge.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Spell Slots" alt="Arcane Dominance">
+			<description>Spend spell slots with a combined level of 6 or more to regain a use of Arcane Surge.</description>
+		</sheet>
+	</element>
+
+</elements>

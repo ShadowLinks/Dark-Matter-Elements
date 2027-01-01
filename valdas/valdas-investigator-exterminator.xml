@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Exterminator</name>
+		<description>The Exterminator Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-exterminator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-exterminator.xml" />
+		</update>
+	</info>
+
+	<element name="Exterminator" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_EXTERMINATOR">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>There is always one more monster, and you always have one more stake. (Class Update, p. 91)</p>
+			<p class="flavor">Slay vampires, werewolves and other terrible creatures</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_SILVERED_SHIELD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_EXTERMINATOR_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_MONSTER_SLAYER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_SILVERED_EDGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_KILLER_INSTINCT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_SILVERED_SHIELD" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_EXTERMINATOR_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_MONSTER_SLAYER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_SILVERED_EDGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_KILLER_INSTINCT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Silvered Shield" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_SILVERED_SHIELD">
+		<description>
+			<p>You have training with Medium armor and Shields. While wearing Medium armor, you can add Intelligence to your AC in place of Dexterity.</p>
+		</description>
+		<sheet alt="Silvered Shield">
+			<description>In Medium armor, you can add INT ({{intelligence:modifier}}) to AC instead of DEX. Adjust your AC by hand.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Exterminator Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_EXTERMINATOR_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Consecrated Whetstone.</i></b> As a Bonus Action, cast <i>Magic Weapon</i>.</p>
+			<p class="indent"><b><i>Gilded Dragon Scale.</i></b> As a Bonus Action, gain Resistance to Acid, Cold, Fire, Force, Lightning, Poison or Thunder damage for 1 minute.</p>
+			<p class="indent"><b><i>Mimic-Tooth Necklace.</i></b> As a Bonus Action when you hit with a weapon, deal an extra 2d8 Acid damage.</p>
+		</description>
+		<sheet alt="Exterminator Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Consecrated Whetstone. As a Bonus Action, cast Magic Weapon. Gilded Dragon Scale. As a Bonus Action, gain Resistance to Acid, Cold, Fire, Force, Lightning, Poison or Thunder damage for 1 minute. Mimic-Tooth Necklace. As a Bonus Action when you hit with a weapon, deal an extra 2d8 Acid damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Monster Slayer" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_MONSTER_SLAYER">
+		<description>
+			<p>Make one attack with a weapon or Unarmed Strike. Uses equal your Intelligence modifier (minimum 1); regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{monster slayer:usage}}/Long Rest" alt="Monster Slayer">
+			<description>Make one attack with a weapon or Unarmed Strike. Uses equal your Intelligence modifier (minimum 1); regain one on a Short Rest and all on a Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="monster slayer:usage" value="1" bonus="base" />
+			<stat name="monster slayer:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Silvered Edge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_SILVERED_EDGE">
+		<description>
+			<p>Any weapon you have mastered can use Sap or Vex in place of its own mastery property. Your weapons can deal Force damage instead of their normal type.</p>
+		</description>
+		<sheet alt="Silvered Edge">
+			<description>Any weapon you have mastered can use Sap or Vex in place of its own mastery property. Your weapons can deal Force damage instead of their normal type.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Killer Instinct" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_EXTERMINATOR_KILLER_INSTINCT">
+		<description>
+			<p>You can use Exploit Weakness twice on your turn, but not twice on the same target.</p>
+		</description>
+		<sheet alt="Killer Instinct">
+			<description>You can use Exploit Weakness twice on your turn, but not twice on the same target.</description>
+		</sheet>
+	</element>
+
+</elements>

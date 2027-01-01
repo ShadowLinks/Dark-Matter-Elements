@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Reaper</name>
+		<description>The Reaper Necromancer subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-necromancer-reaper.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-reaper.xml" />
+		</update>
+	</info>
+
+	<element name="Reaper" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_NECROMANCER_REAPER">
+		<supports>MHP Necromancer Subclass</supports>
+		<description>
+			<p>You are the last thing they never see. (Class Update, p. 125)</p>
+			<p class="flavor">Become one with the shadows</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_REAPER_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_CHARNEL_VEIL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_UMBRAL_FORM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_WRAITH_FLIGHT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_HARBINGER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_REAPER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_CHARNEL_VEIL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_UMBRAL_FORM" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_WRAITH_FLIGHT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_HARBINGER" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Reaper Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_REAPER_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Necromancer levels.</i></b> 3: <i>False Life, Inflict Wounds, Invisibility, Silence</i>; 5: <i>Fear, Speak with Dead</i>; 7: <i>Greater Invisibility, Phantasmal Killer</i>; 9: <i>Mislead, Passwall</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FALSE_LIFE" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISLEAD" level="9" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASSWALL" level="9" spellcasting="Necromancer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Charnel Veil" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_CHARNEL_VEIL">
+		<description>
+			<p>When Charnel Touch deals 5 or more damage, you are Invisible until your next turn starts.</p>
+		</description>
+		<sheet alt="Charnel Veil">
+			<description>When Charnel Touch deals 5 or more damage, you are Invisible until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Umbral Form" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_UMBRAL_FORM">
+		<description>
+			<p>Flatten into a shadow on the floor, taking your gear with you, until you use a Bonus Action to return. Until then, you can’t take any other action, Bonus Action or Reaction, and your gear does nothing.</p>
+			<p class="indent">Your Speed doubles, and you have a Climb Speed equal to it, even on ceilings, but you can’t jump or fly. You can’t be Grappled or Prone, attacks against you have Disadvantage, and in full Darkness you are Invisible to creatures relying on Darkvision.</p>
+		</description>
+		<sheet action="Magic Action" alt="Umbral Form">
+			<description>Flatten into a shadow on the floor, taking your gear with you, until you use a Bonus Action to return. Until then, you can’t take any other action, Bonus Action or Reaction, and your gear does nothing. Your Speed doubles, and you have a Climb Speed equal to it, even on ceilings, but you can’t jump or fly. You can’t be Grappled or Prone, attacks against you have Disadvantage, and in full Darkness you are Invisible to creatures relying on Darkvision.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Wraith Flight" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_WRAITH_FLIGHT">
+		<description>
+			<p>Your thralls have a Fly Speed equal to their Speed, or double the Fly Speed they had. They don’t provoke Opportunity Attacks while flying.</p>
+		</description>
+		<sheet alt="Wraith Flight">
+			<description>Your thralls have a Fly Speed equal to their Speed, or double the Fly Speed they had. They don’t provoke Opportunity Attacks while flying.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Harbinger [Lichdom]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_REAPER_HARBINGER">
+		<description>
+			<p>Your Lichdom makes you death in a dark robe. You also gain these benefits.</p>
+			<p class="indent"><b><i>Death’s Touch.</i></b> A Charnel Touch attack that rolls 11 or higher on the d20 hits whatever the target’s AC.</p>
+			<p class="indent"><b><i>Fell Flight.</i></b> You have a Fly Speed of 60 feet.</p>
+			<p class="indent"><b><i>Grim Harvest.</i></b> A Medium or Small creature you kill with Charnel Touch, if it isn’t Undead, rises as a Specter. It is under your control and counts as one of your thralls.</p>
+		</description>
+		<sheet alt="Harbinger">
+			<description>Your Lichdom makes you death in a dark robe. You also gain these benefits. Death’s Touch. A Charnel Touch attack that rolls 11 or higher on the d20 hits whatever the target’s AC. Fell Flight. You have a Fly Speed of 60 feet. Grim Harvest. A Medium or Small creature you kill with Charnel Touch, if it isn’t Undead, rises as a Specter. It is under your control and counts as one of your thralls.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:fly" value="60" bonus="base" />
+		</rules>
+	</element>
+
+</elements>

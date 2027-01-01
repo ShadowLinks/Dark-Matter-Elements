@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Nightgaunt</name>
+		<description>The Nightgaunt Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-nightgaunt.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-nightgaunt.xml" />
+		</update>
+	</info>
+
+	<element name="Nightgaunt" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_NIGHTGAUNT">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>Even the dead deserve someone standing guard over them. (Class Update, p. 140)</p>
+			<p class="flavor">Side with the forces of undeath</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_DEATHS_GAMBIT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_GRAVE_KEEPER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_INNATE_NECROMANCY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_UNDYING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_GRAVELORD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_DEATHS_GAMBIT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_GRAVE_KEEPER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_INNATE_NECROMANCY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_UNDYING" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_GRAVELORD" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Death’s Gambit" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_DEATHS_GAMBIT">
+		<description>
+			<p>When you damage an enemy under your Challenge and it has fewer HP left than twice your Warden level, it drops to 0 HP.</p>
+		</description>
+		<sheet alt="Death’s Gambit">
+			<description>When you damage an enemy under your Challenge and it has fewer HP left than twice your Warden level ({{deaths gambit:threshold}}), it drops to 0 HP.</description>
+		</sheet>
+		<rules>
+			<stat name="deaths gambit:threshold" value="level:warden" />
+			<stat name="deaths gambit:threshold" value="level:warden" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Grave Keeper" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_GRAVE_KEEPER">
+		<description>
+			<p>You have Darkvision with a range of 60 feet, or 60 feet more if you already had it, and Resistance to Necrotic damage.</p>
+			<p class="indent"><b><i>Undead Empathy.</i></b> An Undead that attacks you makes a Wisdom save (DC 8 + Constitution modifier + Proficiency Bonus) or misses.</p>
+		</description>
+		<sheet alt="Grave Keeper">
+			<description>You have Darkvision with a range of 60 feet, or 60 feet more if you already had it, and Resistance to Necrotic damage. Undead Empathy. An Undead that attacks you makes a Wisdom save (DC {{nightgaunt:dc}}) or misses.</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<stat name="nightgaunt:dc" value="8" bonus="base" />
+			<stat name="nightgaunt:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="nightgaunt:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Innate Necromancy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_INNATE_NECROMANCY">
+		<description>
+			<p>Cast <i>Darkness</i>, <i>False Life</i>, <i>Gentle Repose</i> and <i>Speak with Dead</i> once each per Long Rest without a slot, using Intelligence, Wisdom or Charisma.</p>
+		</description>
+		<sheet usage="1 Each/Long Rest" alt="Innate Necromancy">
+			<description>Cast Darkness, False Life, Gentle Repose and Speak with Dead once each per Long Rest without a slot, using Intelligence, Wisdom or Charisma.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Undying" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_UNDYING">
+		<description>
+			<p>You can use Survive three times per Long Rest.</p>
+		</description>
+		<sheet alt="Undying">
+			<description>You can use Survive three times per Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Gravelord" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_NIGHTGAUNT_GRAVELORD">
+		<description>
+			<p>Necromantic power fills your body. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Frightful Aura.</i></b> An enemy that starts its turn within 15 feet of you makes a Wisdom save (DC 8 + Constitution modifier + Proficiency Bonus) or is Frightened for 1 minute or until it takes damage. Attacks against it have Advantage.</p>
+			<p class="indent"><b><i>Vampiric Strike.</i></b> Cast <i>Vampiric Touch</i> as a level 5 spell without a slot as part of the Bonus Action. You can replace an attack of your Attack action with its melee spell attack.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Gravelord">
+			<description>Necromantic power fills your body. This lasts 1 minute or until you end it. Frightful Aura. An enemy that starts its turn within 15 feet of you makes a Wisdom save (DC {{nightgaunt:dc}}) or is Frightened for 1 minute or until it takes damage. Attacks against it have Advantage. Vampiric Strike. Cast Vampiric Touch as a level 5 spell without a slot as part of the Bonus Action. You can replace an attack of your Attack action with its melee spell attack.</description>
+		</sheet>
+	</element>
+
+</elements>

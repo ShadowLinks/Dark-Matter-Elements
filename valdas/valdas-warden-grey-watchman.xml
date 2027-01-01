@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Grey Watchman</name>
+		<description>The Grey Watchman Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-grey-watchman.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-grey-watchman.xml" />
+		</update>
+	</info>
+
+	<element name="Grey Watchman" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_GREY_WATCHMAN">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>The wall holds because you do. (Class Update, p. 138)</p>
+			<p class="flavor">Perform lethal maneuvers in combat</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BATTLE_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BEAR_HUG" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BULL_RUSH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_HEEL_CUTTER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_LIGHTNING_REFLEXES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_RAMPAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_STAGGERING_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_SIEGE_DEFENDER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_UNYIELDING_SURGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_HOLD_THE_LINE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_UNBREAKABLE_SENTINEL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BATTLE_TACTICS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BEAR_HUG" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BULL_RUSH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_HEEL_CUTTER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_LIGHTNING_REFLEXES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_STAGGERING_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_SIEGE_DEFENDER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_UNYIELDING_SURGE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_HOLD_THE_LINE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_UNBREAKABLE_SENTINEL" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Battle Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BATTLE_TACTICS">
+		<description>
+			<p>You have two d6 Battle Dice, spent on maneuvers and all regained when you roll Initiative or finish a Short or Long Rest. You have three at Warden level 7 and four at 19, and they become d8s at 13.</p>
+			<p class="indent">Saves against your maneuvers use DC 8 + Strength or Dexterity modifier + Proficiency Bonus. You know all the maneuvers below.</p>
+		</description>
+		<sheet usage="{{watchman dice:count}}/Initiative" alt="Battle Tactics">
+			<description>You have {{watchman dice:count}}d{{watchman dice:die}} Battle Dice for maneuvers (save DC {{watchman:dc}}). Regain all when you roll Initiative or finish a Short or Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="watchman dice:count" value="2" level="3" bonus="base" />
+			<stat name="watchman dice:count" value="3" level="7" bonus="base" />
+			<stat name="watchman dice:count" value="4" level="19" bonus="base" />
+			<stat name="watchman dice:die" value="6" level="3" bonus="base" />
+			<stat name="watchman dice:die" value="8" level="13" bonus="base" />
+			<stat name="watchman:dc" value="8" bonus="base" />
+			<stat name="watchman:dc" value="strength:modifier" bonus="ability" />
+			<stat name="watchman:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="watchman:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bear Hug [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BEAR_HUG">
+		<description>
+			<p>When you hit with a Melee weapon or Unarmed Strike, try to grapple the target. It takes an extra Battle Die Bludgeoning damage, and subtracts the same roll from saves to avoid or end being Grappled.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Bear Hug">
+			<description>When you hit with a Melee weapon or Unarmed Strike, try to grapple the target. It takes an extra 1d{{watchman dice:die}} Bludgeoning damage, and subtracts the same roll from saves to avoid or end being Grappled.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Bull Rush [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_BULL_RUSH">
+		<description>
+			<p>When you hit with a melee attack after moving at least 10 feet straight at the target, it takes an extra Battle Die Bludgeoning damage. It makes a Strength save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus) or is pushed 10 feet and knocked Prone.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Bull Rush">
+			<description>When you hit with a melee attack after moving at least 10 feet straight at the target, it takes an extra 1d{{watchman dice:die}} Bludgeoning damage. It makes a Strength save (DC {{watchman:dc}}) or is pushed 10 feet and knocked Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Heel-Cutter [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_HEEL_CUTTER">
+		<description>
+			<p>When you hit with a Melee weapon or Unarmed Strike, add a Battle Die to the damage. The target makes a Strength save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus) or its Speed is 0 until the end of its next turn.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Heel-Cutter">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add a 1d{{watchman dice:die}} to the damage. The target makes a Strength save (DC {{watchman:dc}}) or its Speed is 0 until the end of its next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Lightning Reflexes [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_LIGHTNING_REFLEXES">
+		<description>
+			<p>When you roll Initiative, after regaining your dice, add a Battle Die to the roll. You can’t be Incapacitated.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Lightning Reflexes">
+			<description>When you roll Initiative, after regaining your dice, add a 1d{{watchman dice:die}} to the roll. You can’t be Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Rampage [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_RAMPAGE">
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, move up to your Speed and make a melee attack. Add a Battle Die to its damage.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Rampage">
+			<description>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, move up to your Speed and make a melee attack. Add a 1d{{watchman dice:die}} to its damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Staggering Strike [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_STAGGERING_STRIKE">
+		<description>
+			<p>When you hit with a Melee weapon or Unarmed Strike, add a Battle Die to the damage. The target subtracts the same die from its next attack roll before the end of your next turn.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Staggering Strike">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add a 1d{{watchman dice:die}} to the damage. The target subtracts the same die from its next attack roll before the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Siege Defender" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_SIEGE_DEFENDER">
+		<description>
+			<p><b><i>Siege Stance.</i></b> If you didn’t move this turn, you have Advantage on readied attacks and Opportunity Attacks until your next turn starts.</p>
+			<p class="indent"><b><i>Tight Formation.</i></b> While at least two allies who aren’t Incapacitated are within 5 feet, enemies can’t have Advantage on attacks against you.</p>
+		</description>
+		<sheet alt="Siege Defender">
+			<description>Siege Stance. If you didn’t move this turn, you have Advantage on readied attacks and Opportunity Attacks until your next turn starts. Tight Formation. While at least two allies who aren’t Incapacitated are within 5 feet, enemies can’t have Advantage on attacks against you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Unyielding Surge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_UNYIELDING_SURGE">
+		<description>
+			<p>When you become Bloodied, regain a Battle Die. You can do this again after you roll Initiative or finish a Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Initiative" alt="Unyielding Surge">
+			<description>When you become Bloodied, regain a Battle Die. You can do this again after you roll Initiative or finish a Short or Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Hold the Line" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_HOLD_THE_LINE">
+		<description>
+			<p>While your Grasp is active, you and allies in its area have Advantage on Strength, Dexterity and Constitution saves.</p>
+		</description>
+		<sheet alt="Hold the Line">
+			<description>While your Grasp is active, you and allies in its area have Advantage on Strength, Dexterity and Constitution saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Unbreakable Sentinel" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GREY_WATCHMAN_UNBREAKABLE_SENTINEL">
+		<description>
+			<p>You become a paragon of battle. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Martial Recovery.</i></b> Regain one Battle Die at the start of each of your turns.</p>
+			<p class="indent"><b><i>Deadly Strike.</i></b> When you hit with a maneuver, add one more Battle Die to the damage for free.</p>
+			<p class="indent"><b><i>Deft Maneuver.</i></b> You have an extra Bonus Action on each of your turns, for maneuvers only.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Unbreakable Sentinel">
+			<description>You become a paragon of battle. This lasts 1 minute or until you end it. Martial Recovery. Regain one Battle Die at the start of each of your turns. Deadly Strike. When you hit with a maneuver, add one more Battle Die to the damage for free. Deft Maneuver. You have an extra Bonus Action on each of your turns, for maneuvers only.</description>
+		</sheet>
+	</element>
+
+</elements>

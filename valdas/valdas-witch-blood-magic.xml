@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Blood Magic</name>
+		<description>The Blood Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-blood-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-blood-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Blood Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_BLOOD_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>You pay for your magic up front, in red. (Class Update, p. 175)</p>
+			<p class="flavor">Fuel your curses with blood</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_BLOOD_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_BLOOD_CURSE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_NOVICE_HEMOMANCY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_ARCANE_BLOODLETTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_DEATHSEEKER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_HEMOMANTIC_RECOVERY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_SANGUINE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_BLOOD_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_BLOOD_CURSE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_NOVICE_HEMOMANCY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_ARCANE_BLOODLETTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_DEATHSEEKER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_HEMOMANTIC_RECOVERY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_SANGUINE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blood Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_BLOOD_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Acid Arrow, Hex: Blood Curse, Hold Person, Inflict Wounds, Hollowing Curse</i>; 5: <i>Ruby-Eye Curse, Vampiric Touch</i>; 7: <i>Blight, Dominate Beast</i>; 9: <i>Cloudkill, Dominate Person</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MELFS_ACID_ARROW" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HEX_BLOOD_CURSE" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HOLLOWING_CURSE" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_RUBY_EYE_CURSE" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLOUDKILL" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blood Curse" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_BLOOD_CURSE">
+		<description>
+			<p>You know <i>Hex: Blood Curse</i>, which only this subclass can learn. It comes with your subclass spells.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 3: Novice Hemomancy" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_NOVICE_HEMOMANCY">
+		<description>
+			<p>A drop of blood can replace a spell’s Material components, unless they have a cost or are consumed.</p>
+		</description>
+		<sheet alt="Novice Hemomancy">
+			<description>A drop of blood can replace a spell’s Material components, unless they have a cost or are consumed.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Arcane Bloodletting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_ARCANE_BLOODLETTING">
+		<description>
+			<p>When you cast a spell that takes an action, take 5 Necrotic damage to cast it as a Bonus Action. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet usage="{{arcane bloodletting:usage}}/Long Rest" alt="Arcane Bloodletting">
+			<description>When you cast a spell that takes an action, take 5 Necrotic damage to cast it as a Bonus Action. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</description>
+		</sheet>
+		<rules>
+			<stat name="arcane bloodletting:usage" value="1" bonus="base" />
+			<stat name="arcane bloodletting:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Deathseeker" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_DEATHSEEKER">
+		<description>
+			<p>You sense the location of creatures within 60 feet that are missing any HP, and can see them even if Invisible. You have Advantage on checks to track a creature you or your familiar damaged in the last 24 hours.</p>
+		</description>
+		<sheet alt="Deathseeker">
+			<description>You sense the location of creatures within 60 feet that are missing any HP, and can see them even if Invisible. You have Advantage on checks to track a creature you or your familiar damaged in the last 24 hours.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Hemomantic Recovery" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_HEMOMANTIC_RECOVERY">
+		<description>
+			<p>When you finish a Short Rest, spend Hit Point Dice to regain spell slots. Level 1 costs 2 dice, level 2 costs 3, level 3 costs 4, level 4 costs 6 and level 5 costs 7.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Hemomantic Recovery">
+			<description>When you finish a Short Rest, spend Hit Point Dice to regain spell slots. Level 1 costs 2 dice, level 2 costs 3, level 3 costs 4, level 4 costs 6 and level 5 costs 7.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Sanguine" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_BLOOD_MAGIC_SANGUINE">
+		<description>
+			<p>When a spell you cast with a slot damages the only target of your Hex, take Necrotic damage in steps of 5 to deal it an extra 1d8 Necrotic per step, up to 6d8. The damage you take ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet alt="Sanguine">
+			<description>When a spell you cast with a slot damages the only target of your Hex, take Necrotic damage in steps of 5 to deal it an extra 1d8 Necrotic per step, up to 6d8. The damage you take ignores your Resistance and Immunity and bypasses Temporary HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Hex: Blood Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_BLOOD_CURSE">
+		<supports>MHP Exclusive Hex</supports>
+		<description>
+			<p>A creature you can see is cursed until the end of your next turn. If damage leaves it with fewer than 5 HP, it drops to 0 HP.</p>
+			<p class="indent">Only Blood Magic Witches can learn this Hex.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> Fewer than 10 HP at level 5, 15 HP at level 11 and 20 HP at level 17. (Class Update, p. 175)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+</elements>

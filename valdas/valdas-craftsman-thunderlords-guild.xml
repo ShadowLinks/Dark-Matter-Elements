@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Thunderlords’ Guild</name>
+		<description>The Thunderlords’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-thunderlords-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-thunderlords-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Thunderlords’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_THUNDERLORDS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You keep a thunderstorm in a box and let it out a little at a time. (Class Update, p. 63)</p>
+			<p class="flavor">Charge your weapons with electricity</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_POWER_CELL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_ELECTRIC_ARMORY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_STATIC_CHARGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_BALL_LIGHTNING" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_POWER_CELL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_ELECTRIC_ARMORY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_STATIC_CHARGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_BALL_LIGHTNING" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Power Cell" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_POWER_CELL">
+		<description>
+			<p>While you carry your Power Cell, you gain these benefits. Repairing or replacing it takes a Long Rest and 100+ GP of materials.</p>
+			<p class="indent"><b><i>Charge Points.</i></b> You have points equal to your Craftsman level, regained on a Long Rest.</p>
+			<p class="indent"><b><i>Shock.</i></b> Lightning damage you deal on your turn can surge, once per turn: spend up to your Proficiency Bonus in points to deal 1d6 extra per point, plus your Intelligence modifier.</p>
+			<p class="indent"><b><i>Lightning.</i></b> You have Resistance to Lightning damage, and your weapons can deal Lightning damage instead of their normal type.</p>
+		</description>
+		<sheet usage="{{level:craftsman}}/Long Rest" alt="Power Cell">
+			<description>While you carry your Power Cell, you gain these benefits. Repairing or replacing it takes a Long Rest and 100+ GP of materials. Charge Points. You have points equal to your Craftsman level, regained on a Long Rest. Shock. Lightning damage you deal on your turn can surge, once per turn: spend up to {{proficiency}} points to deal 1d6 extra per point, plus {{intelligence:modifier}}. Lightning. You have Resistance to Lightning damage, and your weapons can deal Lightning damage instead of their normal type.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Electric Armory" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_ELECTRIC_ARMORY">
+		<description>
+			<p>Customize Weapon can give Jolt to any weapon. Once per turn when you use Jolt, spend 1 Charge Point to arc to a creature you can see within 5 feet of the target. It is Jolted too and makes a Dexterity save (DC 8 + Intelligence modifier + Proficiency Bonus), taking Lightning damage equal to what you dealt the first target, or half on a success.</p>
+		</description>
+		<sheet usage="Charge Point" alt="Electric Armory">
+			<description>Customize Weapon can give Jolt to any weapon. Once per turn when you use Jolt, spend 1 Charge Point to arc to a creature you can see within 5 feet of the target. It is Jolted too and makes a Dexterity save (DC {{thunderlord:dc}}), taking Lightning damage equal to what you dealt the first target, or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="thunderlord:dc" value="8" bonus="base" />
+			<stat name="thunderlord:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="thunderlord:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Static Charge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_STATIC_CHARGE">
+		<description>
+			<p>Charge the Masterwork armor you are wearing until the end of your next turn. The next creature to hit you with a melee attack takes 3d6 Lightning damage, which ends the charge.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Static Charge">
+			<description>Charge the Masterwork armor you are wearing until the end of your next turn. The next creature to hit you with a melee attack takes 3d6 Lightning damage, which ends the charge.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Ball Lightning" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_THUNDERLORDS_GUILD_BALL_LIGHTNING">
+		<description>
+			<p>Spend 3 Charge Points to create a ball of plasma in an empty space within 5 feet. It lasts 1 minute, or until you dismiss it or make another. It moves up to 15 feet, as you choose, when each of your turns starts.</p>
+			<p class="indent">When a creature first enters within 5 feet of it on a turn or starts its turn there, you can charge the metal weapons it carries. They deal an extra 1d6 Lightning damage until that creature’s turn ends.</p>
+		</description>
+		<sheet action="Bonus Action" usage="3 Charge Points" alt="Ball Lightning">
+			<description>Spend 3 Charge Points to create a ball of plasma in an empty space within 5 feet. It lasts 1 minute, or until you dismiss it or make another. It moves up to 15 feet, as you choose, when each of your turns starts. When a creature first enters within 5 feet of it on a turn or starts its turn there, you can charge the metal weapons it carries. They deal an extra 1d6 Lightning damage until that creature’s turn ends.</description>
+		</sheet>
+	</element>
+
+</elements>

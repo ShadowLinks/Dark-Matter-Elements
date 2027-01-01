@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Musketeer</name>
+		<description>The Musketeer Gunslinger subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-gunslinger-musketeer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-musketeer.xml" />
+		</update>
+	</info>
+
+	<element name="Musketeer" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_GUNSLINGER_MUSKETEER">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<description>
+			<p>All for one, and plenty of gunpowder to go around. (Class Update, p. 77)</p>
+			<p class="flavor">Lead your allies with blades and bullets</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_INFANTRY_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_SKIRMISH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_MORALE_BOOST" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_MOBILE_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_ALL_FOR_ONE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_INFANTRY_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_SKIRMISH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_MORALE_BOOST" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_MOBILE_TACTICS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_ALL_FOR_ONE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Infantry Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_INFANTRY_TRAINING">
+		<description>
+			<p>You are proficient with all Martial weapons and with Bayonets. Weapon Mastery can include Melee weapons for you.</p>
+			<p class="indent"><b><i>Ignore Loading.</i></b> Blunderbusses, Muskets and Pistols don’t have the Loading property for you, and you can load one without a free hand.</p>
+			<p class="indent"><b><i>Bayonets.</i></b> A Utilize action fixes a Bayonet to a Two-Handed Ranged weapon or removes it. While fixed, the weapon can also be used as a Finesse Melee weapon that deals 1d8 Piercing damage. Add Bayonet (Attached) from the equipment list.</p>
+		</description>
+		<sheet alt="Infantry Training">
+			<description>Ignore Loading on Blunderbusses, Muskets and Pistols. A Utilize action fixes or removes a Bayonet on a Two-Handed Ranged weapon (Finesse, 1d8 Piercing). If you take a Melee weapon mastery here, leave one of your usual choices unused.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<select type="Class Feature" name="Weapon Mastery (Musketeer)" supports="Weapon Mastery,Melee" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skirmish [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_SKIRMISH">
+		<description>
+			<p>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Skirmish" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_SKIRMISH_RISK">
+		<supports>MHP Risk Skirmish</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Risk Die">
+			<description>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</description>
+		</sheet>
+	</element>
+
+	<append id="ID_MHP_TGCVSS_CLASS_FEATURE_GUNSLINGER_RISK">
+		<rules>
+			<select type="Archetype Feature" name="MHP Risk Skirmish" supports="MHP Risk Skirmish" default="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_SKIRMISH_RISK" requirements="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_SKIRMISH" />
+		</rules>
+	</append>
+
+	<element name="Level 6: Morale Boost" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_MORALE_BOOST">
+		<description>
+			<p>When you use Bite the Bullet, up to five allies you can see within 30 feet each gain Temporary HP equal to one roll of your Risk Die + half your Gunslinger level.</p>
+		</description>
+		<sheet alt="Morale Boost">
+			<description>When you use Bite the Bullet, up to five allies you can see within 30 feet each gain Temporary HP equal to one roll of your 1d{{tgcvss:risk:dice}} + half your Gunslinger level ({{level:gunslinger:half}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Mobile Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_MOBILE_TACTICS">
+		<description>
+			<p>A creature you hit with an attack can’t make Opportunity Attacks against you until its next turn starts.</p>
+		</description>
+		<sheet alt="Mobile Tactics">
+			<description>A creature you hit with an attack can’t make Opportunity Attacks against you until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: All for One" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_GUNSLINGER_MUSKETEER_ALL_FOR_ONE">
+		<description>
+			<p>When an attack hits an ally within 10 feet of you, make a ranged weapon attack against the attacker.</p>
+		</description>
+		<sheet action="Reaction" alt="All for One">
+			<description>When an attack hits an ally within 10 feet of you, make a ranged weapon attack against the attacker.</description>
+		</sheet>
+	</element>
+
+	<element name="Bayonet (Attached)" type="Weapon" source="Mage Hand Press Classes" id="ID_MHP_CLS_WEAPON_BAYONET">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE</supports>
+		<description>
+			<p>A special Dagger fixed to a Two-Handed Ranged weapon with the Utilize action, letting that weapon make melee attacks. Equip it alongside the gun to see its attack. (Class Update, p. 77)</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="piercing">1d8</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="cost" currency="gp">2</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_DAGGER</set>
+		</setters>
+	</element>
+
+</elements>

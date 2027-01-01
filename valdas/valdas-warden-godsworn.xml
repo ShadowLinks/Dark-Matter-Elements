@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Godsworn</name>
+		<description>The Godsworn Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-godsworn.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-godsworn.xml" />
+		</update>
+	</info>
+
+	<element name="Godsworn" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_GODSWORN">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>You swore an oath on holy ground, and you are still standing on it. (Class Update, p. 138)</p>
+			<p class="flavor">Wield divine power to protect the weak</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_ANOINTED_BLOCK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_DIVINE_MANDATE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_BENEDICTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_SELFLESS_SURVIVAL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_SAINTED_MANTLE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_ANOINTED_BLOCK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_DIVINE_MANDATE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_BENEDICTION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_SELFLESS_SURVIVAL" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_SAINTED_MANTLE" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Anointed Block" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_ANOINTED_BLOCK">
+		<description>
+			<p>The ally you protect with Block adds 1d4 to attack rolls and saves while within 5 feet of you, until your next turn starts.</p>
+		</description>
+		<sheet alt="Anointed Block">
+			<description>The ally you protect with Block adds 1d4 to attack rolls and saves while within 5 feet of you, until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Divine Mandate" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_DIVINE_MANDATE">
+		<description>
+			<p>You know two Cleric cantrips, cast with Wisdom. You have Resistance to Radiant damage.</p>
+			<p class="indent">You gain proficiency in Religion, and add your Constitution modifier (minimum +1) to Religion checks.</p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Godsworn" ability="Wisdom" allowReplace="true">
+			<list>Cleric</list>
+		</spellcasting>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<stat name="divine mandate:bonus" value="1" bonus="base" />
+			<stat name="divine mandate:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="religion:misc" value="divine mandate:bonus" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+			<select type="Spell" name="Cantrip (Godsworn)" supports="Cleric,0" number="2" spellcasting="Godsworn" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Benediction" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_BENEDICTION">
+		<description>
+			<p>Cast <i>Daylight</i>, <i>Lesser Restoration</i>, <i>Sanctuary</i> and <i>Zone of Truth</i> once each per Long Rest without a slot, using Wisdom.</p>
+		</description>
+		<sheet usage="1 Each/Long Rest" alt="Benediction">
+			<description>Cast Daylight, Lesser Restoration, Sanctuary and Zone of Truth once each per Long Rest without a slot, using Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DAYLIGHT" level="6" spellcasting="Godsworn" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="6" spellcasting="Godsworn" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SANCTUARY" level="6" spellcasting="Godsworn" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" level="6" spellcasting="Godsworn" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Selfless Survival" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_SELFLESS_SURVIVAL">
+		<description>
+			<p>When a creature you can see within 30 feet drops to 0 HP without being killed outright, spend your Survive on it. It drops to 1 HP instead and regains HP equal to twice your Warden level.</p>
+		</description>
+		<sheet usage="Survive" alt="Selfless Survival">
+			<description>When a creature you can see within 30 feet drops to 0 HP without being killed outright, spend your Survive on it. It drops to 1 HP instead and regains HP equal to twice your Warden level ({{survive:hp}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Sainted Mantle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_GODSWORN_SAINTED_MANTLE">
+		<description>
+			<p>Divine light shields you. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Radiant Regeneration.</i></b> At the start of each of your turns, regain HP equal to half your Warden level + Constitution modifier.</p>
+			<p class="indent"><b><i>Spirit Guardians.</i></b> Cast <i>Spirit Guardians</i> without a slot as part of the Bonus Action. It lasts 1 minute and needs no Concentration.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Sainted Mantle">
+			<description>Divine light shields you. This lasts 1 minute or until you end it. Radiant Regeneration. At the start of each of your turns, regain HP equal to half your Warden level + Constitution modifier ({{radiant regeneration:hp}}). Spirit Guardians. Cast Spirit Guardians without a slot as part of the Bonus Action. It lasts 1 minute and needs no Concentration.</description>
+		</sheet>
+		<rules>
+			<stat name="radiant regeneration:hp" value="level:warden:half" />
+			<stat name="radiant regeneration:hp" value="constitution:modifier" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRIT_GUARDIANS" level="17" spellcasting="Godsworn" />
+		</rules>
+	</element>
+
+</elements>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Green Magic</name>
+		<description>The Green Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-green-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-green-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Green Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_GREEN_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>The garden likes you. It doesn’t like trespassers. (Class Update, p. 176)</p>
+			<p class="flavor">Wield nature and an empowered familiar</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_GREEN_MAGIC_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_ELDER_TONGUE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_PRIMAL_ALLY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_TWIN_FAMILIAR" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_VITAL_NOURISHMENT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_SACRIFICIAL_FAMILIAR" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_GREEN_MAGIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_ELDER_TONGUE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_PRIMAL_ALLY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_TWIN_FAMILIAR" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_VITAL_NOURISHMENT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_SACRIFICIAL_FAMILIAR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Green Magic Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_GREEN_MAGIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Barkskin, Druidcraft, Entangle, Goodberry, Locate Animals or Plants</i>; 5: <i>Plant Growth, Speak with Plants</i>; 7: <i>Dominate Beast, Stoneskin</i>; 9: <i>Awaken, Tree Stride</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BARKSKIN" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GOODBERRY" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_ANIMALS_OR_PLANTS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_PLANTS" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONESKIN" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AWAKEN" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TREE_STRIDE" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Elder Tongue" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_ELDER_TONGUE">
+		<description>
+			<p><i>Speak with Animals</i> is always prepared, and you can cast it without a slot.</p>
+		</description>
+		<sheet alt="Elder Tongue">
+			<description>Speak with Animals is always prepared, and you can cast it without a slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" level="3" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Primal Ally" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_PRIMAL_ALLY">
+		<description>
+			<p>Your familiar’s Hit Point maximum gains three times your Witch level instead of twice.</p>
+		</description>
+		<sheet alt="Primal Ally">
+			<description>Your familiar’s Hit Point maximum gains three times your Witch level instead of twice.</description>
+		</sheet>
+		<rules>
+			<stat name="witch familiar:hp" value="level:witch" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Twin Familiar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_TWIN_FAMILIAR">
+		<description>
+			<p>When you summon your familiar, you can split it into two identical bodies with one shared pool of HP. They act on subsequent turns. You can use Quick Attack twice on a turn, commanding one twin with an action and the other with a Bonus Action. Anything that targets or dismisses one affects both.</p>
+		</description>
+		<sheet alt="Twin Familiar">
+			<description>When you summon your familiar, you can split it into two identical bodies with one shared pool of HP. They act on subsequent turns. You can use Quick Attack twice on a turn, commanding one twin with an action and the other with a Bonus Action. Anything that targets or dismisses one affects both.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Vital Nourishment" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_VITAL_NOURISHMENT">
+		<description>
+			<p>After a Long Rest, plants within 120 feet grow as if a month of ideal care had passed. Fruiting ones yield a day’s food for six creatures.</p>
+			<p class="indent">Up to six creatures you can see each gain Temporary HP equal to your Witch level + Charisma modifier, and you can end Blinded, Deafened, Paralyzed or Poisoned on each.</p>
+		</description>
+		<sheet alt="Vital Nourishment">
+			<description>After a Long Rest, plants within 120 feet grow as if a month of ideal care had passed. Fruiting ones yield a day’s food for six creatures. Up to six creatures you can see each gain Temporary HP equal to your Witch level + Charisma modifier ({{vital nourishment:thp}}), and you can end Blinded, Deafened, Paralyzed or Poisoned on each.</description>
+		</sheet>
+		<rules>
+			<stat name="vital nourishment:thp" value="level:witch" />
+			<stat name="vital nourishment:thp" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Sacrificial Familiar" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_GREEN_MAGIC_SACRIFICIAL_FAMILIAR">
+		<description>
+			<p>When an attack targets you, your familiar within 5 feet takes the attack instead.</p>
+		</description>
+		<sheet action="Reaction" usage="{{sacrificial familiar:usage}}/Long Rest" alt="Sacrificial Familiar">
+			<description>When an attack targets you, your familiar within 5 feet takes the attack instead.</description>
+		</sheet>
+		<rules>
+			<stat name="sacrificial familiar:usage" value="1" bonus="base" />
+			<stat name="sacrificial familiar:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+</elements>

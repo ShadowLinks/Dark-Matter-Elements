@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mechanauts’ Guild</name>
+		<description>The Mechanauts’ Guild Craftsman subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-craftsman-mechanauts-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-mechanauts-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Mechanauts’ Guild" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CRAFTSMAN_MECHANAUTS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You built a walking tank, and there is a seat inside with your name on it. (Class Update, p. 61)</p>
+			<p class="flavor">Pilot an enormous crab tank</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_MECHANAUTS_APPARATUS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_COCKPIT_UPGRADE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_FRAME_UPGRADE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_EJECTOR_SEAT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_MAGITECH_UPGRADE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_MECHANAUTS_APPARATUS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_COCKPIT_UPGRADE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_FRAME_UPGRADE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_EJECTOR_SEAT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_MAGITECH_UPGRADE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mechanaut’s Apparatus" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_MECHANAUTS_APPARATUS">
+		<description>
+			<p>You build an armored walker shaped like any Beast or a Humanoid. Entering or leaving from within 5 feet costs half your Speed. It has one pilot’s seat for a Medium or smaller creature, and anyone inside has Total Cover from outside effects.</p>
+			<p class="indent"><b><i>Piloting.</i></b> It acts on the pilot’s turn: it moves for free and takes any action except Magic, plus Bonus Actions and Reactions. Only you can attack with it, using Intelligence for attack and damage. Your class features and feats apply. Unpiloted, it waits or follows within 30 feet.</p>
+			<p class="indent"><b><i>Repairs.</i></b> At 0 HP it ejects its occupants, Prone, within 5 feet. A Utilize action gets it moving, but it stays Incapacitated until it regains HP or finishes a Long Rest. It rests as you do. A new one costs 250 GP.</p>
+			<p class="indent"><b><i>Customizing.</i></b> After a Long Rest, you can swap its two arm weapons for Simple or Martial weapons, at most one Ranged. Each counts as held in two hands, and Masterwork ones add your Masterwork Bonus. Your Weapon Enchantments work on them from Craftsman level 11, you can give the apparatus Adamantine armor from 13, and Spellwrought Armor covers it while you pilot from 18.</p>
+		</description>
+		<sheet alt="Mechanaut’s Apparatus">
+			<description>Pilot your apparatus on your turn: it moves for free and can take any action except Magic, using your class features and feats. Attack with INT: two arm weapons, 2d6+{{intelligence:modifier}}. You have Total Cover but take the same damage it takes. A Utilize action gets it moving again at 0 HP.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Mechanaut’s Apparatus" supports="MHP Mechanauts Apparatus" default="ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cockpit Upgrade" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_COCKPIT_UPGRADE">
+		<description>
+			<p>Choose Floodlights, Loudspeaker or Passenger Seat. You can change it after a Long Rest.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Cockpit Upgrade" supports="MHP Cockpit Upgrade" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Frame Upgrade" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_FRAME_UPGRADE">
+		<description>
+			<p>Choose Arachnotron Legs, Diving Bell or Heavy Suspension. You can change it after a Long Rest.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Frame Upgrade" supports="MHP Frame Upgrade" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Ejector Seat" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_EJECTOR_SEAT">
+		<description>
+			<p>When you take damage while piloting, eject everyone inside. Each lands in a space it can see within 30 feet of the apparatus.</p>
+		</description>
+		<sheet action="Reaction" alt="Ejector Seat">
+			<description>When you take damage while piloting, eject everyone inside. Each lands in a space it can see within 30 feet of the apparatus.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Magitech Upgrade" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUTS_GUILD_MAGITECH_UPGRADE">
+		<description>
+			<p>Choose Ballista Cannon, Missile Pod or Rocket Engine. You can change it after a Long Rest. Uses equal your Masterwork Bonus; regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Magitech Upgrade" supports="MHP Magitech Upgrade" />
+			<stat name="mechanaut:dc" value="8" bonus="base" />
+			<stat name="mechanaut:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="mechanaut:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Mechanaut’s Apparatus" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS">
+		<supports>MHP Mechanauts Apparatus</supports>
+		<description>
+			<p>The Mechanauts’ Guild’s walking war machine (Class Update, p. 61).</p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">13 + your Intelligence modifier</set>
+			<set name="hp">Five times your Craftsman level (d10 Hit Dice equal to your Craftsman level)</set>
+			<set name="speed">35 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">3</set>
+			<set name="charisma">1</set>
+			<set name="senses">Blindsight 10 ft., Passive Perception 6</set>
+			<set name="immunities">Poison, Psychic</set>
+			<set name="conditionImmunities">Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned</set>
+			<set name="languages">None</set>
+			<set name="challenge">None</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_CONSTRUCTED_BOND,ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_SPLIT_DAMAGE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_MAUL_LEFT_HAND,ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_MAUL_RIGHT_HAND</set>
+		</setters>
+		<rules>
+			<stat name="companion:hp:max" value="level:craftsman" />
+			<stat name="companion:hp:max" value="level:craftsman" />
+			<stat name="companion:hp:max" value="level:craftsman" />
+			<stat name="companion:hp:max" value="level:craftsman" />
+			<stat name="companion:hp:max" value="level:craftsman" />
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:ac" value="intelligence:modifier" bonus="ability" />
+			<stat name="companion:speed" value="35" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Constructed Bond" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_CONSTRUCTED_BOND">
+		<compendium display="false" />
+		<description>
+			<p>While piloted, it adds the pilot’s Proficiency Bonus to Strength and Constitution saves.</p>
+		</description>
+		<sheet>
+			<description>While piloted, it adds the pilot’s Proficiency Bonus to Strength and Constitution saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Split Damage" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_SPLIT_DAMAGE">
+		<compendium display="false" />
+		<description>
+			<p>While piloted, it has Resistance to all damage, and the pilot takes the same damage it takes.</p>
+		</description>
+		<sheet>
+			<description>While piloted, it has Resistance to all damage, and the pilot takes the same damage it takes.</description>
+		</sheet>
+	</element>
+
+	<element name="Maul (Left Hand)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_MAUL_LEFT_HAND">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 2d6 + your Intelligence modifier Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 2d6 + your Intelligence modifier Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Maul (Right Hand)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MECHANAUTS_APPARATUS_MAUL_RIGHT_HAND">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 2d6 + your Intelligence modifier Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 2d6 + your Intelligence modifier Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Floodlights" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_FLOODLIGHTS">
+		<supports>MHP Cockpit Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>While piloting, use the Utilize action to switch lights on or off: a 120-foot Cone of Bright Light and 120 feet more of Dim Light.</p>
+		</description>
+		<sheet>
+			<description>While piloting, use the Utilize action to switch lights on or off: a 120-foot Cone of Bright Light and 120 feet more of Dim Light.</description>
+		</sheet>
+	</element>
+
+	<element name="Loudspeaker" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_LOUDSPEAKER">
+		<supports>MHP Cockpit Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>The apparatus makes your voice up to three times as loud. A Utilize action sounds a horn.</p>
+		</description>
+		<sheet>
+			<description>The apparatus makes your voice up to three times as loud. A Utilize action sounds a horn.</description>
+		</sheet>
+	</element>
+
+	<element name="Passenger Seat" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_PASSENGER_SEAT">
+		<supports>MHP Cockpit Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>A Medium or smaller creature within 5 feet can use the Utilize action to board or leave as a passenger. It has Total Cover from outside effects but can’t pilot.</p>
+		</description>
+		<sheet>
+			<description>A Medium or smaller creature within 5 feet can use the Utilize action to board or leave as a passenger. It has Total Cover from outside effects but can’t pilot.</description>
+		</sheet>
+	</element>
+
+	<element name="Arachnotron Legs" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_ARACHNOTRON_LEGS">
+		<supports>MHP Frame Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>The apparatus has a Climb Speed equal to its Speed.</p>
+		</description>
+		<sheet>
+			<description>The apparatus has a Climb Speed equal to its Speed.</description>
+		</sheet>
+	</element>
+
+	<element name="Diving Bell" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_DIVING_BELL">
+		<supports>MHP Frame Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>The apparatus has a Swim Speed equal to its Speed and holds air for those inside underwater.</p>
+		</description>
+		<sheet>
+			<description>The apparatus has a Swim Speed equal to its Speed and holds air for those inside underwater.</description>
+		</sheet>
+	</element>
+
+	<element name="Heavy Suspension" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_HEAVY_SUSPENSION">
+		<supports>MHP Frame Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>The apparatus jumps three times as far and takes no damage from falls under 100 feet.</p>
+		</description>
+		<sheet>
+			<description>The apparatus jumps three times as far and takes no damage from falls under 100 feet.</description>
+		</sheet>
+	</element>
+
+	<element name="Ballista Cannon" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_BALLISTA_CANNON">
+		<supports>MHP Magitech Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>While piloting, fire a 120-foot-long, 5-foot-wide Line. Creatures in it make a Dexterity save (DC 8 + Intelligence modifier + Proficiency Bonus), taking 6d10 Force damage or half on a success.</p>
+		</description>
+		<sheet action="Magic Action" usage="{{masterwork:bonus}}/Long Rest">
+			<description>While piloting, fire a 120-foot-long, 5-foot-wide Line. Creatures in it make a Dexterity save (DC {{mechanaut:dc}}), taking 6d10 Force damage or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Missile Pod" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_MISSILE_POD">
+		<supports>MHP Magitech Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>While piloting, creatures you choose within 30 feet of the apparatus take 5d6 Force damage.</p>
+		</description>
+		<sheet action="Magic Action" usage="{{masterwork:bonus}}/Long Rest">
+			<description>While piloting, creatures you choose within 30 feet of the apparatus take 5d6 Force damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Rocket Engine" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CRAFTSMAN_MECHANAUT_ROCKET_ENGINE">
+		<supports>MHP Magitech Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>While piloting, fire the rocket until your turn ends. The apparatus moves at double Speed, can fly just as fast, and makes three attacks with the Attack action.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{masterwork:bonus}}/Long Rest">
+			<description>While piloting, fire the rocket until your turn ends. The apparatus moves at double Speed, can fly just as fast, and makes three attacks with the Attack action.</description>
+		</sheet>
+	</element>
+
+</elements>

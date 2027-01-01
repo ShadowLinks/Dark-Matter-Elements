@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Archivist</name>
+		<description>The Archivist Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-archivist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-archivist.xml" />
+		</update>
+	</info>
+
+	<element name="Archivist" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_ARCHIVIST">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>Your case files go back four hundred years. (Class Update, p. 89)</p>
+			<p class="flavor">Expand your Rituals through ancient lore</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ARCHIVIST_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ERUDITE_SPELL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ENCYCLOPEDIC_EXPERTISE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_EIDETIC_MEMORY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ARCHIVIST_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ERUDITE_SPELL" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ENCYCLOPEDIC_EXPERTISE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_EIDETIC_MEMORY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Archivist Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ARCHIVIST_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Aura Lenses.</i></b> Cast <i>Detect Magic</i>.</p>
+			<p class="indent"><b><i>Mnemonic Script.</i></b> Cast <i>Memorize</i>.</p>
+			<p class="indent"><b><i>Tongue Stone.</i></b> Cast <i>Comprehend Languages</i>.</p>
+		</description>
+		<sheet alt="Archivist Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Aura Lenses. Cast Detect Magic. Mnemonic Script. Cast Memorize. Tongue Stone. Cast Comprehend Languages.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Thesis" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS">
+		<description>
+			<p>Choose a subject: Corpus, Mentis, Mortis or Oculus. Its spells join your grimoire for free as you reach each level. They count as Investigator spells with the Ritual tag. You can switch thesis whenever you gain an Investigator level, which replaces the spells.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Thesis" supports="MHP Archivist Thesis" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Erudite Spell" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ERUDITE_SPELL">
+		<description>
+			<p>When you cast a spell that forces a save, one target has Disadvantage on saves against it. Once per Short or Long Rest, or spend a use of Rushed Incantation to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Erudite Spell">
+			<description>When you cast a spell that forces a save, one target has Disadvantage on saves against it. Once per Short or Long Rest, or spend a use of Rushed Incantation to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Encyclopedic Expertise" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_ENCYCLOPEDIC_EXPERTISE">
+		<description>
+			<p>You need no check to name the spell, magic item or creature behind any casting you witness or magical effect you study. Unique or unrecorded ones stay unknown.</p>
+		</description>
+		<sheet alt="Encyclopedic Expertise">
+			<description>You need no check to name the spell, magic item or creature behind any casting you witness or magical effect you study. Unique or unrecorded ones stay unknown.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Eidetic Memory" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_EIDETIC_MEMORY">
+		<description>
+			<p><b><i>Ritual Recall.</i></b> You can copy any Investigator spell you have seen or heard cast into your grimoire.</p>
+			<p class="indent"><b><i>Spell Duplication.</i></b> Memorize a level 1–5 spell you see or hear being cast. Within 1 minute, you can spend a use of Rushed Incantation to cast it without a slot. Once per Long Rest.</p>
+		</description>
+		<sheet alt="Eidetic Memory">
+			<description>Ritual Recall. You can copy any Investigator spell you have seen or heard cast into your grimoire. Spell Duplication. Memorize a level 1–5 spell you see or hear being cast. Within 1 minute, you can spend a use of Rushed Incantation to cast it without a slot. Once per Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Corpus" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS_CORPUS">
+		<supports>MHP Archivist Thesis</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Investigator levels.</i></b> 3: <i>Alter Self, Jump</i>; 5: <i>Gaseous Form</i>; 7: <i>Fabricate</i>; 9: <i>Passwall</i></p>
+		</description>
+		<sheet>
+			<description>Your thesis spells are in your grimoire, count as Investigator spells and can be cast as Rituals.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" level="5" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FABRICATE" level="7" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASSWALL" level="9" spellcasting="Investigator" />
+		</rules>
+	</element>
+
+	<element name="Mentis" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS_MENTIS">
+		<supports>MHP Archivist Thesis</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Investigator levels.</i></b> 3: <i>Charm Person, Zone of Truth</i>; 5: <i>Major Image</i>; 7: <i>Hallucinatory Terrain</i>; 9: <i>Dream</i></p>
+		</description>
+		<sheet>
+			<description>Your thesis spells are in your grimoire, count as Investigator spells and can be cast as Rituals.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE" level="5" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN" level="7" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DREAM" level="9" spellcasting="Investigator" />
+		</rules>
+	</element>
+
+	<element name="Mortis" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS_MORTIS">
+		<supports>MHP Archivist Thesis</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Investigator levels.</i></b> 3: <i>False Life, Gentle Repose</i>; 5: <i>Speak with Dead</i>; 7: <i>Death Ward</i>; 9: <i>Antilife Shell</i></p>
+		</description>
+		<sheet>
+			<description>Your thesis spells are in your grimoire, count as Investigator spells and can be cast as Rituals.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FALSE_LIFE" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" level="5" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANTILIFE_SHELL" level="9" spellcasting="Investigator" />
+		</rules>
+	</element>
+
+	<element name="Oculus" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_ARCHIVIST_THESIS_OCULUS">
+		<supports>MHP Archivist Thesis</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Investigator levels.</i></b> 3: <i>Detect Thoughts, Identify</i>; 5: <i>Sending</i>; 7: <i>Locate Creature</i>; 9: <i>Scrying</i></p>
+		</description>
+		<sheet>
+			<description>Your thesis spells are in your grimoire, count as Investigator spells and can be cast as Rituals.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" level="3" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SENDING" level="5" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="7" spellcasting="Investigator" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="9" spellcasting="Investigator" />
+		</rules>
+	</element>
+
+</elements>

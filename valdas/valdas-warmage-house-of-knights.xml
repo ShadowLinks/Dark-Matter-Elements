@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Knights</name>
+		<description>The House of Knights Warmage subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warmage-house-of-knights.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-knights.xml" />
+		</update>
+	</info>
+
+	<element name="House of Knights" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARMAGE_HOUSE_OF_KNIGHTS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>You come to battle with empty hands and leave with the field. (Class Update, p. 159)</p>
+			<p class="flavor">Wield blades of fire, lightning, frost and force</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_MARTIAL_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_MYSTICAL_ARMAMENT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_FIGHTING_STYLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_KNIGHTS_WARD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_TACTICAL_MANEUVER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_FIELD_OF_BLADES" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_MARTIAL_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_MYSTICAL_ARMAMENT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_FIGHTING_STYLE" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_KNIGHTS_WARD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_TACTICAL_MANEUVER" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_FIELD_OF_BLADES" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Martial Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_MARTIAL_TRAINING">
+		<description>
+			<p>You are proficient with Martial weapons and trained with Medium and Heavy armor and Shields. You ignore the Strength requirements of Heavy armor and Heavy weapons.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_ARMOR_IGNORE_STRENGTH_REQUIREMENT" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mystical Armament" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_MYSTICAL_ARMAMENT">
+		<description>
+			<p>You know <i>Force Buckler</i> and one of <i>Arc Blade</i>, <i>Burning Blade</i>, <i>Frigid Blade</i> or <i>True Strike</i>.</p>
+			<p class="indent"><b><i>Manifest Weapon.</i></b> As a Bonus Action, shape a Simple or Martial Melee weapon from force. It can use Intelligence for attack and damage, deals Force or its normal damage, works as your focus, and counts as worth 1 GP for Material components. It vanishes at the end of your turn if you aren’t holding it.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Mystical Armament">
+			<description>You know Force Buckler and one of Arc Blade, Burning Blade, Frigid Blade or True Strike. Manifest Weapon. As a Bonus Action, shape a Simple or Martial Melee weapon from force. It can use Intelligence for attack and damage, deals Force or its normal damage, works as your focus, and counts as worth 1 GP for Material components. It vanishes at the end of your turn if you aren’t holding it.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_FORCE_BUCKLER" level="3" spellcasting="Warmage" />
+			<select type="Spell" name="Martial Cantrip" supports="ID_MHP_VSSPP2_SPELL_ARC_BLADE|ID_MHP_VSSPP2_SPELL_BURNING_BLADE|ID_MHP_VSSPP2_SPELL_FRIGID_BLADE|ID_WOTC_PHB24_SPELL_TRUE_STRIKE" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Fighting Style" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_FIGHTING_STYLE">
+		<description>
+			<p>You gain a Fighting Style feat, and can swap it whenever you gain a Warmage level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (House of Knights)" supports="Fighting Style" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Knight’s Ward" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_KNIGHTS_WARD">
+		<description>
+			<p>Gain Temporary HP equal to twice your Warmage level.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Knight’s Ward">
+			<description>Gain Temporary HP equal to twice your Warmage level ({{knights ward:thp}}).</description>
+		</sheet>
+		<rules>
+			<stat name="knights ward:thp" value="level:warmage" />
+			<stat name="knights ward:thp" value="level:warmage" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Tactical Maneuver" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_TACTICAL_MANEUVER">
+		<description>
+			<p>Spend up to 30 feet of movement to teleport half that distance to an empty space you can see.</p>
+		</description>
+		<sheet alt="Tactical Maneuver">
+			<description>Spend up to 30 feet of movement to teleport half that distance to an empty space you can see.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Field of Blades" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_KNIGHTS_FIELD_OF_BLADES">
+		<description>
+			<p>Make a separate melee spell attack against each of up to five creatures you can see within 30 feet. A hit deals 2d10 + your Intelligence modifier Force damage.</p>
+		</description>
+		<sheet action="Magic Action" alt="Field of Blades">
+			<description>Make a separate melee spell attack against each of up to five creatures you can see within 30 feet. A hit deals 2d10 + {{intelligence:modifier}} Force damage.</description>
+		</sheet>
+	</element>
+
+</elements>

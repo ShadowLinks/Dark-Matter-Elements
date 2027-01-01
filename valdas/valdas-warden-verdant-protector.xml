@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Verdant Protector</name>
+		<description>The Verdant Protector Warden subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warden-verdant-protector.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-verdant-protector.xml" />
+		</update>
+	</info>
+
+	<element name="Verdant Protector" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARDEN_VERDANT_PROTECTOR">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>Every weed in this forest answers to you. (Class Update, p. 142)</p>
+			<p class="flavor">Protect nature from interlopers</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_GRASPING_VINES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_CULTIVATOR" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_NATURES_EMISSARY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_VERDANT_RESILIENCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_OAK_SENTINEL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_GRASPING_VINES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_CULTIVATOR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_NATURES_EMISSARY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_VERDANT_RESILIENCE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_OAK_SENTINEL" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Grasping Vines" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_GRASPING_VINES">
+		<description>
+			<p>Your Grasp reaches 10 feet for creatures on the ground, or 15 feet from Warden level 14.</p>
+		</description>
+		<sheet alt="Grasping Vines">
+			<description>Your Grasp reaches 10 feet for creatures on the ground, or 15 feet from Warden level 14.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Cultivator" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_CULTIVATOR">
+		<description>
+			<p>You gain proficiency in Nature, Stealth or Survival, and add your Constitution modifier (minimum +1) to checks with it.</p>
+			<p class="indent">Difficult Terrain costs you no extra movement, and <i>Spike Growth</i> and <i>Plant Growth</i> don’t affect you.</p>
+		</description>
+		<sheet alt="Cultivator">
+			<description>Difficult Terrain costs you no extra movement. Spike Growth and Plant Growth don’t affect you.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Natural Connection" supports="MHP Natural Connection" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Nature’s Emissary" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_NATURES_EMISSARY">
+		<description>
+			<p>Cast <i>Goodberry</i>, <i>Plant Growth</i>, <i>Spike Growth</i> and <i>Speak with Plants</i> once each per Long Rest without a slot, using Intelligence, Wisdom or Charisma.</p>
+		</description>
+		<sheet usage="1 Each/Long Rest" alt="Nature’s Emissary">
+			<description>Cast Goodberry, Plant Growth, Spike Growth and Speak with Plants once each per Long Rest without a slot, using Intelligence, Wisdom or Charisma.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Verdant Resilience" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_VERDANT_RESILIENCE">
+		<description>
+			<p>When you use Survive, you and allies within 10 feet gain Temporary HP equal to twice your Warden level.</p>
+		</description>
+		<sheet alt="Verdant Resilience">
+			<description>When you use Survive, you and allies within 10 feet gain Temporary HP equal to twice your Warden level ({{survive:hp}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Oak Sentinel" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_PROTECTOR_OAK_SENTINEL">
+		<description>
+			<p>Gnarled oak covers you. This lasts 1 minute or until you end it.</p>
+			<p class="indent"><b><i>Armor of Thorns.</i></b> You have +4 AC. When an enemy within 5 feet damages you, it takes 4d6 Piercing damage, and the bonus drops by 1, to a minimum of 0.</p>
+			<p class="indent"><b><i>Entangling Transformation.</i></b> When you transform, creatures you choose within 15 feet make a Strength save (DC 8 + Constitution modifier + Proficiency Bonus) or are Restrained for 1 minute. One can use an action and a Strength (Athletics) check against the same DC to break free.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Oak Sentinel">
+			<description>Gnarled oak covers you. This lasts 1 minute or until you end it. Armor of Thorns. You have +4 AC. When an enemy within 5 feet damages you, it takes 4d6 Piercing damage, and the bonus drops by 1, to a minimum of 0. Entangling Transformation. When you transform, creatures you choose within 15 feet make a Strength save (DC {{oak sentinel:dc}}) or are Restrained for 1 minute. One can use an action and a Strength (Athletics) check against the same DC to break free.</description>
+		</sheet>
+		<rules>
+			<stat name="oak sentinel:dc" value="8" bonus="base" />
+			<stat name="oak sentinel:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="oak sentinel:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Nature" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_CONNECTION_NATURE">
+		<supports>MHP Natural Connection</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Nature, and add your Constitution modifier (minimum +1) to Nature checks.</p>
+		</description>
+		<sheet display="false">
+			<description>You gain proficiency in Nature, and add your Constitution modifier (minimum +1) to Nature checks.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<stat name="natural connection:bonus" value="1" bonus="base" />
+			<stat name="natural connection:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="nature:misc" value="natural connection:bonus" />
+		</rules>
+	</element>
+
+	<element name="Stealth" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_CONNECTION_STEALTH">
+		<supports>MHP Natural Connection</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Stealth, and add your Constitution modifier (minimum +1) to Stealth checks.</p>
+		</description>
+		<sheet display="false">
+			<description>You gain proficiency in Stealth, and add your Constitution modifier (minimum +1) to Stealth checks.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<stat name="natural connection:bonus" value="1" bonus="base" />
+			<stat name="natural connection:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="stealth:misc" value="natural connection:bonus" />
+		</rules>
+	</element>
+
+	<element name="Survival" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARDEN_VERDANT_CONNECTION_SURVIVAL">
+		<supports>MHP Natural Connection</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency in Survival, and add your Constitution modifier (minimum +1) to Survival checks.</p>
+		</description>
+		<sheet display="false">
+			<description>You gain proficiency in Survival, and add your Constitution modifier (minimum +1) to Survival checks.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<stat name="natural connection:bonus" value="1" bonus="base" />
+			<stat name="natural connection:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="survival:misc" value="natural connection:bonus" />
+		</rules>
+	</element>
+
+</elements>

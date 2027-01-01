@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Steel Magic</name>
+		<description>The Steel Magic Witch subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-witch-steel-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-steel-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Steel Magic" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WITCH_STEEL_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>Your blade cackles when you do. (Class Update, p. 178)</p>
+			<p class="flavor">Cut down foes with the Soulsword</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_STEEL_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_MARTIAL_TRAINING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_SOULSTEEL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_INSIDIOUS_SMITE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_HEXPLATE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_STEEL_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_MARTIAL_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_SOULSTEEL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_EXTRA_ATTACK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_INSIDIOUS_SMITE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_HEXPLATE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Steel Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_STEEL_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Heat Metal, Heroism, Magic Weapon, Shield, True Strike</i>; 5: <i>Blink, Haste</i>; 7: <i>Death Ward, Freedom of Movement</i>; 9: <i>Flame Strike, Telekinesis</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEAT_METAL" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEROISM" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TRUE_STRIKE" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINK" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HASTE" level="5" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="7" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" level="9" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Witch" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Martial Training" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_MARTIAL_TRAINING">
+		<description>
+			<p>You are proficient with Martial weapons that don’t have the Heavy property, and trained with Medium armor and Shields.</p>
+		</description>
+		<sheet alt="Martial Training">
+			<description>Your Martial weapon proficiency doesn’t cover Heavy weapons.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Soulsteel" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_SOULSTEEL">
+		<description>
+			<p>Draw your familiar’s essence into a Melee weapon you hold, wreathing it in green flame until the end of your next turn. Your familiar is dismissed until then.</p>
+			<p class="indent"><b><i>Bonus Damage.</i></b> The weapon deals an extra 1d6 Force, Necrotic or Radiant damage.</p>
+			<p class="indent"><b><i>Cackling Killer.</i></b> Cackle extends this by 1 round.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> The weapon works as your focus.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Soulsteel">
+			<description>Draw your familiar’s essence into a Melee weapon you hold, wreathing it in green flame until the end of your next turn. Your familiar is dismissed until then. Bonus Damage. The weapon deals an extra 1d6 Force, Necrotic or Radiant damage. Cackling Killer. Cackle extends this by 1 round. Spellcasting Focus. The weapon works as your focus.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Extra Attack" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action, and can replace one attack with a cantrip or Hex that takes an action.</p>
+		</description>
+		<sheet alt="Extra Attack">
+			<description>You attack twice when you take the Attack action, and can replace one attack with a cantrip or Hex that takes an action.</description>
+		</sheet>
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Insidious Smite" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_INSIDIOUS_SMITE">
+		<description>
+			<p>Once on each of your turns when you hit with your Soulsteel weapon, spend a level 1–5 spell slot to deal an extra 1d8 Force, Necrotic or Radiant damage per slot level.</p>
+		</description>
+		<sheet usage="Spell Slot" alt="Insidious Smite">
+			<description>Once on each of your turns when you hit with your Soulsteel weapon, spend a level 1–5 spell slot to deal an extra 1d8 Force, Necrotic or Radiant damage per slot level.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Hexplate" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_STEEL_MAGIC_HEXPLATE">
+		<description>
+			<p>You have Resistance to Bludgeoning, Piercing and Slashing damage from an enemy that is the only target of your Hex.</p>
+		</description>
+		<sheet alt="Hexplate">
+			<description>You have Resistance to Bludgeoning, Piercing and Slashing damage from an enemy that is the only target of your Hex.</description>
+		</sheet>
+	</element>
+
+</elements>

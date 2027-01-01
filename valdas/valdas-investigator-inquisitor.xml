@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Inquisitor</name>
+		<description>The Inquisitor Investigator subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-investigator-inquisitor.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-inquisitor.xml" />
+		</update>
+	</info>
+
+	<element name="Inquisitor" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_INVESTIGATOR_INQUISITOR">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>You answer to your church, and everyone else answers to you. (Class Update, p. 92)</p>
+			<p class="flavor">Drive out Fiends and root out heresy</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_EXORCISTS_DOCTRINES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_INQUISITOR_TRINKETS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_DIVINE_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_ROTE_PIETY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_EXCOMMUNICATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_EXORCISTS_DOCTRINES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_INQUISITOR_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_DIVINE_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_ROTE_PIETY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_EXCOMMUNICATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Exorcist’s Doctrines" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_EXORCISTS_DOCTRINES">
+		<description>
+			<p><b><i>Consecrated Armor.</i></b> <i>Consecrated Armor</i> joins your grimoire for free. When you cast it, your base AC becomes 13 + Dexterity modifier.</p>
+			<p class="indent"><b><i>Dogma.</i></b> On Intelligence (Religion) checks, treat a d20 roll of 9 or lower as a 10.</p>
+		</description>
+		<sheet alt="Exorcist’s Doctrines">
+			<description>Consecrated Armor. Consecrated Armor joins your grimoire for free. When you cast it, your base AC becomes 13 + Dexterity modifier. Dogma. On Intelligence (Religion) checks, treat a d20 roll of 9 or lower as a 10.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_CONSECRATED_ARMOR" level="3" spellcasting="Investigator" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Inquisitor Trinkets" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_INQUISITOR_TRINKETS">
+		<description>
+			<p>You gain three trinkets. Spells from them need no slot or components.</p>
+			<p class="indent"><b><i>Alabaster Balm.</i></b> As a Bonus Action, cast <i>Lesser Restoration</i>.</p>
+			<p class="indent"><b><i>Hallowed Chalice.</i></b> As a Bonus Action, touch a container to fill a flask of Holy Water. For 1 hour, each further Bonus Action makes another, up to five in all. They vanish after 1 hour.</p>
+			<p class="indent"><b><i>Reliquary of Doubt.</i></b> As a Bonus Action, cast <i>Detect Thoughts</i>. It only finds thoughts tied to negative emotions, such as guilt or regret.</p>
+		</description>
+		<sheet alt="Inquisitor Trinkets">
+			<description>You gain three trinkets. Spells from them need no slot or components. Alabaster Balm. As a Bonus Action, cast Lesser Restoration. Hallowed Chalice. As a Bonus Action, touch a container to fill a flask of Holy Water. For 1 hour, each further Bonus Action makes another, up to five in all. They vanish after 1 hour. Reliquary of Doubt. As a Bonus Action, cast Detect Thoughts. It only finds thoughts tied to negative emotions, such as guilt or regret.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Divine Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_DIVINE_STRIKE">
+		<description>
+			<p>One weapon hit from your Attack action each turn deals an extra 1d8 Necrotic or Radiant damage.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Divine Strike">
+			<description>One weapon hit from your Attack action each turn deals an extra 1d8 Necrotic or Radiant damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Rote Piety" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_ROTE_PIETY">
+		<description>
+			<p>You can use your Holy Trinkets three times per Long Rest without spending a use of Trinkets.</p>
+		</description>
+		<sheet usage="3/Long Rest" alt="Rote Piety">
+			<description>You can use your Holy Trinkets three times per Long Rest without spending a use of Trinkets.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Excommunication" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_INQUISITOR_EXCOMMUNICATION">
+		<description>
+			<p>Mark a creature you can see within 60 feet. It makes a Wisdom save (your spell save DC) or is marked for 1 minute. The mark burns it for 6d6 Radiant damage whenever its turn starts, and blocks both healing and Advantage on D20 Tests. It saves again at the end of each of its turns. Once per Long Rest, or spend a use of Rushed Incantation to use it again.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Excommunication">
+			<description>Mark a creature you can see within 60 feet. It makes a Wisdom save (DC {{investigator:spellcasting:dc}}) or is marked for 1 minute. The mark burns it for 6d6 Radiant damage whenever its turn starts, and blocks both healing and Advantage on D20 Tests. It saves again at the end of each of its turns. Once per Long Rest, or spend a use of Rushed Incantation to use it again.</description>
+		</sheet>
+	</element>
+
+</elements>

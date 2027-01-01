@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Overlord</name>
+		<description>The Overlord Necromancer subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-necromancer-overlord.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-overlord.xml" />
+		</update>
+	</info>
+
+	<element name="Overlord" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_NECROMANCER_OVERLORD">
+		<supports>MHP Necromancer Subclass</supports>
+		<description>
+			<p>Armies follow you because they no longer have a say in it. (Class Update, p. 120)</p>
+			<p class="flavor">Command an army of obedient Undead</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_OVERLORD_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_CHARNEL_AURA" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_DESPOTIC_DISCOURSE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_SACRIFICIAL_THRALLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_TYRANT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_OVERLORD_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_CHARNEL_AURA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_DESPOTIC_DISCOURSE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_SACRIFICIAL_THRALLS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_TYRANT" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Overlord Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_OVERLORD_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Necromancer levels.</i></b> 3: <i>Bane, Command, Detect Thoughts, Hold Person</i>; 5: <i>Haste, Slow</i>; 7: <i>Compulsion, Confusion</i>; 9: <i>Dominate Person, Geas</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HASTE" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLOW" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPULSION" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="9" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GEAS" level="9" spellcasting="Necromancer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Charnel Aura" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_CHARNEL_AURA">
+		<description>
+			<p>Spend 5, 10 or 15 Charnel Touch points. Until your next turn starts, Undead you control within 30 feet gain +1 to D20 Tests, damage rolls and AC for every 5 points spent (maximum +3).</p>
+		</description>
+		<sheet action="Bonus Action" usage="Charnel Touch Points" alt="Charnel Aura">
+			<description>Spend 5, 10 or 15 Charnel Touch points. Until your next turn starts, Undead you control within 30 feet gain +1 to D20 Tests, damage rolls and AC for every 5 points spent (maximum +3).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Despotic Discourse" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_DESPOTIC_DISCOURSE">
+		<description>
+			<p>Add your Intelligence modifier (minimum +1) to Deception, Intimidation and Persuasion checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="despotic discourse:bonus" value="1" bonus="base" />
+			<stat name="despotic discourse:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="deception:misc" value="despotic discourse:bonus" />
+			<stat name="intimidation:misc" value="despotic discourse:bonus" />
+			<stat name="persuasion:misc" value="despotic discourse:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Sacrificial Thralls" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_SACRIFICIAL_THRALLS">
+		<description>
+			<p>When an attack hits you, it hits one of your thralls within 5 feet instead. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Sacrificial Thralls">
+			<description>When an attack hits you, it hits one of your thralls within 5 feet instead. Once per Short or Long Rest, or spend a level 2+ spell slot to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Tyrant [Lichdom]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_NECROMANCER_OVERLORD_TYRANT">
+		<description>
+			<p>Your Lichdom makes you a tyrant lich, two points of light beneath a hood. You also gain these benefits.</p>
+			<p class="indent"><b><i>Possession.</i></b> At 0 HP, you can possess one of your thralls or a Humanoid within 120 feet instead of reforming at your jar. A Humanoid makes a Charisma save (your spell save DC) to resist, and a success makes it immune for 24 hours.</p>
+			<p class="indent">You control the body and use its statistics, but keep your alignment, Intelligence, Wisdom, Charisma, class features and feats. You don’t gain its class features. A Humanoid stays aware and saves again every 8 hours. It ends on a success, at 0 HP, or when you leave as a Magic action.</p>
+			<p class="indent"><b><i>Domination Spells.</i></b> Cast these with Charnel Touch points instead of a slot: <i>Command</i> (15), <i>Dominate Beast</i> (20), <i>Dominate Person</i> (30), <i>Geas</i> (30) or <i>Dominate Monster</i> (60).</p>
+		</description>
+		<sheet alt="Tyrant">
+			<description>Your Lichdom makes you a tyrant lich, two points of light beneath a hood. You also gain these benefits. Possession. At 0 HP, you can possess one of your thralls or a Humanoid within 120 feet instead of reforming at your jar. A Humanoid makes a Charisma save (DC {{necromancer:spellcasting:dc}}) to resist, and a success makes it immune for 24 hours. You control the body and use its statistics, but keep your alignment, Intelligence, Wisdom, Charisma, class features and feats. You don’t gain its class features. A Humanoid stays aware and saves again every 8 hours. It ends on a success, at 0 HP, or when you leave as a Magic action. Domination Spells. Cast these with Charnel Touch points instead of a slot: Command (15), Dominate Beast (20), Dominate Person (30), Geas (30) or Dominate Monster (60).</description>
+		</sheet>
+	</element>
+
+</elements>
