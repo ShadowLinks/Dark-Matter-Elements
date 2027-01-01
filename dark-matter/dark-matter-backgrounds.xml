@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Backgrounds</name>
+		<description>Backgrounds from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-backgrounds.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-backgrounds.xml" />
+		</update>
+	</info>
+
+	<element name="Academic" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_ACADEMIC">
+		<description>
+			<p>Years of lectures and equations taught you the theory behind magic and science. Pick Wizard as the spell list for Magic Initiate. (p. 63)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Magic Initiate (Wizard), or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Arcana and History</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Book (history), Ink, Ink Pen, Paper (10 sheets), Traveler’s Clothes (casual), Wristwatch, 1 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Wisdom, Magic Initiate (Wizard) Feat, Arcana and History Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_WIS" />
+			<select type="Feat" name="Background Feat (Academic)" supports="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Amnesiac" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_AMNESIAC">
+		<description>
+			<p>Your memory is gone apart from fragments, so most of this background is rolled. Roll first, then enter the results here (p. 63).</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores (d6):</strong> pick one, roll for two, rerolling duplicates: 1 Strength, 2 Dexterity, 3 Constitution, 4 Intelligence, 5 Wisdom, 6 Charisma</li>
+				<li><strong>Feat (d20):</strong> roll twice, rerolling duplicates, and choose one: 1–2 Alert, 3–4 Creative, 5–6 Gambler, 7–8 Industrious, 9–10 Jinx, 11–12 Magic Initiate (Wizard), 13–14 Savage Attacker, 15–16 Silver-Tongued, 17–18 Skilled, 19–20 Technical</li>
+				<li><strong>Skills (d20):</strong> roll twice, rerolling duplicates: 1 Acrobatics, 2 Animal Handling, 3 Arcana, 4 Athletics, 5 Deception, 6 History, 7 Insight, 8 Intimidation, 9 Investigation, 10 Medicine, 11 Nature, 12 Perception, 13 Performance, 14 Persuasion, 15 Religion, 16 Sleight of Hand, 17 Stealth, 18 Survival, 19–20 any skill</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Traveler’s Clothes, one trinket, 48 CR; or (B) 50 CR</li>
+			</ul>
+		</description>
+		<setters>
+			<set name="short">Rolled ability scores, feat and two skills</set>
+		</setters>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Scores (Amnesiac)" supports="Custom Background Ability Score Combination" />
+			<select type="Feat" name="Background Feat (Amnesiac)" supports="ID_WOTC_PHB24_FEAT_ALERT|ID_MHP_DM_FEAT_CREATIVE|ID_MHP_DM_FEAT_GAMBLER|ID_MHP_DM_FEAT_INDUSTRIOUS|ID_MHP_DM_FEAT_JINX|ID_WOTC_PHB24_FEAT_MAGIC_INITIATE|ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER|ID_MHP_DM_FEAT_SILVER_TONGUED|ID_WOTC_PHB24_FEAT_SKILLED|ID_MHP_DM_FEAT_TECHNICAL|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" />
+			<select type="Proficiency" name="Skill Proficiency (Amnesiac)" supports="Skill" number="2" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Aristocrat" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_ARISTOCRAT">
+		<description>
+			<p>Wealth and a family name taught you to work high society, whether or not you still belong to it. (p. 64)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Intelligence, Wisdom, Charisma</li>
+				<li><strong>Feat:</strong> Affluent, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Deception and Persuasion</li>
+				<li><strong>Tool Proficiency:</strong> Choose one kind of Gaming Set</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Fine Clothes, Fine Wine, Gaming Set (same as above), Log Keeper, Perfume, 9 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_AFFLUENT" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Affluent Feat, Deception and Persuasion Skills, Choose one kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<select type="Feat" name="Background Feat (Aristocrat)" supports="ID_MHP_DM_FEAT_AFFLUENT|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_AFFLUENT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (Aristocrat)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="Artist" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_ARTIST">
+		<description>
+			<p>Your art has cost you plenty, and you would never give it up. (p. 64)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Wisdom, Charisma</li>
+				<li><strong>Feat:</strong> Creative, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Acrobatics and Performance</li>
+				<li><strong>Tool Proficiency:</strong> Choose one kind of Musical Instrument or Painter’s Supplies</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Ink, Ink Pen, Musical Instrument or Painter’s Supplies (same as above), Paper (10 sheets), Traveler’s Clothes (casual), 6 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_CREATIVE" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Wisdom, Charisma, Creative Feat, Acrobatics and Performance Skills, Choose one kind of Musical Instrument or Painter’s Supplies</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_WIS_CHA" />
+			<select type="Feat" name="Background Feat (Artist)" supports="ID_MHP_DM_FEAT_CREATIVE|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_CREATIVE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (Artist)" supports="Musical Instrument||ID_PROFICIENCY_TOOL_PROFICIENCY_PAINTERS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Botanist" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_BOTANIST">
+		<description>
+			<p>Growing things fascinate you, from garden sprouts to alien flora. (p. 64)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Constitution, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Skilled, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Nature and Survival</li>
+				<li><strong>Tool Proficiency:</strong> Herbalism Kit</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Book (field guide), Herbalism Kit, 2 Pouches, Traveler’s Clothes (overalls), 17 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_SKILLED" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, Skilled Feat, Nature and Survival Skills, Herbalism Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<select type="Feat" name="Background Feat (Botanist)" supports="ID_WOTC_PHB24_FEAT_SKILLED|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+		</rules>
+	</element>
+
+	<element name="Exile" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_EXILE">
+		<description>
+			<p>Cast out of your homeworld or system, you have drifted among strangers ever since. (p. 65)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Constitution, Charisma</li>
+				<li><strong>Feat:</strong> Jinx, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Deception and Stealth</li>
+				<li><strong>Tool Proficiency:</strong> Choose Disguise Kit or Forgery Kit</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Disguise Kit or Forgery Kit (same as above), Igniter, Traveler’s Clothes, 18 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_JINX" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Charisma, Jinx Feat, Deception and Stealth Skills, Choose Disguise Kit or Forgery Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_CHA" />
+			<select type="Feat" name="Background Feat (Exile)" supports="ID_MHP_DM_FEAT_JINX|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_JINX" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (Exile)" supports="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT|ID_PROFICIENCY_TOOL_PROFICIENCY_FORGERY_KIT" />
+		</rules>
+	</element>
+
+	<element name="Galactic Colonist" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_GALACTIC_COLONIST">
+		<description>
+			<p>You grew up on the lawless Galactic Frontier, far from any help. (p. 65)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Constitution, Intelligence</li>
+				<li><strong>Feat:</strong> Industrious, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Survival and Technology</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Binoculars, Flashlight, Traveler’s Clothes (duster), Utility Axe, 18 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_INDUSTRIOUS" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Intelligence, Industrious Feat, Survival and Technology Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_INT" />
+			<select type="Feat" name="Background Feat (Galactic Colonist)" supports="ID_MHP_DM_FEAT_INDUSTRIOUS|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_INDUSTRIOUS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Haunted" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_HAUNTED">
+		<description>
+			<p>You contacted something vast and cosmic, and it left a mark on your soul. (p. 65)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Constitution, Intelligence, Charisma</li>
+				<li><strong>Feat:</strong> Jinx, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Arcana and Deception</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Bedroll, Book (mythology), 5 Flares, Map, Tent, Traveler’s Clothes, 14 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_JINX" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Charisma, Jinx Feat, Arcana and Deception Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_CHA" />
+			<select type="Feat" name="Background Feat (Haunted)" supports="ID_MHP_DM_FEAT_JINX|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_JINX" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Holo-Influencer" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_HOLO_INFLUENCER">
+		<description>
+			<p>You broadcast a polished version of your life to a devoted audience and want a bigger one. (p. 65)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Intelligence, Charisma</li>
+				<li><strong>Feat:</strong> Creative, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Data and Performance</li>
+				<li><strong>Tool Proficiency:</strong> Gaming Set (digital games)</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Costume, Fine Clothes, Mirror, Perfume, 20 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_CREATIVE" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Charisma, Creative Feat, Data and Performance Skills, Gaming Set (digital games)</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_CHA" />
+			<select type="Feat" name="Background Feat (Holo-Influencer)" supports="ID_MHP_DM_FEAT_CREATIVE|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_CREATIVE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_GAMING_SET_DIGITAL_GAMES" />
+		</rules>
+	</element>
+
+	<element name="Interpreter" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_INTERPRETER">
+		<description>
+			<p>You carry the nuances between cultures that a Universal Translator misses. (p. 66)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Intelligence, Wisdom, Charisma</li>
+				<li><strong>Feat:</strong> Silver-Tongued, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Insight and Performance</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Ink, Ink Pen, Fine Clothes, Log Keeper, Paper (10 sheets), 13 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_SILVER_TONGUED" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Silver-Tongued Feat, Insight and Performance Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<select type="Feat" name="Background Feat (Interpreter)" supports="ID_MHP_DM_FEAT_SILVER_TONGUED|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_SILVER_TONGUED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Lawyer" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_LAWYER">
+		<description>
+			<p>You know the statutes of several planets and how to argue around them. (p. 66)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Intelligence, Wisdom, Charisma</li>
+				<li><strong>Feat:</strong> Silver-Tongued, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Deception and Persuasion</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Book (legal reference), Fine Clothes, 10 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_SILVER_TONGUED" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Silver-Tongued Feat, Deception and Persuasion Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<select type="Feat" name="Background Feat (Lawyer)" supports="ID_MHP_DM_FEAT_SILVER_TONGUED|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_SILVER_TONGUED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Low-Worlder" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_LOW_WORLDER">
+		<description>
+			<p>Your planet never discovered faster-than-light travel, and the ’Verse astonishes you daily. (p. 66)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Constitution, Wisdom</li>
+				<li><strong>Feat:</strong> Skilled, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Athletics and Survival</li>
+				<li><strong>Tool Proficiency:</strong> Choose one kind of Artisan’s Tools</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Artisan’s Tools (same as above), Backpack, Rope, 10 Silver Pieces, Traveler’s Clothes, 29 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_SKILLED" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Skilled Feat, Athletics and Survival Skills, Choose one kind of Artisan’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<select type="Feat" name="Background Feat (Low-Worlder)" supports="ID_WOTC_PHB24_FEAT_SKILLED|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (Low-Worlder)" supports="Tool, Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Medic" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_MEDIC">
+		<description>
+			<p>You have patched up patients of every anatomy, and lost a few. (p. 66)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Constitution, Wisdom</li>
+				<li><strong>Feat:</strong> Skilled, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Insight and Medicine</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Healer’s Kit, 2 Hypodermic Needles, Log Keeper, Traveler’s Clothes (scrubs), 32 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_SKILLED" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Wisdom, Skilled Feat, Insight and Medicine Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_WIS" />
+			<select type="Feat" name="Background Feat (Medic)" supports="ID_WOTC_PHB24_FEAT_SKILLED|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Mercenary" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_MERCENARY">
+		<description>
+			<p>Carrying a blaster for pay has been long stretches of boredom and short bursts of violence. (p. 66)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Dexterity, Constitution</li>
+				<li><strong>Feat:</strong> Savage Attacker, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Acrobatics and Athletics</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Bandolier, Igniter, Tactical Vest, Traveler’s Clothes (fatigues), Utility Axe, 15 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Constitution, Savage Attacker Feat, Acrobatics and Athletics Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_CON" />
+			<select type="Feat" name="Background Feat (Mercenary)" supports="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Miner" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_MINER">
+		<description>
+			<p>Cracking asteroids with worn-out machinery made you strong and stubborn. (p. 67)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Constitution, Wisdom</li>
+				<li><strong>Feat:</strong> Industrious, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Athletics and Technology</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) 2 Flashlights, Rope, Shovel, Traveler’s Clothes (overalls), 25 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_INDUSTRIOUS" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Industrious Feat, Athletics and Technology Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<select type="Feat" name="Background Feat (Miner)" supports="ID_MHP_DM_FEAT_INDUSTRIOUS|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_INDUSTRIOUS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Programmer" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_PROGRAMMER">
+		<description>
+			<p>Long nights at an Arcane Terminal taught you to think the way machines do. (p. 67)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Technical, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Data and Investigation</li>
+				<li><strong>Tool Proficiency:</strong> Gaming Set (digital games)</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Krash (6 cans), Interface Rig, Traveler’s Clothes (hoodie), 22 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_TECHNICAL" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Wisdom, Technical Feat, Data and Investigation Skills, Gaming Set (digital games)</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_WIS" />
+			<select type="Feat" name="Background Feat (Programmer)" supports="ID_MHP_DM_FEAT_TECHNICAL|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_TECHNICAL" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_GAMING_SET_DIGITAL_GAMES" />
+		</rules>
+	</element>
+
+	<element name="Salvager" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_SALVAGER">
+		<description>
+			<p>You strip derelict ships for parts and know when one is too quiet. (p. 67)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Gambler, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Perception and Technology</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Backpack, Crowbar, Flashlight, Traveler’s Clothes (jumpsuit), Wrenchinator, 4 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_GAMBLER" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Intelligence, Wisdom, Gambler Feat, Perception and Technology Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_INT_WIS" />
+			<select type="Feat" name="Background Feat (Salvager)" supports="ID_MHP_DM_FEAT_GAMBLER|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_GAMBLER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Scoundrel" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_SCOUNDREL">
+		<description>
+			<p>Megacity streets taught you to survive on quick fingers and luck. (p. 68)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Constitution, Charisma</li>
+				<li><strong>Feat:</strong> Gambler, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Sleight of Hand and Stealth</li>
+				<li><strong>Tool Proficiency:</strong> Thieves’ Tools</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Dagger, 2 Pouches, Thieves’ Tools, Traveler’s Clothes (streetwear), 20 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_GAMBLER" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Charisma, Gambler Feat, Sleight of Hand and Stealth Skills, Thieves’ Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_CHA" />
+			<select type="Feat" name="Background Feat (Scoundrel)" supports="ID_MHP_DM_FEAT_GAMBLER|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_GAMBLER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Security Guard" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_SECURITY_GUARD">
+		<description>
+			<p>You spent years at a guard post waiting for something to happen. (p. 68)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Constitution, Charisma</li>
+				<li><strong>Feat:</strong> Alert, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Athletics and Intimidation</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Book (magazine), Holster, Manacles, Traveler’s Clothes (uniform), 20 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_ALERT" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Charisma, Alert Feat, Athletics and Intimidation Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_CHA" />
+			<select type="Feat" name="Background Feat (Security Guard)" supports="ID_WOTC_PHB24_FEAT_ALERT|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_ALERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Sleuth" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_SLEUTH">
+		<description>
+			<p>Detective, private eye or fixer, you still chase the cases that got away. (p. 68)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Constitution, Intelligence</li>
+				<li><strong>Feat:</strong> Alert, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Insight and Investigation</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Binoculars, Crowbar, Flashlight, Igniter, Log Keeper, Traveler’s Clothes (trenchcoat), 18 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_ALERT" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Intelligence, Alert Feat, Insight and Investigation Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_INT" />
+			<select type="Feat" name="Background Feat (Sleuth)" supports="ID_WOTC_PHB24_FEAT_ALERT|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_ALERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Spacer" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_SPACER">
+		<description>
+			<p>Hauling cargo across the ’Verse made starships your home. (p. 68)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Strength, Dexterity, Wisdom</li>
+				<li><strong>Feat:</strong> Alert, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Perception and Piloting</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Flashlight, Omnitool, Traveler’s Clothes (jumpsuit), Vent Tape, Wristwatch, 28 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_WOTC_PHB24_FEAT_ALERT" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Wisdom, Alert Feat, Perception and Piloting Skills</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_WIS" />
+			<select type="Feat" name="Background Feat (Spacer)" supports="ID_WOTC_PHB24_FEAT_ALERT|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_WOTC_PHB24_FEAT_ALERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="Technologist" type="Background" source="Dark Matter" id="ID_MHP_DM_BACKGROUND_TECHNOLOGIST">
+		<description>
+			<p>Your workbench is never clear, and your next invention is always half built. (p. 68)</p>
+			<ul class="unstyled">
+				<li><strong>Ability Scores:</strong> Dexterity, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Technical, or a Species feat you qualify for</li>
+				<li><strong>Skill Proficiencies:</strong> Arcana and Technology</li>
+				<li><strong>Tool Proficiency:</strong> Gaming Set (digital games)</li>
+				<li><strong>Equipment:</strong> Choose A or B: (A) Interface Rig, Omnitool, Traveler’s Clothes (overalls), Vent Tape, 13 CR; or (B) 50 CR</li>
+			</ul>
+			<div class="reference">
+				<div element="ID_MHP_DM_FEAT_TECHNICAL" />
+			</div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Wisdom, Technical Feat, Arcana and Technology Skills, Gaming Set (digital games)</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_WIS" />
+			<select type="Feat" name="Background Feat (Technologist)" supports="ID_MHP_DM_FEAT_TECHNICAL|ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER|ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE|ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN|ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD|ID_MHP_DM_FEAT_GNOME_TECHNOPATH|ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN|ID_MHP_DM_FEAT_HUMAN_PRODIGY|ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT|ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD|ID_MHP_DM_FEAT_SKATHARI_EXOMORPH|ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND|ID_MHP_DM_FEAT_VECT_UPGRADED|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS" default="ID_MHP_DM_FEAT_TECHNICAL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_GAMING_SET_DIGITAL_GAMES" />
+		</rules>
+	</element>
+
+</elements>

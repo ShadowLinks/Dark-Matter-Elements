@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Martyr</name>
+		<description>The Martyr class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-martyr.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-martyr.xml" />
+		</update>
+	</info>
+
+	<element name="Martyr" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_MARTYR">
+		<description>
+			<p>Chosen by the gods to die for a cause, Martyrs turn their own pain into divine power. (Class Update, p. 96)</p>
+			<div class="sidebar">
+				<h5>CORE MARTYR TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Strength or Dexterity, and Wisdom</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D12 per Martyr level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Strength and Wisdom</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Martyr list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple and Martial weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor and Shields</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A, B or C:</i> (A) Chain Shirt, Shield, Longsword, 6 Javelins, Holy Symbol, Priest’s Pack and 54 GP; (B) Studded Leather Armor, 2 Daggers, 2 Shortswords, Longbow, 20 Arrows, Quiver, Holy Symbol, Priest’s Pack and 11 GP; or (C) 170 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ARMOR_OF_FAITH" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SPELLCASTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_WEAPON_MASTERY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MIRACULOUS_HEALING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_REPRISAL" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MARTYR_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE_FOE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_DIVINE_RESPITE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_UNDYING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_IMPROVED_SACRIFICIAL_STRIKE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MARCH_UNTO_DESTINY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_MARTYR_FINAL_MARTYRDOM" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Divine Champion Fated to Die</set>
+			<set name="hd">d12</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_MARTYR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_STRENGTH" requirements="!ID_MHP_CLS_MULTICLASS_MARTYR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_WISDOM" requirements="!ID_MHP_CLS_MULTICLASS_MARTYR" />
+			<select type="Proficiency" name="Skill Proficiency (Martyr)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_RELIGION|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_MARTYR" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ARMOR_OF_FAITH" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SPELLCASTING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MIRACULOUS_HEALING" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_REPRISAL" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MARTYR_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE_FOE" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_DIVINE_RESPITE" level="9" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_UNDYING" level="10" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_IMPROVED_SACRIFICIAL_STRIKE" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MARCH_UNTO_DESTINY" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_FINAL_MARTYRDOM" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_MARTYR">
+			<prerequisite>Strength 13 or Dexterity 13, and Wisdom 13</prerequisite>
+			<requirements>(([str:13]||[dex:13]),[wis:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, Light armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Armor of Faith" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ARMOR_OF_FAITH">
+		<description>
+			<p>Choose Anointed Armor or Unarmored Defense (p. 98).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Armor of Faith" supports="MHP Armor of Faith" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SPELLCASTING">
+		<description>
+			<p>You cast Martyr spells with your own life force, using Wisdom and a Holy Symbol as a focus. To cast a level 1+ Martyr spell, choose a slot level up to your maximum and take the listed Radiant damage, which also spends one spell use. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+			<p class="indent"><b>Damage by slot level:</b> level 1: 5; level 2: 10; level 3: 20; level 4: 30; level 5: 45. Your maximum slot level is 1, rising to 2 at Martyr level 5, 3 at 9, 4 at 13 and 5 at 17.</p>
+			<p class="indent">Damage from your Martyr features never forces a Concentration save. You can’t regain HP from spells you cast. After a Long Rest, you can swap one prepared spell (p. 98).</p>
+		</description>
+		<sheet usage="{{martyr spells:usage}}/Long Rest" alt="Spellcasting">
+			<description>Cast Martyr spells by taking Radiant damage: 5 for a level 1 slot. It bypasses Temporary HP and Resistance and doesn’t threaten Concentration. You can’t heal yourself with your spells.</description>
+			<description level="5">Cast Martyr spells by taking Radiant damage: level 1: 5, 2: 10. It bypasses Temporary HP and Resistance and doesn’t threaten Concentration. You can’t heal yourself with your spells.</description>
+			<description level="9">Cast Martyr spells by taking Radiant damage: level 1: 5, 2: 10, 3: 20. It bypasses Temporary HP and Resistance and doesn’t threaten Concentration. You can’t heal yourself with your spells.</description>
+			<description level="13">Cast Martyr spells by taking Radiant damage: level 1: 5, 2: 10, 3: 20, 4: 30. It bypasses Temporary HP and Resistance and doesn’t threaten Concentration. You can’t heal yourself with your spells.</description>
+			<description level="17">Cast Martyr spells by taking Radiant damage: level 1: 5, 2: 10, 3: 20, 4: 30, 5: 45. It bypasses Temporary HP and Resistance and doesn’t threaten Concentration. You can’t heal yourself with your spells.</description>
+		</sheet>
+		<spellcasting name="Martyr" ability="Wisdom" allowReplace="true">
+			<list>Martyr</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<stat name="martyr spells:usage" value="2" level="1" bonus="base" />
+			<stat name="martyr spells:usage" value="3" level="3" bonus="base" />
+			<stat name="martyr spells:usage" value="6" level="5" bonus="base" />
+			<stat name="martyr spells:usage" value="7" level="7" bonus="base" />
+			<stat name="martyr spells:usage" value="9" level="9" bonus="base" />
+			<stat name="martyr spells:usage" value="10" level="11" bonus="base" />
+			<stat name="martyr spells:usage" value="11" level="13" bonus="base" />
+			<stat name="martyr spells:usage" value="12" level="15" bonus="base" />
+			<stat name="martyr spells:usage" value="14" level="17" bonus="base" />
+			<stat name="martyr spells:usage" value="15" level="19" bonus="base" />
+			<select type="Spell" name="Spell (Martyr 1)" supports="Martyr,1" level="1" number="2" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 2)" supports="Martyr,1" level="2" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 3)" supports="Martyr,1" level="3" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 4)" supports="Martyr,1" level="4" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 5)" supports="Martyr,(1||2)" level="5" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 7)" supports="Martyr,(1||2)" level="7" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 9)" supports="Martyr,(1||2||3)" level="9" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 11)" supports="Martyr,(1||2||3)" level="11" number="2" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 13)" supports="Martyr,(1||2||3||4)" level="13" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 15)" supports="Martyr,(1||2||3||4)" level="15" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 17)" supports="Martyr,(1||2||3||4||5)" level="17" number="2" spellcasting="Martyr" />
+			<select type="Spell" name="Spell (Martyr 19)" supports="Martyr,(1||2||3||4||5)" level="19" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons, and change your choices after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Martyr 1)" supports="Weapon Mastery" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Miraculous Healing" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MIRACULOUS_HEALING">
+		<description>
+			<p>As a Bonus Action, spend and roll Hit Point Dice, regaining the total plus your Constitution modifier for each die. You can spend one die, or up to half your Martyr level (round down).</p>
+		</description>
+		<sheet action="Bonus Action" alt="Miraculous Healing">
+			<description>Spend up to {{miraculous healing:dice}} Hit Point Dice. Regain the total + {{constitution:modifier}} per die.</description>
+		</sheet>
+		<rules>
+			<stat name="miraculous healing:dice" value="level:martyr:half" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Reprisal" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_REPRISAL">
+		<description>
+			<p>When a creature you can see within 5 feet damages you, you can use a Reaction to halve the damage and deal it 1d6 Necrotic or Radiant damage. This becomes 2d6 at Martyr level 5, 3d6 at 11 and 4d6 at 17.</p>
+		</description>
+		<sheet action="Reaction" alt="Reprisal">
+			<description>When a creature you can see within 5 ft. damages you, halve the damage and deal it {{reprisal:dice}}d6 Necrotic or Radiant damage.</description>
+		</sheet>
+		<rules>
+			<stat name="reprisal:dice" value="1" level="2" bonus="base" />
+			<stat name="reprisal:dice" value="2" level="5" bonus="base" />
+			<stat name="reprisal:dice" value="3" level="11" bonus="base" />
+			<stat name="reprisal:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Sacrifice" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE">
+		<description>
+			<p><b><i>Sacrificial Strike.</i></b> When you damage a creature with a Melee weapon or Unarmed Strike, you can use a Bonus Action to take 5 Radiant damage and deal it 10 extra Radiant damage.</p>
+			<p class="indent"><b><i>Sacrificial Skill.</i></b> Once per turn when you fail a D20 Test, you can take 10 Radiant damage to add 5 to the roll. If it still fails, you take no damage.</p>
+			<p class="indent">This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet alt="Sacrifice">
+			<description>Sacrificial Strike (Bonus Action): after a melee weapon or Unarmed hit, take 5 Radiant to deal +10 Radiant. Sacrificial Skill (1/Turn): when you fail a D20 Test, take 10 Radiant for +5; no damage if it still fails.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Martyr Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MARTYR_SUBCLASS">
+		<description>
+			<p>You choose a Martyr subclass, which grants features at later Martyr levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Martyr Subclass" supports="MHP Martyr Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Martyr levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Martyr 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Martyr 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Martyr 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Martyr 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Sacrifice Foe" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE_FOE">
+		<description>
+			<p>If an attack or damage roll improved by Sacrifice drops an enemy to 0 HP, you don’t take the Radiant damage.</p>
+		</description>
+		<sheet alt="Sacrifice Foe">
+			<description>If a Sacrifice-improved attack drops an enemy to 0 HP, you take no Radiant damage from it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Divine Respite" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_DIVINE_RESPITE">
+		<description>
+			<p>When you finish a Short Rest, regain up to 3 spent Hit Point Dice (6 at Martyr level 13, 10 at 17). Once per Long Rest.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Divine Respite">
+			<description>When you finish a Short Rest, regain up to {{divine respite:dice}} spent Hit Point Dice.</description>
+		</sheet>
+		<rules>
+			<stat name="divine respite:dice" value="3" level="9" bonus="base" />
+			<stat name="divine respite:dice" value="6" level="13" bonus="base" />
+			<stat name="divine respite:dice" value="10" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Undying" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_UNDYING">
+		<description>
+			<p>When reduced to 0 HP but not killed outright, you can drop to 1 HP instead and immediately use Miraculous Healing, no action required. Once per Long Rest.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Undying">
+			<description>When reduced to 0 HP but not killed, drop to 1 HP and use Miraculous Healing at once.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Improved Sacrificial Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_IMPROVED_SACRIFICIAL_STRIKE">
+		<description>
+			<p>You can take 10 Radiant damage for Sacrificial Strike to deal 20 extra. From Martyr level 17, the first one on each of your turns needs no Bonus Action.</p>
+		</description>
+		<sheet alt="Improved Sacrificial Strike">
+			<description>Sacrificial Strike: you can take 10 Radiant to deal +20 Radiant.</description>
+			<description level="17">Sacrificial Strike: you can take 10 Radiant to deal +20 Radiant. The first each turn needs no Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: March Unto Destiny" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_MARCH_UNTO_DESTINY">
+		<description>
+			<p>You don’t need food or drink, and are immune to the Paralyzed, Petrified and Stunned conditions.</p>
+		</description>
+		<sheet alt="March Unto Destiny">
+			<description>No need for food or drink. Immune to Paralyzed, Petrified and Stunned.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Martyr 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Final Martyrdom" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_FINAL_MARTYRDOM">
+		<description>
+			<p>As a Magic action, gain these benefits for 10 minutes, after which you die. Only a Cleric’s Divine Intervention can prevent it, and nothing can bring you back.</p>
+			<p class="indent">You have Advantage on all D20 Tests; immunity to all damage and to every condition except Grappled, Invisible, Prone and Unconscious; and one casting of <i>Wish</i> without a slot or its usual stress.</p>
+		</description>
+		<sheet action="Magic Action" alt="Final Martyrdom">
+			<description>For 10 minutes: Advantage on D20 Tests; immune to all damage and conditions (except Grappled, Invisible, Prone, Unconscious); cast Wish once without stress. Then you die permanently.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WISH" />
+		</rules>
+	</element>
+
+	<element name="Anointed Armor" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ARMOR_OF_FAITH_ANOINTED_ARMOR">
+		<supports>MHP Armor of Faith</supports>
+		<description>
+			<p>You have training with Medium armor. While wearing armor, you can add your Wisdom modifier to your AC in place of your Dexterity modifier.</p>
+		</description>
+		<sheet>
+			<description>While wearing armor, you can add WIS ({{wisdom:modifier}}) to AC instead of DEX. Adjust your AC by hand.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+		</rules>
+	</element>
+
+	<element name="Unarmored Defense (Martyr)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_ARMOR_OF_FAITH_UNARMORED_DEFENSE">
+		<supports>MHP Armor of Faith</supports>
+		<description>
+			<p>Without armor, your base AC is 10 + Dexterity modifier + Wisdom modifier. You can use a Shield.</p>
+		</description>
+		<sheet>
+			<description>Without armor, your base AC is {{ac:unarmored defense martyr}}. You can use a Shield.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:unarmored defense martyr" value="10" bonus="base" />
+			<stat name="ac:unarmored defense martyr" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:unarmored defense martyr" value="wisdom:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:unarmored defense martyr" bonus="calculation" equipped="[armor:none]" alt="Unarmored Defense (Martyr)" />
+		</rules>
+	</element>
+
+</elements>

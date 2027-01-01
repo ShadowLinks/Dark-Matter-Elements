@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Hologrammer</name>
+		<description>The Hologrammer Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-hologrammer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-hologrammer.xml" />
+		</update>
+	</info>
+
+	<element name="Hologrammer" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_HOLOGRAMMER">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>You baffle enemies with photorealistic holograms. (p. 81)</p>
+			<p class="flavor">Master of holographic distraction</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_HOLOGRAM_PROJECTOR" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_ILLUSORY_DECOY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_DAZZLING_DEVICES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_HOLOGRAPHIC_BURST" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_COGNITOHAZARD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_HOLOGRAM_PROJECTOR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_ILLUSORY_DECOY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_DAZZLING_DEVICES" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_HOLOGRAPHIC_BURST" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_COGNITOHAZARD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hologram Projector" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_HOLOGRAM_PROJECTOR">
+		<description>
+			<p>You have Hologram points equal to your Gadgeteer level, regained on a Long Rest. While holding the projector, spend points to cast these spells from it, using Intelligence:</p>
+			<p class="indent"><b>Level 3 (1 point):</b> <i>Color Spray, Silent Image</i></p>
+			<p class="indent"><b>Level 5 (2 points):</b> <i>Blur, Invisibility</i></p>
+			<p class="indent"><b>Level 9 (3 points):</b> <i>Hypnotic Pattern, Major Image</i></p>
+			<p class="indent"><b>Level 13 (4 points):</b> <i>Greater Invisibility, Hallucinatory Terrain</i></p>
+			<p class="indent"><b>Level 17 (5 points):</b> <i>Mislead, Seeming</i></p>
+		</description>
+		<sheet usage="{{level:gadgeteer}}/Long Rest" alt="Hologram Projector">
+			<description>Cast with INT while holding the projector. Points: 1: Color Spray, Silent Image.</description>
+			<description level="5">Cast with INT while holding the projector. Points: 1: Color Spray, Silent Image; 2: Blur, Invisibility.</description>
+			<description level="9">Cast with INT while holding the projector. Points: 1: Color Spray, Silent Image; 2: Blur, Invisibility; 3: Hypnotic Pattern, Major Image.</description>
+			<description level="13">Cast with INT while holding the projector. Points: 1: Color Spray, Silent Image; 2: Blur, Invisibility; 3: Hypnotic Pattern, Major Image; 4: Greater Invisibility, Hallucinatory Terrain.</description>
+			<description level="17">Cast with INT while holding the projector. Points: 1: Color Spray, Silent Image; 2: Blur, Invisibility; 3: Hypnotic Pattern, Major Image; 4: Greater Invisibility, Hallucinatory Terrain; 5: Mislead, Seeming.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COLOR_SPRAY" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENT_IMAGE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLUR" level="5" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="5" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN" level="9" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE" level="9" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" level="13" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN" level="13" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISLEAD" level="17" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEEMING" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Illusory Decoy" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_ILLUSORY_DECOY">
+		<description>
+			<p>As a Bonus Action, create a duplicate that mirrors you for 10 minutes. When an attack roll hits you, roll a d6: on a 3 or higher it hits and destroys the duplicate instead. Once per Short or Long Rest, or spend 2 Hologram points to restore it.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Illusory Decoy">
+			<description>A decoy lasts 10 minutes. When an attack hits you, roll a d6: on 3+ it destroys the decoy instead. 2 Hologram points restore this.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Dazzling Devices" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_DAZZLING_DEVICES">
+		<description>
+			<p>You gain the Flashbang and Invisibomb Magic Item Gadgets as extras. When you take the Attack action, you can replace one attack with throwing either.</p>
+		</description>
+		<sheet alt="Dazzling Devices">
+			<description>Replace one attack with throwing a Flashbang or Invisibomb.</description>
+		</sheet>
+		<rules>
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_FLASHBANG" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_INVISIBOMB" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Holographic Burst" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_HOLOGRAPHIC_BURST">
+		<description>
+			<p>When your Illusory Decoy is destroyed, you can use a Reaction and 2 Hologram points to deal 2d8 Radiant damage to the attacker and create a new decoy.</p>
+		</description>
+		<sheet action="Reaction" alt="Holographic Burst">
+			<description>When your decoy is destroyed, spend 2 Hologram points to deal 2d8 Radiant damage to the attacker and create a new decoy.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Cognitohazard" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_HOLOGRAMMER_COGNITOHAZARD">
+		<description>
+			<p>While Concentrating on <i>Hypnotic Pattern</i>, <i>Major Image</i>, <i>Mislead</i> or <i>Silent Image</i>, you can replace one attack to have the illusion strike a creature you can see within 30 feet of it. The target makes a Wisdom save against your Gadget save DC, taking Psychic damage equal to 3d6 + half your Gadgeteer level, with Disadvantage on its next save before your next turn ends. On a success it takes half damage only.</p>
+		</description>
+		<sheet alt="Cognitohazard">
+			<description>While Concentrating on Hypnotic Pattern, Major Image, Mislead or Silent Image, replace one attack: a creature within 30 ft. of the image makes a WIS save (DC {{gadget:dc}}), taking 3d6 + {{level:gadgeteer:half}} Psychic damage and Disadvantage on its next save, or half damage only.</description>
+		</sheet>
+	</element>
+
+</elements>

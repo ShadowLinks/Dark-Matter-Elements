@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Origin Feats</name>
+		<description>Origin feats from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-feats-origin.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-origin.xml" />
+		</update>
+	</info>
+
+	<element name="Affluent" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_AFFLUENT">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Heirloom.</i></b> You gain an Uncommon magic item of the GM’s choice. A Bag of Holding or Cloak of Protection is suggested.</p>
+			<p class="indent"><b><i>Stipend.</i></b> You gain 100 CR now, and 100 CR each time you gain a character level. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet>
+			<description>You own an heirloom Uncommon magic item chosen by the GM, and gain 100 CR each time you gain a level.</description>
+		</sheet>
+	</element>
+
+	<element name="Creative" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_CREATIVE">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Innovation.</i></b> When you roll a 20 on the d20 for an ability check, you gain Heroic Inspiration. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Double Inspiration.</i></b> You can hold two instances of Heroic Inspiration, but use only one per roll. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet>
+			<description>Gain Heroic Inspiration when you roll a 20 on an ability check (1/Short Rest). You can hold two instances, using one per roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Gambler" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_GAMBLER">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Gaming Sets.</i></b> You are proficient with all Gaming Sets and have Advantage on ability checks for games of chance.</p>
+			<p class="indent"><b><i>Losing Streak.</i></b> Track each d20 you roll for a D20 Test, in order, including both dice of Advantage or Disadvantage. After three or more results of 9 or lower in a row, you can turn the latest d20 into a 20 (an attack doesn’t become a Critical Hit). Then discard your record. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet>
+			<description>Advantage on checks for games of chance. Losing Streak: after three or more d20 results of 9 or lower in a row, turn the latest into a 20 (not a Critical Hit), then reset the count.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DICE_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DRAGONCHESS_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_PLAYING_CARD_SET" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_THREE_DRAGON_ANTE_SET" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_GAMING_SET_DIGITAL_GAMES" />
+		</rules>
+	</element>
+
+	<element name="Industrious" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_INDUSTRIOUS">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Hardworking.</i></b> Choose a skill you are proficient in. When you fail a check with it, you can add 1d6, which may turn it into a success. Uses equal your Proficiency Bonus, regained on a Long Rest. You can change the skill when you gain a level.</p>
+			<p class="indent"><b><i>Strong Core.</i></b> Advantage on saves to avoid Exhaustion. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you fail a check with your chosen skill, add 1d6 to it. Always: Advantage on saves to avoid Exhaustion.</description>
+		</sheet>
+	</element>
+
+	<element name="Jinx" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_JINX">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Mutual Misery.</i></b> When you roll a 1 on a D20 Test, a creature you can see within 60 feet has Disadvantage on its next D20 Test within 1 minute.</p>
+			<p class="indent"><b><i>Unlucky Number.</i></b> When an enemy rolls a 13 on the d20 for an attack against you or a save against your spell, the roll becomes a 1. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet>
+			<description>When you roll a 1 on a D20 Test, a creature within 60 ft. has Disadvantage on its next D20 Test within 1 minute. An enemy’s d20 roll of 13 on an attack against you or a save against your spell becomes a 1.</description>
+		</sheet>
+	</element>
+
+	<element name="Silver-Tongued" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_SILVER_TONGUED">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Argumentative.</i></b> You can use Intelligence, Wisdom or Charisma for Persuasion checks.</p>
+			<p class="indent"><b><i>Diplomatic.</i></b> When you take the Influence action, treat Hostile creatures as Indifferent and Indifferent ones as Friendly.</p>
+			<p class="indent"><b><i>Polyglot.</i></b> You learn three languages. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet>
+			<description>Use INT, WIS or CHA for Persuasion. When you Influence, treat Hostile creatures as Indifferent and Indifferent ones as Friendly.</description>
+		</sheet>
+		<rules>
+			<select type="Language" name="Language (Silver-Tongued)" supports="Standard||Exotic" number="3" />
+		</rules>
+	</element>
+
+	<element name="Technical" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_TECHNICAL">
+		<supports>Origin</supports>
+		<description>
+			<p><b><i>Cantrip Device.</i></b> You build a device that casts one Wizard cantrip that deals no damage. After a Long Rest you can build a new one with a different cantrip, which ends the old one. Choose Intelligence, Wisdom or Charisma as its ability.</p>
+			<p class="indent"><b><i>Mind Over Matter.</i></b> Choose a skill. You can use Intelligence for checks with it. You can change the skill when you gain a level. (p. 143)</p>
+			<p class="flavor">Origin Feat</p>
+		</description>
+		<sheet>
+			<description>Your device casts one nondamaging Wizard cantrip (INT, WIS or CHA); change it after a Long Rest. You can use INT for checks with one chosen skill.</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Device Cantrip (Technical)" supports="ID_WOTC_PHB24_SPELL_BLADE_WARD|ID_WOTC_PHB24_SPELL_DANCING_LIGHTS|ID_WOTC_PHB24_SPELL_ELEMENTALISM|ID_WOTC_PHB24_SPELL_FRIENDS|ID_WOTC_PHB24_SPELL_LIGHT|ID_WOTC_PHB24_SPELL_MAGE_HAND|ID_WOTC_PHB24_SPELL_MENDING|ID_WOTC_PHB24_SPELL_MESSAGE|ID_WOTC_PHB24_SPELL_MINOR_ILLUSION|ID_WOTC_PHB24_SPELL_PRESTIDIGITATION|ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+</elements>

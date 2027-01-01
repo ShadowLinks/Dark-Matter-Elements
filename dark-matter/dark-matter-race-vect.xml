@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vect</name>
+		<description>The Vect species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-vect.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-vect.xml" />
+		</update>
+	</info>
+
+	<element name="Vect" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_VECT">
+		<description>
+			<p>Living machines with reconfigurable bodies and logical minds. (p. 54)</p>
+			<h5>VECT TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Construct</li>
+				<li><strong>Size:</strong> Medium (4–7 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_VECT_CONSTRUCT_ANATOMY" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_VECT_INFLEXIBLE_MIND" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_VECT_RECONFIGURABLE_ABILITY_SCORES" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_VECT_CONSTRUCT_GRAFTS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Vect)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Vect)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Vect)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_CONSTRUCT" />
+			<grant type="Vision" id="ID_MHP_DM_VISION_THERMALSIGHT" />
+			<stat name="thermalsight:range" value="60" bonus="base" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_VECT_CONSTRUCT_ANATOMY" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_VECT_INFLEXIBLE_MIND" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_VECT_RECONFIGURABLE_ABILITY_SCORES" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_VECT_CONSTRUCT_GRAFTS" />
+		</rules>
+	</element>
+
+	<element name="Construct Anatomy" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_VECT_CONSTRUCT_ANATOMY">
+		<description>
+			<p>Dehydration, malnutrition and suffocation don’t give you Exhaustion. You don’t sleep, and magic can’t make you. A Long Rest takes you 4 motionless, conscious hours.</p>
+		</description>
+		<sheet>
+			<description>No Exhaustion from dehydration, malnutrition or suffocation. Magic can’t put you to sleep. Long Rest takes 4 conscious hours.</description>
+		</sheet>
+	</element>
+
+	<element name="Inflexible Mind" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_VECT_INFLEXIBLE_MIND">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Charmed condition.</p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end Charmed.</description>
+		</sheet>
+	</element>
+
+	<element name="Reconfigurable Ability Scores" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_VECT_RECONFIGURABLE_ABILITY_SCORES">
+		<description>
+			<p>After a Long Rest, you can swap two of your ability scores. They revert when you use this again or increase either score.</p>
+			<p class="indent">Aurora can’t swap scores automatically; edit your base scores by hand.</p>
+		</description>
+		<sheet usage="Long Rest">
+			<description>After a Long Rest, swap two ability scores until you use this again or increase either one.</description>
+		</sheet>
+	</element>
+
+	<element name="Construct Grafts" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_VECT_CONSTRUCT_GRAFTS">
+		<description>
+			<p>You can install a Construct graft on yourself with the Utilize action, and lose no Hit Points or Hit Point Dice for the first graft in a body slot.</p>
+			<p class="indent">You start with <b>Embedded Armor</b> in the External slot: your base AC is 13 + Dexterity modifier. You can wear armor over it and use either AC, and a Shield still works.</p>
+		</description>
+		<sheet>
+			<description>Install Construct grafts on yourself with a Utilize action, without the usual HP or Hit Die loss. Embedded Armor (External slot): base AC {{ac:embedded armor}}; armor can go over it, using either AC.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:embedded armor" value="13" bonus="base" />
+			<stat name="ac:embedded armor" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:embedded armor" bonus="calculation" equipped="[armor:none]" alt="Embedded Armor" />
+		</rules>
+	</element>
+
+</elements>

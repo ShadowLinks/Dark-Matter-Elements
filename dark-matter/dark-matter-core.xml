@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Core</name>
+		<description>Skills, languages, senses and the spells the origins need.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-core.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-core.xml" />
+		</update>
+	</info>
+
+	<element name="Data" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA">
+		<description>
+			<p>Intelligence (Data). Working with computers and information systems, including Hacking.</p>
+			<p class="indent">Aurora can’t add a line to its built-in skill list, so the modifier appears with your features.</p>
+		</description>
+		<rules>
+			<stat name="dark matter data" value="intelligence:modifier" bonus="ability" />
+			<stat name="dark matter data" value="proficiency" bonus="proficiency" />
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_SKILL_DATA" requirements="!ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+		</rules>
+	</element>
+
+	<element name="Data" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA_CHOICE">
+		<supports>Skill, Intelligence, Bard, PHB24 Rogue, Sorcerer, Warlock, PHB24 Wizard</supports>
+		<requirements>ID_MHP_DM_OPTION_FUTURISTIC_SKILLS</requirements>
+		<description>
+			<p>Intelligence (Data). Working with computers and information systems, including Hacking.</p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+		</rules>
+	</element>
+
+	<element name="Data" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_FEATURE_SKILL_DATA">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence (Data) modifier.</p>
+		</description>
+		<sheet alt="Intelligence (Data)">
+			<description>Your bonus for checks using this skill is {{dark matter data}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Expertise (Data)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_DATA">
+		<supports>Expertise, Skill Expertise, ID_INTERNAL_SUPPORT_EXPERTISE</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_SKILL_DATA</requirements>
+		<description>
+			<p>Your Proficiency Bonus is doubled for Data checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dark matter data" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Skill Expertise (Data)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_EXPERTISE_DATA">
+		<supports>Expertise, Skill, ID_INTERNAL_SUPPORT_EXPERTISE</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_SKILL_DATA</requirements>
+		<description>
+			<p>Your Proficiency Bonus is doubled for Data checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_DATA" />
+		</rules>
+	</element>
+
+	<element name="Piloting" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING">
+		<description>
+			<p>Dexterity (Piloting). Flying and steering ships, mecha and other craft.</p>
+			<p class="indent">Aurora can’t add a line to its built-in skill list, so the modifier appears with your features.</p>
+		</description>
+		<rules>
+			<stat name="dark matter piloting" value="dexterity:modifier" bonus="ability" />
+			<stat name="dark matter piloting" value="proficiency" bonus="proficiency" />
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_SKILL_PILOTING" requirements="!ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+		</rules>
+	</element>
+
+	<element name="Piloting" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE">
+		<supports>Skill, Dexterity, Barbarian, Bard, PHB24 Fighter, Monk, Paladin, Ranger, PHB24 Rogue, Sorcerer, Warlock, PHB24 Wizard</supports>
+		<requirements>ID_MHP_DM_OPTION_FUTURISTIC_SKILLS</requirements>
+		<description>
+			<p>Dexterity (Piloting). Flying and steering ships, mecha and other craft.</p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" />
+		</rules>
+	</element>
+
+	<element name="Piloting" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_FEATURE_SKILL_PILOTING">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity (Piloting) modifier.</p>
+		</description>
+		<sheet alt="Dexterity (Piloting)">
+			<description>Your bonus for checks using this skill is {{dark matter piloting}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Expertise (Piloting)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_PILOTING">
+		<supports>Expertise, Skill Expertise, ID_INTERNAL_SUPPORT_EXPERTISE</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_SKILL_PILOTING</requirements>
+		<description>
+			<p>Your Proficiency Bonus is doubled for Piloting checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dark matter piloting" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Skill Expertise (Piloting)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_EXPERTISE_PILOTING">
+		<supports>Expertise, Skill, ID_INTERNAL_SUPPORT_EXPERTISE</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_SKILL_PILOTING</requirements>
+		<description>
+			<p>Your Proficiency Bonus is doubled for Piloting checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_PILOTING" />
+		</rules>
+	</element>
+
+	<element name="Technology" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY">
+		<description>
+			<p>Intelligence (Technology). Understanding, repairing and operating machines and devices.</p>
+			<p class="indent">Aurora can’t add a line to its built-in skill list, so the modifier appears with your features.</p>
+		</description>
+		<rules>
+			<stat name="dark matter technology" value="intelligence:modifier" bonus="ability" />
+			<stat name="dark matter technology" value="proficiency" bonus="proficiency" />
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_SKILL_TECHNOLOGY" requirements="!ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+		</rules>
+	</element>
+
+	<element name="Technology" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE">
+		<supports>Skill, Intelligence, Bard, PHB24 Fighter, Paladin, Ranger, PHB24 Rogue, Sorcerer, Warlock, PHB24 Wizard</supports>
+		<requirements>ID_MHP_DM_OPTION_FUTURISTIC_SKILLS</requirements>
+		<description>
+			<p>Intelligence (Technology). Understanding, repairing and operating machines and devices.</p>
+		</description>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</element>
+
+	<element name="Technology" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_FEATURE_SKILL_TECHNOLOGY">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence (Technology) modifier.</p>
+		</description>
+		<sheet alt="Intelligence (Technology)">
+			<description>Your bonus for checks using this skill is {{dark matter technology}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Expertise (Technology)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_TECHNOLOGY">
+		<supports>Expertise, Skill Expertise, ID_INTERNAL_SUPPORT_EXPERTISE</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY</requirements>
+		<description>
+			<p>Your Proficiency Bonus is doubled for Technology checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dark matter technology" value="proficiency" bonus="double" />
+		</rules>
+	</element>
+
+	<element name="Skill Expertise (Technology)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_EXPERTISE_TECHNOLOGY">
+		<supports>Expertise, Skill, ID_INTERNAL_SUPPORT_EXPERTISE</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY</requirements>
+		<description>
+			<p>Your Proficiency Bonus is doubled for Technology checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_TECHNOLOGY" />
+		</rules>
+	</element>
+
+	<element name="Dark Matter: Futuristic Skills" type="Option" source="Dark Matter" id="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS">
+		<description>
+			<p>Adds the Data, Piloting and Technology skills (p. 38). Classes that can learn them offer them in their skill lists, as does anything that lets you pick any skill. Your sheet lists all three modifiers, even for skills you aren’t proficient in.</p>
+		</description>
+		<setters>
+			<set name="short">Add Data, Piloting and Technology to class skill lists, and show all three modifiers on the sheet.</set>
+		</setters>
+		<rules>
+			<stat name="dark matter data" value="intelligence:modifier" bonus="ability" />
+			<stat name="dark matter piloting" value="dexterity:modifier" bonus="ability" />
+			<stat name="dark matter technology" value="intelligence:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<append id="ID_INTERNAL_GRANTS_CHARACTER_BASE">
+		<rules>
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_SKILL_DATA" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_SKILL_PILOTING" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_SKILL_TECHNOLOGY" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+		</rules>
+	</append>
+
+	<append id="ID_WOTC_PHB_CLASS_FEATURE_BARD_JACK_OF_ALL_TRADES">
+		<rules>
+			<stat name="dark matter data" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<stat name="dark matter piloting" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" />
+			<stat name="dark matter technology" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</append>
+
+	<append id="ID_WOTC_PHB24_CLASS_FEATURE_BARD_JACK_OF_ALL_TRADES">
+		<rules>
+			<stat name="dark matter data" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<stat name="dark matter piloting" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" />
+			<stat name="dark matter technology" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</append>
+
+	<append id="ID_WOTC_DMG_MAGIC_ITEM_BOON_OF_SKILL_PROFICIENCY">
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+		</rules>
+	</append>
+
+	<append id="ID_WOTC_PHB24_FEAT_BOON_OF_SKILL">
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" requirements="ID_MHP_DM_OPTION_FUTURISTIC_SKILLS" />
+		</rules>
+	</append>
+
+	<element name="Tool Proficiency (Digital Games)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_GAMING_SET_DIGITAL_GAMES">
+		<supports>Tool, Gaming Set</supports>
+		<description>
+			<p>A Gaming Set variant played on an Arcane Terminal, Datapad or Gamestation (p. 67).</p>
+		</description>
+	</element>
+
+	<element name="Amoeboid" type="Language" source="Dark Matter" id="ID_MHP_DM_LANGUAGE_AMOEBOID">
+		<supports>Standard</supports>
+		<description>
+			<p>Originates on the Maw stations.</p>
+		</description>
+	</element>
+
+	<element name="Avia-Ra" type="Language" source="Dark Matter" id="ID_MHP_DM_LANGUAGE_AVIA_RA">
+		<supports>Standard</supports>
+		<description>
+			<p>Spoken by the avia-ra.</p>
+		</description>
+	</element>
+
+	<element name="Machine Code" type="Language" source="Dark Matter" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE">
+		<supports>Exotic, Rare</supports>
+		<description>
+			<p>The native code-language of Constructs.</p>
+		</description>
+	</element>
+
+	<element name="Skathári" type="Language" source="Dark Matter" id="ID_MHP_DM_LANGUAGE_SKATHARI">
+		<supports>Standard</supports>
+		<description>
+			<p>Spoken by the skathári.</p>
+		</description>
+	</element>
+
+	<element name="Wrothian" type="Language" source="Dark Matter" id="ID_MHP_DM_LANGUAGE_WROTHIAN">
+		<supports>Standard</supports>
+		<description>
+			<p>Spoken by wrothians.</p>
+		</description>
+	</element>
+
+	<element name="Thermalsight" type="Vision" source="Dark Matter" id="ID_MHP_DM_VISION_THERMALSIGHT">
+		<description>
+			<p>You see through Heavily Obscured areas such as Darkness and fog, and can tell living creatures from dead by body heat. Colors are lost in those conditions. It fails against illusions and Invisible creatures, and an inch of solid barrier blocks it (p. 439).</p>
+		</description>
+		<sheet>
+			<description>You see through Heavily Obscured areas within {{thermalsight:range}} ft. (no color) and can tell living from dead. Blocked by 1 inch of solid barrier; no help against illusions or Invisible creatures.</description>
+		</sheet>
+		<rules>
+			<stat name="thermalsight:range" value="0" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Extreme Temperatures [Hazard]" type="Rule" source="Dark Matter" id="ID_MHP_DM_RULE_EXTREME_TEMPERATURES">
+		<description>
+			<p>An unprotected creature takes 1d6 Cold or Fire damage at the start of its turn, rising by 1d6 each further turn to a maximum of 10d6. Harsher environments can start with more dice (p. 436).</p>
+		</description>
+	</element>
+
+	<element name="Technomancy" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_TECHNOMANCY">
+		<supports>Bard, Necromancer, Sorcerer, Warlock, Warmage, Witch, Wizard</supports>
+		<description>
+			<p>Perform one basic operation on a technological device you can see within range: press a button, type about a dozen keystrokes, open an unlocked door, adjust a screen, mute a noisy device and so on.</p>
+			<p class="indent">You can’t rewire the device. Anything you aren’t authorized to do requires a Hacking attempt (p. 398).</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Technical Difficulties" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES">
+		<supports>Bard, Necromancer, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>One piece of Magical Technology you choose within range glitches and is disabled for the duration (p. 398).</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bit of frayed wire</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Circuit Breaker" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER">
+		<supports>Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Electricity fills a 5-foot Emanation around you. Each creature there makes a Dexterity save, taking 3d8 Lightning damage, or half on a success. Magical Technology in the area that you aren’t wearing or carrying is disabled until your next turn ends.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 2 (p. 384).</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Reaction, taken when a creature you can see within 5 feet of you damages you</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Electromagical Pulse" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE">
+		<supports>Bard, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>A burst of energy fills a 30-foot Emanation around you, disabling Magical Technology there for the duration. A creature can reboot one device within reach with the Utilize action (p. 386).</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bit of frayed wire</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+</elements>

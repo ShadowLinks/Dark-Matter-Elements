@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mage Hand Press Classes</name>
+		<description>Source entry for the Mage Hand Press base classes.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-classes-source.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-source.xml" />
+		</update>
+	</info>
+
+	<element name="Mage Hand Press Classes" type="Source" source="Core" id="ID_MHP_SOURCE_CLASSES">
+		<description>
+			<p>Investigator, Martyr, Warden, Warmage and Witch from Valda’s Class Update 1.0, and Vagabond from MageHandPress.com. These files hold condensed rules summaries; see the originals for full text.</p>
+		</description>
+		<setters>
+			<set name="abbreviation">MHPC</set>
+			<set name="author" abbreviation="MHP" url="https://magehandpress.com">Mage Hand Press</set>
+			<set name="url">https://magehandpress.com</set>
+			<set name="third-party">true</set>
+			<set name="information">D&amp;D 5.5e</set>
+			<set name="release">20260108</set>
+		</setters>
+	</element>
+
+</elements>

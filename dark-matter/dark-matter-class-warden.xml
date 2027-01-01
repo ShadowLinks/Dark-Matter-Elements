@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warden</name>
+		<description>The Warden class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-warden.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-warden.xml" />
+		</update>
+	</info>
+
+	<element name="Warden" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_WARDEN">
+		<description>
+			<p>Stubborn defenders who plant their shields between danger and the people they protect. (Class Update, p. 130)</p>
+			<div class="sidebar">
+				<h5>CORE WARDEN TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Strength and Constitution</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D10 per Warden level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Strength and Constitution</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Warden list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple and Martial weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light, Medium and Heavy armor and Shields</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Chain Mail, Shield, Warhammer, 6 Javelins, Dungeoneer’s Pack and 15 GP; or (B) 130 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_FIGHTING_STYLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_STAND" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_WEAPON_MASTERY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_GUARDIAN_TACTICS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_UNYIELDING_RESOLVE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_WARDEN_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_INTERRUPT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_METTLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SURVIVE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_STRIKE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_FONT_OF_LIFE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EXTENDED_TACTICS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_IMPROVED_RESOLVE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_SOUL" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARDEN_LEGENDARY_RESISTANCE" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">An Unyielding Shield for Others</set>
+			<set name="hd">d10</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" requirements="!ID_MHP_CLS_MULTICLASS_WARDEN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_WARDEN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_STRENGTH" requirements="!ID_MHP_CLS_MULTICLASS_WARDEN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_MHP_CLS_MULTICLASS_WARDEN" />
+			<select type="Proficiency" name="Skill Proficiency (Warden)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_SURVIVAL|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_WARDEN" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_FIGHTING_STYLE" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_STAND" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_GUARDIAN_TACTICS" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_UNYIELDING_RESOLVE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_WARDEN_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_INTERRUPT" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_METTLE" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SURVIVE" level="9" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_STRIKE" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_FONT_OF_LIFE" level="13" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EXTENDED_TACTICS" level="14" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_IMPROVED_RESOLVE" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_SOUL" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_LEGENDARY_RESISTANCE" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_WARDEN">
+			<prerequisite>Strength 13 and Constitution 13</prerequisite>
+			<requirements>([str:13],[con:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, Light and Medium armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Fighting Style" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_FIGHTING_STYLE">
+		<description>
+			<p>You gain a Fighting Style feat (Defense is recommended). You can swap it whenever you gain a Warden level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (Warden 1)" supports="Fighting Style" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Sentinel’s Stand" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_STAND">
+		<description>
+			<p>Choose Stalwart Spirit, Steadfast Toughness or Tower Shield. You can swap it whenever you gain a Warden level (p. 132).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Sentinel’s Stand" supports="MHP Sentinels Stand" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two Simple or Martial Melee kinds of weapons, and change your choices after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Warden 1)" supports="Weapon Mastery,Melee" number="2" />
+			<select type="Class Feature" name="Weapon Mastery (Warden 4)" supports="Weapon Mastery,Melee" level="4" />
+			<select type="Class Feature" name="Weapon Mastery (Warden 10)" supports="Weapon Mastery,Melee" level="10" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Guardian Tactics" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_GUARDIAN_TACTICS">
+		<description>
+			<p>As a Bonus Action, use one of these until your next turn starts. Each ends early if you are Incapacitated.</p>
+			<p class="indent"><b><i>Block.</i></b> An ally you can see uses your AC, if higher than its own, while within 5 feet of you. This also ends if the ally is Incapacitated.</p>
+			<p class="indent"><b><i>Challenge.</i></b> An enemy that can see or hear you has Disadvantage on attacks against others while within 5 feet of you.</p>
+			<p class="indent"><b><i>Grasp.</i></b> Creatures within 5 feet can’t willingly move farther away without Disengaging.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Guardian Tactics">
+			<description>Until your next turn. Block: an ally within 5 ft. uses your AC if higher. Challenge: an enemy within 5 ft. has Disadvantage on attacks against others. Grasp: creatures within 5 ft. can’t move away without Disengaging.</description>
+			<description level="14">Until your next turn. Block: an ally within 10 ft. uses your AC if higher. Challenge: an enemy within 10 ft. has Disadvantage on attacks against others. Grasp: creatures within 10 ft. can’t move away without Disengaging.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Unyielding Resolve" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_UNYIELDING_RESOLVE">
+		<description>
+			<p>While Bloodied, you have Resistance to Bludgeoning, Piercing and Slashing damage. From Warden level 15, it covers every damage type except Force, Necrotic, Psychic and Radiant.</p>
+		</description>
+		<sheet alt="Unyielding Resolve">
+			<description>While Bloodied: Resistance to Bludgeoning, Piercing and Slashing damage.</description>
+			<description level="15">While Bloodied: Resistance to all damage except Force, Necrotic, Psychic and Radiant.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Warden Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_WARDEN_SUBCLASS">
+		<description>
+			<p>You choose a Warden subclass, which grants features at later Warden levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Warden Subclass" supports="MHP Warden Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Warden levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Warden 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Warden 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Warden 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Warden 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Interrupt" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_INTERRUPT">
+		<description>
+			<p>When an enemy within 5 feet takes an action that involves several attacks or abilities, such as Multiattack, you can use a Reaction before any roll to prevent one. You learn what it is using and choose which to stop.</p>
+			<p class="indent">Three uses, regaining one on a Short Rest and all on a Long Rest. You have 4 at Warden level 9, 5 at 13 and 6 at 17.</p>
+		</description>
+		<sheet action="Reaction" usage="{{interrupt:usage}}/Long Rest" alt="Interrupt">
+			<description>When an enemy within 5 ft. takes an action with several attacks or abilities, learn what they are and prevent one. Regain one use on a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="interrupt:usage" value="3" level="5" bonus="base" />
+			<stat name="interrupt:usage" value="4" level="9" bonus="base" />
+			<stat name="interrupt:usage" value="5" level="13" bonus="base" />
+			<stat name="interrupt:usage" value="6" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Mettle" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_METTLE">
+		<description>
+			<p>When an effect allows a Constitution save for half damage, you take none on a success and half on a failure. This doesn’t work while you are Incapacitated.</p>
+		</description>
+		<sheet alt="Mettle">
+			<description>Constitution saves for half damage: none on a success, half on a failure (not while Incapacitated).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Survive" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SURVIVE">
+		<description>
+			<p>When reduced to 0 HP but not killed outright, you can drop to 1 HP instead and regain HP equal to twice your Warden level. Once per Long Rest.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Survive">
+			<description>When reduced to 0 HP but not killed, drop to 1 HP and regain {{survive:hp}} HP.</description>
+		</sheet>
+		<rules>
+			<stat name="survive:hp" value="level:warden" />
+			<stat name="survive:hp" value="level:warden" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Sentinel’s Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_STRIKE">
+		<description>
+			<p>Choose Interdict, Shield Slam or Sweep. You can swap it after a Long Rest (p. 134).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Sentinel’s Strike" supports="MHP Sentinels Strike" />
+		</rules>
+	</element>
+
+	<element name="Level 13: Font of Life" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_FONT_OF_LIFE">
+		<description>
+			<p>At the start of your turn, end one of these on yourself: Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, Stunned or Restrained. Two uses, regaining one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet usage="2/Long Rest" alt="Font of Life">
+			<description>At the start of your turn, end Blinded, Charmed, Deafened, Frightened, Paralyzed, Poisoned, Stunned or Restrained on yourself. Regain one use on a Short Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Extended Tactics" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EXTENDED_TACTICS">
+		<description>
+			<p>Your Guardian Tactics reach 10 feet.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 15: Improved Resolve" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_IMPROVED_RESOLVE">
+		<description>
+			<p>Unyielding Resolve covers every damage type except Force, Necrotic, Psychic and Radiant.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Sentinel’s Soul" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SENTINELS_SOUL">
+		<description>
+			<p>Choose All-Seeing, Fortified or Unstoppable. You can swap it after a Long Rest (p. 134).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Sentinel’s Soul" supports="MHP Sentinels Soul" />
+		</rules>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Warden 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Legendary Resistance" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_LEGENDARY_RESISTANCE">
+		<description>
+			<p>When you fail a save, you can succeed instead. Three uses, regained on a Long Rest.</p>
+		</description>
+		<sheet usage="3/Long Rest" alt="Legendary Resistance">
+			<description>When you fail a save, succeed instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Stalwart Spirit" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_STAND_STALWART_SPIRIT">
+		<supports>MHP Sentinels Stand</supports>
+		<description>
+			<p>You gain proficiency in one saving throw.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Saving Throw Proficiency (Stalwart Spirit)" supports="ID_PROFICIENCY_SAVINGTHROW_STRENGTH|ID_PROFICIENCY_SAVINGTHROW_DEXTERITY|ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION|ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE|ID_PROFICIENCY_SAVINGTHROW_WISDOM|ID_PROFICIENCY_SAVINGTHROW_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Steadfast Toughness" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_STAND_STEADFAST_TOUGHNESS">
+		<supports>MHP Sentinels Stand</supports>
+		<description>
+			<p>Your Hit Point maximum increases by your Constitution modifier + Warden level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="hp" value="level:warden" />
+			<stat name="hp" value="constitution:modifier" />
+		</rules>
+	</element>
+
+	<element name="Tower Shield" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_STAND_TOWER_SHIELD">
+		<supports>MHP Sentinels Stand</supports>
+		<description>
+			<p>A Shield you hold gives +3 AC instead of +2, or +4 from Warden level 10.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="ac:misc" value="1" equipped="[shield:any]" alt="Tower Shield" />
+			<stat name="ac:misc" value="1" level="10" equipped="[shield:any]" alt="Tower Shield" />
+		</rules>
+	</element>
+
+	<element name="Interdict" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_STRIKE_INTERDICT">
+		<supports>MHP Sentinels Strike</supports>
+		<description>
+			<p>When you use Interrupt, you can also make a melee attack against the enemy. You regain a use of Interrupt when you roll Initiative.</p>
+		</description>
+		<sheet>
+			<description>Interrupt also lets you make a melee attack against the enemy. Regain a use when you roll Initiative.</description>
+		</sheet>
+	</element>
+
+	<element name="Shield Slam" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_STRIKE_SHIELD_SLAM">
+		<supports>MHP Sentinels Strike</supports>
+		<description>
+			<p>Once per turn when you hit a creature within 5 feet with a Melee weapon as part of the Attack action, you can bash it with your equipped Shield for 1d8 + the Shield’s AC bonus Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>1/Turn: after a melee weapon hit with the Attack action, bash the target within 5 ft. for 1d8 + your Shield’s AC bonus Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Sweep" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_STRIKE_SWEEP">
+		<supports>MHP Sentinels Strike</supports>
+		<description>
+			<p>When you take the Attack action with a Melee weapon, you can attack each creature you choose within 5 feet once, instead of attacking twice.</p>
+		</description>
+		<sheet>
+			<description>With the Attack action and a Melee weapon, attack each chosen creature within 5 ft. once instead of attacking twice.</description>
+		</sheet>
+	</element>
+
+	<element name="All-Seeing" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SOUL_ALL_SEEING">
+		<supports>MHP Sentinels Soul</supports>
+		<description>
+			<p>You have Blindsight with a range of 30 feet, or 30 feet more if you already have it.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="30" />
+		</rules>
+	</element>
+
+	<element name="Fortified" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SOUL_FORTIFIED">
+		<supports>MHP Sentinels Soul</supports>
+		<description>
+			<p>Attack rolls can’t have Advantage against you unless you are Incapacitated.</p>
+		</description>
+		<sheet>
+			<description>Attack rolls can’t have Advantage against you unless you are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Unstoppable" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARDEN_SOUL_UNSTOPPABLE">
+		<supports>MHP Sentinels Soul</supports>
+		<description>
+			<p>You can move through any creature’s space at no extra cost, but can’t stop there. A creature of your size or smaller falls Prone when you enter its space.</p>
+		</description>
+		<sheet>
+			<description>Move through creatures’ spaces at no extra cost (can’t stop there). Those of your size or smaller fall Prone.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cyber Surgeon</name>
+		<description>The Cyber Surgeon Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-cyber-surgeon.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-cyber-surgeon.xml" />
+		</update>
+	</info>
+
+	<element name="Cyber Surgeon" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_CYBER_SURGEON">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>You treat patients with nanomachine serums, and take notes. (p. 80)</p>
+			<p class="flavor">Experimental healer</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_SKILLED_SURGEON" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_BIO_SERUM" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_LAZARUS_BOLT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_EXPERIMENTAL_TRIALS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_BIOTECH_FIELD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_SKILLED_SURGEON" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_BIO_SERUM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_LAZARUS_BOLT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_EXPERIMENTAL_TRIALS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_BIOTECH_FIELD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skilled Surgeon" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_SKILLED_SURGEON">
+		<description>
+			<p>You are proficient in Medicine and add your Intelligence modifier (minimum +1) to Medicine checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<stat name="skilled surgeon:bonus" value="1" bonus="base" />
+			<stat name="skilled surgeon:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="medicine:misc" value="skilled surgeon:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bio-Serum" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_BIO_SERUM">
+		<description>
+			<p>As a Bonus Action, inject yourself or a creature you can see within 5 feet. It regains HP equal to your Gadgeteer level, and can spend and roll a Hit Point Die to regain that much more. Uses equal your Intelligence modifier (minimum once). Regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{bio serum:usage}}/Long Rest" alt="Bio-Serum">
+			<description>You or a creature within 5 ft. regains {{level:gadgeteer}} HP, and can spend a Hit Point Die to regain the roll too. Regain one use on a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="bio serum:usage" value="1" bonus="base" />
+			<stat name="bio serum:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Lazarus Bolt" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_LAZARUS_BOLT">
+		<description>
+			<p>As a Magic action, revive a creature within 5 feet that died within the last minute. It has 1 HP and gains Temporary HP equal to twice your Gadgeteer level. This fails on creatures with no heart, those missing vital organs, and deaths from old age. Once per Long Rest, or restore it by spending two uses of Bio-Serum.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Lazarus Bolt">
+			<description>Revive a creature within 5 ft. that died in the last minute with 1 HP and {{lazarus bolt:thp}} Temporary HP (not old age, no heart or missing vital organs). Two Bio-Serum uses restore this.</description>
+		</sheet>
+		<rules>
+			<stat name="lazarus bolt:thp" value="level:gadgeteer" />
+			<stat name="lazarus bolt:thp" value="level:gadgeteer" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Experimental Trials" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_EXPERIMENTAL_TRIALS">
+		<description>
+			<p>Your Bio-Serum can also give the target the effect of <i>Blur</i>, <i>Enhance Ability</i>, <i>Enlarge/Reduce</i>, <i>Invisibility</i> or <i>Spider Climb</i>, without concentration. It ends early if you use this on the same creature again.</p>
+		</description>
+		<sheet alt="Experimental Trials">
+			<description>Bio-Serum can also apply Blur, Enhance Ability, Enlarge/Reduce, Invisibility or Spider Climb (no concentration). Ends early if you use this on the same creature again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Biotech Field" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_CYBER_SURGEON_BIOTECH_FIELD">
+		<description>
+			<p>As a Magic action, restore up to 100 HP divided among creatures in a 30-foot Emanation. Each creature healed has Advantage on D20 Tests until your next turn starts. Once per Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Biotech Field">
+			<description>Divide up to 100 HP among creatures within 30 ft. Each one healed has Advantage on D20 Tests until your next turn starts.</description>
+		</sheet>
+	</element>
+
+</elements>

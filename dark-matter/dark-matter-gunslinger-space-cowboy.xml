@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Cowboy</name>
+		<description>The Space Cowboy Gunslinger subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gunslinger-space-cowboy.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gunslinger-space-cowboy.xml" />
+		</update>
+	</info>
+
+	<element name="Space Cowboy" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GUNSLINGER_SPACE_COWBOY">
+		<supports>TGCVSS Gunslinger Subclass</supports>
+		<description>
+			<p>You answer to nobody, and your blaster has a name. (p. 106)</p>
+			<p class="flavor">Free spirit with a custom blaster</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_HOT_SHOT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_GUN_WITH_A_NAME" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_POWER_SLIDE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_LUCKY_DODGE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_RED_LINE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_HOT_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_GUN_WITH_A_NAME" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_POWER_SLIDE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_LUCKY_DODGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_RED_LINE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hot Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_HOT_SHOT">
+		<description>
+			<p>When you attack with a Ranged weapon whose mastery property you can use, you can swap that property for Overheat on that attack.</p>
+			<p class="indent">Overheat: on a hit, you can deal extra damage equal to your Proficiency Bonus, but the weapon can’t attack again until the end of your next turn (p. 164).</p>
+		</description>
+		<sheet alt="Hot Shot">
+			<description>Swap a Ranged weapon’s mastery property for Overheat on an attack. On a hit you can deal +{{proficiency}} damage, but the weapon can’t attack again until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gun with a Name" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_GUN_WITH_A_NAME">
+		<description>
+			<p>During a Long Rest, you can turn one Ranged weapon into your Named Weapon. You can have one at a time, and only you can attack with it. These upgrades are Blaster Mods that don’t count against its mod limit.</p>
+			<p class="indent"><b><i>Extended Barrel.</i></b> Its normal and long ranges double.</p>
+			<p class="indent"><b><i>Magnetic Mount.</i></b> As a Bonus Action, pull it to your open hand from up to 60 feet if nobody is carrying it. You can’t be disarmed of it unless Incapacitated.</p>
+			<p class="indent"><b><i>Reinforced Frame.</i></b> It also has the Bludgeon mastery property, without using up a Weapon Mastery choice. You can use one mastery property per attack. Bludgeon lets you use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage, or 1d8 two-handed (p. 163).</p>
+		</description>
+		<sheet alt="Gun with a Name">
+			<description>Named Weapon: ranges double. Bonus Action: pull it to your hand from 60 ft. if nobody carries it. You can’t be disarmed of it unless Incapacitated. Also has Bludgeon: use it as a Finesse Melee weapon (1d6 Bludgeoning, 1d8 two-handed). One mastery property per attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Power Slide" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_POWER_SLIDE">
+		<description>
+			<p>When you use the Dodge Roll maneuver, your next attack before your turn ends has Advantage.</p>
+		</description>
+		<sheet alt="Power Slide">
+			<description>After you use Dodge Roll, your next attack before your turn ends has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Lucky Dodge" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_LUCKY_DODGE">
+		<description>
+			<p>When an attack roll hits you, you can roll a d6, no action required. On a 6, it misses.</p>
+		</description>
+		<sheet alt="Lucky Dodge">
+			<description>When an attack roll hits you, roll a d6 (no action). On a 6, it misses.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Red Line" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GUNSLINGER_SPACE_COWBOY_RED_LINE">
+		<description>
+			<p>When you use the Overheat mastery property, the weapon is ready again at the start of your next turn.</p>
+		</description>
+		<sheet alt="Red Line">
+			<description>A weapon you Overheat is usable again at the start of your next turn.</description>
+		</sheet>
+	</element>
+
+</elements>

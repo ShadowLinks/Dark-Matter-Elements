@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mastermaker</name>
+		<description>The Mastermaker Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-mastermaker.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-mastermaker.xml" />
+		</update>
+	</info>
+
+	<element name="Mastermaker" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_MASTERMAKER">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>You replace your own flaws with machinery, piece by piece. (p. 83)</p>
+			<p class="flavor">Self-made cyborg</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_ADVANCED_CONSTRUCT_GRAFTS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_ENGINEERED_IDENTITY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_EXPENDABLE_PARTS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_CONSTRUCT_PERFECTION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_ADVANCED_CONSTRUCT_GRAFTS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_ENGINEERED_IDENTITY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_EXPENDABLE_PARTS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_CONSTRUCT_PERFECTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Advanced Construct Grafts" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_ADVANCED_CONSTRUCT_GRAFTS">
+		<description>
+			<p>You gain two Common or Uncommon Construct grafts (p. 176). Arm Cannon and Shield Module are recommended. Your first graft in a body slot costs no HP or Hit Point Dice, and you can install grafts with a Utilize action.</p>
+		</description>
+		<sheet alt="Advanced Construct Grafts">
+			<description>You have two Common or Uncommon Construct grafts. Install grafts with a Utilize action, with no HP or Hit Point Dice loss for the first in a slot.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Reconfigure" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE">
+		<description>
+			<p>Your Strength, Dexterity, Charisma or Wisdom increases by 2, to a maximum of 20. You can change which one after a Short or Long Rest.</p>
+		</description>
+		<sheet alt="Reconfigure">
+			<description>You can change which ability gets this +2 after a Short or Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Reconfigure (Mastermaker)" supports="DM Reconfigure" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Engineered Identity" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_ENGINEERED_IDENTITY">
+		<description>
+			<p>You gain special Android Skin and Voice Changer grafts that take up no slots. You can change the skin’s appearance after a Short or Long Rest.</p>
+		</description>
+		<sheet alt="Engineered Identity">
+			<description>Special Android Skin and Voice Changer grafts use no slots. Change the skin’s look after a Short or Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Expendable Parts" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_EXPENDABLE_PARTS">
+		<description>
+			<p>When an attack roll hits you, you can use a Reaction to have a graft absorb part of it, reducing the damage by your Gadgeteer level + Intelligence modifier. You can’t use or remove that graft until you repair it after a Long Rest. The special Android Skin and Voice Changer can’t be used this way.</p>
+		</description>
+		<sheet action="Reaction" alt="Expendable Parts">
+			<description>When an attack roll hits you, reduce the damage by {{expendable parts:reduction}}. One installed graft is disabled until you finish a Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="expendable parts:reduction" value="level:gadgeteer" />
+			<stat name="expendable parts:reduction" value="intelligence:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Construct Perfection" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_CONSTRUCT_PERFECTION">
+		<description>
+			<p>Your Intelligence increases by 2, to a maximum of 22. You are immune to Poison and Psychic damage and to being Charmed, Frightened or Poisoned.</p>
+		</description>
+		<sheet alt="Construct Perfection">
+			<description>Immune to Poison and Psychic damage and to the Charmed, Frightened and Poisoned conditions.</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="2" alt="Construct Perfection" />
+			<stat name="intelligence:max:extra" value="2" bonus="base" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Reconfigure (Strength)" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE_STRENGTH">
+		<supports>DM Reconfigure</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Strength increases by 2, to a maximum of 20.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="strength" value="2" alt="Reconfigure" />
+		</rules>
+	</element>
+
+	<element name="Reconfigure (Dexterity)" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE_DEXTERITY">
+		<supports>DM Reconfigure</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity increases by 2, to a maximum of 20.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="dexterity" value="2" alt="Reconfigure" />
+		</rules>
+	</element>
+
+	<element name="Reconfigure (Charisma)" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE_CHARISMA">
+		<supports>DM Reconfigure</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 2, to a maximum of 20.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" alt="Reconfigure" />
+		</rules>
+	</element>
+
+	<element name="Reconfigure (Wisdom)" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_MASTERMAKER_RECONFIGURE_WISDOM">
+		<supports>DM Reconfigure</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 2, to a maximum of 20.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wisdom" value="2" alt="Reconfigure" />
+		</rules>
+	</element>
+
+</elements>

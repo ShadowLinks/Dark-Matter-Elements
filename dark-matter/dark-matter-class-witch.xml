@@ -1,0 +1,830 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Witch</name>
+		<description>The Witch class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-witch.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-witch.xml" />
+		</update>
+	</info>
+
+	<element name="Witch" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_WITCH">
+		<description>
+			<p>Cursed spellcasters who turned their affliction into Hexes, with a familiar at their side. (Class Update, p. 162)</p>
+			<div class="sidebar">
+				<h5>CORE WITCH TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Charisma</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D8 per Witch level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Wisdom and Charisma</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Witch list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple weapons</td></tr>
+					<tr><td><b>Tools</b></td><td class="left">Herbalism Kit</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (Orb), Explorer’s Pack and 5 GP; or (B) 50 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_SPELLCASTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_WITCHS_CURSE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_HEXES" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_CACKLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_FAMILIAR" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_WITCH_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_INSIDIOUS_SPELL" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_IMPROVED_FAMILIAR" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_HASTENED_HEX" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_VENGEFUL_CURSE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WITCH_HEXMASTER" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Cursed Spellcaster of Hexes</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_WITCH" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_WISDOM" requirements="!ID_MHP_CLS_MULTICLASS_WITCH" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CHARISMA" requirements="!ID_MHP_CLS_MULTICLASS_WITCH" />
+			<select type="Proficiency" name="Skill Proficiency (Witch)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SURVIVAL|ID_MHP_DM_PROFICIENCY_SKILL_DATA_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_WITCH" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_SPELLCASTING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_WITCHS_CURSE" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_HEXES" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CACKLE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_FAMILIAR" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_WITCH_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_INSIDIOUS_SPELL" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_IMPROVED_FAMILIAR" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_HASTENED_HEX" level="9" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_VENGEFUL_CURSE" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_HEXMASTER" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_WITCH">
+			<prerequisite>Charisma 13</prerequisite>
+			<requirements>([cha:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Light armor, Herbalism Kit</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_SPELLCASTING">
+		<description>
+			<p>You cast Witch spells using Charisma, with an Arcane Focus. You know two cantrips, plus one at Witch levels 4 and 10, and can pick Hexes for these. You can swap one cantrip and one prepared spell whenever you gain a Witch level, and regain all slots on a Long Rest.</p>
+			<p class="indent"><i>Chill Touch</i>, <i>Minor Illusion</i>, <i>Hideous Laughter</i> and <i>Thunderwave</i> are recommended (p. 164).</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>When you gain a Witch level, you can swap one cantrip and one prepared spell.</description>
+		</sheet>
+		<spellcasting name="Witch" ability="Charisma" allowReplace="true">
+			<list>Witch</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_FULL" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="witch:spellcasting:slots:1" value="2" level="1" />
+			<stat name="witch:spellcasting:slots:1" value="1" level="2" />
+			<stat name="witch:spellcasting:slots:1" value="1" level="3" />
+			<stat name="witch:spellcasting:slots:2" value="2" level="3" />
+			<stat name="witch:spellcasting:slots:2" value="1" level="4" />
+			<stat name="witch:spellcasting:slots:3" value="2" level="5" />
+			<stat name="witch:spellcasting:slots:3" value="1" level="6" />
+			<stat name="witch:spellcasting:slots:4" value="1" level="7" />
+			<stat name="witch:spellcasting:slots:4" value="1" level="8" />
+			<stat name="witch:spellcasting:slots:4" value="1" level="9" />
+			<stat name="witch:spellcasting:slots:5" value="1" level="9" />
+			<stat name="witch:spellcasting:slots:5" value="1" level="10" />
+			<stat name="witch:spellcasting:slots:5" value="1" level="18" />
+			<stat name="witch:spellcasting:slots:6" value="1" level="11" />
+			<stat name="witch:spellcasting:slots:6" value="1" level="19" />
+			<stat name="witch:spellcasting:slots:7" value="1" level="13" />
+			<stat name="witch:spellcasting:slots:7" value="1" level="20" />
+			<stat name="witch:spellcasting:slots:8" value="1" level="15" />
+			<stat name="witch:spellcasting:slots:9" value="1" level="17" />
+			<select type="Spell" name="Cantrip (Witch 1)" supports="$(spellcasting:list),0" level="1" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Cantrip (Witch 4)" supports="$(spellcasting:list),0" level="4" spellcasting="Witch" />
+			<select type="Spell" name="Cantrip (Witch 10)" supports="$(spellcasting:list),0" level="10" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 1)" supports="$(spellcasting:list),$(spellcasting:slots)" level="1" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 2)" supports="$(spellcasting:list),$(spellcasting:slots)" level="2" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 3)" supports="$(spellcasting:list),$(spellcasting:slots)" level="3" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 4)" supports="$(spellcasting:list),$(spellcasting:slots)" level="4" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 5)" supports="$(spellcasting:list),$(spellcasting:slots)" level="5" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 6)" supports="$(spellcasting:list),$(spellcasting:slots)" level="6" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 7)" supports="$(spellcasting:list),$(spellcasting:slots)" level="7" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 8)" supports="$(spellcasting:list),$(spellcasting:slots)" level="8" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 9)" supports="$(spellcasting:list),$(spellcasting:slots)" level="9" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 10)" supports="$(spellcasting:list),$(spellcasting:slots)" level="10" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 11)" supports="$(spellcasting:list),$(spellcasting:slots)" level="11" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 13)" supports="$(spellcasting:list),$(spellcasting:slots)" level="13" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 15)" supports="$(spellcasting:list),$(spellcasting:slots)" level="15" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 17)" supports="$(spellcasting:list),$(spellcasting:slots)" level="17" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 18)" supports="$(spellcasting:list),$(spellcasting:slots)" level="18" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 19)" supports="$(spellcasting:list),$(spellcasting:slots)" level="19" spellcasting="Witch" />
+			<select type="Spell" name="Spell (Witch 20)" supports="$(spellcasting:list),$(spellcasting:slots)" level="20" spellcasting="Witch" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Witch’s Curse" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_WITCHS_CURSE">
+		<description>
+			<p>A terrible curse infects your body and soul. Choose its form (p. 165).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Witch’s Curse" supports="MHP Witchs Curse" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Hexes" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_HEXES">
+		<description>
+			<p>You know two Hexes, special cantrips that don’t count against your cantrips known (<i>Hex: Misfortune</i> and <i>Hex: Ruin</i> are recommended). You learn another at Witch levels 2, 5, 9, 13 and 17, and can swap one whenever you gain a Witch level (p. 166).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Hex (Witch 1)" supports="MHP Hex" level="1" number="2" spellcasting="Witch" />
+			<select type="Spell" name="Hex (Witch 2)" supports="MHP Hex" level="2" spellcasting="Witch" />
+			<select type="Spell" name="Hex (Witch 5)" supports="MHP Hex" level="5" spellcasting="Witch" />
+			<select type="Spell" name="Hex (Witch 9)" supports="MHP Hex" level="9" spellcasting="Witch" />
+			<select type="Spell" name="Hex (Witch 13)" supports="MHP Hex" level="13" spellcasting="Witch" />
+			<select type="Spell" name="Hex (Witch 17)" supports="MHP Hex" level="17" spellcasting="Witch" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Cackle" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CACKLE">
+		<description>
+			<p>As a Bonus Action, extend one of your Hexes by 1 round, if its target is within the spell’s range. This needs a Verbal component.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Cackle">
+			<description>Extend one of your Hexes by 1 round if its target is in range (Verbal).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Familiar" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_FAMILIAR">
+		<description>
+			<p>You always have <i>Find Familiar</i> prepared and can cast it in 10 minutes without a slot or components. Pick an ordinary form through the spell, or one of the special forms here; a Homunculus is also allowed, and a Pseudodragon can’t use its Sting.</p>
+			<p class="indent"><b><i>Improved.</i></b> It gains HP equal to twice your Witch level. It can use your spell attack modifier and spell save DC, and adds your Proficiency Bonus to its AC, saves and damage.</p>
+			<p class="indent"><b><i>In combat.</i></b> It acts just before or after your turn. Once per turn, as an action or Bonus Action, command it to make one attack. When you cast a spell that isn’t Self on your turn, it can use its Reaction to deliver the spell from its space if within 100 feet (p. 166).</p>
+		</description>
+		<sheet alt="Familiar">
+			<description>Your familiar gains +{{witch familiar:hp}} HP and +{{proficiency}} to AC, saves and damage, and can use your spell attack and save DC. Once per turn, command one attack (action or Bonus Action). It can use its Reaction to deliver your non-Self spells within 100 ft.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" spellcasting="Witch" />
+			<select type="Companion" name="Special Familiar" supports="MHP Witch Familiar||ID_MHP_VSSPP2_COMPANION_FLYING_BOOK||ID_MHP_VSSPP2_COMPANION_MOCK||ID_MHP_VSSPP2_COMPANION_PET_ROCK||ID_MHP_VSSPP2_COMPANION_WINTER_WOLF_PUP||ID_WOTC_MM25_COMPANION_PSEUDODRAGON" optional="true" />
+			<stat name="witch familiar:hp" value="level:witch" />
+			<stat name="witch familiar:hp" value="level:witch" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Witch Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_WITCH_SUBCLASS">
+		<description>
+			<p>You choose a Witch subclass, which grants features at later Witch levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Witch Subclass" supports="MHP Witch Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Witch levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Witch 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Witch 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Witch 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Witch 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Insidious Spell" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_INSIDIOUS_SPELL">
+		<description>
+			<p>A creature that fails a save against one of your Hexes has Disadvantage on saves against your Witch spells until your next turn ends, and the reverse.</p>
+		</description>
+		<sheet alt="Insidious Spell">
+			<description>Failing a save against your Hex gives Disadvantage on saves against your Witch spells until your next turn ends, and vice versa.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Improved Familiar" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_IMPROVED_FAMILIAR">
+		<description>
+			<p>Your familiar’s attacks can deal Force damage. It can also be a Fright, Grep, Imp, Quasit, Sprite or Yarn Golem.</p>
+		</description>
+		<sheet alt="Improved Familiar">
+			<description>Your familiar’s attacks can deal Force damage.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Improved Familiar" supports="ID_MHP_VSSPP2_COMPANION_FRIGHT|ID_MHP_VSSPP2_COMPANION_GREP|ID_MHP_VSSPP2_COMPANION_YARN_GOLEM|ID_WOTC_MM25_COMPANION_IMP|ID_WOTC_MM25_COMPANION_QUASIT|ID_WOTC_MM25_COMPANION_SPRITE" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Hastened Hex" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_HASTENED_HEX">
+		<description>
+			<p>Once per turn when you cast a Hex as a Magic action, you can also cast a Witch cantrip that isn’t a Hex and has a casting time of an action.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Hastened Hex">
+			<description>When you cast a Hex as a Magic action, also cast a non-Hex Witch cantrip (casting time of an action).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Grand Hex" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX">
+		<description>
+			<p>You gain a Grand Hex, and another at Witch levels 13, 15 and 17. You can swap one whenever you gain a Witch level (p. 168).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Grand Hex (Witch 11)" supports="MHP Grand Hex" level="11" />
+			<select type="Class Feature" name="Grand Hex (Witch 13)" supports="MHP Grand Hex" level="13" />
+			<select type="Class Feature" name="Grand Hex (Witch 15)" supports="MHP Grand Hex" level="15" />
+			<select type="Class Feature" name="Grand Hex (Witch 17)" supports="MHP Grand Hex" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Vengeful Curse" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_VENGEFUL_CURSE">
+		<description>
+			<p>When an enemy you can see within 60 feet deals damage that makes you, or an ally you can see within 60 feet, Bloodied, you can use a Reaction to give it Disadvantage on D20 Tests until your next turn ends. Once per Long Rest.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Vengeful Curse">
+			<description>When an enemy within 60 ft. makes you or an ally within 60 ft. Bloodied, it has Disadvantage on D20 Tests until your next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Witch 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Hexmaster" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_HEXMASTER">
+		<description>
+			<p>When you cast a Hex that needs a save, one target can automatically fail. Uses equal your Charisma modifier (minimum once), regained on a Long Rest, or spend a spell slot to restore one.</p>
+		</description>
+		<sheet usage="{{hexmaster:usage}}/Long Rest" alt="Hexmaster">
+			<description>One target of your Hex automatically fails its save. Spend a spell slot to restore a use.</description>
+		</sheet>
+		<rules>
+			<stat name="hexmaster:usage" value="1" bonus="base" />
+			<stat name="hexmaster:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Burned" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_BURNED">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>Arcane flames scarred you, and embers smolder under your skin. You have Resistance to Fire damage and know <i>Produce Flame</i>, which doesn’t count against your cantrips.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRODUCE_FLAME" spellcasting="Witch" />
+		</rules>
+	</element>
+
+	<element name="Drowned" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_DROWNED">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>Water fills your lungs, yet you live. You can breathe underwater and have a Swim Speed equal to your Speed.</p>
+		</description>
+		<sheet>
+			<description>You can breathe underwater.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Feral" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_FERAL">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>You have forgotten civilization. You are proficient in Survival, and without armor your base AC is 13 + Dexterity modifier.</p>
+		</description>
+		<sheet>
+			<description>Without armor, your base AC is {{ac:feral witch}}.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<stat name="ac:feral witch" value="13" bonus="base" />
+			<stat name="ac:feral witch" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:feral witch" bonus="calculation" equipped="[armor:none]" alt="Feral (Witch)" />
+		</rules>
+	</element>
+
+	<element name="Hideous" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_HIDEOUS">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>You are ghastly to behold. You are proficient in Intimidation. When you roll Initiative, a creature you can see within 30 feet makes a Wisdom save against your spell save DC or is Frightened until the end of its turn.</p>
+		</description>
+		<sheet>
+			<description>At Initiative, a creature within 30 ft. makes a WIS save (your spell save DC) or is Frightened until the end of its turn.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+		</rules>
+	</element>
+
+	<element name="Hollow" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_HOLLOW">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>Your soul and body have parted. When you or your familiar drops an enemy to 0 HP, you gain Temporary HP equal to your Charisma modifier + Witch level (minimum 1).</p>
+		</description>
+		<sheet>
+			<description>When you or your familiar drops an enemy to 0 HP, gain {{hollow witch:thp}} Temporary HP.</description>
+		</sheet>
+		<rules>
+			<stat name="hollow witch:thp" value="level:witch" />
+			<stat name="hollow witch:thp" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Infested" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_INFESTED">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>Vermin follow you everywhere. Beasts have Disadvantage on attacks against you. From Witch level 2, your familiar can be a Swarm of Insects or Swarm of Rats.</p>
+		</description>
+		<sheet>
+			<description>Beasts have Disadvantage on attacks against you. Your familiar can be a Swarm of Insects or Swarm of Rats.</description>
+		</sheet>
+	</element>
+
+	<element name="Loveless" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_LOVELESS">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>You will never find true love. You are immune to the Charmed condition.</p>
+		</description>
+		<sheet>
+			<description>Immune to the Charmed condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Possessed" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_POSSESSED">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>A spirit whispers secrets to you. You prepare one extra Witch spell, two from Witch level 3 and three from level 5.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Extra Spell (Possessed 1)" supports="$(spellcasting:list),$(spellcasting:slots)" level="1" spellcasting="Witch" />
+			<select type="Spell" name="Extra Spell (Possessed 3)" supports="$(spellcasting:list),$(spellcasting:slots)" level="3" spellcasting="Witch" />
+			<select type="Spell" name="Extra Spell (Possessed 5)" supports="$(spellcasting:list),$(spellcasting:slots)" level="5" spellcasting="Witch" />
+		</rules>
+	</element>
+
+	<element name="Starving" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_STARVING">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>Food turns to ash in your mouth. Going without food or drink gives you no Exhaustion. You have Resistance to Poison damage and Advantage on saves to avoid or end the Poisoned condition.</p>
+		</description>
+		<sheet>
+			<description>No Exhaustion from lack of food or drink. Advantage on saves to avoid or end Poisoned.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Visions" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_VISIONS">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>You see grim glimpses of the future. Add your Charisma modifier (minimum +1) to Initiative.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="witch visions:initiative" value="1" bonus="base" />
+			<stat name="witch visions:initiative" value="charisma:modifier" bonus="base" />
+			<stat name="initiative" value="witch visions:initiative" />
+		</rules>
+	</element>
+
+	<element name="Whispers" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_CURSE_WHISPERS">
+		<supports>MHP Witchs Curse</supports>
+		<description>
+			<p>Unseen voices murmur in your ears. You have telepathy with a range of 60 feet.</p>
+		</description>
+		<sheet>
+			<description>You have telepathy with a range of 60 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Abominable Familiar" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_ABOMINABLE_FAMILIAR">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>As a Magic action, turn your familiar into a Large monster for 1 hour (Concentration). It uses the Abominable Familiar stat block, keeping only Spell Channeling and Synchronized Turns from your Familiar feature, and can Multiattack on its turn. Once per Long Rest, or spend a level 5+ slot to restore it.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>Your familiar becomes an Abominable Familiar for 1 hour (Concentration). A level 5+ slot restores this.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Abominable Familiar" supports="MHP Abominable Familiar" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Cauldron" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_CAULDRON">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>You have Alchemy Points equal to your Witch level, regained on a Long Rest. In 10 minutes, which can be during a Short Rest, spend them to brew potions. You can have as many as your Charisma modifier (minimum 1), and they last until you finish a Long Rest. You can also break down unused potions to recover their points.</p>
+			<p class="indent"><b>1 point:</b> Philter of Love, Animal Friendship, Climbing, Diminution, Healing, Mind Reading, Resistance, Water Breathing. <b>2 points:</b> Clairvoyance, Gaseous Form, Greater Healing, Growth, Invisibility.</p>
+		</description>
+		<sheet usage="{{level:witch}}/Long Rest">
+			<description>Brew potions in 10 minutes. 1 point: Philter of Love, Animal Friendship, Climbing, Diminution, Healing, Mind Reading, Resistance, Water Breathing. 2 points: Clairvoyance, Gaseous Form, Greater Healing, Growth, Invisibility.</description>
+		</sheet>
+	</element>
+
+	<element name="Coven" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_COVEN">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>With an 8-hour ritual, bind up to two willing creatures into your coven. Members within 30 feet of each other share these benefits.</p>
+			<p class="indent"><b><i>Spells.</i></b> Members have these prepared, if they have slots of that level (non-casters get only level 1): <i>Bane, Hideous Laughter; Invisibility, Ray of Enfeeblement; Bestow Curse, Counterspell; Banishment, Polymorph; Contagion, Scrying</i>.</p>
+			<p class="indent"><b><i>Shared slots.</i></b> One slot of each level from 1 to 5, regained when every member finishes a Long Rest. Each member uses its own spellcasting ability; non-casters choose Intelligence, Wisdom or Charisma.</p>
+		</description>
+		<sheet>
+			<description>Coven of up to 3, within 30 ft. of each other: share the coven spells and a pool of one slot each of levels 1–5 (regained when all finish a Long Rest).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TASHAS_HIDEOUS_LAUGHTER" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" spellcasting="Witch" />
+		</rules>
+	</element>
+
+	<element name="Dual Hex" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_DUAL_HEX">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>When you cast a Hex as a Magic action, cast a second one, or the same one at another creature, as part of that action. Both must have a casting time of an action. Cackle extends both, and each target counts as the sole target of its Hex.</p>
+		</description>
+		<sheet>
+			<description>Casting a Hex as a Magic action lets you cast a second Hex or repeat it on another creature. Cackle extends both.</description>
+		</sheet>
+	</element>
+
+	<element name="Forceful Personality" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_FORCEFUL_PERSONALITY">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>Your Charisma increases by 2, to a maximum of 22.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="charisma" value="2" alt="Forceful Personality" />
+			<stat name="charisma:max:extra" value="2" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Hybrid" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_HYBRID">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>While your familiar is within 5 feet, meld with it as a Bonus Action for 1 minute. Once per Long Rest, or spend a level 5+ slot to restore it.</p>
+			<p class="indent">You gain Temporary HP equal to its current HP, an AC of 10 + Dexterity modifier + Charisma modifier, its Speeds, and two attacks with the Attack action. Your Unarmed Strikes can use Charisma and deal 1d10 Force damage. It reappears beside you afterward.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Meld with your familiar for 1 minute: Temporary HP equal to its HP, AC {{witch hybrid:ac}}, its Speeds, two attacks, and Unarmed Strikes using CHA for 1d10+{{charisma:modifier}} Force. A level 5+ slot restores this.</description>
+		</sheet>
+		<rules>
+			<stat name="witch hybrid:ac" value="10" bonus="base" />
+			<stat name="witch hybrid:ac" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="witch hybrid:ac" value="charisma:modifier" bonus="secondary ability" />
+		</rules>
+	</element>
+
+	<element name="Poison Apple" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_POISON_APPLE">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>As a Magic action, create a magic apple that lasts 24 hours. Once per Long Rest.</p>
+			<p class="indent"><b><i>You eat it</i></b> as a Bonus Action: regain HP equal to twice your Witch level + Charisma modifier, regain a slot of level 5 or lower, and end Blinded, Deafened, Paralyzed (if fed to you as an action) or Poisoned.</p>
+			<p class="indent"><b><i>Another creature eats it:</i></b> it makes a Wisdom save with Disadvantage against your spell save DC or is Poisoned for 24 hours. At the end of each hour it takes 4d8 Necrotic damage, ignoring Resistance and Immunity, and its Hit Point maximum drops by that much. At 0 HP it instead falls into a year-long sleep at 1 HP, which <i>Remove Curse</i> can end.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>Create an apple. You eat it (Bonus Action): regain {{poison apple:hp}} HP and a slot of level 5 or lower, and end a condition. Another eats it: WIS save with Disadvantage or Poisoned for 24 hours, 4d8 Necrotic each hour.</description>
+		</sheet>
+		<rules>
+			<stat name="poison apple:hp" value="level:witch" />
+			<stat name="poison apple:hp" value="level:witch" />
+			<stat name="poison apple:hp" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Possession" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_POSSESSION">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>As a Magic action, a Large or smaller creature you can see within 30 feet makes a Charisma save against your spell save DC or you possess it for 1 hour. One with a CR above your Witch level succeeds, and one that succeeds is immune for 24 hours. Once per Long Rest, or spend a level 6+ slot to restore it.</p>
+			<p class="indent">You control the body, and the creature stays aware. You use its statistics but keep your alignment, Intelligence, Wisdom, Charisma, class features and feats, not its class features. It ends at 0 HP or with a Magic action, and you reappear within 5 feet.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>A Large or smaller creature within 30 ft. makes a CHA save (your spell save DC; CR above your level succeeds) or you possess it for 1 hour. A level 6+ slot restores this.</description>
+		</sheet>
+	</element>
+
+	<element name="Witch’s Broom" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_WITCHS_BROOM">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>As a Magic action, enchant an object such as a broom, cauldron or rug. While you hold it, you have a Fly Speed of 60 feet. It lasts until you enchant another.</p>
+		</description>
+		<sheet action="Magic Action">
+			<description>While holding your enchanted object, you have a Fly Speed of 60 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Witch’s Hut" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WITCH_GRAND_HEX_WITCHS_HUT">
+		<supports>MHP Grand Hex</supports>
+		<description>
+			<p>With an 8-hour ritual, animate a structure that fits in a 15-foot Cube as a Huge object on magical legs, as <i>Animate Objects</i>. Its door leads to an extradimensional home, as <i>Demiplane</i>, from which you can command it. If it is destroyed, those inside are put out safely nearby.</p>
+			<p class="indent">As a Magic action once per Long Rest, teleport it to a space you can see within 60 feet. Repeating the ritual moves the enchantment.</p>
+		</description>
+		<sheet>
+			<description>Your animated hut walks, obeys you and holds a demiplane home. Teleport it 60 ft. as a Magic action (1/Long Rest).</description>
+		</sheet>
+	</element>
+
+	<element name="Abominable Familiar" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR">
+		<supports>MHP Abominable Familiar</supports>
+		<description>
+			<p>Witch familiar form (Class Update, pp. 168 and 232).</p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">13 + your Charisma modifier</set>
+			<set name="hp">5 + five times your Witch level (d8 Hit Dice equal to your Witch level)</set>
+			<set name="speed">40 ft., Climb 40 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">13</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 10</set>
+			<set name="conditionImmunities">Charmed, Frightened</set>
+			<set name="languages">Understands the languages you know</set>
+			<set name="challenge">—</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR_MULTIATTACK,ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR_REND,ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR_RAMPAGE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:ac" value="charisma:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:witch" />
+			<stat name="companion:hp:max" value="level:witch" />
+			<stat name="companion:hp:max" value="level:witch" />
+			<stat name="companion:hp:max" value="level:witch" />
+			<stat name="companion:hp:max" value="level:witch" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:climb" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The familiar makes two Rend attacks, or three from Witch level 17.</p>
+		</description>
+		<sheet>
+			<description>The familiar makes two Rend attacks, or three from Witch level 17.</description>
+		</sheet>
+	</element>
+
+	<element name="Rend" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR_REND">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d8 + 4 + your Charisma modifier Force damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d8 + 4 + your Charisma modifier Force damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Rampage (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ABOMINABLE_FAMILIAR_RAMPAGE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>Right after damaging a creature that is already Bloodied, the familiar moves up to half its Speed and makes one Rend attack.</p>
+		</description>
+		<sheet>
+			<description>Right after damaging a creature that is already Bloodied, the familiar moves up to half its Speed and makes one Rend attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Death Snail" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_DEATH_SNAIL">
+		<supports>MHP Witch Familiar</supports>
+		<description>
+			<p>Witch familiar form (Class Update, pp. 168 and 232).</p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Typically Neutral Evil</set>
+			<set name="ac">15</set>
+			<set name="hp">9 (2d4 + 4)</set>
+			<set name="speed">15 ft., Climb 15 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">19</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">6</set>
+			<set name="senses">Blindsight 30 ft., Passive Perception 10</set>
+			<set name="resistances">Fire</set>
+			<set name="languages">None</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_DEATH_SNAIL_LEECH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="9" bonus="base" />
+			<stat name="companion:speed" value="15" bonus="base" />
+			<stat name="companion:speed:climb" value="15" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Leech" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_DEATH_SNAIL_LEECH">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Necrotic damage, and the snail regains that many Hit Points.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Necrotic damage, and the snail regains that many Hit Points.</description>
+		</sheet>
+	</element>
+
+	<element name="Moon Jelly" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MOON_JELLY">
+		<supports>MHP Witch Familiar</supports>
+		<description>
+			<p>Witch familiar form (Class Update, pp. 168 and 232).</p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Monstrosity</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">1 (1d4 - 1)</set>
+			<set name="speed">Swim 20 ft., Fly 20 ft. (hover)</set>
+			<set name="strength">3</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">8</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">3</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 10</set>
+			<set name="languages">None</set>
+			<set name="challenge">1/8</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_MOON_JELLY_AMPHIBIOUS,ID_MHP_CLS_COMPANION_MOON_JELLY_ILLUMINATION</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_MOON_JELLY_STING</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" bonus="base" />
+			<stat name="companion:hp:max" value="1" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Amphibious" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MOON_JELLY_AMPHIBIOUS">
+		<compendium display="false" />
+		<description>
+			<p>The jelly can breathe air and water.</p>
+		</description>
+		<sheet>
+			<description>The jelly can breathe air and water.</description>
+		</sheet>
+	</element>
+
+	<element name="Illumination" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MOON_JELLY_ILLUMINATION">
+		<compendium display="false" />
+		<description>
+			<p>The jelly sheds Dim Light in a 10-foot radius.</p>
+		</description>
+		<sheet>
+			<description>The jelly sheds Dim Light in a 10-foot radius.</description>
+		</sheet>
+	</element>
+
+	<element name="Sting" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_MOON_JELLY_STING">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +3, reach 5 ft. Hit: 5 (2d4) Poison damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +3, reach 5 ft. Hit: 5 (2d4) Poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Rag Doll" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_RAG_DOLL">
+		<supports>MHP Witch Familiar</supports>
+		<description>
+			<p>Witch familiar form (Class Update, pp. 168 and 232).</p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral Good</set>
+			<set name="ac">11</set>
+			<set name="hp">3 (1d4 + 1)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">8</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">5</set>
+			<set name="charisma">16</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 7</set>
+			<set name="resistances">Bludgeoning</set>
+			<set name="immunities">Poison, Psychic</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">1/8</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_RAG_DOLL_SLAM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" bonus="base" />
+			<stat name="companion:hp:max" value="3" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_RAG_DOLL_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Tin Soldier" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_TIN_SOLDIER">
+		<supports>MHP Witch Familiar</supports>
+		<description>
+			<p>Witch familiar form (Class Update, pp. 168 and 232).</p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Lawful Neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">7 (2d4 + 2)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">7</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +2</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 12</set>
+			<set name="immunities">Poison, Psychic</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Paralyzed, Poisoned</set>
+			<set name="languages">None</set>
+			<set name="challenge">1/8</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_TIN_SOLDIER_BAYONET,ID_MHP_CLS_COMPANION_TIN_SOLDIER_RIFLE_RECHARGE_6</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="7" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Bayonet" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_TIN_SOLDIER_BAYONET">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Rifle (Recharge 6)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_TIN_SOLDIER_RIFLE_RECHARGE_6">
+		<compendium display="false" />
+		<description>
+			<p>Dexterity save (DC 12), one creature the soldier can see within 30 feet. Failure: 7 (2d6) Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Dexterity save (DC 12), one creature the soldier can see within 30 feet. Failure: 7 (2d6) Piercing damage.</description>
+		</sheet>
+	</element>
+
+</elements>

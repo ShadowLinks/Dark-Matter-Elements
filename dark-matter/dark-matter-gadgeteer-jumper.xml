@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Jumper</name>
+		<description>The Jumper Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-jumper.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-jumper.xml" />
+		</update>
+	</info>
+
+	<element name="Jumper" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_JUMPER">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>You leap across the battlefield through dimensional portals. (p. 82)</p>
+			<p class="flavor">Portal specialist</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_SLIP_GATE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_DIMENSIONAL_PIT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_IMPROVED_SLIP_GATE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_DISPLACEMENT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_SLIP_GATE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_DIMENSIONAL_PIT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_IMPROVED_SLIP_GATE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_DISPLACEMENT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Slip Gate" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_SLIP_GATE">
+		<description>
+			<p>As a Bonus Action, open two linked 5-foot portals at points within 30 feet. They block sight, and anything entering the front of one appears by the front of the other. They close once a creature travels through, after 1 minute, or when you dismiss them. Uses equal your Intelligence modifier (minimum once). Regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{slip gate:usage}}/Long Rest" alt="Slip Gate">
+			<description>Open two linked 5-ft. portals within 30 ft. They close after one creature passes, after 1 minute, or when dismissed. Regain one use on a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="slip gate:usage" value="1" bonus="base" />
+			<stat name="slip gate:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Dimensional Pit" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_DIMENSIONAL_PIT">
+		<description>
+			<p>As a Magic action, open a portal beside a Large or smaller creature you can see within 60 feet. It makes a Dexterity save against your Gadget save DC or is sent to a harmless demiplane for 1 minute, repeating the save at the end of each of its turns to return.</p>
+			<p class="indent">If the first save succeeds, the portal stays until your next turn ends, and a creature pushed into it is sent away as if it had failed. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Dimensional Pit">
+			<description>A Large or smaller creature within 60 ft. makes a DEX save (DC {{gadget:dc}}) or is sent to a harmless demiplane for 1 minute (repeats the save each turn). On a success, the portal stays until your next turn ends; creatures pushed in are sent away.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Improved Slip Gate" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_IMPROVED_SLIP_GATE">
+		<description>
+			<p>When you or an ally uses a Slip Gate, choose one:</p>
+			<p class="indent"><b><i>Persistent Gate.</i></b> The portals don’t close after this trip.</p>
+			<p class="indent"><b><i>Shield Gate.</i></b> The traveler gains Temporary HP equal to your Gadgeteer level + Intelligence modifier.</p>
+			<p class="indent"><b><i>Tele-Frag.</i></b> Just before arrival, creatures within 5 feet of the exit make a Dexterity save against your Gadget save DC, taking 4d6 Force damage or half on a success.</p>
+		</description>
+		<sheet alt="Improved Slip Gate">
+			<description>When you or an ally uses a Slip Gate, choose: the portals stay open; the traveler gains {{shield gate:thp}} Temporary HP; or creatures within 5 ft. of the exit make a DEX save (DC {{gadget:dc}}) for 4d6 Force damage, half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="shield gate:thp" value="level:gadgeteer" />
+			<stat name="shield gate:thp" value="intelligence:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Displacement" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_JUMPER_DISPLACEMENT">
+		<description>
+			<p>When you take the Attack action, you can replace one attack to target an enemy you can see within 60 feet. It makes a Charisma save against your Gadget save DC or is teleported to an unoccupied space you choose within 60 feet of you and falls Prone.</p>
+		</description>
+		<sheet alt="Displacement">
+			<description>Replace one attack: an enemy within 60 ft. makes a CHA save (DC {{gadget:dc}}) or is teleported to a space within 60 ft. of you and falls Prone.</description>
+		</sheet>
+	</element>
+
+</elements>

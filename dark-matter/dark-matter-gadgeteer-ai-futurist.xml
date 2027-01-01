@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>AI Futurist</name>
+		<description>The AI Futurist Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-ai-futurist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-ai-futurist.xml" />
+		</update>
+	</info>
+
+	<element name="AI Futurist" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_AI_FUTURIST">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>You push your AI Companion toward true genius. (p. 79)</p>
+			<p class="flavor">Artificial intelligence specialist</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_ADVANCED_SUBROUTINES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_NOVEL_INTELLIGENCE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_TACTICAL_ANALYSIS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_REACTIVE_HACK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_HYPERINTELLIGENCE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_ADVANCED_SUBROUTINES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_NOVEL_INTELLIGENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_TACTICAL_ANALYSIS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_REACTIVE_HACK" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_HYPERINTELLIGENCE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Advanced Subroutines" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_ADVANCED_SUBROUTINES">
+		<description>
+			<p>When you roll Initiative, your AI runs one of these. Switch as a Bonus Action.</p>
+			<p class="indent"><b><i>Adaptive Accuracy.</i></b> After you miss an attack, your next attack roll before your next turn ends has Advantage.</p>
+			<p class="indent"><b><i>Predictive Avoidance.</i></b> A creature that hits you has Disadvantage on attack rolls against you until your next turn starts.</p>
+		</description>
+		<sheet alt="Advanced Subroutines">
+			<description>Choose at Initiative; switch as a Bonus Action. Adaptive Accuracy: after a miss, your next attack before your next turn ends has Advantage. Predictive Avoidance: a creature that hits you has Disadvantage against you until your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Novel Intelligence" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_NOVEL_INTELLIGENCE">
+		<description>
+			<p>Choose one more AI Companion skill. Your AI also knows all languages.</p>
+		</description>
+		<sheet alt="Novel Intelligence">
+			<description>Your AI knows all languages.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Bonus AI Skill (Novel Intelligence)" supports="DM AI Skill" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Tactical Analysis" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_TACTICAL_ANALYSIS">
+		<description>
+			<p>When you roll Initiative, learn one thing about a creature you can see within 60 feet: its AC, Immunities, Resistances, Vulnerabilities, or the spells affecting it.</p>
+		</description>
+		<sheet alt="Tactical Analysis">
+			<description>At Initiative, learn one of these about a creature you can see within 60 ft.: AC, Immunities, Resistances, Vulnerabilities, or spells affecting it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Reactive Hack" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_REACTIVE_HACK">
+		<description>
+			<p>When a creature you can see attacks you with a Magical Technology weapon, you can use a Reaction. It makes an Intelligence save against your Gadget save DC or the weapon is disabled until the turn ends, and it must switch weapons, use an Unarmed Strike or lose the attack.</p>
+		</description>
+		<sheet action="Reaction" alt="Reactive Hack">
+			<description>When a creature you can see attacks you with a Magical Technology weapon, it makes an INT save (DC {{gadget:dc}}) or the weapon is disabled until the turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Hyperintelligence" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_AI_FUTURIST_HYPERINTELLIGENCE">
+		<description>
+			<p>On a D20 Test, you can treat a d20 roll of 9 or lower as a 10. Uses equal your Intelligence modifier (minimum once), regained on a Long Rest.</p>
+		</description>
+		<sheet usage="{{hyperintelligence:usage}}/Long Rest" alt="Hyperintelligence">
+			<description>On a D20 Test, treat a d20 roll of 9 or lower as a 10.</description>
+		</sheet>
+		<rules>
+			<stat name="hyperintelligence:usage" value="1" bonus="base" />
+			<stat name="hyperintelligence:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+</elements>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Digital Nomad</name>
+		<description>The Digital Nomad Vagabond subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-vagabond-digital-nomad.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-vagabond-digital-nomad.xml" />
+		</update>
+	</info>
+
+	<element name="Digital Nomad" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_VAGABOND_DIGITAL_NOMAD">
+		<supports>MHP Vagabond Subclass</supports>
+		<description>
+			<p>You drift through Cyberspace, and its scoring system never really leaves you. (p. 125)</p>
+			<p class="flavor">Wanderer of Cyberspace</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_HIGH_SCORE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_TECHNOPHILE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_MULTIPLAYER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_DESPERATE_REGEN" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_CHEAT_CODE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_HIGH_SCORE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_TECHNOPHILE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_MULTIPLAYER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_DESPERATE_REGEN" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_CHEAT_CODE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: High Score" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_HIGH_SCORE">
+		<description>
+			<p>You have Score Points, starting at 0. They reset if you neither gain nor spend any for 1 minute.</p>
+			<p class="indent"><b><i>Gain:</i></b> twice your Vagabond level when you roll Initiative; your Vagabond level when you drop an enemy to 0 HP; and the number rolled on any Battle Die used for a maneuver.</p>
+			<p class="indent"><b><i>Spend (no action):</i></b> <b>10, Aimbot:</b> Advantage on an attack roll. <b>15, Power-Up:</b> regain a Battle Die, once per turn. <b>5, Turbo:</b> Dash or Disengage as a Bonus Action. <b>15, Weak Point:</b> a maneuver that adds Battle Dice to damage adds one extra die for free.</p>
+		</description>
+		<sheet alt="High Score">
+			<description>Gain: {{high score:initiative}} at Initiative, {{level:vagabond}} per enemy dropped to 0 HP, and each maneuver die’s roll. Spend: 5 Turbo (Dash/Disengage as a Bonus Action); 10 Aimbot (Advantage on an attack); 15 Power-Up (regain a Battle Die, 1/Turn); 15 Weak Point (+1 free die on a damage maneuver).</description>
+		</sheet>
+		<rules>
+			<stat name="high score:initiative" value="level:vagabond" />
+			<stat name="high score:initiative" value="level:vagabond" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Technophile" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_TECHNOPHILE">
+		<description>
+			<p>You know Machine Code and the <i>Technomancy</i> cantrip, and have proficiency and Expertise in Data.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Language" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_DATA" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Multiplayer" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_MULTIPLAYER">
+		<description>
+			<p>Once on each of your turns when you spend Score Points, an ally within 15 feet that can see or hear you has Advantage on its next attack roll before its next turn ends.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Multiplayer">
+			<description>When you spend Score Points on your turn, an ally within 15 ft. has Advantage on its next attack roll before its next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Desperate Regen" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_DESPERATE_REGEN">
+		<description>
+			<p>While Bloodied, you can use a Bonus Action to spend Score Points and regain that many HP, up to half your Hit Point maximum.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Desperate Regen">
+			<description>While Bloodied, spend Score Points to regain that many HP, up to half your maximum.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Cheat Code" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_DIGITAL_NOMAD_CHEAT_CODE">
+		<description>
+			<p>On your turn, spend 50 Score Points (no action) for one of these until your next turn starts. Once per Long Rest.</p>
+			<p class="indent"><b><i>God Mode.</i></b> Immunity to Bludgeoning, Piercing and Slashing damage, Resistance to all other damage, and Advantage on saves.</p>
+			<p class="indent"><b><i>Instakill.</i></b> A creature you damage that is left with 50 HP or fewer dies. Otherwise it takes extra Necrotic damage equal to four Battle Die rolls.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Cheat Code">
+			<description>50 Score Points, until your next turn. God Mode: immune to Bludgeoning, Piercing and Slashing, Resistance to other damage, Advantage on saves. Instakill: a creature you leave at 50 HP or fewer dies; otherwise +4d{{battle dice:size}} Necrotic.</description>
+		</sheet>
+	</element>
+
+</elements>

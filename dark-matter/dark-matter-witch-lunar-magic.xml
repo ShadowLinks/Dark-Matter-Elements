@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lunar Magic</name>
+		<description>The Lunar Magic Witch subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-witch-lunar-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-witch-lunar-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Lunar Magic" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WITCH_LUNAR_MAGIC">
+		<supports>MHP Witch Subclass</supports>
+		<description>
+			<p>The moon guides you, keeps your secrets and lends you its power. (p. 134)</p>
+			<p class="flavor">Conjurer of moonlight</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_LUNAR_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_MOONSIGHT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_HEXLIGHT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_COVER_OF_DARKNESS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_BLESSING_OF_THE_MOON" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_BLOOD_MOON_BEAM" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_LUNAR_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_MOONSIGHT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_HEXLIGHT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_COVER_OF_DARKNESS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_BLESSING_OF_THE_MOON" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_BLOOD_MOON_BEAM" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Lunar Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_LUNAR_SPELLS">
+		<description>
+			<p>These spells are always prepared. <b>3:</b> <i>Bane, Darkness, Moonbeam, Sleep, Starry Wisp</i>. <b>5:</b> <i>Fear, Nondetection</i>. <b>7:</b> <i>Control Water, Phantasmal Killer</i>. <b>9:</b> <i>Dream, Mislead</i>.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MOONBEAM" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLEEP" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STARRY_WISP" level="3" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEAR" level="5" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_NONDETECTION" level="5" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTROL_WATER" level="7" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER" level="7" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DREAM" level="9" spellcasting="Witch" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISLEAD" level="9" spellcasting="Witch" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Moonsight" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_MOONSIGHT">
+		<description>
+			<p>You have Darkvision with a range of 60 feet, or 60 feet more if you already had it.</p>
+		</description>
+		<sheet alt="Moonsight">
+			<description>Darkvision 60 ft. If you already had Darkvision, add 60 ft. to its range.</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hexlight" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_HEXLIGHT">
+		<description>
+			<p>Cast <i>Moonbeam</i> once per Long Rest without a slot. Whenever you cast it, you can make its duration Concentration, up to 1 round, ending at the end of your next turn. Cackle then extends it by 1 round, to a maximum of 1 minute, and can also move the beam.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Hexlight">
+			<description>Cast Moonbeam without a slot. You can give any Moonbeam a 1-round duration that Cackle extends (max 1 minute) while moving the beam.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Cover of Darkness" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_COVER_OF_DARKNESS">
+		<description>
+			<p>You and your familiar can try to hide when Lightly Obscured. Add your Charisma modifier (minimum +1) to Stealth checks for the Hide action.</p>
+		</description>
+		<sheet alt="Cover of Darkness">
+			<description>You and your familiar can hide when Lightly Obscured. Add +{{cover of darkness:bonus}} to Stealth checks to Hide.</description>
+		</sheet>
+		<rules>
+			<stat name="cover of darkness:bonus" value="1" bonus="base" />
+			<stat name="cover of darkness:bonus" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Blessing of the Moon" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_BLESSING_OF_THE_MOON">
+		<description>
+			<p>After a Long Rest, choose a moon phase’s blessing; it is stronger if that is the current phase. The GM sets the phase or rolls a d6: 1–2 Crescent, 3–4 Full, 5–6 New. Once per Long Rest, or spend a level 2+ slot to restore it. Each is a Reaction.</p>
+			<p class="indent"><b><i>Crescent Moon.</i></b> When an enemy you can see within 30 feet moves, teleport up to 30 feet (60 if current).</p>
+			<p class="indent"><b><i>Full Moon.</i></b> When you fail a save, reroll it adding half your Witch level (your full level if current). Use the new roll.</p>
+			<p class="indent"><b><i>New Moon.</i></b> When a creature you can see hits you with an attack roll, give the roll −5 (−10 if current).</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Blessing of the Moon">
+			<description>Choose one after a Long Rest (stronger in its phase). Crescent: teleport 30/60 ft. when an enemy within 30 ft. moves. Full: reroll a failed save with +{{level:witch:half}}/+{{level:witch}}. New: −5/−10 to an attack roll that hit you. A level 2+ slot restores this.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Blood Moon Beam" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WITCH_LUNAR_MAGIC_BLOOD_MOON_BEAM">
+		<description>
+			<p>Your <i>Moonbeam</i> is a 10-foot-radius Cylinder. If it drops an enemy to 0 HP, it grows to a 15-foot radius for the rest of the spell.</p>
+		</description>
+		<sheet alt="Blood Moon Beam">
+			<description>Moonbeam has a 10-ft. radius, growing to 15 ft. when it drops an enemy to 0 HP.</description>
+		</sheet>
+	</element>
+
+</elements>

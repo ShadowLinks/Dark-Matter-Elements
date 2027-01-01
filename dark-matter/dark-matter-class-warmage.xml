@@ -1,0 +1,673 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warmage</name>
+		<description>The Warmage class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-warmage.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-warmage.xml" />
+		</update>
+	</info>
+
+	<element name="Warmage" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_WARMAGE">
+		<description>
+			<p>Spellcasters who ignore grand magic and turn cantrips into a weapon of war. (Class Update, p. 144)</p>
+			<div class="sidebar">
+				<h5>CORE WARMAGE TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Intelligence</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D8 per Warmage level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Constitution and Intelligence</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Warmage list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple weapons</td></tr>
+					<tr><td><b>Tools</b></td><td class="left">One Gaming Set of your choice</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Leather Armor, Dagger, Arcane Focus (Staff), Gaming Set, Explorer’s Pack and 22 GP; or (B) 50 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_SPELLCASTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ARCANE_INITIATION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_EDGE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_RELIABLE_CANTRIP" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_TRICKS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ARCANE_SURGE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TACTICAL_INSIGHT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_STRATEGIC_DEFLECTION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_MASTER_WARMAGE" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Master of Battle Cantrips</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" requirements="!ID_MHP_CLS_MULTICLASS_WARMAGE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_WARMAGE" />
+			<select type="Proficiency" name="Gaming Set (Warmage)" supports="Gaming Set" requirements="!ID_MHP_CLS_MULTICLASS_WARMAGE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_MHP_CLS_MULTICLASS_WARMAGE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_MHP_CLS_MULTICLASS_WARMAGE" />
+			<select type="Proficiency" name="Skill Proficiency (Warmage)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL|ID_MHP_DM_PROFICIENCY_SKILL_DATA_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_WARMAGE" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_SPELLCASTING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ARCANE_INITIATION" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_EDGE" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_RELIABLE_CANTRIP" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_TRICKS" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ARCANE_SURGE" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TACTICAL_INSIGHT" level="6" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_STRATEGIC_DEFLECTION" level="14" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_MASTER_WARMAGE" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_WARMAGE">
+			<prerequisite>Intelligence 13</prerequisite>
+			<requirements>([int:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">None</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_SPELLCASTING">
+		<description>
+			<p>You cast Warmage cantrips using Intelligence, with an Arcane Focus. You know four (<i>Force Dart</i>, <i>Prestidigitation</i>, <i>Quickstep</i> and <i>Shocking Grasp</i> are recommended) and learn more at Warmage levels 3, 5, 9, 13, 17 and 20. You can swap one when you gain a Warmage level, but not one that a trick requires unless you swap the trick too.</p>
+			<p class="indent">For <i>Dispel Magic</i>, your cantrips count as spells of a level equal to half your Warmage level (maximum 9) (p. 146).</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Against Dispel Magic, your cantrips count as level {{level:warmage:half}} spells (max 9).</description>
+		</sheet>
+		<spellcasting name="Warmage" ability="Intelligence" allowReplace="true">
+			<list>Warmage</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<select type="Spell" name="Cantrip (Warmage 1)" supports="$(spellcasting:list),0" level="1" number="4" spellcasting="Warmage" />
+			<select type="Spell" name="Cantrip (Warmage 3)" supports="$(spellcasting:list),0" level="3" spellcasting="Warmage" />
+			<select type="Spell" name="Cantrip (Warmage 5)" supports="$(spellcasting:list),0" level="5" spellcasting="Warmage" />
+			<select type="Spell" name="Cantrip (Warmage 9)" supports="$(spellcasting:list),0" level="9" spellcasting="Warmage" />
+			<select type="Spell" name="Cantrip (Warmage 13)" supports="$(spellcasting:list),0" level="13" spellcasting="Warmage" />
+			<select type="Spell" name="Cantrip (Warmage 17)" supports="$(spellcasting:list),0" level="17" spellcasting="Warmage" />
+			<select type="Spell" name="Cantrip (Warmage 20)" supports="$(spellcasting:list),0" level="20" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Arcane Initiation" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ARCANE_INITIATION">
+		<description>
+			<p>Choose how you first learned magic. It gives you two cantrips, which don’t count against your limit, and a skill proficiency (p. 146).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Arcane Initiation" supports="MHP Arcane Initiation" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Warmage Edge" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_EDGE">
+		<description>
+			<p>Once per turn when you cast a Warmage cantrip, add your Intelligence modifier to one of its damage rolls, if you don’t already. That roll also gains one extra damage die at Warmage level 5, two at 11, three at 17 and four at 20.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Warmage Edge">
+			<description>Add {{intelligence:modifier}} to one damage roll of a Warmage cantrip.</description>
+			<description level="5">Add {{intelligence:modifier}} and {{warmage edge:dice}} extra damage dice to one damage roll of a Warmage cantrip.</description>
+		</sheet>
+		<rules>
+			<stat name="warmage edge:dice" value="1" level="5" bonus="base" />
+			<stat name="warmage edge:dice" value="2" level="11" bonus="base" />
+			<stat name="warmage edge:dice" value="3" level="17" bonus="base" />
+			<stat name="warmage edge:dice" value="4" level="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Reliable Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_RELIABLE_CANTRIP">
+		<description>
+			<p>When your Warmage cantrip misses a creature or it succeeds on the save, it still takes the cantrip’s minimum damage, with no other effect. Warmage Edge can apply (also at minimum), but this damage can’t trigger tricks.</p>
+		</description>
+		<sheet alt="Reliable Cantrip">
+			<description>On a miss or successful save, your cantrip still deals its minimum damage. Warmage Edge can apply; tricks can’t.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Warmage Tricks" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_TRICKS">
+		<description>
+			<p>You learn two tricks, and another at Warmage levels 3, 5, 7, 9, 11, 13, 15 and 17. You can swap one when you gain a Warmage level. Some require a cantrip you know; check the prerequisite (p. 148).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Trick (Warmage 2)" supports="MHP Warmage Trick" level="2" number="2" />
+			<select type="Class Feature" name="Trick (Warmage 3)" supports="MHP Warmage Trick" level="3" />
+			<select type="Class Feature" name="Trick (Warmage 5)" supports="MHP Warmage Trick" level="5" />
+			<select type="Class Feature" name="Trick (Warmage 7)" supports="MHP Warmage Trick" level="7" />
+			<select type="Class Feature" name="Trick (Warmage 9)" supports="MHP Warmage Trick" level="9" />
+			<select type="Class Feature" name="Trick (Warmage 11)" supports="MHP Warmage Trick" level="11" />
+			<select type="Class Feature" name="Trick (Warmage 13)" supports="MHP Warmage Trick" level="13" />
+			<select type="Class Feature" name="Trick (Warmage 15)" supports="MHP Warmage Trick" level="15" />
+			<select type="Class Feature" name="Trick (Warmage 17)" supports="MHP Warmage Trick" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Warmage Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_WARMAGE_SUBCLASS">
+		<description>
+			<p>You choose a Warmage subclass, which grants features at later Warmage levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Warmage Subclass" supports="MHP Warmage Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Warmage levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Warmage 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Warmage 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Warmage 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Warmage 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Arcane Surge" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_ARCANE_SURGE">
+		<description>
+			<p>Once on each of your turns when a Warmage cantrip deals damage, double its damage dice as if it were a Critical Hit, or triple them if it was one. Two uses, or three from Warmage level 11, regaining one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet usage="{{arcane surge:usage}}/Long Rest" alt="Arcane Surge">
+			<description>1/Turn: double a Warmage cantrip’s damage dice (triple on a Critical Hit). Regain one use on a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="arcane surge:usage" value="2" level="5" bonus="base" />
+			<stat name="arcane surge:usage" value="3" level="11" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Tactical Insight" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TACTICAL_INSIGHT">
+		<description>
+			<p>Add your Intelligence modifier (minimum +1) to saves against spells and magical effects, except Intelligence saves.</p>
+		</description>
+		<sheet alt="Tactical Insight">
+			<description>Add +{{tactical insight:bonus}} to saves against spells and magical effects (not INT saves).</description>
+		</sheet>
+		<rules>
+			<stat name="tactical insight:bonus" value="1" bonus="base" />
+			<stat name="tactical insight:bonus" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Strategic Deflection" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_STRATEGIC_DEFLECTION">
+		<description>
+			<p>When a creature’s spell makes you save to avoid damage, you can use a Reaction. If you succeed, choose another creature you can see within the spell’s range or 30 feet of you, whichever is closer, even the caster. It saves against your spell save DC or suffers the spell as if you had cast it. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Strategic Deflection">
+			<description>When you succeed on a save against a damaging spell, another creature within 30 ft. (or the spell’s range if shorter) saves against your DC or suffers it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Warmage 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Master Warmage" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_MASTER_WARMAGE">
+		<description>
+			<p>When you roll Initiative with no uses of Arcane Surge left, you regain one.</p>
+		</description>
+		<sheet alt="Master Warmage">
+			<description>If you have no Arcane Surge uses when you roll Initiative, regain one.</description>
+		</sheet>
+	</element>
+
+	<element name="Adventurer" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_ADVENTURER">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>You learned magic from a dozen mages on the road. You know <i>Mage Hand</i> and <i>Ray of Frost</i>, which count as Warmage cantrips, and gain proficiency in Perception.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_FROST" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+		</rules>
+	</element>
+
+	<element name="Arcane Event" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_ARCANE_EVENT">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>An influx of insidious magic left its mark on you. You know <i>Message</i> and <i>Sorcerous Burst</i>, which count as Warmage cantrips, and gain proficiency in Insight.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MESSAGE" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SORCEROUS_BURST" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+		</rules>
+	</element>
+
+	<element name="Circus Performer" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_CIRCUS_PERFORMER">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>You learned tricks for a sideshow. You know <i>Minor Illusion</i> and <i>Starry Wisp</i>, which count as Warmage cantrips, and gain proficiency in Acrobatics.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STARRY_WISP" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+		</rules>
+	</element>
+
+	<element name="Mercenary" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_MERCENARY">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>You learned war magic to fight other arcanists. You know <i>Mending</i> and <i>True Strike</i>, which count as Warmage cantrips, and gain proficiency in Athletics.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MENDING" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TRUE_STRIKE" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+		</rules>
+	</element>
+
+	<element name="Temple Initiate" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_TEMPLE_INITIATE">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>A temple taught you gentle healing magic. You know <i>Sacred Flame</i> and <i>Spare the Dying</i>, which count as Warmage cantrips, and gain proficiency in Religion.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+		</rules>
+	</element>
+
+	<element name="Tower Apprentice" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_TOWER_APPRENTICE">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>A spellcaster took you on as an apprentice. You know <i>Prestidigitation</i> and <i>Shocking Grasp</i>, which count as Warmage cantrips, and gain proficiency in Arcana.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRESTIDIGITATION" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHOCKING_GRASP" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+		</rules>
+	</element>
+
+	<element name="Self-Taught" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_SELF_TAUGHT">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>You taught yourself from an old tome. You know <i>Fire Bolt</i> and <i>Light</i>, which count as Warmage cantrips, and gain proficiency in one skill of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_BOLT" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" spellcasting="Warmage" />
+			<select type="Proficiency" name="Skill Proficiency (Self-Taught)" supports="Skill" />
+		</rules>
+	</element>
+
+	<element name="Survivalist" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_INITIATION_SURVIVALIST">
+		<supports>MHP Arcane Initiation</supports>
+		<description>
+			<p>You learned magic to survive the wild. You know <i>Druidcraft</i> and <i>Shillelagh</i>, which count as Warmage cantrips, and gain proficiency in Survival.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" spellcasting="Warmage" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHILLELAGH" spellcasting="Warmage" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+		</rules>
+	</element>
+
+	<element name="Blasting Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_BLASTING_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Once on each of your turns when a Warmage cantrip deals Force damage to a creature, you can push it up to 10 feet straight away from you.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When a Warmage cantrip deals Force damage, push the target up to 10 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Blinding Light" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_BLINDING_LIGHT">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Light Cantrip</em></p>
+			<p class="indent">When you cast <i>Light</i> on an object you hold, a creature you can see within 10 feet makes a Constitution save or is Blinded until your next turn starts. One that fails is then immune for 1 minute.</p>
+		</description>
+		<sheet>
+			<description>Casting Light on a held object: a creature within 10 ft. makes a CON save or is Blinded until your next turn. One that fails is then immune for 1 minute.</description>
+		</sheet>
+	</element>
+
+	<element name="Corrosive Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_CORROSIVE_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Once on each of your turns when a Warmage cantrip deals Acid damage to a creature, its AC drops by half your Warmage level (maximum 5) against the next attack roll made against it before your next turn starts.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>After Acid damage, the target has −{{level:warmage:half}} AC (max −5) against the next attack before your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Draining Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_DRAINING_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>When a Warmage cantrip deals Necrotic or Poison damage to an enemy, you gain Temporary HP equal to half your Warmage level for 1 minute.</p>
+		</description>
+		<sheet>
+			<description>After Necrotic or Poison damage to an enemy, gain {{level:warmage:half}} Temporary HP for 1 minute.</description>
+		</sheet>
+	</element>
+
+	<element name="Encryptogram" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_ENCRYPTOGRAM">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Cryptogram Cantrip</em></p>
+			<p class="indent">Your <i>Cryptogram</i> messages can be 20 characters long, and you can encrypt them so only the recipient can read them.</p>
+		</description>
+		<sheet>
+			<description>Cryptogram allows 20 characters and can be encrypted for its recipient.</description>
+		</sheet>
+	</element>
+
+	<element name="Explosive Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_EXPLOSIVE_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Once on each of your turns when a Warmage cantrip deals Fire damage to a creature, others within 5 feet of it, except you, make a Dexterity save or take half the Fire damage rolled.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>After Fire damage, creatures within 5 ft. of the target (not you) make a DEX save or take half the Fire damage rolled.</description>
+		</sheet>
+	</element>
+
+	<element name="Extended Range" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_EXTENDED_RANGE">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Double the range of Warmage cantrips with a range of 5 feet or more. You can also double the size of their areas.</p>
+		</description>
+		<sheet>
+			<description>Double the range (5 ft. or more) and area size of your Warmage cantrips.</description>
+		</sheet>
+	</element>
+
+	<element name="Field Medic" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_FIELD_MEDIC">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>You know <i>Spare the Dying</i> and can cast it as a Bonus Action. A creature at 0 HP also regains 1 HP and gains Temporary HP equal to your Warmage level for 1 minute, once per Long Rest per creature.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Cast Spare the Dying as a Bonus Action. A creature at 0 HP regains 1 HP and gains {{level:warmage}} Temporary HP (once per Long Rest each).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Flexible Range" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_FLEXIBLE_RANGE">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Enemies within 5 feet don’t impose Disadvantage on your ranged Warmage cantrip attacks. Your melee spell attack cantrips can reach 10 feet.</p>
+		</description>
+		<sheet>
+			<description>No Disadvantage on ranged cantrip attacks with enemies within 5 ft. Melee spell attack cantrips can reach 10 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Icy Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_ICY_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Once on each of your turns when a Warmage cantrip deals Cold damage to a creature, subtract half your Warmage level from its first attack roll before its next turn ends.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>After Cold damage, the target has −{{level:warmage:half}} on its first attack roll before its next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Infinite Variation" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_INFINITE_VARIATION">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Prestidigitation Cantrip</em></p>
+			<p class="indent">When you cast <i>Prestidigitation</i>, you can copy any cantrip that deals no damage, from any list, with a DC 15 Intelligence (Arcana) check. On a failure the spell fails.</p>
+		</description>
+		<sheet>
+			<description>Prestidigitation can copy any nondamaging cantrip with a DC 15 Arcana check; on a failure, the spell fails.</description>
+		</sheet>
+	</element>
+
+	<element name="Mage Hand Knack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MAGE_HAND_KNACK">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Mage Hand Cantrip</em></p>
+			<p class="indent">You can cast and control <i>Mage Hand</i> as a Bonus Action. When you control it, choose one:</p>
+			<p class="indent"><b><i>Press.</i></b> Until your next turn starts, a Large or smaller creature within 5 feet of the hand spends 1 extra foot per foot moved in a direction you choose.</p>
+			<p class="indent"><b><i>Punch.</i></b> Melee spell attack within 5 feet of the hand: 1d6 Force damage.</p>
+			<p class="indent"><b><i>Seize.</i></b> A Small or smaller creature within 5 feet of the hand makes a Strength or Dexterity save or is Grappled (escape DC equals your spell save DC).</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Cast and control Mage Hand as a Bonus Action. Press: slow a Large or smaller creature in one direction. Punch: melee spell attack, 1d6 Force. Seize: a Small or smaller creature makes a STR or DEX save or is Grappled.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Moment" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MAGIC_MOMENT">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Moment to Think Cantrip</em></p>
+			<p class="indent">When you cast <i>Moment to Think</i>, you can include a creature you can see within 30 feet, which can take one of the spell’s actions. You can also Influence, trade items, swap places with a willing creature within 5 feet, Help with tasks, stabilize a creature at 0 HP or hold a short private talk.</p>
+		</description>
+		<sheet>
+			<description>Moment to Think can include a creature within 30 ft. You can also Influence, trade items, swap places (5 ft.), Help, stabilize or talk privately.</description>
+		</sheet>
+	</element>
+
+	<element name="Minor Shadow Illusion" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MINOR_SHADOW_ILLUSION">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Minor Illusion Cantrip</em></p>
+			<p class="indent">An object made with <i>Minor Illusion</i> in an empty space can be semi-real: up to a 5-foot Cube, AC 10, 5 HP, 5 pounds. You can have one at a time, and the cantrip then needs Concentration.</p>
+			<p class="indent">It can’t be a creature, but a harmful object deals 1d6 damage of a fitting type to creatures that enter it or start their turn there and fail an Intelligence save. This becomes 2d6 at Warmage level 5, 3d6 at 11 and 4d6 at 17, and can’t trigger Warmage Edge or tricks.</p>
+		</description>
+		<sheet>
+			<description>Minor Illusion objects can be semi-real (AC 10, 5 HP, Concentration, one at a time). A harmful one deals {{shadow illusion:dice}}d6 on a failed INT save to creatures entering or starting their turn in it.</description>
+		</sheet>
+		<rules>
+			<stat name="shadow illusion:dice" value="1" level="1" bonus="base" />
+			<stat name="shadow illusion:dice" value="2" level="5" bonus="base" />
+			<stat name="shadow illusion:dice" value="3" level="11" bonus="base" />
+			<stat name="shadow illusion:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Mystical Armor" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MYSTICAL_ARMOR">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>You can cast <i>Mage Armor</i> on yourself without a slot. While it lasts, you can add Intelligence to your AC in place of Dexterity.</p>
+		</description>
+		<sheet>
+			<description>Cast Mage Armor on yourself without a slot. With it, your AC can use INT instead of DEX: 13 + {{intelligence:modifier}}.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_ARMOR" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Mystical Athlete" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MYSTICAL_ATHLETE">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Quickstep or Springheel Cantrip</em></p>
+			<p class="indent"><i>Quickstep</i> and <i>Springheel</i> give 20 feet instead of 10. If you know both, one Bonus Action casts both.</p>
+		</description>
+		<sheet>
+			<description>Quickstep and Springheel give 20 ft. instead of 10. If you know both, cast both with one Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Mystical Retort" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MYSTICAL_RETORT">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>You know <i>Vicious Mockery</i>. When a creature you can see attacks you, you can cast it at the attacker as a Reaction; on a failed save, the Disadvantage applies to that attack. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When a creature you can see attacks you, cast Vicious Mockery at it. On a failed save, that attack has Disadvantage.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VICIOUS_MOCKERY" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Mystical Vision" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MYSTICAL_VISION">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>You can cast <i>Detect Magic</i> without a slot.</p>
+		</description>
+		<sheet>
+			<description>Cast Detect Magic without a slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" spellcasting="Warmage" />
+		</rules>
+	</element>
+
+	<element name="Phantom Hookshot" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_PHANTOM_HOOKSHOT">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Phantom Grapnel Cantrip</em></p>
+			<p class="indent">You can cast <i>Phantom Grapnel</i> as a Bonus Action with a 15-foot range. Cast as an action, it pulls the target 10 feet farther.</p>
+		</description>
+		<sheet>
+			<description>Phantom Grapnel: Bonus Action with 15 ft. range, or as an action pull 10 ft. farther.</description>
+		</sheet>
+	</element>
+
+	<element name="Radiant Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_RADIANT_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Once on each of your turns, a Warmage cantrip that deals Acid, Cold, Fire, Force, Lightning, Poison or Thunder damage can deal Radiant instead. When a Warmage cantrip deals Radiant damage, you can reroll one damage die (two at Warmage level 11, three at 17) and must use the new roll.</p>
+		</description>
+		<sheet>
+			<description>1/Turn: change a cantrip’s Acid, Cold, Fire, Force, Lightning, Poison or Thunder damage to Radiant. Reroll up to {{radiant cantrip:rerolls}} of a cantrip’s Radiant damage dice.</description>
+		</sheet>
+		<rules>
+			<stat name="radiant cantrip:rerolls" value="1" level="1" bonus="base" />
+			<stat name="radiant cantrip:rerolls" value="2" level="11" bonus="base" />
+			<stat name="radiant cantrip:rerolls" value="3" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Rapid Fortification" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_RAPID_FORTIFICATION">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p><em>Prerequisite: Mending Cantrip</em></p>
+			<p class="indent">You can cast <i>Mending</i> as an action or Bonus Action. As an action, you can also choose one:</p>
+			<p class="indent"><b><i>Repair.</i></b> Fully restore a nonmagical object with at least half its parts present, up to 10 cubic feet, or 1 if very complex.</p>
+			<p class="indent"><b><i>Fortify.</i></b> Build something simple from materials on hand, such as sealing a door, boarding a window or raising a wall up to 10 cubic feet.</p>
+		</description>
+		<sheet>
+			<description>Cast Mending as an action or Bonus Action. As an action: Repair an object (half its parts present, up to 10 cu. ft.), or Fortify by building a simple barrier from materials on hand.</description>
+		</sheet>
+	</element>
+
+	<element name="Severe Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_SEVERE_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>A creature that rolls a 1 on the d20 for a save against your Warmage cantrip fails regardless of modifiers, and the spell’s damage dice are rolled twice against it.</p>
+		</description>
+		<sheet>
+			<description>A creature rolling a 1 on a save against your cantrip automatically fails and takes double damage dice.</description>
+		</sheet>
+	</element>
+
+	<element name="Silent Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_SILENT_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>Once on each of your turns after a Warmage cantrip deals Thunder damage to an enemy, silence fills a 5-foot Emanation around it until your next turn starts. Anything entirely inside is immune to Thunder damage, creatures there are Deafened, and Verbal components are impossible.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>After Thunder damage to an enemy, silence surrounds it (5-ft. Emanation) until your next turn: Deafened, immune to Thunder, no Verbal components.</description>
+		</sheet>
+	</element>
+
+	<element name="Static Cantrip" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_STATIC_CANTRIP">
+		<supports>MHP Warmage Trick</supports>
+		<description>
+			<p>When a Warmage cantrip deals Lightning damage to an enemy, you are charged until your next turn starts. While charged, when a creature you can see within 5 feet damages you, you can use a Reaction to deal it Lightning damage equal to half your Warmage level.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>After Lightning damage to an enemy, until your next turn: Reaction when a creature within 5 ft. damages you to deal it {{level:warmage:half}} Lightning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Force Aegis" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_FORCE_AEGIS">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Warmage, Force Buckler Cantrip</em></p>
+			<p class="indent">You can concentrate on <i>Force Buckler</i> for up to 1 minute, and being hit doesn’t end it.</p>
+		</description>
+		<sheet>
+			<description>Force Buckler can last 1 minute with Concentration and doesn’t end when you are hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Mystical Weaponmaster" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_MYSTICAL_WEAPONMASTER">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Warmage, Force Weapon or Magic Daggers Cantrip</em></p>
+			<p class="indent">When you cast <i>Force Weapon</i> or <i>Magic Daggers</i>, you can use a Bonus Action to make one more spell attack with it.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>After casting Force Weapon or Magic Daggers, make one more spell attack with it.</description>
+		</sheet>
+	</element>
+
+	<element name="Nudge Fate" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_NUDGE_FATE">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Warmage, Cheat Cantrip</em></p>
+			<p class="indent">You can cast <i>Cheat</i> without Verbal or Somatic components. When you fail a D20 Test, you can turn the d20 to one of the three faces next to the one showing, or reroll it and use the new roll. Once per Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you fail a D20 Test, turn the d20 to an adjacent face, or reroll it and use the new roll. Cheat needs no Verbal or Somatic components.</description>
+		</sheet>
+	</element>
+
+	<element name="Split Fire" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_SPLIT_FIRE">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Warmage</em></p>
+			<p class="indent">When a Warmage cantrip needs a single spell attack roll, you can split its damage dice among several creatures, at least one die each, with a separate attack roll for each.</p>
+		</description>
+		<sheet>
+			<description>Split a single-attack cantrip’s damage dice among different creatures (at least one die each), with an attack roll for each.</description>
+		</sheet>
+	</element>
+
+	<element name="Spellstrike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_WARMAGE_TRICK_SPELLSTRIKE">
+		<supports>MHP Warmage Trick</supports>
+		<requirements>[level:warmage:10]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 10+ Warmage, Arc Blade, Burning Blade, Frigid Blade or True Strike Cantrip</em></p>
+			<p class="indent">When you cast <i>Arc Blade</i>, <i>Burning Blade</i>, <i>Frigid Blade</i> or <i>True Strike</i>, you can make two attacks instead of one. The cantrip’s bonus damage applies to only one.</p>
+		</description>
+		<sheet>
+			<description>Arc Blade, Burning Blade, Frigid Blade and True Strike make two attacks; bonus damage applies to one.</description>
+		</sheet>
+	</element>
+
+</elements>

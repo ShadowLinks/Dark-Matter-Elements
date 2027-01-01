@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Steel Shepherd</name>
+		<description>The Steel Shepherd Warden subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-warden-steel-shepherd.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warden-steel-shepherd.xml" />
+		</update>
+	</info>
+
+	<element name="Steel Shepherd" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WARDEN_STEEL_SHEPHERD">
+		<supports>MHP Warden Subclass</supports>
+		<description>
+			<p>You protect and repair the machines everyone else treats as scrap. (p. 128)</p>
+			<p class="flavor">Defender of Constructs</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_GEARHEAD" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_HARDLIGHT_BLOCK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_BLASTER_VETERAN" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_GOLEM_ABSORPTION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_JUGGERNAUT_PROTOCOL" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_GEARHEAD" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_HARDLIGHT_BLOCK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_BLASTER_VETERAN" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_GOLEM_ABSORPTION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_JUGGERNAUT_PROTOCOL" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Gearhead" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_GEARHEAD">
+		<description>
+			<p>You are proficient in Technology and add your Constitution modifier (minimum +1) to those checks. You know Machine Code and the <i>Technomancy</i> cantrip (Intelligence, Wisdom or Charisma).</p>
+			<p class="indent">Whenever a Construct attacks you, it makes a Wisdom save (DC 8 + Constitution modifier + Proficiency Bonus) or the attack misses.</p>
+		</description>
+		<sheet alt="Gearhead">
+			<description>Whenever a Construct attacks you, it makes a WIS save (DC {{construct empathy:dc}}) or the attack misses.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<grant type="Language" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE" />
+			<stat name="gearhead:bonus" value="1" bonus="base" />
+			<stat name="gearhead:bonus" value="constitution:modifier" bonus="base" />
+			<stat name="dark matter technology" value="gearhead:bonus" />
+			<stat name="construct empathy:dc" value="8" bonus="base" />
+			<stat name="construct empathy:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="construct empathy:dc" value="proficiency" bonus="proficiency" />
+			<select type="Archetype Feature" name="Spellcasting Ability (Machine Code (Steel Shepherd))" supports="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_MACHINE_CODE_INTELLIGENCE|ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_MACHINE_CODE_WISDOM|ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_MACHINE_CODE_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hardlight Block" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_HARDLIGHT_BLOCK">
+		<description>
+			<p>Your Block affects an ally within 15 feet, or 30 feet from Warden level 14.</p>
+		</description>
+		<sheet alt="Hardlight Block">
+			<description>Your Block reaches an ally within 15 ft.</description>
+			<description level="14">Your Block reaches an ally within 30 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Blaster Veteran" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_BLASTER_VETERAN">
+		<description>
+			<p><b><i>Mighty Blast.</i></b> When you attack with a Ranged weapon using Dexterity, you can add your Strength modifier to attack and damage. The weapon then Overheats and can’t attack again until the end of your next turn.</p>
+			<p class="indent"><b><i>Ranged Interrupt.</i></b> You can Interrupt an enemy you can see within 30 feet that makes more than one attack on its turn.</p>
+		</description>
+		<sheet alt="Blaster Veteran">
+			<description>Mighty Blast: add {{strength:modifier}} to attack and damage with a Ranged weapon using DEX; it can’t attack again until the end of your next turn. Interrupt works on a visible enemy within 30 ft. making more than one attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Golem Absorption" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_GOLEM_ABSORPTION">
+		<description>
+			<p>After a Long Rest, choose Acid, Cold, Fire, Lightning or Poison. When an enemy deals you that damage, you can use a Reaction to take none and regain that many HP. Once per Short or Long Rest, or spend two uses of Interrupt to restore it.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Golem Absorption">
+			<description>Choose Acid, Cold, Fire, Lightning or Poison after a Long Rest. When an enemy deals you that damage, take none and regain that many HP. Two Interrupt uses restore this.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Juggernaut Protocol" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_JUGGERNAUT_PROTOCOL">
+		<description>
+			<p>As a Bonus Action, become a mechanized colossus for 1 minute. You are at least Large, have Advantage on Strength checks and saves, and can use Golem Absorption on Force, Necrotic and Radiant damage. Weapon hits that add your Strength modifier to damage can deal one extra weapon die. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Juggernaut Protocol">
+			<description>For 1 minute: Large, Advantage on STR checks and saves, Golem Absorption also covers Force, Necrotic and Radiant, and STR weapon hits deal one extra weapon die.</description>
+		</sheet>
+	</element>
+
+	<element name="Intelligence" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_MACHINE_CODE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Machine Code (Steel Shepherd).</p>
+		</description>
+		<sheet alt="Machine Code (Steel Shepherd)">
+			<description>You know Technomancy. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_MACHINE_CODE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Machine Code (Steel Shepherd).</p>
+		</description>
+		<sheet alt="Machine Code (Steel Shepherd)">
+			<description>You know Technomancy. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARDEN_STEEL_SHEPHERD_MACHINE_CODE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Machine Code (Steel Shepherd).</p>
+		</description>
+		<sheet alt="Machine Code (Steel Shepherd)">
+			<description>You know Technomancy. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+</elements>

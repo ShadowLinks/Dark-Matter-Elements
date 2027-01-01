@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Nautilid</name>
+		<description>The Nautilid species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-nautilid.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-nautilid.xml" />
+		</update>
+	</info>
+
+	<element name="Nautilid" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_NAUTILID">
+		<description>
+			<p>Tall aquatic people who live among the stars in water-filled suits. (p. 48)</p>
+			<h5>NAUTILID TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Humanoid</li>
+				<li><strong>Size:</strong> Medium (7–8 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet, Swim 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_AMPHIBIOUS" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_POWERFUL_BUILD" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_AQUA_SUIT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Nautilid)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Nautilid)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Nautilid)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<stat name="innate speed:swim" value="30" bonus="base" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_AMPHIBIOUS" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_POWERFUL_BUILD" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_AQUA_SUIT" />
+		</rules>
+	</element>
+
+	<element name="Amphibious" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_AMPHIBIOUS">
+		<description>
+			<p>You can breathe water. Air is breathable but uncomfortable without your Aqua Suit, like very thin air to a human.</p>
+		</description>
+		<sheet>
+			<description>You can breathe water. Breathing air without your Aqua Suit is uncomfortable.</description>
+		</sheet>
+	</element>
+
+	<element name="Powerful Build" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_POWERFUL_BUILD">
+		<description>
+			<p>You have Advantage on ability checks to end the Grappled condition, and count as one size larger for carrying capacity.</p>
+		</description>
+		<sheet>
+			<description>Advantage on checks to end Grappled. You count as one size larger for carrying capacity.</description>
+		</sheet>
+	</element>
+
+	<element name="Aqua Suit" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_NAUTILID_AQUA_SUIT">
+		<description>
+			<p>Away from a whorl ship you wear a full-body, domed suit filled with Poseidon Solution. The helmet goes on or off for free on your turn; the whole suit takes 1 minute. A damaged suit mends itself unless destroyed.</p>
+			<p class="indent">While wearing it: your base AC is 13 + Dexterity modifier (you can wear armor over it and use either AC, and a Shield still works); you have Resistance to Fire damage; you gain the benefits of a Life Suit (24 hours of air, protection from Extreme Temperatures and Vacuums); and you can use its built-in Universal Translator at will.</p>
+		</description>
+		<sheet>
+			<description>While worn: base AC {{ac:aqua suit}} (armor can go over it; use either AC), Fire Resistance, Life Suit benefits, and a Universal Translator at will. Helmet on/off is free; the whole suit takes 1 minute.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:aqua suit" value="13" bonus="base" />
+			<stat name="ac:aqua suit" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:aqua suit" bonus="calculation" equipped="[armor:none]" alt="Aqua Suit" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+</elements>

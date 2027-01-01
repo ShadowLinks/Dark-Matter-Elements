@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Experiment X</name>
+		<description>The Experiment X Vagabond subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-vagabond-experiment-x.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-vagabond-experiment-x.xml" />
+		</update>
+	</info>
+
+	<element name="Experiment X" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_VAGABOND_EXPERIMENT_X">
+		<supports>MHP Vagabond Subclass</supports>
+		<description>
+			<p>You escaped the laboratory that remade you, and you will never be what you were. (p. 126)</p>
+			<p class="flavor">Escaped experiment with strange mutations</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_BLOODY_RAMPAGE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_ARCANE_MUTATION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_EXOSKELETON" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_APEX_MUTATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_BLOODY_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_ARCANE_MUTATION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_EXOSKELETON" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_APEX_MUTATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bloody Rampage" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_BLOODY_RAMPAGE">
+		<description>
+			<p>You learn Rampage, or another maneuver if you already know it. You can also use Rampage when your damage makes a creature Bloodied.</p>
+		</description>
+		<sheet alt="Bloody Rampage">
+			<description>You can also use Rampage when your damage makes a creature Bloodied.</description>
+		</sheet>
+		<rules>
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_RAMPAGE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION">
+		<description>
+			<p>Choose a mutation. You can swap it whenever you gain a Vagabond level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Mutation (Experiment X)" supports="DM Mutation" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Arcane Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_ARCANE_MUTATION">
+		<description>
+			<p>Choose an arcane mutation. You can swap it whenever you gain a Vagabond level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Arcane Mutation (Experiment X)" supports="DM Arcane Mutation" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Exoskeleton" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_EXOSKELETON">
+		<description>
+			<p>When an attack hits you while you are Bloodied and not in Heavy armor, reduce its Bludgeoning, Piercing and Slashing damage by your Constitution modifier (minimum 1).</p>
+		</description>
+		<sheet alt="Exoskeleton">
+			<description>While Bloodied and not in Heavy armor, reduce Bludgeoning, Piercing and Slashing damage from attacks by {{constitution:modifier}} (minimum 1).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Apex Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_APEX_MUTATION">
+		<description>
+			<p>Choose an apex mutation. You can swap it whenever you gain a Vagabond level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Apex Mutation (Experiment X)" supports="DM Apex Mutation" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Acid Spit" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_ACID_SPIT">
+		<supports>DM Mutation</supports>
+		<description>
+			<p>When you take the Attack action, you can replace one attack with a 60-foot ranged attack you are proficient with, using Dexterity for attack and damage. It deals 1d8 Acid damage, 2d8 at character level 5, 3d8 at 11 and 4d8 at 17.</p>
+		</description>
+		<sheet>
+			<description>Replace one attack: 60 ft. ranged attack, +{{mutant spit:attack}} to hit, {{mutant spit:dice}}d8+{{dexterity:modifier}} Acid damage.</description>
+		</sheet>
+		<rules>
+			<stat name="mutant spit:attack" value="dexterity:modifier" bonus="ability" />
+			<stat name="mutant spit:attack" value="proficiency" bonus="proficiency" />
+			<stat name="mutant spit:dice" value="1" level="1" bonus="base" />
+			<stat name="mutant spit:dice" value="2" level="5" bonus="base" />
+			<stat name="mutant spit:dice" value="3" level="11" bonus="base" />
+			<stat name="mutant spit:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Adamantine Claws" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_ADAMANTINE_CLAWS">
+		<supports>DM Mutation</supports>
+		<description>
+			<p>Retractable claws use the statistics of Scimitars. Extend or retract them whenever you could draw or stow a weapon. You can’t be disarmed of them, and a clawed hand can’t hold anything. They gain +1 to attack and damage at Vagabond level 5, +2 at 11 and +3 at 17.</p>
+		</description>
+		<sheet>
+			<description>Claws use Scimitar statistics with +{{adamantine claws:bonus}} to attack and damage. You can’t be disarmed of them, and a clawed hand can’t hold anything.</description>
+		</sheet>
+		<rules>
+			<stat name="adamantine claws:bonus" value="0" level="1" bonus="base" />
+			<stat name="adamantine claws:bonus" value="1" level="5" bonus="base" />
+			<stat name="adamantine claws:bonus" value="2" level="11" bonus="base" />
+			<stat name="adamantine claws:bonus" value="3" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Extra Limbs" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_EXTRA_LIMBS">
+		<supports>DM Mutation</supports>
+		<description>
+			<p>You have a second pair of fully working arms. They can hold weapons and Shields and perform Somatic components, but give you no extra actions.</p>
+		</description>
+		<sheet>
+			<description>A second pair of arms can hold weapons and Shields and perform Somatic components. No extra actions.</description>
+		</sheet>
+	</element>
+
+	<element name="Mutation: Invisibility" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_INVISIBILITY">
+		<supports>DM Arcane Mutation</supports>
+		<description>
+			<p>As a Bonus Action, spend a Battle Die to cast <i>Invisibility</i> on yourself without a slot, lasting 1 minute.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Battle Die">
+			<description>Cast Invisibility on yourself without a slot (1 minute).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Spider Climb" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_SPIDER_CLIMB">
+		<supports>DM Arcane Mutation</supports>
+		<description>
+			<p>As a Bonus Action, spend a Battle Die to cast <i>Spider Climb</i> on yourself without a slot, lasting 10 minutes.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Battle Die">
+			<description>Cast Spider Climb on yourself without a slot (10 minutes).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Telepathy" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_TELEPATHY">
+		<supports>DM Arcane Mutation</supports>
+		<description>
+			<p>You have telepathy with a range of 30 feet. As a Bonus Action, spend a Battle Die to cast <i>Detect Thoughts</i> without a slot.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Battle Die">
+			<description>Cast Detect Thoughts without a slot. You also have telepathy (30 ft.).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Accelerated Metabolism" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_ACCELERATED_METABOLISM">
+		<supports>DM Apex Mutation</supports>
+		<description>
+			<p>As a Bonus Action, spend 3 Battle Dice to cast <i>Haste</i> on yourself without a slot.</p>
+		</description>
+		<sheet action="Bonus Action" usage="3 Battle Dice">
+			<description>Cast Haste on yourself without a slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HASTE" />
+		</rules>
+	</element>
+
+	<element name="Mutation: Energy Blast" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_ENERGY_BLAST">
+		<supports>DM Apex Mutation</supports>
+		<description>
+			<p>As a Magic action, spend 3 Battle Dice. Creatures in a 30-foot Cone, a 20-foot Emanation or a 60-foot Line (5 feet wide) make a Dexterity save against your maneuver save DC, taking 8d8 Acid, Cold, Fire, Lightning, Poison or Thunder damage, or half on a success.</p>
+		</description>
+		<sheet action="Magic Action" usage="3 Battle Dice">
+			<description>30-ft. Cone, 20-ft. Emanation or 60-ft. Line: DEX save (DC {{vagabond:maneuver dc}}), 8d8 Acid, Cold, Fire, Lightning, Poison or Thunder damage, half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Mutation: Monstrous Transformation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_VAGABOND_EXPERIMENT_X_MUTATION_MONSTROUS_TRANSFORMATION">
+		<supports>DM Apex Mutation</supports>
+		<description>
+			<p>As a Bonus Action, spend 3 Battle Dice to become a monster for 1 minute. You are a Monstrosity with Strength and Dexterity 24.</p>
+		</description>
+		<sheet action="Bonus Action" usage="3 Battle Dice">
+			<description>For 1 minute, you are a Monstrosity with STR and DEX 24.</description>
+		</sheet>
+	</element>
+
+</elements>

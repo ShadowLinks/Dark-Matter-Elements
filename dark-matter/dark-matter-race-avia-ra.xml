@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Avia-Ra</name>
+		<description>The Avia-Ra species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-avia-ra.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-avia-ra.xml" />
+		</update>
+	</info>
+
+	<element name="Avia-Ra" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_AVIA_RA">
+		<description>
+			<p>Birdlike sun-worshippers with a proud and ancient culture. (p. 46)</p>
+			<h5>AVIA-RA TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Humanoid</li>
+				<li><strong>Size:</strong> Medium (4–7 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_AVIAN_EYES" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_ZEALOUS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Avia-Ra)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Avia-Ra)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Avia-Ra)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="base" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_AVIAN_EYES" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_ZEALOUS" />
+		</rules>
+	</element>
+
+	<element name="Avian Eyes" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_AVIAN_EYES">
+		<description>
+			<p>You have proficiency in Insight or Perception, and Advantage on saves to avoid or end the Blinded condition.</p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end Blinded.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Avian Eyes)" supports="ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERCEPTION" />
+		</rules>
+	</element>
+
+	<element name="Blessings of the Sun" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN">
+		<description>
+			<p>You know <i>Light</i>. You always have <i>Bless</i> prepared from character level 3 and <i>Lesser Restoration</i> from level 5. Each can be cast once per Long Rest without a slot, and with any suitable slots. Choose Intelligence, Wisdom or Charisma as the ability.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Blessings of the Sun)" supports="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN_INTELLIGENCE|ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN_WISDOM|ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Zealous" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_ZEALOUS">
+		<description>
+			<p>When you fail an Intelligence, Wisdom or Charisma save, you can use a Reaction to add 1d6 to it, which may turn it into a success.</p>
+		</description>
+		<sheet action="Reaction">
+			<description>When you fail an INT, WIS or CHA save, add 1d6 to it.</description>
+		</sheet>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Blessings of the Sun.</p>
+		</description>
+		<sheet alt="Blessings of the Sun">
+			<description>You know Light. Ability: Intelligence.</description>
+			<description level="3">You know Light. You can cast Bless once per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+			<description level="5">You know Light. You can cast Bless and Lesser Restoration once each per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Blessings of the Sun.</p>
+		</description>
+		<sheet alt="Blessings of the Sun">
+			<description>You know Light. Ability: Wisdom.</description>
+			<description level="3">You know Light. You can cast Bless once per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+			<description level="5">You know Light. You can cast Bless and Lesser Restoration once each per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_AVIA_RA_BLESSINGS_OF_THE_SUN_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Blessings of the Sun.</p>
+		</description>
+		<sheet alt="Blessings of the Sun">
+			<description>You know Light. Ability: Charisma.</description>
+			<description level="3">You know Light. You can cast Bless once per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+			<description level="5">You know Light. You can cast Bless and Lesser Restoration once each per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="5" />
+		</rules>
+	</element>
+
+</elements>

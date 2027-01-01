@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Wrothian</name>
+		<description>The Wrothian species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-wrothian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-wrothian.xml" />
+		</update>
+	</info>
+
+	<element name="Wrothian" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_WROTHIAN">
+		<description>
+			<p>Psionic Aberrations with razor claws and formidable minds. (p. 56)</p>
+			<h5>WROTHIAN TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Aberration</li>
+				<li><strong>Size:</strong> Medium (5–7 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_PSIONIC_BLAST" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_PSYCHIC_RESISTANCE" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_RAZOR_CLAWS" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_TELEPATHY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Wrothian)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Wrothian)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Wrothian)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_ABERRATION" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="base" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_PSIONIC_BLAST" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_PSYCHIC_RESISTANCE" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_RAZOR_CLAWS" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_TELEPATHY" />
+		</rules>
+	</element>
+
+	<element name="Psionic Blast" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_PSIONIC_BLAST">
+		<description>
+			<p>When you take the Attack action, you can replace one attack with a blast at a creature you can see within 60 feet. It makes an Intelligence save (DC 8 + Constitution modifier + Proficiency Bonus), taking 1d10 Psychic damage, or half on a success. This becomes 2d10 at character level 5, 3d10 at 11 and 4d10 at 17.</p>
+			<p class="indent">Uses equal your Proficiency Bonus, regained on a Long Rest.</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Replace one attack: a creature within 60 ft. makes an INT save (DC {{psionic blast:dc}}), taking {{psionic blast:dice}}d10 Psychic damage, or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="psionic blast:dc" value="8" bonus="base" />
+			<stat name="psionic blast:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="psionic blast:dc" value="proficiency" bonus="proficiency" />
+			<stat name="psionic blast:dice" value="1" level="1" bonus="base" />
+			<stat name="psionic blast:dice" value="2" level="5" bonus="base" />
+			<stat name="psionic blast:dice" value="3" level="11" bonus="base" />
+			<stat name="psionic blast:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Psychic Resistance" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_PSYCHIC_RESISTANCE">
+		<description>
+			<p>You have Resistance to Psychic damage.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Razor Claws" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_RAZOR_CLAWS">
+		<description>
+			<p>Your teeth and claws let you make Unarmed Strikes that can deal 1d6 + Strength or Dexterity modifier Slashing damage in place of the usual damage. You can use Dexterity instead of Strength for the attack and damage rolls.</p>
+		</description>
+		<sheet>
+			<description>Unarmed Strikes can use DEX or STR and can deal 1d6 + modifier Slashing damage (STR {{strength:modifier}}, DEX {{dexterity:modifier}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Telepathy" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_WROTHIAN_TELEPATHY">
+		<description>
+			<p>You have telepathy with a range of 60 feet.</p>
+		</description>
+		<sheet>
+			<description>You have telepathy with a range of 60 ft.</description>
+		</sheet>
+	</element>
+
+</elements>

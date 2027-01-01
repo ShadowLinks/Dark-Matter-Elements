@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Orc (Dark Matter)</name>
+		<description>The Orc (Dark Matter) species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-orc.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-orc.xml" />
+		</update>
+	</info>
+
+	<element name="Orc (Dark Matter)" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_ORC">
+		<description>
+			<p>Spacefaring gearheads who love fast, loud machines. (p. 50)</p>
+			<h5>ORC TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Humanoid</li>
+				<li><strong>Size:</strong> Medium (6–7 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_ORC_FOLLOW_THROUGH" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_ORC_GEARHEAD" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_ORC_POWERFUL_BUILD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Orc (Dark Matter))" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Orc (Dark Matter))" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Orc (Dark Matter))" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_ORC" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="base" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_ORC_FOLLOW_THROUGH" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_ORC_GEARHEAD" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_ORC_POWERFUL_BUILD" />
+		</rules>
+	</element>
+
+	<element name="Follow Through" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ORC_FOLLOW_THROUGH">
+		<description>
+			<p>When you roll damage for a melee weapon attack or Unarmed Strike, you can reroll the damage dice and add 1d4 of the same type. You must use the new roll. Uses equal your Proficiency Bonus, regained on a Long Rest.</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>On melee weapon or Unarmed Strike damage, reroll the dice and add 1d4 of the same type. You must use the new roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Gearhead" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ORC_GEARHEAD">
+		<description>
+			<p>You have Advantage on checks to repair or modify a ship, and proficiency in Athletics, Intimidation, Piloting or Technology.</p>
+		</description>
+		<sheet>
+			<description>Advantage on checks to repair or modify a ship.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Gearhead)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</element>
+
+	<element name="Powerful Build" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ORC_POWERFUL_BUILD">
+		<description>
+			<p>You have Advantage on ability checks to end the Grappled condition, and count as one size larger for carrying capacity.</p>
+		</description>
+		<sheet>
+			<description>Advantage on checks to end Grappled. You count as one size larger for carrying capacity.</description>
+		</sheet>
+	</element>
+
+</elements>

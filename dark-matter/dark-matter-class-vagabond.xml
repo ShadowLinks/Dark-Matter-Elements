@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vagabond</name>
+		<description>The Vagabond class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-vagabond.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-vagabond.xml" />
+		</update>
+	</info>
+
+	<element name="Vagabond" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_VAGABOND">
+		<description>
+			<p>Wanderers with a secret, who fight hardest when they are hurt. (MageHandPress.com)</p>
+			<div class="sidebar">
+				<h5>CORE VAGABOND TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Strength or Dexterity</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D10 per Vagabond level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Strength and Constitution</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Vagabond list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple and Martial weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light, Medium and Heavy armor and Shields</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A, B or C:</i> (A) Chain Mail, Greatsword, 4 Handaxes, Explorer’s Pack and 15 GP; (B) Studded Leather Armor, 2 Scimitars, Longbow, 20 Arrows, Quiver, Explorer’s Pack and 13 GP; or (C) 170 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_BATTLE_TACTICS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_WEAPON_MASTERY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_BREATHER" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_OVEREXERTION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_VAGABOND_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_METTLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_LAST_STAND" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_FURY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_TENACITY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_SURVIVAL" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DEFT_MANEUVER" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_WAYWORN" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MARTIAL_RECOVERY" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Desperate Wanderer with Deadly Maneuvers</set>
+			<set name="hd">d10</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" requirements="!ID_MHP_CLS_MULTICLASS_VAGABOND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_VAGABOND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_STRENGTH" requirements="!ID_MHP_CLS_MULTICLASS_VAGABOND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_MHP_CLS_MULTICLASS_VAGABOND" />
+			<select type="Proficiency" name="Skill Proficiency (Vagabond)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_STEALTH|ID_PROFICIENCY_SKILL_SURVIVAL|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_VAGABOND" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_BATTLE_TACTICS" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_BREATHER" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_ATTACK" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_OVEREXERTION" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_VAGABOND_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_METTLE" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_LAST_STAND" level="9" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_FURY" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_TENACITY" level="13" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_SURVIVAL" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DEFT_MANEUVER" level="17" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_WAYWORN" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MARTIAL_RECOVERY" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_VAGABOND">
+			<prerequisite>Strength 13 or Dexterity 13</prerequisite>
+			<requirements>([str:13]||[dex:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, Light and Medium armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Secret" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET">
+		<description>
+			<p>You keep a secret that drives you to wander. Choose one.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Secret (Vagabond)" supports="MHP Vagabond Secret" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Battle Tactics" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_BATTLE_TACTICS">
+		<description>
+			<p>You have Battle Dice that fuel maneuvers, regaining all of them when you roll Initiative or finish a Short or Long Rest. You start with 2d6 and get more and larger dice as you level.</p>
+			<p class="indent">You know three maneuvers (Battle Edge, Dig Deep and Rampage are recommended) and learn more at Vagabond levels 2, 3, 6, 9, 12, 15 and 18. You can swap one whenever you gain a Vagabond level. The save DC is 8 + Strength or Dexterity modifier + Proficiency Bonus.</p>
+		</description>
+		<sheet usage="{{battle dice:number}}d{{battle dice:size}}/Short Rest" alt="Battle Tactics">
+			<description>You have {{battle dice:number}} Battle Dice (d{{battle dice:size}}). Regain all when you roll Initiative or finish a rest. Maneuver save DC {{vagabond:maneuver dc}}.</description>
+		</sheet>
+		<rules>
+			<stat name="battle dice:number" value="2" level="1" bonus="base" />
+			<stat name="battle dice:number" value="3" level="3" bonus="base" />
+			<stat name="battle dice:number" value="4" level="7" bonus="base" />
+			<stat name="battle dice:number" value="5" level="9" bonus="base" />
+			<stat name="battle dice:number" value="6" level="13" bonus="base" />
+			<stat name="battle dice:number" value="7" level="15" bonus="base" />
+			<stat name="battle dice:number" value="8" level="19" bonus="base" />
+			<stat name="battle dice:size" value="6" level="1" bonus="base" />
+			<stat name="battle dice:size" value="8" level="5" bonus="base" />
+			<stat name="battle dice:size" value="10" level="11" bonus="base" />
+			<stat name="battle dice:size" value="12" level="17" bonus="base" />
+			<stat name="vagabond:maneuver dc" value="8" bonus="base" />
+			<stat name="vagabond:maneuver dc" value="strength:modifier" bonus="ability" />
+			<stat name="vagabond:maneuver dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="vagabond:maneuver dc" value="proficiency" bonus="proficiency" />
+			<select type="Class Feature" name="Maneuver (Vagabond 1)" supports="MHP Vagabond Maneuver" number="3" />
+			<select type="Class Feature" name="Maneuver (Vagabond 2)" supports="MHP Vagabond Maneuver" level="2" />
+			<select type="Class Feature" name="Maneuver (Vagabond 3)" supports="MHP Vagabond Maneuver" level="3" />
+			<select type="Class Feature" name="Maneuver (Vagabond 6)" supports="MHP Vagabond Maneuver" level="6" />
+			<select type="Class Feature" name="Maneuver (Vagabond 9)" supports="MHP Vagabond Maneuver" level="9" />
+			<select type="Class Feature" name="Maneuver (Vagabond 12)" supports="MHP Vagabond Maneuver" level="12" />
+			<select type="Class Feature" name="Maneuver (Vagabond 15)" supports="MHP Vagabond Maneuver" level="15" />
+			<select type="Class Feature" name="Maneuver (Vagabond 18)" supports="MHP Vagabond Maneuver" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons, and change your choices after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Vagabond 1)" supports="Weapon Mastery" number="2" />
+			<select type="Class Feature" name="Weapon Mastery (Vagabond 4)" supports="Weapon Mastery" level="4" />
+			<select type="Class Feature" name="Weapon Mastery (Vagabond 10)" supports="Weapon Mastery" level="10" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Breather" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_BREATHER">
+		<description>
+			<p>As an action, spend and roll a Hit Point Die, regaining that many HP + Constitution modifier (minimum 1).</p>
+		</description>
+		<sheet action="Action" alt="Breather">
+			<description>Spend a Hit Point Die and regain the roll + {{constitution:modifier}} HP (minimum 1).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Desperate Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_ATTACK">
+		<description>
+			<p>You have Advantage on attack rolls while Bloodied.</p>
+		</description>
+		<sheet alt="Desperate Attack">
+			<description>Advantage on attack rolls while Bloodied.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Overexertion" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_OVEREXERTION">
+		<description>
+			<p>When you have no Battle Dice left, you can regain one and spend it at once on a maneuver or Vagabond feature, taking Necrotic damage equal to one roll of the die. This damage ignores Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet alt="Overexertion">
+			<description>With no Battle Dice left, regain one and spend it at once, taking 1d{{battle dice:size}} Necrotic damage (ignores Resistance, Immunity and Temporary HP).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Vagabond Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_VAGABOND_SUBCLASS">
+		<description>
+			<p>You choose a Vagabond subclass, which grants features at later Vagabond levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Vagabond Subclass" supports="MHP Vagabond Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Vagabond levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Vagabond 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Vagabond 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Vagabond 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Vagabond 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Mettle" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_METTLE">
+		<description>
+			<p>When an effect allows a Constitution save for half damage, you take none on a success and half on a failure. This doesn’t work while you are Incapacitated.</p>
+		</description>
+		<sheet alt="Mettle">
+			<description>Constitution saves for half damage: none on a success, half on a failure (not while Incapacitated).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Last Stand" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_LAST_STAND">
+		<description>
+			<p>When reduced to 0 HP but not killed outright, you can drop to 1 HP instead and regain HP equal to twice your Vagabond level. Once per Long Rest.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Last Stand">
+			<description>When reduced to 0 HP but not killed, drop to 1 HP and regain {{last stand:hp}} HP.</description>
+		</sheet>
+		<rules>
+			<stat name="last stand:hp" value="level:vagabond" />
+			<stat name="last stand:hp" value="level:vagabond" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Desperate Fury" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_FURY">
+		<description>
+			<p>While Bloodied, your weapon and Unarmed Strike hits deal an extra 1d8 damage of the same type.</p>
+		</description>
+		<sheet alt="Desperate Fury">
+			<description>While Bloodied, weapon and Unarmed Strike hits deal +1d8 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Tenacity" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_TENACITY">
+		<description>
+			<p>When you fail a save to avoid or end a condition, you can spend a Battle Die to reroll it and add the die. You must use the new roll.</p>
+		</description>
+		<sheet usage="1 Battle Die" alt="Tenacity">
+			<description>When you fail a save to avoid or end a condition, reroll it and add the die. Use the new roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Desperate Survival" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DESPERATE_SURVIVAL">
+		<description>
+			<p>While Bloodied, Critical Hits against you miss unless you are Incapacitated.</p>
+		</description>
+		<sheet alt="Desperate Survival">
+			<description>While Bloodied, Critical Hits against you miss (not while Incapacitated).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Deft Maneuver" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_DEFT_MANEUVER">
+		<description>
+			<p>Once on each of your turns, you have an extra Bonus Action usable only for a maneuver.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Deft Maneuver">
+			<description>An extra Bonus Action, only for a maneuver.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Wayworn" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_WAYWORN">
+		<description>
+			<p>You always count as Bloodied for your Vagabond features.</p>
+		</description>
+		<sheet alt="Wayworn">
+			<description>You always count as Bloodied for Vagabond features.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Vagabond 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Martial Recovery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MARTIAL_RECOVERY">
+		<description>
+			<p>As a Bonus Action, regain all your Battle Dice. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Martial Recovery">
+			<description>Regain all your Battle Dice.</description>
+		</sheet>
+	</element>
+
+	<element name="Avenger" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_AVENGER">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>Add your Constitution modifier (minimum +1) to Initiative. Name up to five creatures: your weapon and Unarmed Strike hits against them deal an extra 1d8 damage of the same type.</p>
+		</description>
+		<sheet>
+			<description>Name up to five creatures. Your weapon and Unarmed Strike hits against them deal +1d8 damage.</description>
+		</sheet>
+		<rules>
+			<stat name="avenger:initiative" value="1" bonus="base" />
+			<stat name="avenger:initiative" value="constitution:modifier" bonus="base" />
+			<stat name="initiative" value="avenger:initiative" />
+		</rules>
+	</element>
+
+	<element name="Cursed" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_CURSED">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>You have a Cloak of Elvenkind, Cloak of Protection, Gloves of Swimming and Climbing, Helm of Telepathy, Ring of Jumping, Stone of Good Luck, or another item the GM picks. You have Disadvantage on D20 Tests while it is more than 5 feet from you. Add the item to your inventory.</p>
+		</description>
+		<sheet>
+			<description>Disadvantage on D20 Tests while your cursed item is more than 5 ft. from you.</description>
+		</sheet>
+	</element>
+
+	<element name="Dying" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_DYING">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>When you roll Initiative and aren’t Bloodied, you can drop to half your Hit Point maximum and become Bloodied. You have Advantage on Death Saving Throws.</p>
+		</description>
+		<sheet>
+			<description>At Initiative, if not Bloodied, you can drop to half your max HP and become Bloodied. Advantage on Death Saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Faction Agent" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_FACTION_AGENT">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>You gain proficiency and Expertise in one skill, one tool proficiency and one language.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Faction Agent)" supports="Skill" />
+			<select type="Proficiency" name="Expertise (Faction Agent)" supports="Skill Expertise" />
+			<select type="Proficiency" name="Tool Proficiency (Faction Agent)" supports="Tool" />
+			<select type="Language" name="Language (Faction Agent)" supports="Standard||Exotic" />
+		</rules>
+	</element>
+
+	<element name="False Identity" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_FALSE_IDENTITY">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>You can cast <i>Disguise Self</i> without a slot or components, but only to appear as one set second identity, which you can change when you gain a Vagabond level. Choose one falsehood about yourself; you never need a Deception check for it.</p>
+		</description>
+		<sheet>
+			<description>Cast Disguise Self free, only as your set second identity. You never need Deception checks for one chosen falsehood.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" />
+		</rules>
+	</element>
+
+	<element name="Fugitive" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_FUGITIVE">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>Your Speed increases by 5 feet. Once per turn, you can give a creature Disadvantage on an Opportunity Attack against you.</p>
+		</description>
+		<sheet>
+			<description>1/Turn: give a creature Disadvantage on an Opportunity Attack against you.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed" value="5" />
+		</rules>
+	</element>
+
+	<element name="Heretic" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>You gain proficiency in Arcana and Religion and learn two Warlock cantrips, using Intelligence, Wisdom or Charisma.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<select type="Spell" name="Cantrip (Heretic)" supports="Warlock,0" number="2" />
+			<select type="Class Feature" name="Spellcasting Ability (Heretic)" supports="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC_INTELLIGENCE|ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC_WISDOM|ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Monstrous" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_MONSTROUS">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>You have Darkvision of 60 feet, or 60 feet more if you already have it. While Bloodied, you are Large and have Advantage on Strength checks and saves.</p>
+		</description>
+		<sheet>
+			<description>While Bloodied, you are Large and have Advantage on STR checks and saves. Darkvision 60 ft. (add 60 ft. if you already had it).</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+		</rules>
+	</element>
+
+	<element name="Nobility" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_NOBILITY">
+		<supports>MHP Vagabond Secret</supports>
+		<description>
+			<p>You gain proficiency in History and Persuasion, and can take the Influence action as a Bonus Action.</p>
+		</description>
+		<sheet>
+			<description>You can take the Influence action as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for your Heretic cantrips.</p>
+		</description>
+		<sheet alt="Heretic Cantrips">
+			<description>Intelligence is the spellcasting ability for your Heretic cantrips.</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for your Heretic cantrips.</p>
+		</description>
+		<sheet alt="Heretic Cantrips">
+			<description>Wisdom is the spellcasting ability for your Heretic cantrips.</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_SECRET_HERETIC_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for your Heretic cantrips.</p>
+		</description>
+		<sheet alt="Heretic Cantrips">
+			<description>Charisma is the spellcasting ability for your Heretic cantrips.</description>
+		</sheet>
+	</element>
+
+	<element name="Battle Edge" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_BATTLE_EDGE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with an attack using Strength or Dexterity, add the die plus the other of those two modifiers (minimum 1) to the damage.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with an attack using Strength or Dexterity, add the die plus the other of those two modifiers (minimum 1) to the damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Bear Hug" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_BEAR_HUG">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with a Melee weapon or Unarmed Strike, try to grapple the target. It takes extra Bludgeoning damage equal to the die, and subtracts the die from its save to avoid or end being Grappled.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with a Melee weapon or Unarmed Strike, try to grapple the target. It takes extra Bludgeoning damage equal to the die, and subtracts the die from its save to avoid or end being Grappled.</description>
+		</sheet>
+	</element>
+
+	<element name="Bull Rush" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_BULL_RUSH">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with a melee attack right after moving at least 10 feet straight toward the target, it takes extra Bludgeoning damage equal to the die and makes a Strength save or is pushed 10 feet and falls Prone.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with a melee attack right after moving at least 10 feet straight toward the target, it takes extra Bludgeoning damage equal to the die and makes a Strength save (DC {{vagabond:maneuver dc}}) or is pushed 10 feet and falls Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Challenge" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_CHALLENGE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. Until your next turn starts, the target has Disadvantage on attacks against others while you are within 5 feet of it.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. Until your next turn starts, the target has Disadvantage on attacks against others while you are within 5 feet of it.</description>
+		</sheet>
+	</element>
+
+	<element name="Dig Deep" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_DIG_DEEP">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> Gain Temporary HP equal to the die + your Constitution modifier.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>Gain Temporary HP equal to the die + your Constitution modifier.</description>
+		</sheet>
+	</element>
+
+	<element name="Dodge Roll" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_DODGE_ROLL">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> Move up to 15 feet and reload a Ranged weapon you hold. This movement ignores Difficult Terrain and doesn’t provoke Opportunity Attacks.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>Move up to 15 feet and reload a Ranged weapon you hold. This movement ignores Difficult Terrain and doesn’t provoke Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Eagle Eye" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_EAGLE_EYE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> Once per turn when you miss with a ranged attack roll, add the die to the roll.</p>
+		</description>
+		<sheet usage="1 Battle Die">
+			<description>Once per turn when you miss with a ranged attack roll, add the die to the roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Effortless Dodge" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_EFFORTLESS_DODGE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> Take the Disengage or Dodge action. Not usable in Medium or Heavy armor.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>Take the Disengage or Dodge action. Not usable in Medium or Heavy armor.</description>
+		</sheet>
+	</element>
+
+	<element name="Heel-Cutter" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_HEEL_CUTTER">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. The target makes a Strength save or its Speed is 0 until its next turn ends.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. The target makes a Strength save (DC {{vagabond:maneuver dc}}) or its Speed is 0 until its next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Horrific Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_HORRIFIC_STRIKE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. The target is Frightened until your next turn ends.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. The target is Frightened until your next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Iron Wall" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_IRON_WALL">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> The next time an attack hits you within 1 minute, roll the die and add it to your AC against it. Ends if you are Incapacitated. Requires Heavy armor.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>The next time an attack hits you within 1 minute, roll the die and add it to your AC against it. Ends if you are Incapacitated. Requires Heavy armor.</description>
+		</sheet>
+	</element>
+
+	<element name="Knack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_KNACK">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> Once per turn when you fail a check with a skill you are proficient in, add the die to the roll.</p>
+		</description>
+		<sheet usage="1 Battle Die">
+			<description>Once per turn when you fail a check with a skill you are proficient in, add the die to the roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Lightning Reflexes" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_LIGHTNING_REFLEXES">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you roll Initiative, after regaining your Battle Dice, add a die to the roll. Not usable while Incapacitated.</p>
+		</description>
+		<sheet usage="1 Battle Die">
+			<description>When you roll Initiative, after regaining your Battle Dice, add a die to the roll. Not usable while Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Rampage" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_RAMPAGE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> Once on each of your turns, right after you reduce an enemy to 0 HP or score a Critical Hit with a melee attack, move up to your Speed and make a melee attack, adding the die to its damage.</p>
+		</description>
+		<sheet usage="1 Battle Die">
+			<description>Once on each of your turns, right after you reduce an enemy to 0 HP or score a Critical Hit with a melee attack, move up to your Speed and make a melee attack, adding the die to its damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Skirmish" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_SKIRMISH">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you make a weapon attack, you can make another later this turn. One must be melee and the other ranged.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you make a weapon attack, you can make another later this turn. One must be melee and the other ranged.</description>
+		</sheet>
+	</element>
+
+	<element name="Staggering Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_STAGGERING_STRIKE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<description>
+			<p><b>1 Battle Die.</b> When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. The target subtracts the die from its next attack roll before your next turn ends.</p>
+		</description>
+		<sheet usage="1 Battle Die" action="Bonus Action">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add the die to the damage. The target subtracts the die from its next attack roll before your next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Blinding Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_BLINDING_ATTACK">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Vagabond</em></p>
+			<p class="indent"><b>2 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target makes a Constitution save or is Blinded for 1 minute. It repeats the save at the end of each of its turns.</p>
+		</description>
+		<sheet usage="2 Battle Dice" action="Bonus Action">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target makes a Constitution save (DC {{vagabond:maneuver dc}}) or is Blinded for 1 minute. It repeats the save at the end of each of its turns.</description>
+		</sheet>
+	</element>
+
+	<element name="Coup de Grâce" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_COUP_DE_GR_CE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Vagabond</em></p>
+			<p class="indent"><b>2 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. If this drops the target to 0 HP, regain one Battle Die.</p>
+		</description>
+		<sheet usage="2 Battle Dice" action="Bonus Action">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. If this drops the target to 0 HP, regain one Battle Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Ruinous Blow" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_RUINOUS_BLOW">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Vagabond</em></p>
+			<p class="indent"><b>2 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target has −3 AC until your next turn ends.</p>
+		</description>
+		<sheet usage="2 Battle Dice" action="Bonus Action">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target has −3 AC until your next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Wounding Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_WOUNDING_STRIKE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Vagabond</em></p>
+			<p class="indent"><b>2 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target gains a bleeding wound. It can’t regain HP, and at the start of each of its turns takes Necrotic damage equal to your Battle Die per wound, ignoring Resistance and Immunity. A creature can use an action to close all its wounds.</p>
+		</description>
+		<sheet usage="2 Battle Dice" action="Bonus Action">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target gains a bleeding wound. It can’t regain HP, and at the start of each of its turns takes Necrotic damage equal to your Battle Die per wound, ignoring Resistance and Immunity. A creature can use an action to close all its wounds.</description>
+		</sheet>
+	</element>
+
+	<element name="Flourish" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_FLOURISH">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Vagabond</em></p>
+			<p class="indent"><b>3 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. Choose two: Disadvantage on its next D20 Test before your next turn; it makes one fewer attack on its turn, your choice of which (minimum one); no Opportunity Attacks and one fewer Legendary Action until its next turn; or it drops a held object up to 15 feet away.</p>
+		</description>
+		<sheet usage="3 Battle Dice">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. Choose two: Disadvantage on its next D20 Test before your next turn; it makes one fewer attack on its turn, your choice of which (minimum one); no Opportunity Attacks and one fewer Legendary Action until its next turn; or it drops a held object up to 15 feet away.</description>
+		</sheet>
+	</element>
+
+	<element name="Riposte" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_RIPOSTE">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Vagabond</em></p>
+			<p class="indent"><b>3 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. Once before your next turn, when the target attacks you, use a Reaction to attack it first with a weapon. If you hit, its attack misses.</p>
+		</description>
+		<sheet usage="3 Battle Dice" action="Bonus Action">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. Once before your next turn, when the target attacks you, use a Reaction to attack it first with a weapon. If you hit, its attack misses.</description>
+		</sheet>
+	</element>
+
+	<element name="Stunning Blow" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_STUNNING_BLOW">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Vagabond</em></p>
+			<p class="indent"><b>3 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target makes a Constitution save or is Stunned for 1 minute. It repeats the save at the end of each of its turns.</p>
+		</description>
+		<sheet usage="3 Battle Dice" action="Bonus Action">
+			<description>When you hit with a weapon or Unarmed Strike, add the dice to the damage. The target makes a Constitution save (DC {{vagabond:maneuver dc}}) or is Stunned for 1 minute. It repeats the save at the end of each of its turns.</description>
+		</sheet>
+	</element>
+
+	<element name="Whirlwind" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_VAGABOND_MANEUVER_WHIRLWIND">
+		<supports>MHP Vagabond Maneuver</supports>
+		<requirements>[level:vagabond:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Vagabond</em></p>
+			<p class="indent"><b>3 Battle Dice.</b> When you hit with a weapon or Unarmed Strike, make up to three extra weapon attacks, each against a different target in range that you haven’t attacked this turn. Add a Battle Die to the damage of each hit.</p>
+		</description>
+		<sheet usage="3 Battle Dice">
+			<description>When you hit with a weapon or Unarmed Strike, make up to three extra weapon attacks, each against a different target in range that you haven’t attacked this turn. Add a Battle Die to the damage of each hit.</description>
+		</sheet>
+	</element>
+
+</elements>

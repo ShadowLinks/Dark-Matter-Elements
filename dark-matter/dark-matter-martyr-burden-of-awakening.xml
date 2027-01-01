@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Burden of Awakening</name>
+		<description>The Burden of Awakening Martyr subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-martyr-burden-of-awakening.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-martyr-burden-of-awakening.xml" />
+		</update>
+	</info>
+
+	<element name="Burden of Awakening" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_MARTYR_BURDEN_OF_AWAKENING">
+		<supports>MHP Martyr Subclass</supports>
+		<description>
+			<p>A vision opened your mind to cosmic forces, and no future you saw had you surviving. (p. 108)</p>
+			<p class="flavor">Glimpse the future of the ’Verse</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_BURDEN_OF_AWAKENING_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PSIONIC_AWAKENING" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_MIND_MASTERY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PRESCIENT_STRIKE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PSYCHIC_REPRISAL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_LIMITED_FORESIGHT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_BURDEN_OF_AWAKENING_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PSIONIC_AWAKENING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_MIND_MASTERY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PRESCIENT_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PSYCHIC_REPRISAL" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_LIMITED_FORESIGHT" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Burden of Awakening Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_BURDEN_OF_AWAKENING_SPELLS">
+		<description>
+			<p>These spells are always prepared. <b>3:</b> <i>Jump, Word of Force</i>. <b>5:</b> <i>Augury, Levitate</i>. <b>9:</b> <i>Counterspell, Tongues</i>. <b>13:</b> <i>Divination, Stoneskin</i>. <b>17:</b> <i>Telekinesis, Telepathic Bond</i>.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_WORD_OF_FORCE" level="3" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AUGURY" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TONGUES" level="9" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONESKIN" level="13" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="17" spellcasting="Martyr" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RARYS_TELEPATHIC_BOND" level="17" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Psionic Awakening" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PSIONIC_AWAKENING">
+		<description>
+			<p><b><i>Empathy.</i></b> As a Magic action, learn the emotional state of a creature you can see within 30 feet.</p>
+			<p class="indent"><b><i>Minor Kinesis.</i></b> You know <i>Mage Hand</i>, and the hand is Invisible.</p>
+			<p class="indent"><b><i>Kinetic Shove.</i></b> Cast <i>Word of Force</i> without taking Radiant damage or spending a spell use. Once per Short or Long Rest.</p>
+		</description>
+		<sheet alt="Psionic Awakening">
+			<description>Empathy (Magic Action): learn the emotional state of a creature within 30 ft. You know Mage Hand (Invisible hand). Kinetic Shove (1/Short Rest): cast Word of Force with no damage or spell use.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" level="3" spellcasting="Martyr" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mind Mastery" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_MIND_MASTERY">
+		<description>
+			<p>You can use the mastery property of a third kind of weapon, even without proficiency. Change it with a Magic action.</p>
+		</description>
+		<sheet alt="Mind Mastery">
+			<description>Change this extra weapon mastery with a Magic action. It works even without proficiency.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Mind Mastery)" supports="Weapon Mastery" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Prescient Strike" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PRESCIENT_STRIKE">
+		<description>
+			<p>Once per turn when you roll an 18 or 19 on the d20 for an attack, you can make it a 20. Once per Short or Long Rest, or take 5 Radiant damage to restore it. This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Prescient Strike">
+			<description>When you roll an 18 or 19 on an attack’s d20, make it a 20. Take 5 Radiant damage to restore this use.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Psychic Reprisal" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_PSYCHIC_REPRISAL">
+		<description>
+			<p>Your Reprisal can deal Psychic damage instead. If it does, the creature has Disadvantage on its next D20 Test before your next turn ends.</p>
+		</description>
+		<sheet alt="Psychic Reprisal">
+			<description>Reprisal can deal Psychic damage; the creature then has Disadvantage on its next D20 Test before your next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Limited Foresight" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_AWAKENING_LIMITED_FORESIGHT">
+		<description>
+			<p>When your turn starts, you can choose to have Advantage on D20 Tests and impose Disadvantage on attack rolls against you until your next turn starts. Ten uses, regained on a Long Rest.</p>
+		</description>
+		<sheet usage="10/Long Rest" alt="Limited Foresight">
+			<description>At the start of your turn: until your next turn, Advantage on D20 Tests, and attacks against you have Disadvantage.</description>
+		</sheet>
+	</element>
+
+</elements>

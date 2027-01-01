@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Species Feats</name>
+		<description>Species feats from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-feats-species.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-species.xml" />
+		</update>
+	</info>
+
+	<element name="Amoeboid: Shapeshifter" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_AMOEBOID_SHAPESHIFTER">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_MHP_DM_RACE_AMOEBOID</requirements>
+		<description>
+			<p>Spend 1 minute using Biomimicry to alter your appearance perfectly, including height, weight, face, voice and coloring. You can pass as another species, but your statistics, size and basic shape don’t change. (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>Spend 1 minute using Biomimicry to perfectly alter your appearance. Size, basic shape and statistics don’t change.</description>
+		</sheet>
+	</element>
+
+	<element name="Avia-Ra: Night Blessed" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_AVIA_RA_NIGHT_BLESSED">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_MHP_DM_RACE_AVIA_RA</requirements>
+		<description>
+			<p><b><i>Covert.</i></b> If a creature finds you with a Perception check while you are hidden, you can use a Reaction to Hide again. If your Stealth check beats its Perception check, you slip away unnoticed. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Craven.</i></b> When an enemy you can see misses you with a melee attack, you can use a Reaction to move 5 feet without provoking Opportunity Attacks.</p>
+			<p class="indent"><b><i>Stealthy.</i></b> You have proficiency in Stealth. (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet action="Reaction">
+			<description>Covert (1/Short Rest): when a Perception check finds you hidden, Hide again. Craven: when a melee attack misses you, move 5 ft. without provoking.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+		</rules>
+	</element>
+
+	<element name="Dragonborn: Multiscale" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_DRAGONBORN</requirements>
+		<description>
+			<p><b><i>Dual Ancestry.</i></b> Choose a second Draconic Ancestry. You have Resistance to both damage types and can use either for your Breath Weapon.</p>
+			<p class="indent"><b><i>Improved Breath Weapon.</i></b> Your Breath Weapon deals an extra 1d10 damage. (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="breath weapon:dice count" value="1" />
+			<select type="Feat Feature" name="Second Draconic Ancestry" supports="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_ACID|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_COLD|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_FIRE|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_LIGHTNING|ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Second Ancestry (Acid)" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_ACID">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Acid damage, and your Breath Weapon can deal Acid damage.</p>
+		</description>
+		<sheet alt="Second Ancestry">
+			<description>Your Breath Weapon can deal Acid damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Second Ancestry (Cold)" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_COLD">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Cold damage, and your Breath Weapon can deal Cold damage.</p>
+		</description>
+		<sheet alt="Second Ancestry">
+			<description>Your Breath Weapon can deal Cold damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Second Ancestry (Fire)" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Fire damage, and your Breath Weapon can deal Fire damage.</p>
+		</description>
+		<sheet alt="Second Ancestry">
+			<description>Your Breath Weapon can deal Fire damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Second Ancestry (Lightning)" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_LIGHTNING">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Lightning damage, and your Breath Weapon can deal Lightning damage.</p>
+		</description>
+		<sheet alt="Second Ancestry">
+			<description>Your Breath Weapon can deal Lightning damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Second Ancestry (Poison)" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_DRAGONBORN_MULTISCALE_POISON">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Poison damage, and your Breath Weapon can deal Poison damage.</p>
+		</description>
+		<sheet alt="Second Ancestry">
+			<description>Your Breath Weapon can deal Poison damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Dwarf: Adamantine Clan" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_DWARF_ADAMANTINE_CLAN">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_DWARF</requirements>
+		<description>
+			<p><b><i>Adamantine Skin.</i></b> Without armor, your base AC is 10 + Dexterity modifier + Constitution modifier. You can use a Shield.</p>
+			<p class="indent"><b><i>Adamantine Bones.</i></b> Critical Hits against you become normal hits. (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>Without armor, your base AC is {{ac:adamantine skin}} (Shield allowed). Critical Hits against you become normal hits.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:adamantine skin" value="10" bonus="base" />
+			<stat name="ac:adamantine skin" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:adamantine skin" value="constitution:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:adamantine skin" bonus="calculation" equipped="[armor:none]" alt="Adamantine Skin" />
+		</rules>
+	</element>
+
+	<element name="Elf: Ironwood Dryad" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_ELF_IRONWOOD_DRYAD">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_ELF</requirements>
+		<description>
+			<p><b><i>Barkflesh.</i></b> Without armor, your AC is 15. You can use a Shield.</p>
+			<p class="indent"><b><i>Natural Regeneration.</i></b> As a Magic action, spend and roll one Hit Point Die, regaining that many HP + Constitution modifier. Uses equal your Proficiency Bonus, regained on a Long Rest. (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet action="Magic Action" usage="{{proficiency}}/Long Rest">
+			<description>Without armor, your AC is 15 (Shield allowed). Magic action: spend a Hit Point Die and regain the roll + {{constitution:modifier}} HP.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:barkflesh" value="15" bonus="base" />
+			<stat name="ac:calculation" value="ac:barkflesh" bonus="calculation" equipped="[armor:none]" alt="Barkflesh" />
+		</rules>
+	</element>
+
+	<element name="Gnome: Technopath" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_GNOME_TECHNOPATH">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_GNOME</requirements>
+		<description>
+			<p>You know <i>Technomancy</i>. You always have <i>Technical Difficulties</i> prepared from character level 3 and <i>Circuit Breaker</i> from level 5; cast each once per Long Rest without a slot, or with slots (Intelligence, Wisdom or Charisma). (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Technopath)" supports="ID_MHP_DM_FEAT_GNOME_TECHNOPATH_INTELLIGENCE|ID_MHP_DM_FEAT_GNOME_TECHNOPATH_WISDOM|ID_MHP_DM_FEAT_GNOME_TECHNOPATH_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_GNOME_TECHNOPATH_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Technopath.</p>
+		</description>
+		<sheet alt="Technopath">
+			<description>You know Technomancy. Ability: Intelligence.</description>
+			<description level="3">You know Technomancy. You can cast Technical Difficulties once per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+			<description level="5">You know Technomancy. You can cast Technical Difficulties and Circuit Breaker once each per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_GNOME_TECHNOPATH_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Technopath.</p>
+		</description>
+		<sheet alt="Technopath">
+			<description>You know Technomancy. Ability: Wisdom.</description>
+			<description level="3">You know Technomancy. You can cast Technical Difficulties once per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+			<description level="5">You know Technomancy. You can cast Technical Difficulties and Circuit Breaker once each per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_GNOME_TECHNOPATH_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Technopath.</p>
+		</description>
+		<sheet alt="Technopath">
+			<description>You know Technomancy. Ability: Charisma.</description>
+			<description level="3">You know Technomancy. You can cast Technical Difficulties once per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+			<description level="5">You know Technomancy. You can cast Technical Difficulties and Circuit Breaker once each per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="5" />
+		</rules>
+	</element>
+
+	<element name="Halfling: Lilliputian" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_HALFLING_LILLIPUTIAN">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_HALFLING</requirements>
+		<description>
+			<p><b><i>Tiny.</i></b> Your size is Tiny. Aurora keeps the size your species sets, so change this by hand.</p>
+			<p class="indent"><b><i>Miniature Weapons.</i></b> You can wield only weapons made for your size. Their damage dice drop one step (d12 or 2d6, d10, d8, d6, d4; minimum d4).</p>
+			<p class="indent"><b><i>Nimble.</i></b> Opportunity Attacks have Disadvantage against you. (p. 149)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>Your size is Tiny. You wield only Tiny weapons (damage dice one step smaller, minimum d4). Opportunity Attacks have Disadvantage against you.</description>
+		</sheet>
+	</element>
+
+	<element name="Human: Prodigy" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_HUMAN_PRODIGY">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_HUMAN||ID_MHP_DM_RACE_NEAR_HUMAN</requirements>
+		<description>
+			<p>Increase by 1 (maximum 20) each of three ability scores that your background didn’t increase. (p. 150)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Prodigy)" supports="Custom Ability Score Increase 1" number="3" />
+		</rules>
+	</element>
+
+	<element name="Nautilid: Leviathan Suit" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_NAUTILID_LEVIATHAN_SUIT">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_MHP_DM_RACE_NAUTILID</requirements>
+		<description>
+			<p><b><i>Integrated Weapons.</i></b> Build one weapon into your Aqua Suit, or two if neither is Two-Handed. You can’t be disarmed of a drawn integrated weapon. Change them after a Long Rest.</p>
+			<p class="indent"><b><i>Sonar.</i></b> In your Aqua Suit you have Blindsight out to 10 feet, or 30 feet underwater. (p. 150)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>Integrate one weapon into your Aqua Suit (two if neither is Two-Handed); you can’t be disarmed of them. In the suit, Blindsight extends to 30 ft. underwater.</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="10" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Orc: Warzone Nomad" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_ORC_WARZONE_NOMAD">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_ORC</requirements>
+		<description>
+			<p><b><i>Adrenaline Rush.</i></b> You can Dash as a Bonus Action, gaining Temporary Hit Points equal to your Proficiency Bonus. Uses equal your Proficiency Bonus, regained on a Short or Long Rest.</p>
+			<p class="indent"><b><i>Relentless Endurance.</i></b> When reduced to 0 HP but not killed outright, you can drop to 1 HP instead. Once per Long Rest. (p. 150)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>Adrenaline Rush ({{proficiency}}/Short Rest): Dash as a Bonus Action and gain {{proficiency}} Temporary HP. Relentless Endurance (1/Long Rest): drop to 1 HP instead of 0.</description>
+		</sheet>
+	</element>
+
+	<element name="Skathári: Exomorph" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_SKATHARI_EXOMORPH">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_MHP_DM_RACE_SKATHARI</requirements>
+		<description>
+			<p><b><i>Armored Exoskeleton.</i></b> While at full Hit Points, you have +2 AC.</p>
+			<p class="indent"><b><i>Eat Anything.</i></b> Any organic matter nourishes you. You can safely eat inorganic matter softer than stone, without nourishment.</p>
+			<p class="indent"><b><i>Molt.</i></b> As a Bonus Action, shed your exoskeleton to end any of these on yourself: Blinded, Deafened, Grappled, Poisoned, Prone, Restrained. Once per Long Rest. (p. 150)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>+2 AC while at full HP (not included in your AC). Any organic matter nourishes you. Molt (Bonus Action, 1/Long Rest): end Blinded, Deafened, Grappled, Poisoned, Prone or Restrained on yourself.</description>
+		</sheet>
+	</element>
+
+	<element name="Tiefling: Cyberfiend" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_TIEFLING_CYBERFIEND">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_INTERNAL_GRANT_RACE_TIEFLING</requirements>
+		<description>
+			<p><b><i>Cyber Claw.</i></b> Your retractable metal claws let you make Unarmed Strikes that can deal 1d6 + Strength or Dexterity modifier Necrotic damage in place of the usual damage. You can use Dexterity instead of Strength for the attack and damage rolls.</p>
+			<p class="indent"><b><i>Translocator.</i></b> As a Bonus Action, teleport 15 feet to a place you can see. Uses equal your Proficiency Bonus, regained on a Short or Long Rest. (p. 151)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Short Rest">
+			<description>Translocator: teleport 15 ft. to a place you can see. Unarmed Strikes can use DEX or STR and can deal 1d6 + modifier Necrotic damage (STR {{strength:modifier}}, DEX {{dexterity:modifier}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Vect: Upgraded" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_VECT_UPGRADED">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_MHP_DM_RACE_VECT</requirements>
+		<description>
+			<p><b><i>Configuration Upgrade.</i></b> You can use Reconfigurable Ability Scores as a Bonus Action, once per Long Rest.</p>
+			<p class="indent"><b><i>Improved Optics.</i></b> As a Magic action, swap Thermalsight for Blindsight (10 feet) or Darkvision (120 feet), or swap back. (p. 151)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet>
+			<description>Bonus Action (1/Long Rest): use Reconfigurable Ability Scores. Magic action: swap Thermalsight for Blindsight 10 ft. or Darkvision 120 ft., or swap back.</description>
+		</sheet>
+	</element>
+
+	<element name="Wrothian: Latent Psionics" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS">
+		<supports>Dark Matter Species</supports>
+		<requirements>ID_MHP_DM_RACE_WROTHIAN</requirements>
+		<description>
+			<p><b><i>Empathy.</i></b> As a Magic action, learn the emotional state of a creature you can see within 30 feet.</p>
+			<p class="indent"><b><i>Improved Psionic Blast.</i></b> Your Psionic Blast deals an extra 1d10 Psychic damage.</p>
+			<p class="indent"><b><i>Minor Kinesis.</i></b> You know <i>Mage Hand</i>, and the hand is Invisible (Intelligence, Wisdom or Charisma). (p. 151)</p>
+			<p class="flavor">Species Feat</p>
+		</description>
+		<sheet action="Magic Action">
+			<description>Empathy: learn the emotional state of a creature you can see within 30 ft.</description>
+		</sheet>
+		<rules>
+			<stat name="psionic blast:dice" value="1" />
+			<select type="Feat Feature" name="Spellcasting Ability (Minor Kinesis)" supports="ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS_INTELLIGENCE|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS_WISDOM|ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Minor Kinesis.</p>
+		</description>
+		<sheet alt="Minor Kinesis">
+			<description>You know Mage Hand, and the hand is Invisible. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Minor Kinesis.</p>
+		</description>
+		<sheet alt="Minor Kinesis">
+			<description>You know Mage Hand, and the hand is Invisible. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Dark Matter" id="ID_MHP_DM_FEAT_WROTHIAN_LATENT_PSIONICS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Minor Kinesis.</p>
+		</description>
+		<sheet alt="Minor Kinesis">
+			<description>You know Mage Hand, and the hand is Invisible. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+		</rules>
+	</element>
+
+</elements>

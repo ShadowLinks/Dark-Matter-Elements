@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Drone Jockey</name>
+		<description>The Drone Jockey Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-drone-jockey.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-drone-jockey.xml" />
+		</update>
+	</info>
+
+	<element name="Drone Jockey" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_DRONE_JOCKEY">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>You link programmed drones into one cunning swarm. (p. 81)</p>
+			<p class="flavor">Commander of a drone swarm</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_DRONE_COMMANDER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_SWARM_TACTICS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_SACRIFICIAL_DIVE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_OMEGA_UPGRADE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_DRONE_COMMANDER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_SWARM_TACTICS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_SACRIFICIAL_DIVE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_OMEGA_UPGRADE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Drone Commander" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_DRONE_COMMANDER">
+		<description>
+			<p>You have a special Drone Controller (p. 186) that doesn’t count against your attunement limit. While using it:</p>
+			<p class="indent"><b><i>Swift Command.</i></b> If not Incapacitated, command your drone on your turn without a Bonus Action. Uses equal your Intelligence modifier (minimum once), regained on a Long Rest.</p>
+			<p class="indent"><b><i>Intelligent Blaster.</i></b> Your drone’s attack can use your Intelligence modifier.</p>
+			<p class="indent"><b><i>Omni-Drone.</i></b> The drone counts as an Assault, Medical and Shield drone.</p>
+			<p class="indent"><b><i>Replacements.</i></b> Rebuild a lost drone for free in 1 hour, which can be part of a rest.</p>
+		</description>
+		<sheet usage="{{swift command:usage}}/Long Rest" alt="Drone Commander">
+			<description>Command your drone without a Bonus Action this many times. It counts as Assault, Medical and Shield drones, and can attack with INT. Rebuild a lost drone free in 1 hour.</description>
+		</sheet>
+		<rules>
+			<stat name="swift command:usage" value="1" bonus="base" />
+			<stat name="swift command:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Swarm Tactics" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_SWARM_TACTICS">
+		<description>
+			<p>Your controller links a second drone, and a third at Gadgeteer level 10. One command reaches all of them, with the same or different orders.</p>
+		</description>
+		<sheet alt="Swarm Tactics">
+			<description>You have 2 linked drones, and one command can direct all of them.</description>
+			<description level="10">You have 3 linked drones, and one command can direct all of them.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Sacrificial Dive" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_SACRIFICIAL_DIVE">
+		<description>
+			<p>When an attack roll hits you, you can use a Reaction to have it hit one of your drones instead. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Sacrificial Dive">
+			<description>When an attack roll hits you, it hits one of your drones instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Omega Upgrade" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_DRONE_JOCKEY_OMEGA_UPGRADE">
+		<description>
+			<p>Your drones’ blasters deal 2d6 Radiant damage, their Revival Protocol restores 18 (4d8) HP to a creature within 5 feet, and their Shield Projector adds a d8 to AC instead of a d6.</p>
+		</description>
+		<sheet alt="Omega Upgrade">
+			<description>Drone upgrades: blaster 2d6 Radiant; Revival Protocol restores 18 (4d8) HP; Shield Projector adds 1d8 to AC.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Quantum Mechanic</name>
+		<description>The Quantum Mechanic Gadgeteer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-gadgeteer-quantum-mechanic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-quantum-mechanic.xml" />
+		</update>
+	</info>
+
+	<element name="Quantum Mechanic" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_GADGETEER_QUANTUM_MECHANIC">
+		<supports>Gadgeteer Subclass</supports>
+		<description>
+			<p>Your devices exploit the strangest rules of physics. (p. 84)</p>
+			<p class="flavor">Bender of probability</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_TEMPORAL_RELATIVISM" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_UNCERTAINTY_PRINCIPLE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_QUANTUM_TUNNELING" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_SCHR_DINGERS_DEFENSE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_ENTANGLEMENT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_TEMPORAL_RELATIVISM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_UNCERTAINTY_PRINCIPLE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_QUANTUM_TUNNELING" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_SCHR_DINGERS_DEFENSE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_ENTANGLEMENT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Temporal Relativism" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_TEMPORAL_RELATIVISM">
+		<description>
+			<p>You know <i>Moment to Think</i>, and can cast <i>Delay</i> without a slot whenever you roll Initiative. Intelligence is the spellcasting ability.</p>
+		</description>
+		<sheet alt="Temporal Relativism">
+			<description>You know Moment to Think. When you roll Initiative, you can cast Delay without a slot. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_VSSPP_SPELL_MOMENT_TO_THINK" />
+			<grant type="Spell" id="ID_MHP_VSSPP_SPELL_DELAY" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Uncertainty Principle" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_UNCERTAINTY_PRINCIPLE">
+		<description>
+			<p>When you miss with an attack roll, you can reroll it and must use the new roll. If the reroll hits, treat every damage die as a 1.</p>
+		</description>
+		<sheet alt="Uncertainty Principle">
+			<description>When you miss with an attack roll, reroll it and use the new roll. If it hits, every damage die counts as a 1.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Quantum Tunneling" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_QUANTUM_TUNNELING">
+		<description>
+			<p>As a Bonus Action, until your turn ends you have Resistance to all damage and can move through occupied spaces as Difficult Terrain. If you end your turn in one, you return to the last unoccupied space you were in. Uses equal your Intelligence modifier (minimum once), regained on a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{quantum tunneling:usage}}/Long Rest" alt="Quantum Tunneling">
+			<description>Until your turn ends: Resistance to all damage, and occupied spaces are Difficult Terrain to you. End there and you return to your last unoccupied space.</description>
+		</sheet>
+		<rules>
+			<stat name="quantum tunneling:usage" value="1" bonus="base" />
+			<stat name="quantum tunneling:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Schrödinger’s Defense" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_SCHR_DINGERS_DEFENSE">
+		<description>
+			<p>When you take damage, you can use a Reaction to roll a d20. On a 10 or higher, you take none. Once per Short or Long Rest, but a roll of 9 or lower doesn’t use it up.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Schrödinger’s Defense">
+			<description>When you take damage, roll a d20. On 10+, you take none. On 9 or lower, this use isn’t expended.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Entanglement" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_GADGETEER_QUANTUM_MECHANIC_ENTANGLEMENT">
+		<description>
+			<p>As a Magic action, target a creature you can see within 30 feet. It makes a Charisma save against your Gadget save DC or is linked to you for 1 minute. You have Resistance to all damage, and the creature takes the same damage you take.</p>
+			<p class="indent">The link ends if you are Incapacitated, the creature dies, it is more than 30 feet away, or you dismiss it. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Entanglement">
+			<description>A creature within 30 ft. makes a CHA save (DC {{gadget:dc}}) or is linked to you for 1 minute: you have Resistance to all damage, and it takes the same damage you take. Ends if you are Incapacitated, it dies, or it is over 30 ft. away.</description>
+		</sheet>
+	</element>
+
+</elements>

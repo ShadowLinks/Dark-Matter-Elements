@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Skathári</name>
+		<description>The Skathári species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-skathari.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-skathari.xml" />
+		</update>
+	</info>
+
+	<element name="Skathári" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_SKATHARI">
+		<description>
+			<p>Hardy insectoid people who regrow lost limbs and live by strict clan taboos. (p. 52)</p>
+			<h5>SKATHÁRI TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Humanoid</li>
+				<li><strong>Size:</strong> Medium (6–8 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_ADAPTIVE_METABOLISM" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_GLIDING_WINGS" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_HOOKED_CLAWS" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_NATURAL_ARMOR" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_REGENERATIVE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Skathári)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Skathári)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Skathári)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_ADAPTIVE_METABOLISM" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_GLIDING_WINGS" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_HOOKED_CLAWS" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_NATURAL_ARMOR" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_REGENERATIVE" />
+		</rules>
+	</element>
+
+	<element name="Adaptive Metabolism" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_ADAPTIVE_METABOLISM">
+		<description>
+			<p>Extreme Temperatures don’t harm you, and you can hold your breath for 15 minutes.</p>
+		</description>
+		<sheet>
+			<description>No damage from Extreme Temperatures. You can hold your breath for 15 minutes.</description>
+		</sheet>
+	</element>
+
+	<element name="Gliding Wings" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_GLIDING_WINGS">
+		<description>
+			<p>While falling, you can move up to 10 feet horizontally per 5 feet fallen, up to your Speed. You have Resistance to falling damage.</p>
+		</description>
+		<sheet>
+			<description>While falling, glide 10 ft. horizontally per 5 ft. fallen (up to your Speed). Resistance to falling damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Hooked Claws" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_HOOKED_CLAWS">
+		<description>
+			<p>Your claws let you make Unarmed Strikes that can deal 1d6 + Strength or Dexterity modifier Slashing damage in place of the usual damage. You can use Dexterity instead of Strength for the attack and damage rolls.</p>
+		</description>
+		<sheet>
+			<description>Unarmed Strikes can use DEX or STR and can deal 1d6 + modifier Slashing damage (STR {{strength:modifier}}, DEX {{dexterity:modifier}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Armor" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_NATURAL_ARMOR">
+		<description>
+			<p>While you wear no armor, your base AC is 13 + your Dexterity modifier. You can use a Shield.</p>
+		</description>
+		<sheet>
+			<description>Without armor, your base AC is {{ac:skathari carapace}}. You can use a Shield.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:skathari carapace" value="13" bonus="base" />
+			<stat name="ac:skathari carapace" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:skathari carapace" bonus="calculation" equipped="[armor:none]" alt="Natural Armor (Skathári)" />
+		</rules>
+	</element>
+
+	<element name="Regenerative" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_SKATHARI_REGENERATIVE">
+		<description>
+			<p>A body part lost to amputation that doesn’t kill you regrows within 24 hours.</p>
+		</description>
+		<sheet>
+			<description>Amputated body parts regrow within 24 hours.</description>
+		</sheet>
+	</element>
+
+</elements>

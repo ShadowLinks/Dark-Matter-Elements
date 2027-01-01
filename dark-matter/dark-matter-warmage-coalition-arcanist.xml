@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Coalition Arcanist</name>
+		<description>The Coalition Arcanist Warmage subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-warmage-coalition-arcanist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warmage-coalition-arcanist.xml" />
+		</update>
+	</info>
+
+	<element name="Coalition Arcanist" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WARMAGE_COALITION_ARCANIST">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>You fire cantrips the way soldiers fire blasters. (p. 132)</p>
+			<p class="flavor">Battlefield tactician with a blaster gauntlet</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_BLASTER_GAUNTLET" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_TACTICAL_UPLINK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_REQUISITION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_SQUADSIGHT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_PRECISION_HARDLIGHT_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_BLASTER_GAUNTLET" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_TACTICAL_UPLINK" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_REQUISITION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_SQUADSIGHT" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_PRECISION_HARDLIGHT_STRIKE" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blaster Gauntlet" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_BLASTER_GAUNTLET">
+		<description>
+			<p>You gain this special Arcane Focus. When you cast a damaging Warmage cantrip through it, you can overheat the cantrip: its damage dice go up one step (d4, d6, d8, d10, d12; maximum d12), but you can’t cast that cantrip again until the end of your next turn.</p>
+		</description>
+		<sheet alt="Blaster Gauntlet">
+			<description>Overheat a damaging Warmage cantrip: damage dice go up one step (max d12), but you can’t cast it again until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Tactical Uplink" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_TACTICAL_UPLINK">
+		<description>
+			<p>As a Magic action, learn the lay of the land within 1 mile: obvious surface features, but no creatures. You have +5 to Passive Perception.</p>
+		</description>
+		<sheet action="Magic Action" alt="Tactical Uplink">
+			<description>Learn the obvious surface features of the land within 1 mile (no creatures). +5 Passive Perception (included).</description>
+		</sheet>
+		<rules>
+			<stat name="perception:passive" value="5" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Requisition" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_REQUISITION">
+		<description>
+			<p>After a Long Rest, one item of your choice is teleported to you until your next Long Rest: Concussion Grenade, Drive Wheel, Hoverboard, Jetpack, Nanobot Canister (Deconstructive or Reconstructive), Phase Suit or Scout Scanner. It uses your spell save DC and attunes automatically.</p>
+		</description>
+		<sheet alt="Requisition">
+			<description>After a Long Rest, borrow one: Concussion Grenade, Drive Wheel, Hoverboard, Jetpack, Nanobot Canister, Phase Suit or Scout Scanner. It uses your spell save DC and attunes automatically.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Squadsight" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_SQUADSIGHT">
+		<description>
+			<p>While within 120 feet of an ally, you know exactly where every creature it sees is, and can target those creatures with Warmage cantrips, arcing or ricocheting around obstacles.</p>
+		</description>
+		<sheet alt="Squadsight">
+			<description>Within 120 ft. of an ally, you know the location of every creature it sees and can target them with Warmage cantrips.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Precision Hardlight Strike" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_COALITION_ARCANIST_PRECISION_HARDLIGHT_STRIKE">
+		<description>
+			<p>As a Magic action, mark a point you can see within 120 feet. At the start of your next turn, creatures in a 20-foot-radius Sphere there make a Dexterity save against your spell save DC, taking 10d10 Force damage, or half on a success. Loose flammable objects burn to ash. Once per Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Precision Hardlight Strike">
+			<description>Mark a point within 120 ft. At the start of your next turn, creatures in a 20-ft.-radius Sphere make a DEX save for 10d10 Force damage, half on a success.</description>
+		</sheet>
+	</element>
+
+</elements>

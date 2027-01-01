@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Star Species</name>
+		<description>Fey Elf and Star Gnome lineages for the 2024 Elf and Gnome.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-star-species.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-star-species.xml" />
+		</update>
+	</info>
+
+	<element name="Fey Elf" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF">
+		<supports>Elven Lineage 2024</supports>
+		<description>
+			<p>You know <i>Minor Illusion</i>, and after each Long Rest can swap your Keen Senses proficiency for another from its list. You learn <i>Disguise Self</i> at character level 3 and <i>Suggestion</i> at level 5 (p. 62).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage (Fey Elf))" supports="ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF_INTELLIGENCE|ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF_WISDOM|ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Elven Lineage (Fey Elf).</p>
+		</description>
+		<sheet alt="Elven Lineage (Fey Elf)">
+			<description>You know Minor Illusion. After a Long Rest you can change your Keen Senses skill. Ability: Intelligence.</description>
+			<description level="3">You know Minor Illusion. You can cast Disguise Self once per Long Rest without a slot, or with slots. After a Long Rest you can change your Keen Senses skill. Ability: Intelligence.</description>
+			<description level="5">You know Minor Illusion. After a Long Rest you can change your Keen Senses skill. You can cast Disguise Self and Suggestion once each per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUGGESTION" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Elven Lineage (Fey Elf).</p>
+		</description>
+		<sheet alt="Elven Lineage (Fey Elf)">
+			<description>You know Minor Illusion. After a Long Rest you can change your Keen Senses skill. Ability: Wisdom.</description>
+			<description level="3">You know Minor Illusion. You can cast Disguise Self once per Long Rest without a slot, or with slots. After a Long Rest you can change your Keen Senses skill. Ability: Wisdom.</description>
+			<description level="5">You know Minor Illusion. After a Long Rest you can change your Keen Senses skill. You can cast Disguise Self and Suggestion once each per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUGGESTION" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_ELVEN_LINEAGE_FEY_ELF_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Elven Lineage (Fey Elf).</p>
+		</description>
+		<sheet alt="Elven Lineage (Fey Elf)">
+			<description>You know Minor Illusion. After a Long Rest you can change your Keen Senses skill. Ability: Charisma.</description>
+			<description level="3">You know Minor Illusion. You can cast Disguise Self once per Long Rest without a slot, or with slots. After a Long Rest you can change your Keen Senses skill. Ability: Charisma.</description>
+			<description level="5">You know Minor Illusion. After a Long Rest you can change your Keen Senses skill. You can cast Disguise Self and Suggestion once each per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUGGESTION" level="5" />
+		</rules>
+	</element>
+
+	<element name="Star Gnome" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_GNOMISH_LINEAGE_STAR_GNOME">
+		<supports>Gnomish Lineage 2024</supports>
+		<description>
+			<p>Spend 1 minute turning scrap into one Tiny item: Binoculars, Comm Set, Flare, Flashlight, Igniter, Interface Rig, Log Keeper, Omnitool, Quadcorder or Wristwatch. It falls apart after 8 hours. Uses equal your Proficiency Bonus, regained on a Long Rest (p. 62).</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Spend 1 minute to build Binoculars, a Comm Set, Flare, Flashlight, Igniter, Interface Rig, Log Keeper, Omnitool, Quadcorder or Wristwatch. It lasts 8 hours.</description>
+		</sheet>
+	</element>
+
+</elements>

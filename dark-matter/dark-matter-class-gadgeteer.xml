@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Gadgeteer</name>
+		<description>The Gadgeteer class from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-gadgeteer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-gadgeteer.xml" />
+		</update>
+	</info>
+
+	<element name="Gadgeteer" type="Class" source="Dark Matter" id="ID_MHP_DM_CLASS_GADGETEER">
+		<description>
+			<p>Gadgeteers are inventors who fight with cutting-edge devices, helped by an AI Companion (p. 71).</p>
+			<div class="sidebar">
+				<h5>CORE GADGETEER TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Intelligence</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D8 per Gadgeteer level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Dexterity and Intelligence</td></tr>
+					<tr><td><b>Skills</b></td><td class="left"><i>Choose 3:</i> Arcana, Data, Deception, History, Investigation, Medicine, Nature, Piloting, Religion, Sleight of Hand or Technology</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple and Martial weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Tactical Nanofiber Vest (Studded Leather Armor), 2 Antimatter Daggers, Antimatter Pistol, Concussion Rifle, Engineer’s Pack and 7 CR; or (B) 1,000 CR</td></tr>
+				</table>
+			</div>
+			<h5>GADGETEER FEATURES</h5>
+			<table class="class-features">
+				<thead>
+					<tr><td class="col-5">Level</td><td>Proficiency Bonus</td><td class="left">Features</td><td>AI Skills</td><td>Gadgets</td><td>Overcharge</td></tr>
+				</thead>
+				<tr><td>1</td><td>+2</td><td class="left">AI Companion, Alpha Prototype, Weapon Mastery</td><td>1</td><td>—</td><td>—</td></tr>
+				<tr><td>2</td><td>+2</td><td class="left">Gadgets, Overcharge</td><td>1</td><td>3</td><td>+2</td></tr>
+				<tr><td>3</td><td>+2</td><td class="left">Gadgeteer Subclass</td><td>1</td><td>4</td><td>+2</td></tr>
+				<tr><td>4</td><td>+2</td><td class="left">Ability Score Improvement</td><td>1</td><td>5</td><td>+2</td></tr>
+				<tr><td>5</td><td>+3</td><td class="left">Extra Attack</td><td>2</td><td>6</td><td>+3</td></tr>
+				<tr><td>6</td><td>+3</td><td class="left">Subclass feature</td><td>2</td><td>6</td><td>+3</td></tr>
+				<tr><td>7</td><td>+3</td><td class="left">Buffer Protocol</td><td>2</td><td>6</td><td>+3</td></tr>
+				<tr><td>8</td><td>+3</td><td class="left">Ability Score Improvement</td><td>2</td><td>6</td><td>+3</td></tr>
+				<tr><td>9</td><td>+4</td><td class="left">—</td><td>3</td><td>7</td><td>+4</td></tr>
+				<tr><td>10</td><td>+4</td><td class="left">Subclass feature</td><td>3</td><td>7</td><td>+4</td></tr>
+				<tr><td>11</td><td>+4</td><td class="left">Mastery Mods</td><td>3</td><td>8</td><td>+4</td></tr>
+				<tr><td>12</td><td>+4</td><td class="left">Ability Score Improvement</td><td>3</td><td>8</td><td>+4</td></tr>
+				<tr><td>13</td><td>+5</td><td class="left">—</td><td>4</td><td>9</td><td>+5</td></tr>
+				<tr><td>14</td><td>+5</td><td class="left">Subclass feature</td><td>4</td><td>9</td><td>+5</td></tr>
+				<tr><td>15</td><td>+5</td><td class="left">Bluescreen Protocol</td><td>4</td><td>9</td><td>+5</td></tr>
+				<tr><td>16</td><td>+5</td><td class="left">Ability Score Improvement</td><td>4</td><td>9</td><td>+5</td></tr>
+				<tr><td>17</td><td>+6</td><td class="left">Mastery Mods</td><td>5</td><td>10</td><td>+6</td></tr>
+				<tr><td>18</td><td>+6</td><td class="left">Troubleshooter</td><td>5</td><td>10</td><td>+6</td></tr>
+				<tr><td>19</td><td>+6</td><td class="left">Epic Boon</td><td>5</td><td>10</td><td>+6</td></tr>
+				<tr><td>20</td><td>+6</td><td class="left">Gadget Reconstruction</td><td>5</td><td>10</td><td>+6</td></tr>
+			</table>
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_COMPANION" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ALPHA_PROTOTYPE" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_WEAPON_MASTERY" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGETS" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_OVERCHARGE" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGETEER_SUBCLASS" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EXTRA_ATTACK" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_BUFFER_PROTOCOL" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MASTERY_MODS" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_BLUESCREEN_PROTOCOL" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_TROUBLESHOOTER" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EPIC_BOON" />
+			<div element="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGET_RECONSTRUCTION" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Master of Technology and Gadgets</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_DM_MULTICLASS_GADGETEER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_DEXTERITY" requirements="!ID_MHP_DM_MULTICLASS_GADGETEER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_MHP_DM_MULTICLASS_GADGETEER" />
+			<select type="Proficiency" name="Skill Proficiency (Gadgeteer)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_MHP_DM_PROFICIENCY_SKILL_DATA|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" number="3" requirements="!ID_MHP_DM_MULTICLASS_GADGETEER" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_COMPANION" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ALPHA_PROTOTYPE" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGETS" level="2" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_OVERCHARGE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGETEER_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_BUFFER_PROTOCOL" level="7" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MASTERY_MODS" level="11" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_BLUESCREEN_PROTOCOL" level="15" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_TROUBLESHOOTER" level="18" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGET_RECONSTRUCTION" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_DM_MULTICLASS_GADGETEER">
+			<prerequisite>Intelligence 13</prerequisite>
+			<requirements>[int:13]||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, one skill from the Gadgeteer’s skill list, Light armor</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+				<select type="Proficiency" name="Skill Proficiency (Gadgeteer)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_MHP_DM_PROFICIENCY_SKILL_DATA|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: AI Companion" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_COMPANION">
+		<description>
+			<p>An AI lives on your Datapad, appearing as a geometric projection or a voice in your ear. Choose Arcana, Data, History, Investigation, Nature, Religion or Technology (recommended). You have Advantage on Intelligence checks with that skill.</p>
+			<p class="indent">You choose another skill at Gadgeteer levels 5, 9, 13 and 17, and can swap one whenever you gain a Gadgeteer level (p. 73).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="AI Skill (Gadgeteer 1)" supports="DM AI Skill" level="1" />
+			<select type="Class Feature" name="AI Skill (Gadgeteer 5)" supports="DM AI Skill" level="5" />
+			<select type="Class Feature" name="AI Skill (Gadgeteer 9)" supports="DM AI Skill" level="9" />
+			<select type="Class Feature" name="AI Skill (Gadgeteer 13)" supports="DM AI Skill" level="13" />
+			<select type="Class Feature" name="AI Skill (Gadgeteer 17)" supports="DM AI Skill" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Alpha Prototype" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ALPHA_PROTOTYPE">
+		<description>
+			<p>You gain one Alpha Prototype: an Experimental Frame, a M.A.C. or a Utility Matrix. It counts as Magical Technology. You can swap it whenever you gain a Gadgeteer level (p. 73).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Alpha Prototype (Gadgeteer)" supports="DM Alpha Prototype" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons you are proficient with. You can change them after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your two weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Gadgeteer 1)" supports="Weapon Mastery" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Gadgets" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGETS">
+		<description>
+			<p>You have three Gadgets, and gain another at Gadgeteer levels 3, 4, 5, 9, 11, 13 and 17. Each can be taken once unless it says otherwise. You can swap one whenever you gain a Gadgeteer level. Gadgets are Magical Technology and work only for you.</p>
+			<p class="indent">A lost or used-up Gadget can be replaced after a Long Rest. Your Gadget save DC is 8 + Intelligence modifier + Proficiency Bonus (p. 73).</p>
+		</description>
+		<sheet alt="Gadgets">
+			<description>Gadget save DC {{gadget:dc}}. Only you can use your Gadgets. Replace a lost or consumed one after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="gadget:dc" value="8" bonus="base" />
+			<stat name="gadget:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="gadget:dc" value="proficiency" bonus="proficiency" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 2)" supports="DM Gadget" level="2" number="3" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 3)" supports="DM Gadget" level="3" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 4)" supports="DM Gadget" level="4" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 5)" supports="DM Gadget" level="5" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 9)" supports="DM Gadget" level="9" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 11)" supports="DM Gadget" level="11" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 13)" supports="DM Gadget" level="13" />
+			<select type="Class Feature" name="Gadget (Gadgeteer 17)" supports="DM Gadget" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Overcharge" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_OVERCHARGE">
+		<description>
+			<p>Once per turn when you damage a creature with a weapon or Gadget, deal an extra 2 Lightning damage. This rises to 3 at Gadgeteer level 5, 4 at 9, 5 at 13 and 6 at 17.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Overcharge">
+			<description>When you damage a creature with a weapon or Gadget, deal an extra {{overcharge:damage}} Lightning damage.</description>
+		</sheet>
+		<rules>
+			<stat name="overcharge:damage" value="2" level="2" bonus="base" />
+			<stat name="overcharge:damage" value="3" level="5" bonus="base" />
+			<stat name="overcharge:damage" value="4" level="9" bonus="base" />
+			<stat name="overcharge:damage" value="5" level="13" bonus="base" />
+			<stat name="overcharge:damage" value="6" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Gadgeteer Subclass" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGETEER_SUBCLASS">
+		<description>
+			<p>You choose a Gadgeteer subclass, which grants features at Gadgeteer levels 3, 6, 10 and 14.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Gadgeteer Subclass" supports="Gadgeteer Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Gadgeteer levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Gadgeteer 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Gadgeteer 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Gadgeteer 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Gadgeteer 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Buffer Protocol" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_BUFFER_PROTOCOL">
+		<description>
+			<p>When a Construct you can see makes an attack roll against you, you can use a Reaction to give it Disadvantage on attack rolls (including that one) and ability checks until the end of the turn.</p>
+		</description>
+		<sheet action="Reaction" alt="Buffer Protocol">
+			<description>When a Construct you can see attacks you, it has Disadvantage on attack rolls (including that one) and ability checks until the turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Mastery Mods" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MASTERY_MODS">
+		<description>
+			<p>As a Utilize action, modify a weapon whose mastery property you can use. Its hits deal one extra damage die, or 1d8 if its dice are d10s or d12s. This lasts as long as you can use its mastery. At Gadgeteer level 17 it is two dice, or 2d8.</p>
+		</description>
+		<sheet action="Utilize Action" alt="Mastery Mods">
+			<description>Modify a weapon you can use the mastery of: hits deal one extra weapon die (1d8 if its dice are d10 or d12).</description>
+			<description level="17">Modify a weapon you can use the mastery of: hits deal two extra weapon dice (2d8 if its dice are d10 or d12).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Bluescreen Protocol" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_BLUESCREEN_PROTOCOL">
+		<description>
+			<p>When you take the Attack action, replace one attack to target a Construct you can see within 60 feet. It makes a Wisdom save against your Gadget save DC or is Paralyzed for 1 minute, even if normally immune. It repeats the save at the end of each of its turns. Once per Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Bluescreen Protocol">
+			<description>Replace one attack: a Construct you can see within 60 ft. makes a WIS save (DC {{gadget:dc}}) or is Paralyzed for 1 minute, even if immune. It repeats the save at the end of each of its turns.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Troubleshooter" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_TROUBLESHOOTER">
+		<description>
+			<p>When you fail a save against a spell, magic item or Magical Technology and aren’t Incapacitated, you can succeed instead. Once per Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Troubleshooter">
+			<description>When you fail a save against a spell, magic item or Magical Technology and aren’t Incapacitated, succeed instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Gadgeteer 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Gadget Reconstruction" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_GADGET_RECONSTRUCTION">
+		<description>
+			<p>As a Magic action, you can replace one of your Gadgets with another you qualify for.</p>
+		</description>
+		<sheet action="Magic Action" alt="Gadget Reconstruction">
+			<description>Replace one of your Gadgets with another you qualify for.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: Arcana" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_ARCANA">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (Arcana) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (Arcana) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: Data" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_DATA">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (Data) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (Data) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: History" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_HISTORY">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (History) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (History) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: Investigation" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_INVESTIGATION">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (Investigation) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (Investigation) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: Nature" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_NATURE">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (Nature) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (Nature) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: Religion" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_RELIGION">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (Religion) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (Religion) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="AI Skill: Technology" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AI_SKILL_TECHNOLOGY">
+		<supports>DM AI Skill</supports>
+		<description>
+			<p>You have Advantage on Intelligence (Technology) checks.</p>
+		</description>
+		<sheet>
+			<description>Advantage on Intelligence (Technology) checks.</description>
+		</sheet>
+	</element>
+
+	<element name="Experimental Frame" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EXPERIMENTAL_FRAME">
+		<supports>DM Alpha Prototype</supports>
+		<description>
+			<p>A powered exo-suit only you can wear. It counts as Heavy armor you are trained in, and you don or doff it as a Bonus Action. While wearing it (p. 74):</p>
+			<p class="indent"><b><i>Defense.</i></b> You are at least Medium. Your base AC is 10 + Dexterity modifier + Intelligence modifier, and you can use a Shield. At the start of each of your turns you gain Temporary Hit Points equal to your Gadgeteer level, which vanish when you doff it. You have the benefits of a Life Suit.</p>
+			<p class="indent"><b><i>Integrated Weapons.</i></b> Build in one Melee weapon, or two if neither is Two-Handed. You can’t be disarmed of them, and can use Intelligence for their attack and damage rolls. Change them after a Long Rest.</p>
+		</description>
+		<sheet>
+			<description>Base AC {{ac:experimental frame}} (Shield allowed), Life Suit benefits, and {{level:gadgeteer}} Temporary HP at the start of each of your turns. Integrated Melee weapons can use INT and can’t be disarmed. Don or doff as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:experimental frame" value="10" bonus="base" />
+			<stat name="ac:experimental frame" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:experimental frame" value="intelligence:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:experimental frame" bonus="calculation" equipped="[armor:none]" alt="Experimental Frame" />
+		</rules>
+	</element>
+
+	<element name="M.A.C." type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_M_A_C">
+		<supports>DM Alpha Prototype</supports>
+		<description>
+			<p>A Mechanized Autonomous Construct driven by your AI. In combat it acts on your turn, moves and uses its Reaction freely, and Dodges unless you use a Bonus Action to command another action. If you are Incapacitated it acts on its own (p. 74).</p>
+			<p class="indent"><b><i>Repairs.</i></b> At 0 HP, a Utilize action lets it move, but it stays Incapacitated until it regains HP or finishes a Long Rest. It benefits from rests, and a lost one costs 250 CR to rebuild.</p>
+			<p class="indent"><b><i>Customizing.</i></b> After a Long Rest, you can swap either integrated weapon for another that isn’t Two-Handed. It attacks using your Intelligence.</p>
+		</description>
+		<sheet alt="M.A.C">
+			<description>Your M.A.C. acts on your turn. It Dodges unless you use a Bonus Action to command it. Its attacks use +{{mac:attack}} to hit and +{{intelligence:modifier}} damage. At 0 HP, a Utilize action gets it moving (still Incapacitated until it regains HP or finishes a Long Rest). You can swap its weapons after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="M.A.C." supports="DM MAC Companion" default="ID_MHP_DM_COMPANION_MAC" />
+			<stat name="mac:attack" value="intelligence:modifier" bonus="ability" />
+			<stat name="mac:attack" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Utility Matrix" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_UTILITY_MATRIX">
+		<supports>DM Alpha Prototype</supports>
+		<description>
+			<p>A shape-shifting multi-tool. Use one of these as a Bonus Action; the same option can’t be used again until the end of your next turn (p. 75).</p>
+			<p class="indent"><b><i>Blink Button.</i></b> Teleport up to 10 feet to an unoccupied space you can see.</p>
+			<p class="indent"><b><i>Cloaking Device.</i></b> You are Invisible until the turn ends, or until you make an attack roll, deal damage or cast a spell.</p>
+			<p class="indent"><b><i>Forcefield Projector.</i></b> Add your Intelligence modifier to your AC until your next turn starts.</p>
+			<p class="indent"><b><i>Grappling Hook.</i></b> Pull yourself in a straight line to a point you can see within 30 feet.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Each option is unavailable again until the end of your next turn. Blink Button: teleport 10 ft. Cloaking Device: Invisible until the turn ends or you attack, deal damage or cast. Forcefield Projector: +{{intelligence:modifier}} AC until your next turn. Grappling Hook: pull yourself to a point within 30 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Auto-Hacker" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_AUTO_HACKER">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>On ability checks to open a lock, hack locked Magical Technology or disarm a trap, treat a d20 roll of 9 or lower as a 10 (p. 76).</p>
+		</description>
+		<sheet>
+			<description>On checks to open locks, hack locked Magical Technology or disarm traps, treat a d20 roll of 9 or lower as a 10.</description>
+		</sheet>
+	</element>
+
+	<element name="EMP" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_EMP">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
+			<p class="indent">You can cast <i>Electromagical Pulse</i> without a slot or Material components, sparing your own Magical Technology. Once per Short or Long Rest (p. 76).</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Cast Electromagical Pulse without a slot or Material components. Your own Magical Technology is unaffected.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE" />
+		</rules>
+	</element>
+
+	<element name="Flux Cannon" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_FLUX_CANNON">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>When you take the Attack action, you can replace one attack to target a Large or smaller creature or object, or a 5-foot Cube, within 30 feet. A creature makes a Constitution save, taking 2d8 damage or half on a success (p. 76).</p>
+			<p class="indent"><b><i>Freeze.</i></b> Cold damage. Most liquids freeze, and metal turns brittle.</p>
+			<p class="indent"><b><i>Heat.</i></b> Fire damage. Most liquids boil, and metal glows and softens.</p>
+			<p class="indent"><b><i>Upgrade.</i></b> +1d8 damage at Gadgeteer levels 11 and 17.</p>
+		</description>
+		<sheet>
+			<description>Replace one attack: a Large or smaller target within 30 ft. makes a CON save (DC {{gadget:dc}}), taking {{flux cannon:dice}}d8 Cold or Fire damage, or half on a success. Also freezes or heats matter.</description>
+		</sheet>
+		<rules>
+			<stat name="flux cannon:dice" value="2" bonus="base" />
+			<stat name="flux cannon:dice" value="3" level="11" bonus="base" />
+			<stat name="flux cannon:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Magnet Boots" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGNET_BOOTS">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You can walk on walls and ceilings hands-free, with a Climb Speed equal to your Speed. In Zero Gravity, you can pull yourself to a surface within 100 feet as if it had normal gravity (p. 77).</p>
+		</description>
+		<sheet>
+			<description>Walk on walls and ceilings hands-free. In Zero Gravity, attract yourself to a surface within 100 ft.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Micro-Missiles" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MICRO_MISSILES">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>When you take the Attack action, you can replace one attack to hit creatures of your choice in a 10-foot Emanation. Each makes a Dexterity save, taking 2d4 Force damage or half on a success (p. 77).</p>
+			<p class="indent"><b><i>Upgrade.</i></b> +1d4 damage at Gadgeteer levels 11 and 17.</p>
+		</description>
+		<sheet>
+			<description>Replace one attack: chosen creatures within 10 ft. make a DEX save (DC {{gadget:dc}}), taking {{micro missiles:dice}}d4 Force damage, or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="micro missiles:dice" value="2" bonus="base" />
+			<stat name="micro missiles:dice" value="3" level="11" bonus="base" />
+			<stat name="micro missiles:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Omni-Grenade" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_OMNI_GRENADE">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">When you take the Attack action, you can replace one attack to throw this up to 30 feet. Creatures in a 10-foot-radius Sphere make a Dexterity save, taking 4d8 damage or half on a success, with the extra effect only on a failure. You can rebuild it after a Short or Long Rest (p. 77).</p>
+			<p class="indent"><b><i>Fire.</i></b> Fire damage. Each 8 rolled adds another d8, which can chain, up to your Intelligence modifier in extra dice (minimum 1).</p>
+			<p class="indent"><b><i>Ice.</i></b> Cold damage, and Speed is halved until your next turn starts.</p>
+			<p class="indent"><b><i>Lightning.</i></b> Lightning damage, and no Opportunity Attacks until the target’s next turn starts.</p>
+			<p class="indent"><b><i>Upgrade.</i></b> +1d8 damage at Gadgeteer levels 11 and 17.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Replace one attack: throw 30 ft., 10-ft.-radius Sphere, DEX save (DC {{gadget:dc}}), {{omni grenade:dice}}d8, half on a success. Fire: each 8 adds a d8 (max extra dice = INT modifier). Ice: Speed halved until your next turn. Lightning: no Opportunity Attacks until its next turn.</description>
+		</sheet>
+		<rules>
+			<stat name="omni grenade:dice" value="4" bonus="base" />
+			<stat name="omni grenade:dice" value="5" level="11" bonus="base" />
+			<stat name="omni grenade:dice" value="6" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Psionic Ray" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_PSIONIC_RAY">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>When you take the Attack action, you can replace one attack to target a creature you can see within 120 feet. It makes a Wisdom save, taking 2d6 Psychic damage or half on a success (p. 77).</p>
+			<p class="indent"><b><i>Upgrade.</i></b> +1d6 damage at Gadgeteer levels 11 and 17.</p>
+		</description>
+		<sheet>
+			<description>Replace one attack: a creature within 120 ft. makes a WIS save (DC {{gadget:dc}}), taking {{psionic ray:dice}}d6 Psychic damage, or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="psionic ray:dice" value="2" bonus="base" />
+			<stat name="psionic ray:dice" value="3" level="11" bonus="base" />
+			<stat name="psionic ray:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Rocket Fists" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_ROCKET_FISTS">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>When you take the Attack action, you can replace one attack to launch your gauntlets, which return at the end of your turn (p. 77).</p>
+			<p class="indent"><b><i>Remote Control.</i></b> Out to 30 feet, they can handle objects, open unlocked doors and containers, or pour out a vial. They carry up to 25 pounds each and can’t use magic items or Gadgets.</p>
+			<p class="indent"><b><i>Rocket Punch.</i></b> A creature you can see within 30 feet makes a Dexterity save, taking 2d6 Bludgeoning damage or half on a success.</p>
+			<p class="indent"><b><i>Upgrade.</i></b> +1d6 damage at Gadgeteer levels 11 and 17.</p>
+		</description>
+		<sheet>
+			<description>Replace one attack. Remote Control: manipulate objects within 30 ft. (25 lb. per fist). Rocket Punch: a creature within 30 ft. makes a DEX save (DC {{gadget:dc}}), taking {{rocket fists:dice}}d6 Bludgeoning damage, or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="rocket fists:dice" value="2" bonus="base" />
+			<stat name="rocket fists:dice" value="3" level="11" bonus="base" />
+			<stat name="rocket fists:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Sentry Turret" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_SENTRY_TURRET">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">When you take the Attack action, you can replace one attack to deploy a Small, stationary turret in a space you can see within 10 feet. Recover it with a Utilize action. It has AC 15, Hit Points equal to three times your Gadgeteer level, and Immunity to Poison and Psychic damage (p. 78).</p>
+			<p class="indent">When an enemy moves within 60 feet of it, you can use a Reaction to fire: a ranged attack using Intelligence that deals 2d6 Radiant damage.</p>
+		</description>
+		<sheet>
+			<description>Replace one attack to deploy it within 10 ft. (AC 15, {{sentry turret:hp}} HP, immune to Poison and Psychic). Reaction when an enemy moves within 60 ft. of it: ranged attack using INT, 2d6 Radiant damage.</description>
+		</sheet>
+		<rules>
+			<stat name="sentry turret:hp" value="level:gadgeteer" />
+			<stat name="sentry turret:hp" value="level:gadgeteer" />
+			<stat name="sentry turret:hp" value="level:gadgeteer" />
+		</rules>
+	</element>
+
+	<element name="Spectrum Visor" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_SPECTRUM_VISOR">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>Choose a mode, and change it with a Magic action (p. 78).</p>
+			<p class="indent"><b><i>Aurasight.</i></b> Sense magic within 30 feet. A Magic action shows auras on visible things and the school of any spell effect. Blocked by 1 foot of stone, dirt or wood, 1 inch of metal, or a thin sheet of lead.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> Darkvision 60 feet, or +60 feet to yours.</p>
+			<p class="indent"><b><i>Thermalsight.</i></b> Thermalsight 60 feet, or +60 feet to yours.</p>
+		</description>
+		<sheet action="Magic Action">
+			<description>One mode at a time. Aurasight: sense magic within 30 ft.; Magic action to see auras and spell schools. Darkvision: 60 ft., or +60 ft. Thermalsight: 60 ft., or +60 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Stasis Generator" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_STASIS_GENERATOR">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
+			<p class="indent">When you drop to 0 HP, an invulnerable, weightless sphere encloses you until your next turn starts. Nothing passes through it, others can move it, and you can’t take damage or fail Death Saving Throws. You then regain HP equal to your Gadgeteer level. Once per Long Rest (p. 78).</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you drop to 0 HP, an impenetrable sphere protects you until your next turn starts. You then regain {{level:gadgeteer}} HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Version 1812 Multirocket Launcher" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_VERSION_1812_MULTIROCKET_LAUNCHER">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
+			<p class="indent">As a Magic action, fire rockets across a 30-foot Emanation to a grand overture. Creatures you choose make a Dexterity save, taking 12d6 Fire damage or half on a success. Once per Long Rest (p. 78).</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>Chosen creatures within 30 ft. make a DEX save (DC {{gadget:dc}}), taking 12d6 Fire damage, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Attractor Mine" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_ATTRACTOR_MINE">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Attractor Mine magic item (p. 179). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="3/Long Rest">
+			<description>You have the Attractor Mine magic item (p. 179). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Beam Module)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_BEAM_MODULE">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Blaster Mod (Beam Module) magic item (p. 180). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Beam Module) magic item (p. 180). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Enchanted Battery +1)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_1">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Blaster Mod (Enchanted Battery +1) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Enchanted Battery +1) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Extended Barrel)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_EXTENDED_BARREL">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Blaster Mod (Extended Barrel) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Extended Barrel) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Ricochet Barrel)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_RICOCHET_BARREL">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Blaster Mod (Ricochet Barrel) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Ricochet Barrel) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Scope)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_SCOPE">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Blaster Mod (Scope) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Scope) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Thermal Sights)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_THERMAL_SIGHTS">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Blaster Mod (Thermal Sights) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Thermal Sights) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Bottled Lightning" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BOTTLED_LIGHTNING">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Bottled Lightning magic item (p. 182). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="3/Long Rest">
+			<description>You have the Bottled Lightning magic item (p. 182). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Deck of Holding (Expanded Storage)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_DECK_OF_HOLDING_EXPANDED_STORAGE">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Deck of Holding (Expanded Storage) magic item (p. 185). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Deck of Holding (Expanded Storage) magic item (p. 185). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Dome Projector" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_DOME_PROJECTOR">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Dome Projector magic item (p. 186). You have 1, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>You have the Dome Projector magic item (p. 186). You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Flashbang" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_FLASHBANG">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Flashbang magic item (p. 189). You have 1, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>You have the Flashbang magic item (p. 189). You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Gravity Nullifier" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_GRAVITY_NULLIFIER">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Gravity Nullifier magic item (p. 191). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="3/Long Rest">
+			<description>You have the Gravity Nullifier magic item (p. 191). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Holo-Companion" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_HOLO_COMPANION">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Holo-Companion magic item (p. 192). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Holo-Companion magic item (p. 192). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Invisibomb" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_INVISIBOMB">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Invisibomb magic item (p. 193). You have 1, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>You have the Invisibomb magic item (p. 193). You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Motion Tracker" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_MOTION_TRACKER">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Motion Tracker magic item (p. 194). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Motion Tracker magic item (p. 194). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Shield Emitter" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_SHIELD_EMITTER">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Shield Emitter magic item (p. 198). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Shield Emitter magic item (p. 198). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Spider Pod" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_SPIDER_POD">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Spider Pod magic item (p. 199). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet usage="3/Long Rest">
+			<description>You have the Spider Pod magic item (p. 199). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Universal Translator" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_UNIVERSAL_TRANSLATOR">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Universal Translator magic item (p. 202). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Universal Translator magic item (p. 202). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Weapon Wheel" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_WEAPON_WHEEL">
+		<supports>DM Gadget</supports>
+		<description>
+			<p>You gain the Weapon Wheel magic item (p. 202). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Weapon Wheel magic item (p. 202). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Aimbot)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_AIMBOT">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Blaster Mod (Aimbot) magic item (p. 180). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Aimbot) magic item (p. 180). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Electrocoil)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_ELECTROCOIL">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Blaster Mod (Electrocoil) magic item (p. 180). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Electrocoil) magic item (p. 180). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Diode Beam" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_DIODE_BEAM">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Diode Beam magic item (p. 186). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Diode Beam magic item (p. 186). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Flamethrower" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_FLAMETHROWER">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Flamethrower magic item (p. 188). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Flamethrower magic item (p. 188). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Gravity Gun" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_GRAVITY_GUN">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Gravity Gun magic item (p. 191). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Gravity Gun magic item (p. 191). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Hoverboard" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_HOVERBOARD">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Hoverboard magic item (p. 192). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Hoverboard magic item (p. 192). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Jetpack" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_JETPACK">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Jetpack magic item (p. 193). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Jetpack magic item (p. 193). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Scout Scanner" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_SCOUT_SCANNER">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
+			<p class="indent">You gain the Scout Scanner magic item (p. 198). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Scout Scanner magic item (p. 198). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Enchanted Battery +2)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_2">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
+			<p class="indent">You gain the Blaster Mod (Enchanted Battery +2) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Enchanted Battery +2) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Drive Wheel" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_DRIVE_WHEEL">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
+			<p class="indent">You gain the Drive Wheel magic item (p. 186). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Drive Wheel magic item (p. 186). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Shoulder Cannon" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_SHOULDER_CANNON">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
+			<p class="indent">You gain the Shoulder Cannon magic item (p. 198). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Shoulder Cannon magic item (p. 198). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Blaster Mod (Enchanted Battery +3)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_3">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:17]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 17+ Gadgeteer</em></p>
+			<p class="indent">You gain the Blaster Mod (Enchanted Battery +3) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Blaster Mod (Enchanted Battery +3) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Death Ray" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_DEATH_RAY">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:17]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 17+ Gadgeteer</em></p>
+			<p class="indent">You gain the Death Ray magic item (p. 185). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Death Ray magic item (p. 185). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Item: Skeleton Keycard" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_GADGETEER_MAGIC_ITEM_SKELETON_KEYCARD">
+		<supports>DM Gadget</supports>
+		<requirements>[level:gadgeteer:17]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 17+ Gadgeteer</em></p>
+			<p class="indent">You gain the Skeleton Keycard magic item (p. 199). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+		</description>
+		<sheet>
+			<description>You have the Skeleton Keycard magic item (p. 199). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+		</sheet>
+	</element>
+
+	<element name="M.A.C." type="Companion" source="Dark Matter" id="ID_MHP_DM_COMPANION_MAC">
+		<supports>DM MAC Companion</supports>
+		<description>
+			<p>Your Mechanized Autonomous Construct (p. 75).</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">5 + five times your Gadgeteer level (d8 Hit Point Dice equal to your Gadgeteer level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="senses">Thermalsight 60 ft., Passive Perception 10</set>
+			<set name="immunities">Poison, Psychic</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned</set>
+			<set name="languages">Machine Code, one language you know</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_DM_COMPANION_MAC_DEFENSIVE_PROTOCOL,ID_MHP_DM_COMPANION_MAC_HEAVY_DUTY</set>
+			<set name="actions">ID_MHP_DM_COMPANION_MAC_INTEGRATED_MACE,ID_MHP_DM_COMPANION_MAC_INTEGRATED_PHASER</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:gadgeteer" />
+			<stat name="companion:hp:max" value="level:gadgeteer" />
+			<stat name="companion:hp:max" value="level:gadgeteer" />
+			<stat name="companion:hp:max" value="level:gadgeteer" />
+			<stat name="companion:hp:max" value="level:gadgeteer" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Defensive Protocol" type="Companion Trait" source="Dark Matter" id="ID_MHP_DM_COMPANION_MAC_DEFENSIVE_PROTOCOL">
+		<compendium display="false" />
+		<description>
+			<p>Attacks against you have Disadvantage while you are within 5 ft. of M.A.C.</p>
+		</description>
+		<sheet>
+			<description>Attacks against you have Disadvantage while you are within 5 ft. of M.A.C.</description>
+		</sheet>
+	</element>
+
+	<element name="Heavy Duty" type="Companion Trait" source="Dark Matter" id="ID_MHP_DM_COMPANION_MAC_HEAVY_DUTY">
+		<compendium display="false" />
+		<description>
+			<p>M.A.C. counts as one size larger for carrying capacity.</p>
+		</description>
+		<sheet>
+			<description>M.A.C. counts as one size larger for carrying capacity.</description>
+		</sheet>
+	</element>
+
+	<element name="Integrated Mace" type="Companion Action" source="Dark Matter" id="ID_MHP_DM_COMPANION_MAC_INTEGRATED_MACE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + 2 + your Intelligence modifier Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + 2 + your Intelligence modifier Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Integrated Phaser" type="Companion Action" source="Dark Matter" id="ID_MHP_DM_COMPANION_MAC_INTEGRATED_PHASER">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: your Intelligence modifier + Proficiency Bonus, range 30/120 ft. Hit: 2d4 Lightning damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: your Intelligence modifier + Proficiency Bonus, range 30/120 ft. Hit: 2d4 Lightning damage.</description>
+		</sheet>
+	</element>
+
+</elements>

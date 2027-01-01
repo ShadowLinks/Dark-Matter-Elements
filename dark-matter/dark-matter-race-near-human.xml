@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Near-Human</name>
+		<description>The Near-Human species from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-race-near-human.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-near-human.xml" />
+		</update>
+	</info>
+
+	<element name="Near-Human" type="Race" source="Dark Matter" id="ID_MHP_DM_RACE_NEAR_HUMAN">
+		<description>
+			<p>The many human offshoots scattered across the ’Verse. (p. 58)</p>
+			<h5>NEAR-HUMAN TRAITS</h5>
+			<ul class="unstyled">
+				<li><strong>Creature Type:</strong> Humanoid</li>
+				<li><strong>Size:</strong> Medium (4–7 ft.) or Small (2–4 ft.)</li>
+				<li><strong>Speed:</strong> 30 feet</li>
+			</ul>
+			<div element="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_RESOURCEFUL" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_SKILLFUL" />
+			<div element="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_NEAR_HUMAN_FEAT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Near-Human)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Near-Human)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Near-Human)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Near-Human)" supports="Custom Race Language" number="3" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_RESOURCEFUL" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_SKILLFUL" />
+			<grant type="Racial Trait" id="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_NEAR_HUMAN_FEAT" />
+		</rules>
+	</element>
+
+	<element name="Resourceful" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_RESOURCEFUL">
+		<description>
+			<p>You gain Heroic Inspiration when you finish a Long Rest.</p>
+		</description>
+		<sheet>
+			<description>You gain Heroic Inspiration when you finish a Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Skillful" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_SKILLFUL">
+		<description>
+			<p>You gain proficiency in one skill of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Skillful)" supports="Skill" />
+		</rules>
+	</element>
+
+	<element name="Near-Human Feat" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_RACIAL_TRAIT_NEAR_HUMAN_NEAR_HUMAN_FEAT">
+		<description>
+			<p>You gain a Near-Human feat of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Near-Human Feat" supports="Dark Matter Near-Human Feat" />
+		</rules>
+	</element>
+
+	<element name="Aberrant Spawn" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_ABERRANT_SPAWN">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>Something aberrant shaped your body. (p. 58)</p>
+			<p class="indent"><b><i>Aberrant Mind.</i></b> Advantage on saves against being Charmed (or to end it) and against effects that read your thoughts.</p>
+			<p class="indent"><b><i>Psychic Resistance.</i></b> You have Resistance to Psychic damage.</p>
+			<p class="indent"><b><i>Tentacle.</i></b> A limb makes Unarmed Strikes with Strength or Dexterity that deal 1d6 + modifier Bludgeoning damage. Dexterity can also set your Grapple and Shove DC.</p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end Charmed and against mind reading. Tentacle: Unarmed Strikes can use DEX or STR for 1d6 + modifier Bludgeoning; DEX can set your Grapple/Shove DC.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Android" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You are a near-perfect replica of a human, with machinery under the skin. (p. 58)</p>
+			<p class="indent"><b><i>Creature Type.</i></b> You are a Construct.</p>
+			<p class="indent"><b><i>Construct Anatomy.</i></b> No Exhaustion from dehydration, malnutrition or suffocation; no need for sleep, and magic can’t cause it; a Long Rest takes 4 motionless, conscious hours.</p>
+			<p class="indent"><b><i>Machine Code.</i></b> You know the Machine Code language and the <i>Technomancy</i> cantrip (Intelligence, Wisdom or Charisma).</p>
+			<p class="indent"><b><i>Technical Expertise.</i></b> You gain proficiency in Data, Piloting or Technology.</p>
+		</description>
+		<sheet>
+			<description>No Exhaustion from dehydration, malnutrition or suffocation. Magic can’t put you to sleep. Long Rest takes 4 conscious hours.</description>
+		</sheet>
+		<rules>
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_CONSTRUCT" />
+			<grant type="Language" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE" />
+			<select type="Proficiency" name="Technical Expertise (Android)" supports="ID_MHP_DM_PROFICIENCY_SKILL_DATA|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<select type="Racial Trait" name="Spellcasting Ability (Machine Code (Android))" supports="ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID_MACHINE_CODE_INTELLIGENCE|ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID_MACHINE_CODE_WISDOM|ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID_MACHINE_CODE_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID_MACHINE_CODE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Machine Code (Android).</p>
+		</description>
+		<sheet alt="Machine Code (Android)">
+			<description>You know Technomancy. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID_MACHINE_CODE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Machine Code (Android).</p>
+		</description>
+		<sheet alt="Machine Code (Android)">
+			<description>You know Technomancy. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_ANDROID_MACHINE_CODE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Machine Code (Android).</p>
+		</description>
+		<sheet alt="Machine Code (Android)">
+			<description>You know Technomancy. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+		</rules>
+	</element>
+
+	<element name="Aquanaut" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_AQUANAUT">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>Your people come from an ocean world. (p. 59)</p>
+			<p class="indent"><b><i>Aquatic.</i></b> You can breathe underwater.</p>
+			<p class="indent"><b><i>Finned.</i></b> You have a Swim Speed equal to your Speed.</p>
+			<p class="indent"><b><i>Marine Speech.</i></b> You can convey simple ideas to Beasts, Elementals and Monstrosities that have a Swim Speed. You don’t gain the ability to understand them.</p>
+		</description>
+		<sheet>
+			<description>You can breathe underwater, and can convey simple ideas to Beasts, Elementals and Monstrosities with a Swim Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Beastperson" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_BEASTPERSON">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You share the features of a Beast of your choice. (p. 59)</p>
+			<p class="indent"><b><i>Animalistic Reflexes.</i></b> You have Advantage on Dexterity saves while Bloodied.</p>
+			<p class="indent"><b><i>Claws.</i></b> Your claws let you make Unarmed Strikes that can deal 1d6 + Strength or Dexterity modifier Slashing damage in place of the usual damage. You can use Dexterity instead of Strength for the attack and damage rolls.</p>
+		</description>
+		<sheet>
+			<description>Advantage on DEX saves while Bloodied. Unarmed Strikes can use DEX or STR and can deal 1d6 + modifier Slashing damage (STR {{strength:modifier}}, DEX {{dexterity:modifier}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Clown" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You hail from Circus Maximus, red nose and all. (p. 59)</p>
+			<p class="indent"><b><i>Natural Entertainer.</i></b> You gain proficiency in Performance.</p>
+			<p class="indent"><b><i>Pratfall.</i></b> When you roll 5 or lower on a D20 Test, you can reroll and must use the new roll. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Vicious Shenanigans.</i></b> You know <i>Vicious Mockery</i> (Intelligence, Wisdom or Charisma). A creature that fails its save with a d20 roll of 5 or lower also falls Prone.</p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Pratfall: when you roll 5 or lower on a D20 Test, reroll it and use the new roll.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<select type="Racial Trait" name="Spellcasting Ability (Vicious Shenanigans)" supports="ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN_VICIOUS_SHENANIGANS_INTELLIGENCE|ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN_VICIOUS_SHENANIGANS_WISDOM|ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN_VICIOUS_SHENANIGANS_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN_VICIOUS_SHENANIGANS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Vicious Shenanigans.</p>
+		</description>
+		<sheet alt="Vicious Shenanigans">
+			<description>You know Vicious Mockery. A creature that fails its save with a 5 or lower on the d20 also falls Prone. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VICIOUS_MOCKERY" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN_VICIOUS_SHENANIGANS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Vicious Shenanigans.</p>
+		</description>
+		<sheet alt="Vicious Shenanigans">
+			<description>You know Vicious Mockery. A creature that fails its save with a 5 or lower on the d20 also falls Prone. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VICIOUS_MOCKERY" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_CLOWN_VICIOUS_SHENANIGANS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Vicious Shenanigans.</p>
+		</description>
+		<sheet alt="Vicious Shenanigans">
+			<description>You know Vicious Mockery. A creature that fails its save with a 5 or lower on the d20 also falls Prone. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VICIOUS_MOCKERY" />
+		</rules>
+	</element>
+
+	<element name="Green-Skin" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_GREEN_SKIN">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You draw nourishment from sunlight. (p. 59)</p>
+			<p class="indent"><b><i>Natural Healing.</i></b> You regain 1d6 + Proficiency Bonus HP when you finish a Short Rest.</p>
+			<p class="indent"><b><i>Photosynthetic Resilience.</i></b> You have Resistance to Poison damage and Advantage on saves to avoid or end the Poisoned condition.</p>
+		</description>
+		<sheet>
+			<description>Regain 1d6+{{proficiency}} HP when you finish a Short Rest. Advantage on saves to avoid or end Poisoned.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Grue" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>One of your parents was a creature of darkness. (p. 60)</p>
+			<p class="indent"><b><i>Covert.</i></b> If a creature finds you with a Perception check while you are hidden, you can use a Reaction to Hide again. If your Stealth check beats its Perception check, you slip away unnoticed. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision with a range of 120 feet.</p>
+			<p class="indent"><b><i>Swirl of Shadows.</i></b> From character level 5 you always have <i>Invisibility</i> prepared. You can cast it once per Long Rest without a slot while entirely in Dim Light or Darkness, and with suitable slots (Intelligence, Wisdom or Charisma).</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>Covert: if a creature’s Perception check finds you while hidden, take a Reaction to Hide again; beat its check to stay unnoticed.</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<select type="Racial Trait" name="Spellcasting Ability (Swirl of Shadows)" supports="ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE_SWIRL_OF_SHADOWS_INTELLIGENCE|ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE_SWIRL_OF_SHADOWS_WISDOM|ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE_SWIRL_OF_SHADOWS_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE_SWIRL_OF_SHADOWS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Swirl of Shadows.</p>
+		</description>
+		<sheet alt="Swirl of Shadows">
+			<description>From level 5 you can cast Invisibility. Ability: Intelligence.</description>
+			<description level="5">You can cast Invisibility once per Long Rest without a slot while fully in Dim Light or Darkness, or with slots. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE_SWIRL_OF_SHADOWS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Swirl of Shadows.</p>
+		</description>
+		<sheet alt="Swirl of Shadows">
+			<description>From level 5 you can cast Invisibility. Ability: Wisdom.</description>
+			<description level="5">You can cast Invisibility once per Long Rest without a slot while fully in Dim Light or Darkness, or with slots. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_GRUE_SWIRL_OF_SHADOWS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Swirl of Shadows.</p>
+		</description>
+		<sheet alt="Swirl of Shadows">
+			<description>From level 5 you can cast Invisibility. Ability: Charisma.</description>
+			<description level="5">You can cast Invisibility once per Long Rest without a slot while fully in Dim Light or Darkness, or with slots. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="5" />
+		</rules>
+	</element>
+
+	<element name="Insectoid" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_INSECTOID">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You have antennae and other insectlike features. (p. 60)</p>
+			<p class="indent"><b><i>Blindsight.</i></b> You have Blindsight with a range of 10 feet.</p>
+			<p class="indent"><b><i>Natural Armor.</i></b> Without armor, your base AC is 13 + Dexterity modifier. You can use a Shield.</p>
+			<p class="indent"><b><i>Regenerative.</i></b> A body part lost to amputation that doesn’t kill you regrows within 24 hours.</p>
+		</description>
+		<sheet>
+			<description>Without armor, your base AC is {{ac:insectoid}} (Shield allowed). Amputated body parts regrow within 24 hours.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:insectoid" value="13" bonus="base" />
+			<stat name="ac:insectoid" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:insectoid" bonus="calculation" equipped="[armor:none]" alt="Natural Armor (Insectoid)" />
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="10" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Porterling" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_PORTERLING">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You have one human parent and one gnome or halfling parent. (p. 60)</p>
+			<p class="indent"><b><i>Flexible.</i></b> Advantage on checks to end the Grappled condition or escape nonmagical restraints.</p>
+			<p class="indent"><b><i>Nimbleness.</i></b> You can move through the space of a creature one or more sizes larger than you, but can’t stop there.</p>
+			<p class="indent"><b><i>Springheel Leap.</i></b> When you make a High or Long Jump, even from standing, add 1d8 feet to the distance. The jump still costs movement.</p>
+		</description>
+		<sheet>
+			<description>Advantage on checks to end Grappled or escape nonmagical restraints. Move through larger creatures’ spaces (can’t stop there). Add 1d8 ft. to High and Long Jumps.</description>
+		</sheet>
+	</element>
+
+	<element name="Proto-Human" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_PROTO_HUMAN">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You come from a primeval world of giant beasts. (p. 60)</p>
+			<p class="indent"><b><i>Brave.</i></b> Advantage on saves to avoid or end the Frightened condition.</p>
+			<p class="indent"><b><i>Primal Toughness.</i></b> Your Hit Point maximum increases by 1 per character level.</p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end Frightened.</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level" />
+		</rules>
+	</element>
+
+	<element name="Psionic-Awakened" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>Your latent psionic spark has been lit. (p. 60)</p>
+			<p class="indent"><b><i>Empathy.</i></b> As a Magic action, learn the emotional state of a creature you can see within 30 feet.</p>
+			<p class="indent"><b><i>Psionics.</i></b> You know <i>Mage Hand</i>. You cast it without Verbal or Somatic components, can make the hand Invisible, and add 30 feet to its range. You always have <i>Unseen Servant</i> prepared from character level 3 and <i>Levitate</i> from level 5; cast each once per Long Rest without a slot, or with slots (Intelligence, Wisdom or Charisma).</p>
+		</description>
+		<sheet action="Magic Action">
+			<description>Empathy: learn the emotional state of a creature you can see within 30 ft.</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Psionics)" supports="ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED_PSIONICS_INTELLIGENCE|ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED_PSIONICS_WISDOM|ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED_PSIONICS_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED_PSIONICS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for Psionics.</p>
+		</description>
+		<sheet alt="Psionics">
+			<description>You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. Ability: Intelligence.</description>
+			<description level="3">You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. You can cast Unseen Servant once per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+			<description level="5">You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. You can cast Unseen Servant and Levitate once each per Long Rest without a slot, or with slots. Ability: Intelligence.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED_PSIONICS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for Psionics.</p>
+		</description>
+		<sheet alt="Psionics">
+			<description>You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. Ability: Wisdom.</description>
+			<description level="3">You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. You can cast Unseen Servant once per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+			<description level="5">You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. You can cast Unseen Servant and Levitate once each per Long Rest without a slot, or with slots. Ability: Wisdom.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_PSIONIC_AWAKENED_PSIONICS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for Psionics.</p>
+		</description>
+		<sheet alt="Psionics">
+			<description>You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. Ability: Charisma.</description>
+			<description level="3">You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. You can cast Unseen Servant once per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+			<description level="5">You know Mage Hand: no Verbal or Somatic components, optionally Invisible, range +30 ft. You can cast Unseen Servant and Levitate once each per Long Rest without a slot, or with slots. Ability: Charisma.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Two-Headed" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_TWO_HEADED">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>Two heads and two personalities share your body. (p. 61)</p>
+			<p class="indent"><b><i>Look Both Ways.</i></b> You can give yourself Advantage on an Initiative roll. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Two Heads.</i></b> Advantage on saves to avoid or end Blinded, Charmed, Deafened and Frightened.</p>
+			<p class="indent"><b><i>Wakeful.</i></b> You stay conscious during a Long Rest.</p>
+		</description>
+		<sheet>
+			<description>Gain Advantage on Initiative (1/Short Rest). Always: Advantage on saves to avoid or end Blinded, Charmed, Deafened and Frightened; you stay conscious during a Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Reanimated" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_REANIMATED">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You are neither fully alive nor fully dead. (p. 61)</p>
+			<p class="indent"><b><i>Creature Type.</i></b> You are Undead.</p>
+			<p class="indent"><b><i>Deathless Body.</i></b> Going without food, drink or air doesn’t give you Exhaustion.</p>
+			<p class="indent"><b><i>Scare.</i></b> When you roll Initiative, one creature you can see within 30 feet makes a Wisdom save (DC 8 + Charisma modifier + Proficiency Bonus) or is Frightened until the end of its turn.</p>
+			<p class="indent"><b><i>Undead Resistances.</i></b> You have Resistance to Necrotic damage.</p>
+		</description>
+		<sheet>
+			<description>No Exhaustion from lack of food, drink or air. When you roll Initiative, one creature within 30 ft. makes a WIS save (DC {{reanimated scare:dc}}) or is Frightened until the end of its turn.</description>
+		</sheet>
+		<rules>
+			<grant type="Racial Trait" id="ID_INTERNAL_RACIAL_TRAIT_TYPE_UNDEAD" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<stat name="reanimated scare:dc" value="8" bonus="base" />
+			<stat name="reanimated scare:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="reanimated scare:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Reptiloid" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You have reptile skin, eyes and tongue. (p. 61)</p>
+			<p class="indent"><b><i>Acid Spit.</i></b> When you take the Attack action, you can replace one attack with a ranged attack (range 60 feet). You are proficient and use Dexterity for attack and damage. It deals 1d10 Acid damage, 2d10 at character level 5, 3d10 at 11 and 4d10 at 17. Uses equal your Proficiency Bonus, regained on a Long Rest.</p>
+			<p class="indent"><b><i>Reptilian Resistance.</i></b> You have Resistance to Acid, Fire or Poison damage.</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Acid Spit: replace one attack with a 60 ft. ranged attack, +{{acid spit:attack}} to hit, {{acid spit:dice}}d10+{{dexterity:modifier}} Acid damage.</description>
+		</sheet>
+		<rules>
+			<stat name="acid spit:attack" value="dexterity:modifier" bonus="ability" />
+			<stat name="acid spit:attack" value="proficiency" bonus="proficiency" />
+			<stat name="acid spit:dice" value="1" level="1" bonus="base" />
+			<stat name="acid spit:dice" value="2" level="5" bonus="base" />
+			<stat name="acid spit:dice" value="3" level="11" bonus="base" />
+			<stat name="acid spit:dice" value="4" level="17" bonus="base" />
+			<select type="Racial Trait" name="Reptilian Resistance" supports="ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID_RESISTANCE_ACID|ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID_RESISTANCE_FIRE|ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Reptilian Resistance (Acid)" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID_RESISTANCE_ACID">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Acid damage.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Reptilian Resistance (Fire)" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID_RESISTANCE_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Fire damage.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Reptilian Resistance (Poison)" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_REPTILOID_RESISTANCE_POISON">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Poison damage.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Roguean" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_ROGUEAN">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>You come from a frozen world with no sun. (p. 61)</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision with a range of 60 feet.</p>
+			<p class="indent"><b><i>Cold Resistance.</i></b> You have Resistance to Cold damage.</p>
+			<p class="indent"><b><i>Extremophile.</i></b> Cold Extreme Temperatures don’t harm you; hot ones do as normal.</p>
+		</description>
+		<sheet>
+			<description>You take no damage from cold Extreme Temperatures.</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="base" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Simian" type="Racial Trait" source="Dark Matter" id="ID_MHP_DM_NEAR_HUMAN_FEAT_SIMIAN">
+		<supports>Dark Matter Near-Human Feat</supports>
+		<description>
+			<p>Your people are furry, tailed treetop dwellers. (p. 61)</p>
+			<p class="indent"><b><i>Climb Speed.</i></b> You have a Climb Speed equal to your Speed.</p>
+			<p class="indent"><b><i>Prehensile Tail.</i></b> You can hold and manipulate objects and weapons with your hands, feet and tail, but can’t attack with a weapon held by your tail.</p>
+			<p class="indent"><b><i>Soft Landing.</i></b> When you fall, you can use a Reaction to reduce the damage by five times your Proficiency Bonus.</p>
+		</description>
+		<sheet>
+			<description>Hold and manipulate objects with hands, feet and tail (no attacks with the tail). Reaction when you fall: reduce the damage by 5 × {{proficiency}}.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+</elements>

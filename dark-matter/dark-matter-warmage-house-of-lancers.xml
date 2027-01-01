@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>House of Lancers</name>
+		<description>The House of Lancers Warmage subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-warmage-house-of-lancers.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warmage-house-of-lancers.xml" />
+		</update>
+	</info>
+
+	<element name="House of Lancers" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WARMAGE_HOUSE_OF_LANCERS">
+		<supports>MHP Warmage Subclass</supports>
+		<description>
+			<p>You blend Lakshayan martial arts with spellcasting and need no weapon. (p. 133)</p>
+			<p class="flavor">Hand-to-hand arcanist</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_UNARMORED_DEFENSE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_HAND_TO_HAND_ARCANA" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_SHOCK_TROOPER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_MYSTICAL_PHYSICALITY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_EVASION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_IMPROVED_SHOCK_TROOPER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_FLURRY_OF_SPELLS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_UNARMORED_DEFENSE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_HAND_TO_HAND_ARCANA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_SHOCK_TROOPER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_MYSTICAL_PHYSICALITY" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_EVASION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_IMPROVED_SHOCK_TROOPER" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_FLURRY_OF_SPELLS" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Unarmored Defense" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_UNARMORED_DEFENSE">
+		<description>
+			<p>Without armor or a Shield, your AC is 10 + Dexterity modifier + Intelligence modifier.</p>
+		</description>
+		<sheet alt="Unarmored Defense">
+			<description>Without armor or a Shield, your AC is {{ac:lancer}}.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:lancer" value="10" bonus="base" />
+			<stat name="ac:lancer" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:lancer" value="intelligence:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:lancer" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Unarmored Defense (Lancer)" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hand-to-Hand Arcana" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_HAND_TO_HAND_ARCANA">
+		<description>
+			<p>You can make an Unarmed Strike as a Bonus Action. Your Unarmed Strikes can deal 1d6 damage, 1d8 at Warmage level 5, 1d10 at 11 and 1d12 at 17. They can use Intelligence for attack and damage, and for the Grapple and Shove DC. They count as a Melee weapon worth 1 GP for Material components.</p>
+		</description>
+		<sheet alt="Hand-to-Hand Arcana">
+			<description>Unarmed Strikes can use INT: 1d{{lancer strike:die}}+{{intelligence:modifier}}, including Grapple and Shove DC. Make one as a Bonus Action. They count as a 1 GP Melee weapon for spell components.</description>
+		</sheet>
+		<rules>
+			<stat name="lancer strike:die" value="6" level="3" bonus="base" />
+			<stat name="lancer strike:die" value="8" level="5" bonus="base" />
+			<stat name="lancer strike:die" value="10" level="11" bonus="base" />
+			<stat name="lancer strike:die" value="12" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Shock Trooper" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_SHOCK_TROOPER">
+		<description>
+			<p>When you make a melee attack on your turn against a creature you can see, you can first lunge up to 15 feet toward it, even through the air. This uses no movement and provokes no Opportunity Attacks. You fall afterward if airborne. From Warmage level 15, you can lunge 30 feet and teleport through anything in between, but not into an occupied space.</p>
+		</description>
+		<sheet alt="Shock Trooper">
+			<description>Before a melee attack on your turn, lunge up to 15 ft. toward the target without using movement or provoking Opportunity Attacks.</description>
+			<description level="15">Before a melee attack on your turn, lunge up to 30 ft. toward the target, teleporting through obstacles, without using movement or provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Mystical Physicality" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_MYSTICAL_PHYSICALITY">
+		<description>
+			<p>Your Unarmed Strikes can deal Force damage. Difficult Terrain costs you no extra movement. You can use Intelligence for Strength, Dexterity and Constitution checks.</p>
+		</description>
+		<sheet alt="Mystical Physicality">
+			<description>Unarmed Strikes can deal Force damage. Ignore Difficult Terrain. Use INT for STR, DEX and CON checks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Evasion" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_EVASION">
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure, unless Incapacitated.</p>
+		</description>
+		<sheet alt="Evasion">
+			<description>Dexterity saves for half damage: none on a success, half on a failure (not while Incapacitated).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Improved Shock Trooper" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_IMPROVED_SHOCK_TROOPER">
+		<description>
+			<p>Your Shock Trooper lunge reaches 30 feet and teleports you through creatures and objects.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Flurry of Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARMAGE_HOUSE_OF_LANCERS_FLURRY_OF_SPELLS">
+		<description>
+			<p>As a Magic action, spend a use of Arcane Surge to cast three different cantrips with casting times of an action or Bonus Action. Arcane Surge can’t boost them. Once per Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Flurry of Spells">
+			<description>Spend an Arcane Surge use to cast three different cantrips (action or Bonus Action). Arcane Surge can’t boost them.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Decommissioner</name>
+		<description>The Decommissioner Investigator subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-investigator-decommissioner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-investigator-decommissioner.xml" />
+		</update>
+	</info>
+
+	<element name="Decommissioner" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_INVESTIGATOR_DECOMMISSIONER">
+		<supports>MHP Investigator Subclass</supports>
+		<description>
+			<p>You track down renegade androids with a blaster, a badge and sharp instincts. (p. 107)</p>
+			<p class="flavor">Hunter of rogue Constructs</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_SYSTEM_CRACKER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_DECOMMISSIONER_TRINKETS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_NON_REGULATION_BLASTER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_REPROGRAMMER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_FINISHING_SHOT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_SYSTEM_CRACKER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_DECOMMISSIONER_TRINKETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_NON_REGULATION_BLASTER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_REPROGRAMMER" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_FINISHING_SHOT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: System Cracker" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_SYSTEM_CRACKER">
+		<description>
+			<p>You gain proficiency in Data and in Insight, Investigation or Technology. You can attempt to hack a device as a Utilize action instead of taking 1 minute.</p>
+		</description>
+		<sheet alt="System Cracker">
+			<description>Attempt to hack a device as a Utilize action instead of taking 1 minute.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<select type="Proficiency" name="Skill Proficiency (System Cracker)" supports="ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Decommissioner Trinkets" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_DECOMMISSIONER_TRINKETS">
+		<description>
+			<p>You gain three trinkets.</p>
+			<p class="indent"><b><i>Biodynamic Quadcorder.</i></b> As a Bonus Action, learn the creature type and Resistances of a creature you can see within 30 feet.</p>
+			<p class="indent"><b><i>Electric Sheep Generator.</i></b> As a Bonus Action, cast <i>Technical Difficulties</i> without a slot or components. You can target a Construct: it makes a Wisdom save against your spell save DC or is Stunned until your next turn starts, even if normally immune. One with a CR above your Investigator level succeeds automatically.</p>
+			<p class="indent"><b><i>Interrogation Field.</i></b> Cast <i>Zone of Truth</i> without a slot.</p>
+		</description>
+		<sheet usage="Trinkets" alt="Decommissioner Trinkets">
+			<description>Biodynamic Quadcorder (Bonus Action): learn type and Resistances of a creature within 30 ft. Electric Sheep Generator (Bonus Action): cast Technical Difficulties free; can target a Construct (WIS save or Stunned until your next turn; CR above your level succeeds). Interrogation Field: cast Zone of Truth free.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Non-Regulation Blaster" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_NON_REGULATION_BLASTER">
+		<description>
+			<p>Spend 10 minutes to modify a Blaster weapon. Its damage dice go up one step (d4, d6, d8, d10, d12; maximum d12) until you modify another.</p>
+		</description>
+		<sheet alt="Non-Regulation Blaster">
+			<description>One Blaster weapon you modified (10 minutes) has its damage dice raised one step (max d12).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Reprogrammer" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_REPROGRAMMER">
+		<description>
+			<p>As a Magic action, hack a Construct within 5 feet. It makes a Wisdom save against your spell save DC, succeeding automatically if its CR is above your Investigator level. On a failure, choose one:</p>
+			<p class="indent"><b><i>Learn Directives.</i></b> Learn a simple Construct’s instructions or an advanced one’s surface thoughts, and whether it is corrupted or has the N-Virus.</p>
+			<p class="indent"><b><i>Override Directives.</i></b> Change a simple Construct’s instructions so it drops its goal, becomes Indifferent to creatures or follows a simple directive. The GM decides what is too complex.</p>
+			<p class="indent"><b><i>Sleep Mode.</i></b> It is Unconscious for 1 minute or until damaged, even if normally immune. You can’t do this to the same Construct again for 24 hours.</p>
+		</description>
+		<sheet action="Magic Action" alt="Reprogrammer">
+			<description>A Construct within 5 ft. makes a WIS save (CR above your level succeeds). On a failure: learn its directives or surface thoughts; override a simple Construct’s directives; or make it Unconscious for 1 minute or until damaged (once per 24 hours each).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Finishing Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_INVESTIGATOR_DECOMMISSIONER_FINISHING_SHOT">
+		<description>
+			<p>When you use Finisher with a blaster on a Bloodied enemy that then has fewer HP than three times your Investigator level, it drops to 0 HP.</p>
+		</description>
+		<sheet alt="Finishing Shot">
+			<description>After a blaster Finisher on a Bloodied enemy, it drops to 0 HP if it has fewer than {{finishing shot:threshold}} HP left.</description>
+		</sheet>
+		<rules>
+			<stat name="finishing shot:threshold" value="level:investigator" />
+			<stat name="finishing shot:threshold" value="level:investigator" />
+			<stat name="finishing shot:threshold" value="level:investigator" />
+		</rules>
+	</element>
+
+</elements>

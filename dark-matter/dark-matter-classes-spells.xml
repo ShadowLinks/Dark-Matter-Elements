@@ -1,0 +1,2180 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mage Hand Press Classes: Spells</name>
+		<description>Spells and spell lists for the Investigator, Martyr, Warmage and Witch.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-classes-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-spells.xml" />
+		</update>
+	</info>
+
+	<element name="Blood Print" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_BLOOD_PRINT">
+		<supports>Cleric, Investigator, Necromancer, Ranger, Witch, Wizard</supports>
+		<description>
+			<p>Wet blood you touch rearranges into a print unique to the creature it came from. Its shape reveals the kind of creature. Press paper to it to keep a copy; prints from two castings can be compared to match a source.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an ounce or more of blood</set>
+			<set name="isRitual">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Consecrated Armor" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CONSECRATED_ARMOR">
+		<supports>Cleric, Investigator</supports>
+		<description>
+			<p>Your base AC becomes 12 + Dexterity modifier. Against attacks by Aberrations, Fey, Fiends and Undead, also add your spellcasting ability modifier. Ends if you don armor.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a drop of blessed oil</set>
+			<set name="isRitual">true</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Curse Ward" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CURSE_WARD">
+		<supports>Cleric, Investigator, Martyr, Paladin, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>A willing creature gains Resistance to Necrotic damage and can’t be cursed or possessed. Any such effect already on it is suppressed for the duration.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Whispering Wind" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_WHISPERING_WIND">
+		<supports>Bard, Cleric, Druid, Investigator, Necromancer, Witch, Wizard</supports>
+		<description>
+			<p>Send a whisper of up to 25 words to as many as six creatures in range. Each can whisper a reply that only you hear.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">1 mile</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a feather</set>
+			<set name="isRitual">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Map" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_MAP">
+		<supports>Bard, Cleric, Druid, Investigator, Ranger, Sorcerer, Wizard</supports>
+		<description>
+			<p>Create a colorless, gridded map of a 50-foot-square area in range, showing fixed objects to scale on one level. Secret doors, traps and creatures aren’t shown.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Divination</set>
+			<set name="time">1 minute</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">Ink Pen, Paper, and ink worth 10+ GP, which the spell consumes</set>
+			<set name="isRitual">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Nondescript" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_NONDESCRIPT">
+		<supports>Bard, Investigator, Necromancer, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>You seem utterly forgettable. Anyone who sees or hears you can’t later recall your looks or voice.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a paper bag</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Unseen Artisan" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_UNSEEN_ARTISAN">
+		<supports>Bard, Investigator, Witch, Wizard</supports>
+		<description>
+			<p>An Invisible, mindless Medium force appears (AC 10, 1 HP, Strength 10, can’t attack). Once per turn as a Bonus Action, have it Utilize a set of tools in range or craft a nonmagical item. It is proficient with all Artisan’s Tools, uses your spellcasting ability for checks, and needs tools and materials from you. Ends if it must go more than 60 feet from you.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pouch containing 5+ GP, which the spell consumes</set>
+			<set name="isRitual">true</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="After Image" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_AFTER_IMAGE">
+		<supports>Investigator, Ranger, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>A duplicate mirrors your movements. When an attack roll hits you, roll a d6: on 3 or higher it hits and destroys the duplicate instead. The duplicate returns if you move 15 feet or more on your turn or Dodge. Blinded creatures and those with Blindsight or Truesight aren’t fooled.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silver hand mirror worth 50+ GP</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Benign Dismemberment" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_BENIGN_DISMEMBERMENT">
+		<supports>Investigator, Necromancer, Witch, Wizard</supports>
+		<description>
+			<p>A willing creature’s body parts can be cleanly removed without harm. The head and anything attached to it stay alive; severed parts are inanimate but don’t decay. Holding a part to its stump restores it.</p>
+			<p class="indent">When the spell ends, parts still severed are lost for good, and the target dies if its vital organs aren’t reattached to its head.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 minute</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isRitual">true</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Geomantic Discernment" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_GEOMANTIC_DISCERNMENT">
+		<supports>Druid, Investigator, Ranger, Wizard</supports>
+		<description>
+			<p>You see a glow around valuable metals, gems, ores and similar resources within 60 feet, through any amount of nonmagical material.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isRitual">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Invisibility Purge" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_INVISIBILITY_PURGE">
+		<supports>Bard, Investigator, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>Invisible creatures and objects within 120 feet are outlined and can’t benefit from being Invisible. Each affected creature makes a Constitution save or is Stunned until your next turn starts.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of powdered silver</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Scrutinize Foe" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SCRUTINIZE_FOE">
+		<supports>Cleric, Investigator, Ranger, Wizard</supports>
+		<description>
+			<p>Learn two of these about a creature you can see: AC, Speeds, Immunities, Resistances, highest ability score, lowest ability score, or spells affecting it.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Divination</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Zero Gravity" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ZERO_GRAVITY">
+		<supports>Druid, Investigator, Necromancer, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>Gravity vanishes in a 30-foot-radius Sphere. Creatures there have Speed 0 unless they push or pull off something fixed, moving as if climbing. Anything set moving keeps going at the same speed until it hits something. Nothing has weight, though moving large things still takes force. When the spell ends, unsupported things fall.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">100 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a lodestone and iron filings</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Instant Replay" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_INSTANT_REPLAY">
+		<supports>Bard, Martyr, Paladin, Ranger, Wizard</supports>
+		<description>
+			<p>Reset to the moment before your attack and reroll it against the same target.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action, taken immediately after you miss with an attack</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Sanction" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SANCTION">
+		<supports>Martyr, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save or is marked. Whenever you take damage, it takes 1d8 Necrotic or Radiant damage. Ends if you finish your turn more than 30 feet from it.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a drop of blood</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Word of Force" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_WORD_OF_FORCE">
+		<supports>Martyr, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Strength save. On a failure it takes 1d6 Force damage, is pushed 10 feet away and falls Prone. On a success it takes half damage only.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 1.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Ethereal Jaunt" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ETHEREAL_JAUNT">
+		<supports>Cleric, Martyr, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>A willing creature enters the Border Ethereal until your next turn starts. It interacts only with that plane, sees up to 60 feet into the one it left, and can move in any direction (up or down costs double). It returns to the matching spot, or the nearest free space.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Halo of Flame" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HALO_OF_FLAME">
+		<supports>Cleric, Martyr, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A burning ring heats a 5-foot Emanation around you. When the Emanation reaches a creature you can see, or one enters it or ends its turn there, you can force a Dexterity save: 2d8 Fire damage, or half on a success. Once per turn per creature.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 2.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Word of Terror" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_WORD_OF_TERROR">
+		<supports>Martyr, Necromancer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save. On a failure it takes 2d6 Psychic damage and is Frightened until your next turn ends. On a success it takes half damage only.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Divine Wrath" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_DIVINE_WRATH">
+		<supports>Martyr, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Creatures you choose in a 10-foot-radius Sphere make a Constitution save, taking 4d10 Necrotic or Radiant damage, or half on a success. One reduced to 0 HP turns to salt, and only True Resurrection or Wish can revive it.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d10 damage per slot level above 3.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of sulfur</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Word of Frailty" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_WORD_OF_FRAILTY">
+		<supports>Martyr, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save or its AC drops to 10 until your next turn ends, if it was higher.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Word of Control" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_WORD_OF_CONTROL">
+		<supports>Bard, Martyr, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save or is Charmed until your next turn ends. While Charmed it acts only on your spoken commands, which take no action to give. A creature targeted in the last 24 hours succeeds automatically.</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Card Trick" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CARD_TRICK">
+		<supports>Bard, Warmage, Witch, Wizard, Damaging Spell</supports>
+		<description>
+			<p>Throw a charged card. Make a ranged spell attack, or have the target make a Dexterity save: 1d8 Force damage on a hit or failed save.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d8 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a deck of playing cards</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Cryptogram" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CRYPTOGRAM">
+		<supports>Bard, Necromancer, Sorcerer, Warlock, Warmage, Witch, Wizard</supports>
+		<description>
+			<p>Send a tiny scroll to a creature you know on the same plane. Its message can be up to 8 characters, spaces included. You can’t send that creature another for 24 hours.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Unlimited</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a small written message</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Force Buckler" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_FORCE_BUCKLER">
+		<supports>Warmage</supports>
+		<description>
+			<p>You have +2 AC until your next turn starts while you aren’t using a Shield. Ends early if an attack hits you.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a specially-prepared gauntlet worth 5+ GP</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Force Dart" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_FORCE_DART">
+		<supports>Warmage, Ranged, Spell Attack, Damaging Spell</supports>
+		<description>
+			<p>Ranged spell attack: 1d10 Force damage.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d10 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a specially-prepared gauntlet worth 5+ GP</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Force Weapon" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_FORCE_WEAPON">
+		<supports>Warmage, Melee, Spell Attack, Damaging Spell</supports>
+		<description>
+			<p>Melee spell attack: 1d10 Force damage. Until your next turn starts, you can make one strike with the blade as an Opportunity Attack.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> One more attack, against the same or different creatures, at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">5 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a specially-prepared gauntlet worth 5+ GP</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Lightning Surge" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_LIGHTNING_SURGE">
+		<supports>Necromancer, Sorcerer, Warlock, Warmage, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Each creature in a 5-foot Emanation makes a Dexterity save or takes 1d6 Lightning damage.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d6 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">two bits of copper wire</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Magic Daggers" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_MAGIC_DAGGERS">
+		<supports>Warmage, Ranged, Spell Attack, Damaging Spell</supports>
+		<description>
+			<p>Throw two force daggers at one or more targets, with a ranged spell attack for each: 1d6 Force damage per hit.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> One more dagger at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Phantom Grapnel" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PHANTOM_GRAPNEL">
+		<supports>Warmage, Spell Saving Throw</supports>
+		<description>
+			<p>Fire a hook at a creature or empty space you can see. A space or a Huge or larger creature: you are pulled straight to it, provoking Opportunity Attacks. A Large or smaller creature: it makes a Strength save or is pulled up to 10 feet toward you.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Quickstep" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_QUICKSTEP">
+		<supports>Warmage</supports>
+		<description>
+			<p>Your Speed increases by 10 feet until your next turn starts.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Sonic Pulse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SONIC_PULSE">
+		<supports>Sorcerer, Warmage, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save or takes 1d8 Thunder damage (1d10 if within 10 feet of you) and is Deafened until your next turn starts.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> One more damage die at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Springheel" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SPRINGHEEL">
+		<supports>Druid, Warmage</supports>
+		<description>
+			<p>Until your next turn starts, your Long and High Jumps go 10 feet farther (still costing movement) and need no running start.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Sulfuric Smoke" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SULFURIC_SMOKE">
+		<supports>Necromancer, Sorcerer, Warmage, Witch, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Smoke fills a 5-foot Cube, Lightly Obscuring it until your next turn starts. Creatures there make a Constitution save or take 1d8 Acid damage. A creature entirely inside has Disadvantage on attack rolls.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d8 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Thunderous Echo" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_THUNDEROUS_ECHO">
+		<supports>Warmage, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Creatures in a 10-foot Cone make a Constitution save or take 1d6 Thunder damage. It is audible for 100 feet. Casting it again before your next turn ends raises the damage dice to d8s.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> One more damage die at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Abate" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_ABATE">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Charisma save. On a failure, it can’t make Opportunity Attacks until your next turn ends.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Apathy" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_APATHY">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Charisma save. On a failure, it is Indifferent to creatures you choose that it is Hostile toward, until your next turn ends or until it takes damage or must make a save.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Bleeding" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_BLEEDING">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save. On a failure, each time it takes damage until your next turn ends, it takes an extra 1d4 Necrotic damage, or 1d6 if Bloodied.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Charm" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_CHARM">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save. On a failure, it is Charmed until your next turn ends, or until you or your allies damage it. It has Advantage on the save if you or your allies are fighting it, and knows afterward that you Charmed it.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Disorient" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_DISORIENT">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save. On a failure, it subtracts 1d4 from its attack rolls until your next turn ends.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> The die is a d6 at level 5, d8 at 11 and d10 at 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Doomward" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_DOOMWARD">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>A willing creature drops to 1 HP instead of 0 the first time that would happen before your next turn ends, which ends the spell. It doesn’t work on a creature you cast it on in the last 24 hours.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Duplicity" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_DUPLICITY">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>A duplicate shares your space. When an attack hits you before your next turn ends, roll a d6: on 4 or higher it hits the duplicate instead, and the spell ends. Blinded creatures and those with Blindsight or Truesight aren’t fooled.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Evil Eye" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_EVIL_EYE">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save. On a failure, it is Frightened until your next turn ends.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Fortune" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_FORTUNE">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>A willing creature has Advantage on saves until your next turn ends.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Garble" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_GARBLE">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Charisma save. On a failure, it can’t speak coherently or cast spells with Verbal components until your next turn ends.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Hobble" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_HOBBLE">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Strength save. On a failure, its Speed drops to 10 feet until your next turn ends. If flying without hovering, it falls.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Mire" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_MIRE">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>Ground within 30 feet of you is swampy Difficult Terrain until your next turn ends. It doesn’t slow you.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Misfortune" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_MISFORTUNE">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>Choose a creature you can see. Until your next turn ends, any 20 it rolls on the d20 of a D20 Test becomes a 1.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Obfuscate" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_OBFUSCATE">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>Fog fills a 20-foot Emanation around you, spreading around corners and Heavily Obscuring it until your next turn ends or until a strong wind clears it.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Peacebond" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_PEACEBOND">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>Weapons and ammunition of creatures within 30 feet are stuck in their sheaths, quivers and holsters until your next turn ends. A creature can use a Utilize action to free one with a Strength (Athletics) check against your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Pox" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_POX">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save. On a failure, it is Poisoned until your next turn ends.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Ruin" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_RUIN">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save. On a failure, it has −2 AC until your next turn ends.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> The penalty is −3 at level 5, −4 at 11 and −5 at 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Stupor" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_STUPOR">
+		<supports>Witch, MHP Hex, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save. On a failure, it is Incapacitated until your next turn ends, until it takes damage, or until someone within 5 feet uses an action to rouse it. It is then immune to this spell for 24 hours.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Tremors" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_TREMORS">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>The ground shakes in a 5-foot Emanation around you until your next turn ends. Creatures on the ground there, and any that enter or end their turn there, make a Dexterity save or fall Prone.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Vanish" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_VANISH">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>You are Invisible until your next turn ends, or until you make an attack roll, deal damage or cast a spell. Creatures within 20 feet that can hear can still locate you.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Hex: Ward" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HEX_WARD">
+		<supports>Witch, MHP Hex</supports>
+		<description>
+			<p>Each time a willing creature takes damage until your next turn ends, reduce it by 2.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> The reduction is 3 at level 5, 4 at 11 and 5 at 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Eldritch Orb" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ELDRITCH_ORB">
+		<supports>Necromancer, Warlock, Witch, Ranged, Spell Attack, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Ranged spell attack: 1d8 Force damage, and the target explodes. Creatures within 5 feet of it make a Dexterity save or take half that damage.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d8 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Hocuspocus" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HOCUSPOCUS">
+		<supports>Necromancer, Warlock, Witch</supports>
+		<description>
+			<p>Create one eerie effect for 1 minute, with up to three active at once: low fog in a 15-foot Cube; flames that darken and flicker; air in a 10-foot Cube warmed or chilled by 10 degrees; small loose objects that rattle or float an inch up; up to four dim floating orbs; or quiet spooky sounds.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Minor Lifesteal" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_MINOR_LIFESTEAL">
+		<supports>Necromancer, Sorcerer, Witch, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Constitution save or takes 1d6 Necrotic damage, and you gain that many Temporary HP.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d6 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Scurry" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SCURRY">
+		<supports>Witch, Wizard</supports>
+		<description>
+			<p>A nonmagical object of up to 10 pounds grows legs and runs 20 feet in a direction you choose, and again at the start of each of your turns. It can’t be worn around a body or held, but it can be carried, like a pouch or sheathed dagger. It has at least AC 10. Ends if it is destroyed or picked up.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Shriek" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SHRIEK">
+		<supports>Warlock, Witch</supports>
+		<description>
+			<p>Large or smaller creatures you choose within 5 feet are pushed 5 feet away.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Solar Wind" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SOLAR_WIND">
+		<supports>Bard, Cleric, Druid, Witch, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Dexterity save or takes 1d8 Radiant damage and is pushed 10 feet away.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> +1d8 damage at levels 5, 11 and 17.</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Action" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ACTION">
+		<supports>Bard, Necromancer, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>On its next turn, a willing creature you can see gains an extra action, usable only to Attack (one weapon attack), Dash, Disengage, Hide or use an object.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a shaving of licorice root</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Accursed Act" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ACCURSED_ACT">
+		<supports>Witch, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save or is cursed. Once per turn when it makes an attack roll or casts a spell, it takes Psychic damage equal to 1d8 + your spellcasting ability modifier. Ends if it does neither on its turn.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 1.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">incense or a black candle</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Anomaly" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ARCANE_ANOMALY">
+		<supports>Bard, Necromancer, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>When a spell is cast within 30 feet of you, roll a d6. On a 5 or 6 it fails and the action is wasted, but its spell slot isn’t spent.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a broken mirror</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Chains" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CURSE_OF_CHAINS">
+		<supports>Witch, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Strength save or is cursed with Speed 0. It can use an action to end this with a Strength (Athletics) check against your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Hollowing Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HOLLOWING_CURSE">
+		<supports>Necromancer, Sorcerer, Warlock, Witch, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Dexterity save, taking 2d6 Necrotic damage and being cursed, or half damage only on a success. On later turns, deal it 2d6 Necrotic damage with a Magic action, or half with a Bonus Action.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +2d6 damage per slot level above 1.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Prehensile Hair" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PREHENSILE_HAIR">
+		<supports>Witch</supports>
+		<description>
+			<p>Your hair grows up to 15 feet and obeys you. With it you can cast Touch spells, Help, Utilize or do simple tasks out to 15 feet. It can’t use weapons or Shields, or carry more than 10 pounds.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a braided rope</set>
+			<set name="isRitual">true</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Psychedelics" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PSYCHEDELICS">
+		<supports>Bard, Druid, Ranger, Witch</supports>
+		<description>
+			<p>Creatures you choose within 20 feet have Disadvantage on their next attack roll against you before your next turn ends. Objects you choose turn garish random colors for 1 hour.</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a mushroom</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Aberrate" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ABERRATE">
+		<supports>Druid, Necromancer, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>Critical Hits against you become normal hits. After you take damage, you can use a Reaction to gain Resistance to that type until the spell ends or you choose another. It doesn’t reduce the triggering damage.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Aerial Alacrity" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_AERIAL_ALACRITY">
+		<supports>Druid, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>While flying, a willing creature you can see that has a Fly Speed can hover, can Dash or Disengage as a Bonus Action, and has Advantage on Dexterity checks and saves. The book may list more benefits (p. 200).</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a feather from a bird of prey</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Blades" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CURSE_OF_BLADES">
+		<supports>Bard, Necromancer, Witch, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save or is cursed and Frenzied: it sees everyone as an enemy, picks targets at random from creatures in range, and must take any Opportunity Attack offered. It repeats the save at the end of each of its turns.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Intrusive Thought" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_INTRUSIVE_THOUGHT">
+		<supports>Bard, Sorcerer, Witch, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>The creature makes a Wisdom save or its attack misses.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Reaction, when you see a creature within 60 feet make an attack roll</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Petal Storm" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PETAL_STORM">
+		<supports>Druid, Witch</supports>
+		<description>
+			<p>Whirling petals Heavily Obscure a 10-foot Cube you can see. On later turns, move it up to 30 feet with a Magic action.</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a handful of flower petals</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Phantasmal Beauty" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PHANTASMAL_BEAUTY">
+		<supports>Bard, Witch, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save or is Charmed and Incapacitated with Speed 0. It repeats the save when it takes damage and at the end of each of its turns. When it succeeds, it takes 4d10 Psychic damage and the spell ends.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d10 damage per slot level above 4, as printed.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Ruby-Eye Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_RUBY_EYE_CURSE">
+		<supports>Necromancer, Witch, Spell Saving Throw</supports>
+		<description>
+			<p>A creature in range makes a Constitution save or is cursed, counting as Blinded beyond 5 feet.</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Gahoul’s Scapegoat" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_GAHOULS_SCAPEGOAT">
+		<supports>Necromancer, Witch</supports>
+		<description>
+			<p>Mark a willing creature. When an attack roll hits you and it is within 60 feet, you can use a Reaction to swap places with it so the attack hits it instead. The spell then ends.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">1 minute</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">black chalk, paint, or oil</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Intensify Gravity" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_INTENSIFY_GRAVITY">
+		<supports>Druid, Necromancer, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>In a 50-foot-radius, 100-foot-high Cylinder, each foot of movement costs 2 feet (3 in Difficult Terrain), Fly Speeds are 0, objects weigh double and falling damage is doubled. A Prone creature that tries to stand must pass a Strength check against your spell save DC or have Speed 0 for the rest of the turn.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">100 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a lodestone and iron filings</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Mandy’s Enchanted Carriage" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_MANDYS_ENCHANTED_CARRIAGE">
+		<supports>Druid, Witch</supports>
+		<description>
+			<p>A vegetable becomes a Large carriage with two quasi-real horses (one object: AC 12, 100 HP). It holds four passengers inside, with Total Cover and windows, and two on top. The driver controls it: Speed 100 feet, or 10 miles per hour (13 at a fast pace).</p>
+			<p class="indent">It lasts until the last stroke of the next midnight, or 24 hours where time is unusual.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Transmutation</set>
+			<set name="time">1 minute</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a vegetable</set>
+			<set name="duration">Special</set>
+		</setters>
+	</element>
+
+	<element name="Watery Tentacles" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_WATERY_TENTACLES">
+		<supports>Druid, Warlock, Witch, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Four water tentacles each force a creature you can see in range to make a Strength save, once per turn per creature. On a failure it takes 2d8 Bludgeoning damage and is Restrained. A Restrained creature saves at the end of each of its turns, taking the damage again on a failure. Any success destroys that tentacle.</p>
+			<p class="indent">As a Magic action, move each Restrained creature up to 30 feet, try to Restrain more, or move a loose Huge or smaller object.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> One more tentacle per slot level above 4.</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an octopus tentacle</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Frolicking Fountain" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_FROLICKING_FOUNTAIN">
+		<supports>Bard, Druid, Warlock, Witch, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A 5-foot Cube of swirling water appears. Then, and as a Bonus Action on later turns, it lashes creatures you choose within 20 feet of it: 5d6 Bludgeoning damage, or half on a successful save. The text doesn’t name that save, so ask your GM. When a creature tries to leave the area, you can force a Wisdom save; on a failure its Speed is 0 until its next turn starts.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 5.</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a conductor’s baton</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Pharaoh’s Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PHARAOHS_CURSE">
+		<supports>Necromancer, Witch, Spell Saving Throw</supports>
+		<description>
+			<p>A creature in range makes a Constitution save or is cursed with mummy rot. It can’t regain HP, its Hit Point maximum drops by 3d6 every 24 hours, and a Long Rest doesn’t restore that maximum. If this reduces it to 0, it dies and turns to dust.</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Until dispelled</set>
+		</setters>
+	</element>
+
+	<element name="Corruption Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CORRUPTION_CURSE">
+		<supports>Witch</supports>
+		<description>
+			<p>A creature you can see is cursed and suffers one effect of your choice. See Class Update, p. 203 for the list of effects.</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Demand" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_DEMAND">
+		<supports>Bard, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>The next <i>Charm Monster</i>, <i>Charm Person</i>, <i>Command</i>, <i>Dominate Beast</i>, <i>Dominate Person</i>, <i>Geas</i> or <i>Suggestion</i> you cast before this ends has unlimited range and can target any creature familiar to you, even unseen. It hears commands in its mind and knows you if you have met. On another plane, the spell has a 5 percent chance to fail.</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a snake’s tongue and a piece of copper wire</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Elemental Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ELEMENTAL_CURSE">
+		<supports>Witch, Spell Saving Throw</supports>
+		<description>
+			<p>A creature makes a Constitution save or is cursed with Vulnerability to Acid, Cold, Fire, Lightning or Thunder damage (your choice). If it has Resistance to that type, it loses the Resistance instead; if Immunity, that becomes Resistance.</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Abduct" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_ABDUCT">
+		<supports>Bard, Necromancer, Sorcerer, Warlock, Witch, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature whose location you know (within 100 feet) makes a Charisma save or is teleported to a space you can see within 30 feet, bound in nearby restraints if you wish. When the spell ends, choose whether it stays or returns.</p>
+		</description>
+		<setters>
+			<set name="level">7</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 minute</set>
+			<set name="range">1 mile</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silver saucer</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Identity Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_IDENTITY_CURSE">
+		<supports>Witch, Spell Saving Throw</supports>
+		<description>
+			<p>A creature makes a Wisdom save or is Unconscious for 1 hour and forgets who it is. It keeps its general knowledge and statistics, but doesn’t know it has class features, feats or magic, so won’t use them on purpose until it rediscovers them. Its memories return when the spell ends.</p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Until dispelled</set>
+		</setters>
+	</element>
+
+	<element name="Secret Enclave" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SECRET_ENCLAVE">
+		<supports>Druid, Witch</supports>
+		<description>
+			<p>Open a 10-foot-wide portal to a forest demiplane, a 1,000-foot Cube. An object that fits in a 5-foot Cube becomes its key, and the portal opens only while the key is within 60 feet. The portal’s place is fixed. Casting this again there opens it, or makes a new or spare key.</p>
+			<p class="indent">Divination spells can’t target the key or creatures inside, though <i>Wish</i> can find the key.</p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a tiny, silver bell</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<!-- Spell list additions -->
+	<append id="ID_WOTC_PHB24_SPELL_ALARM">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TENSERS_FLOATING_DISK">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FOG_CLOUD">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HEROISM">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_IDENTIFY">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ILLUSORY_SCRIPT">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PURIFY_FOOD_AND_DRINK">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ARCANE_LOCK">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_NYSTULS_MAGIC_AURA">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_AUGURY">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DARKNESS">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DARKVISION">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_KNOCK">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LOCATE_ANIMALS_OR_PLANTS">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MAGIC_MOUTH">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_POISON">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SILENCE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CREATE_FOOD_AND_WATER">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DAYLIGHT">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FLY">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MAGIC_CIRCLE">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MELD_INTO_STONE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_NONDETECTION">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PHANTOM_STEED">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SENDING">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_PLANTS">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TONGUES">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_WATER_BREATHING">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_WATER_WALK">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ARCANE_EYE">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DIVINATION">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MORDENKAINENS_PRIVATE_SANCTUM">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LEOMUNDS_SECRET_CHEST">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COMMUNE">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COMMUNE_WITH_NATURE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CONTACT_OTHER_PLANE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DREAM">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_GEAS">
+		<supports>Investigator, Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LEGEND_LORE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PLANAR_BINDING">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_RARYS_TELEPATHIC_BOND">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FIND_THE_PATH">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FORBIDDANCE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DRAWMIJS_INSTANT_SUMMONS">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_BANE">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_BLESS">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COMMAND">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DIVINE_FAVOR">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SANCTUARY">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SHIELD_OF_FAITH">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_THUNDERWAVE">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_AID">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ENHANCE_ABILITY">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HOLD_PERSON">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_WARDING_BOND">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_REVIVIFY">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_BANISHMENT">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DEATH_WARD">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_STONESKIN">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HALLOW">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_RAISE_DEAD">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_CLUE">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_MEMORIZE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_RUMOR">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_DIRE_WARNING">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_GAME_OF_FATE">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_TRANSIENT_BULWARK">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_PROTECT_THRESHOLD">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_STONE_BONES">
+		<supports>Investigator, Martyr</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_FLASHBACK">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_SEANCE">
+		<supports>Investigator, Witch</supports>
+	</append>
+	<append id="ID_MHP_TGCVSS_SPELL_CONJURE_COVER">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_MHP_TGCVSS_SPELL_JETHROS_INSTANT_RELOAD">
+		<supports>Investigator</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_POLYBRACHIA">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_SWIFT_FLIGHT">
+		<supports>Martyr, Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_SWORD_OF_JUDGEMENT">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_MHP_TGCVSS_SPELL_PERFORATING_SHOT">
+		<supports>Martyr</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ACID_SPLASH">
+		<supports>Warmage, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH">
+		<supports>Warmage, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FIRE_BOLT">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LIGHT">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MAGE_HAND">
+		<supports>Warmage, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MENDING">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION">
+		<supports>Warmage, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_POISON_SPRAY">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PRESTIDIGITATION">
+		<supports>Warmage, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PRODUCE_FLAME">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_RAY_OF_FROST">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SHOCKING_GRASP">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TRUE_STRIKE">
+		<supports>Warmage, Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MESSAGE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_STARRY_WISP">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ANIMAL_FRIENDSHIP">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CHARM_PERSON">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COLOR_SPRAY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DISSONANT_WHISPERS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_EXPEDITIOUS_RETREAT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HEX">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TASHAS_HIDEOUS_LAUGHTER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SILENT_IMAGE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SLEEP">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_BLINDNESS_DEAFNESS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ENLARGE_REDUCE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ENTHRALL">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_INVISIBILITY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_LEVITATE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MISTY_STEP">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PHANTASMAL_FORCE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SHATTER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SUGGESTION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COUNTERSPELL">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FEAR">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SLOW">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_STINKING_CLOUD">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_EVARDS_BLACK_TENTACLES">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CHARM_MONSTER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_COMPULSION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CONFUSION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_POLYMORPH">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_AWAKEN">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_CONTAGION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MISLEAD">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MODIFY_MEMORY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SCRYING">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SEEMING">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TELEKINESIS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_EYEBITE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FLESH_TO_STONE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MASS_SUGGESTION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PROGRAMMED_ILLUSION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TRUE_SEEING">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ETHEREALNESS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MIRAGE_ARCANE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PLANE_SHIFT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_PROJECT_IMAGE">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SEQUESTER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_SYMBOL">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TELEPORT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ANTIPATHY_SYMPATHY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_BEFUDDLEMENT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_DOMINATE_MONSTER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_GLIBNESS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_MIND_BLANK">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_POWER_WORD_STUN">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_ASTRAL_PROJECTION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_FORESIGHT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_IMPRISONMENT">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_TRUE_POLYMORPH">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_WOTC_PHB24_SPELL_WEIRD">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_CANDY_BLAST">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_CHEAT">
+		<supports>Witch, Warmage</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_FLAWED_RECONSTRUCTION">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_RUSTING_GRASP">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_MANDYS_MARVELOUS_DRESS">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_SOUL_EFFIGY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_BLUNDER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_FRENZY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_DELAY">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_MANDYS_FERAL_FOLLOWER">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_PARADOX">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_TGCVSS_SPELL_JAM_WEAPON">
+		<supports>Witch</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_ARC_BLADE">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_BURNING_BLADE">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_MHP_VSSPP2_SPELL_FRIGID_BLADE">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_MHP_TGCVSS_SPELL_FINGER_GUNS">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_FINGER_GUNS">
+		<supports>Warmage</supports>
+	</append>
+	<append id="ID_MHP_VSSPP_SPELL_MOMENT_TO_THINK">
+		<supports>Warmage</supports>
+	</append>
+</elements>
