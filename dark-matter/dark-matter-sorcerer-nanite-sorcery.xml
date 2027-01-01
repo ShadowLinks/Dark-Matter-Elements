@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Nanite Sorcery</name>
+		<description>The Nanite Sorcery Sorcerer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-sorcerer-nanite-sorcery.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-sorcerer-nanite-sorcery.xml" />
+		</update>
+	</info>
+
+	<element name="Nanite Sorcery" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_SORCERER_NANITE_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p>A swarm of magical nanites lives in your body and answers to you. (p. 123)</p>
+			<p class="flavor">Wield a colony of magical nanomachines</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_NANITE_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_TECHNO_INTUITION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_NANO_TOUCH" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_RECYCLING_PROTOCOL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_CANISTER_COLONY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_REACTIVE_NANITES" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_NANITE_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_TECHNO_INTUITION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_NANO_TOUCH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_RECYCLING_PROTOCOL" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_CANISTER_COLONY" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_REACTIVE_NANITES" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Nanite Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_NANITE_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Sorcerer levels.</i></b> 3: <i>Antivirus, Circuit Breaker, Knock, Mending, Technical Difficulties</i>; 5: <i>Greater Mending, Rusting Grasp</i>; 7: <i>Electromagical Pulse, Fabricate</i>; 9: <i>Animate Objects, Simulation</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ANTIVIRUS" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_KNOCK" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MENDING" level="3" spellcasting="Sorcerer" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GREATER_MENDING" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_VSSPP2_SPELL_RUSTING_GRASP" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FABRICATE" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_OBJECTS" level="9" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SIMULATION" level="9" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Techno-Intuition" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_TECHNO_INTUITION">
+		<description>
+			<p>You are proficient in Data and Technology and add your Charisma modifier (minimum +1) to checks with them.</p>
+			<p class="indent">You know Machine Code, and through it the <i>Technomancy</i> cantrip.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<stat name="techno-intuition:bonus" value="1" bonus="base" />
+			<stat name="techno-intuition:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="dark matter data" value="techno-intuition:bonus" />
+			<stat name="dark matter technology" value="techno-intuition:bonus" />
+			<grant type="Language" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" spellcasting="Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Nano Touch" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_NANO_TOUCH">
+		<description>
+			<p>As a Bonus Action, spend Sorcery Points on one option, within 5 feet.</p>
+			<p class="indent"><b><i>Nano-Armor (1–2 points).</i></b> You or an ally gains +2 AC per point until your next turn starts.</p>
+			<p class="indent"><b><i>Nano-Degradation (1–2 points).</i></b> A creature has −2 AC per point until your next turn starts.</p>
+			<p class="indent"><b><i>Nano-Repair (1 point).</i></b> You or an ally can spend a Hit Point Die to regain the roll + your Charisma modifier HP.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Sorcery Point" alt="Nano Touch">
+			<description>Within 5 ft. Nano-Armor (1–2 pts): +2 AC per point until your next turn. Nano-Degradation (1–2 pts): −2 AC per point. Nano-Repair (1 pt): spend a Hit Point Die to regain the roll+{{charisma:modifier}} HP.</description>
+			<description level="18">Within 30 ft. Nano-Armor (1–2 pts): +2 AC per point until your next turn. Nano-Degradation (1–2 pts): −2 AC per point. Nano-Repair (1 pt): spend a Hit Point Die to regain the roll+{{charisma:modifier}} HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Recycling Protocol" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_RECYCLING_PROTOCOL">
+		<description>
+			<p>When you drop an enemy to 0 HP, or another creature does so within 10 feet of you, you regain 2 Sorcery Points. Once per turn. Uses equal your Charisma modifier (minimum 1), regained on a Long Rest.</p>
+		</description>
+		<sheet usage="{{recycling protocol:usage}}/Long Rest" alt="Recycling Protocol">
+			<description>When you drop an enemy to 0 HP, or one drops within 10 ft. of you, regain 2 Sorcery Points (1/Turn).</description>
+		</sheet>
+		<rules>
+			<stat name="recycling protocol:usage" value="1" bonus="base" />
+			<stat name="recycling protocol:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Canister Colony" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_CANISTER_COLONY">
+		<description>
+			<p>After a Long Rest, you can fill a Nanobot Canister with Deconstructive or Reconstructive Nanobots. It lasts until your next Long Rest.</p>
+		</description>
+		<sheet alt="Canister Colony">
+			<description>After a Long Rest, create a Nanobot Canister (Deconstructive or Reconstructive), lasting until your next Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Reactive Nanites" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_NANITE_SORCERY_REACTIVE_NANITES">
+		<description>
+			<p>Nano Touch has a range of 30 feet. When a creature within 30 feet hits you or an ally, you can use one option as a Reaction: Nano-Armor or Nano-Repair on you or an ally, or Nano-Degradation on the attacker. Nano-Armor can turn the hit into a miss.</p>
+		</description>
+		<sheet action="Reaction" usage="Sorcery Point" alt="Reactive Nanites">
+			<description>When a creature within 30 ft. hits you or an ally, use a Nano Touch option. Nano-Armor can make the attack miss.</description>
+		</sheet>
+	</element>
+
+</elements>

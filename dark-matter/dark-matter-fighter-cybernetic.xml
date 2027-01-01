@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cybernetic</name>
+		<description>The Cybernetic Fighter subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-fighter-cybernetic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-fighter-cybernetic.xml" />
+		</update>
+	</info>
+
+	<element name="Cybernetic" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FIGHTER_CYBERNETIC">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p>You are a never-quite-finished union of flesh and machine. (p. 103)</p>
+			<p class="flavor">Enhance yourself with cybernetic grafts</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_CYBERNETIC_GRAFTS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_GRAFT_MASTERY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_NEURAL_IMPLANT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_HYPERDRIVE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_NANITE_PLATING" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_CYBORG" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_CYBERNETIC_GRAFTS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_GRAFT_MASTERY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_NEURAL_IMPLANT" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_HYPERDRIVE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_NANITE_PLATING" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_CYBORG" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cybernetic Grafts" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_CYBERNETIC_GRAFTS">
+		<description>
+			<p>You gain two Common or Uncommon Construct grafts; Arm Cannon and Shield Module are recommended. Add them from the equipment list.</p>
+			<p class="indent">You have two Arms slots and two Internal slots, each able to hold a graft. Your first installation in a body slot costs no HP or Hit Point Dice. You can install a graft on yourself with the Utilize action.</p>
+		</description>
+		<sheet alt="Cybernetic Grafts">
+			<description>Two Arms and two Internal graft slots. First installations cost no HP or Hit Point Dice. Utilize action: install a graft on yourself.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Graft Mastery" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_GRAFT_MASTERY">
+		<description>
+			<p>You can use the mastery property of any weapon installed as a graft.</p>
+		</description>
+		<sheet alt="Graft Mastery">
+			<description>You can use the mastery property of any weapon installed as a graft.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Neural Implant" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_NEURAL_IMPLANT">
+		<description>
+			<p>Choose a skill you are proficient in and add 1d8 to checks with it. You can change the skill after a Long Rest.</p>
+		</description>
+		<sheet alt="Neural Implant">
+			<description>Add 1d8 to ability checks with one proficient skill. Change the skill after a Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Hyperdrive" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_HYPERDRIVE">
+		<description>
+			<p>You gain an Overdrive Module graft that takes up no slot. Once it is active, you can spend a use of Second Wind (no action) to extend it or to regain its use.</p>
+		</description>
+		<sheet alt="Hyperdrive">
+			<description>You have an Overdrive Module that uses no slot. Spend a use of Second Wind to extend it or regain its use.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Nanite Plating" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_NANITE_PLATING">
+		<description>
+			<p>When you use Second Wind, you also gain Temporary HP equal to the HP regained.</p>
+		</description>
+		<sheet alt="Nanite Plating">
+			<description>Second Wind also gives Temporary HP equal to the HP you regain.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Cyborg" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_CYBERNETIC_CYBORG">
+		<description>
+			<p>When you hit with a weapon installed as a graft, you can add 1d8 to the damage. As a Bonus Action, you can install a Construct graft in every body slot.</p>
+		</description>
+		<sheet alt="Cyborg">
+			<description>Hits with graft weapons deal +1d8 damage. Bonus Action: install a graft in each body slot.</description>
+		</sheet>
+	</element>
+
+</elements>

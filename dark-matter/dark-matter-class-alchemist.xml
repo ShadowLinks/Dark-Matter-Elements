@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Alchemist</name>
+		<description>The Alchemist class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-alchemist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-alchemist.xml" />
+		</update>
+	</info>
+
+	<element name="Alchemist" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_ALCHEMIST">
+		<description>
+			<p>Explosive scientists who throw alchemical Bombs and brew potions. (Class Update, p. 13)</p>
+			<div class="sidebar">
+				<h5>CORE ALCHEMIST TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Dexterity and Intelligence</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D8 per Alchemist level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Dexterity and Intelligence</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 3 from the Alchemist list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple weapons</td></tr>
+					<tr><td><b>Tools</b></td><td class="left">Alchemist’s Supplies</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) 2 Daggers, Leather Armor, Alchemist’s Supplies, Alchemist’s Fire, Scholar’s Pack and 6 GP; or (B) 160 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BOMBS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_REAGENTS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_POTION_BREWING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BOMB_FORMULAE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_REAGENT_SYNTHESIS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_ALCHEMIST_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERIES" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EVASION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BLAST_COATING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_POTION_MIXOLOGIST" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EXPERIMENTALIST" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_PHILOSOPHERS_STONE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_NUCLEAR_BOMB_FORMULA" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Master of Bombs and Potions</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_ALCHEMIST" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_DEXTERITY" requirements="!ID_MHP_CLS_MULTICLASS_ALCHEMIST" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_MHP_CLS_MULTICLASS_ALCHEMIST" />
+			<select type="Proficiency" name="Skill Proficiency (Alchemist)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_PROFICIENCY_SKILL_SURVIVAL|ID_MHP_DM_PROFICIENCY_SKILL_DATA_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="3" requirements="!ID_MHP_CLS_MULTICLASS_ALCHEMIST" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BOMBS" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_REAGENTS" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_POTION_BREWING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BOMB_FORMULAE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_REAGENT_SYNTHESIS" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_ALCHEMIST_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERIES" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EVASION" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BLAST_COATING" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_POTION_MIXOLOGIST" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EXPERIMENTALIST" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_PHILOSOPHERS_STONE" level="20" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_NUCLEAR_BOMB_FORMULA" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_ALCHEMIST">
+			<prerequisite>Dexterity 13 and Intelligence 13</prerequisite>
+			<requirements>([dex:13],[int:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Alchemist’s Supplies, one skill from the Alchemist’s skill list, Light armor</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+				<select type="Proficiency" name="Skill Proficiency (Alchemist)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_PROFICIENCY_SKILL_SURVIVAL|ID_MHP_DM_PROFICIENCY_SKILL_DATA_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Bombs" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BOMBS">
+		<description>
+			<p>You are proficient with Bombs and can use their Explode mastery property. With Alchemist’s Supplies you can make as many as you need, or track them: 10 + twice your Alchemist level after each Short or Long Rest, lasting 24 hours. Add the Bomb from the equipment list.</p>
+			<p class="indent"><b><i>Priming.</i></b> When you take the Attack action, you can prime a Bomb. You make just one attack or Explode with it, and add your Intelligence modifier to the damage. Its damage is 2d10 from Alchemist level 5, 3d10 from 11 and 4d10 from 17.</p>
+			<p class="indent">Your Alchemist save DC is 8 + Intelligence modifier + Proficiency Bonus. You can use it for your Bombs (p. 14).</p>
+		</description>
+		<sheet alt="Bombs">
+			<description>Attack action: prime a Bomb for one attack or Explode (30/90 ft., 5-ft. radius, DEX save DC {{alchemist:dc}}), dealing {{bomb:dice}}d10+{{intelligence:modifier}} Fire damage, plus DEX on an attack roll.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BOMB_EXPLODE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+			<stat name="alchemist:dc" value="8" bonus="base" />
+			<stat name="alchemist:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="alchemist:dc" value="proficiency" bonus="proficiency" />
+			<stat name="bomb:dice" value="1" level="1" bonus="base" />
+			<stat name="bomb:dice" value="2" level="5" bonus="base" />
+			<stat name="bomb:dice" value="3" level="11" bonus="base" />
+			<stat name="bomb:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Reagents" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_REAGENTS">
+		<description>
+			<p>You have Reagents equal to twice your Alchemist level. You regain one on a Short Rest and all on a Long Rest.</p>
+			<p class="indent"><b><i>Empowered Bomb.</i></b> When you deal damage with a Bomb, spend Reagents up to your Proficiency Bonus to add 1d10 damage each. When you use Explode, you can also widen the radius by 5 feet per Reagent spent.</p>
+		</description>
+		<sheet usage="{{alchemist reagents:count}}/Long Rest" alt="Reagents">
+			<description>Spend up to {{proficiency}} Reagents on a Bomb: +1d10 damage each, and up to +5 ft. Explode radius each. Regain one on a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="alchemist reagents:count" value="level:alchemist" />
+			<stat name="alchemist reagents:count" value="level:alchemist" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Potion Brewing" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_POTION_BREWING">
+		<description>
+			<p>In 10 minutes, possibly during a Short Rest, spend Reagents to brew potions that last until your next Long Rest. You can have as many at once as your Intelligence modifier (minimum 1). While brewing, you can also break down your potions to recover their Reagents.</p>
+			<p class="indent">Potions (Reagents). <b>Level 1:</b> Climbing, Diminution, Healing, Resistance, Water Breathing (1 each), Growth (2). <b>Level 5:</b> Greater Healing, Invisibility (2), Sovereign Glue, Universal Solvent (1). <b>Level 9:</b> Heroism, Hill Giant Strength, Superior Healing (3). <b>Level 13:</b> Flying (5), Frost or Stone Giant Strength (4), Invulnerability (6). <b>Level 17:</b> Fire Giant Strength (7), Speed (9). (p. 15)</p>
+		</description>
+		<sheet alt="Potion Brewing">
+			<description>Spend 10 minutes and Reagents to brew potions (up to {{alchemist potions:count}} at a time), lasting until your next Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="alchemist potions:count" value="1" bonus="base" />
+			<stat name="alchemist potions:count" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Bomb Formulae" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BOMB_FORMULAE">
+		<description>
+			<p>You know three Bomb Formulae, and one more at Alchemist levels 4, 8, 12, 16 and 19. Once per turn when you prime a Bomb, you can apply one. You can swap one after each Long Rest (p. 17).</p>
+		</description>
+		<sheet usage="1/Turn" alt="Bomb Formulae">
+			<description>Apply one of your formulae when you prime a Bomb. Swap one after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Bomb Formula (Alchemist 2)" supports="MHP Bomb Formula" level="2" number="3" />
+			<select type="Class Feature" name="Bomb Formula (Alchemist 4)" supports="MHP Bomb Formula" level="4" />
+			<select type="Class Feature" name="Bomb Formula (Alchemist 8)" supports="MHP Bomb Formula" level="8" />
+			<select type="Class Feature" name="Bomb Formula (Alchemist 12)" supports="MHP Bomb Formula" level="12" />
+			<select type="Class Feature" name="Bomb Formula (Alchemist 16)" supports="MHP Bomb Formula" level="16" />
+			<select type="Class Feature" name="Bomb Formula (Alchemist 19)" supports="MHP Bomb Formula" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Reagent Synthesis" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_REAGENT_SYNTHESIS">
+		<description>
+			<p>When you finish a Short Rest, you can regain extra Reagents up to your Intelligence modifier (minimum 1). Once per Long Rest.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Reagent Synthesis">
+			<description>After a Short Rest, regain {{reagent synthesis:count}} extra Reagents.</description>
+		</sheet>
+		<rules>
+			<stat name="reagent synthesis:count" value="1" bonus="base" />
+			<stat name="reagent synthesis:count" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Alchemist Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_ALCHEMIST_SUBCLASS">
+		<description>
+			<p>You choose a Alchemist subclass, which grants features at later Alchemist levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Alchemist Subclass" supports="MHP Alchemist Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Alchemist levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Alchemist 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Alchemist 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Alchemist 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Alchemist 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Discoveries" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERIES">
+		<description>
+			<p>You gain a discovery, and another at Alchemist levels 9, 13 and 17. You can swap one whenever you gain an Alchemist level (p. 20).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Discovery (Alchemist 5)" supports="MHP Discovery" level="5" />
+			<select type="Class Feature" name="Discovery (Alchemist 9)" supports="MHP Discovery" level="9" />
+			<select type="Class Feature" name="Discovery (Alchemist 13)" supports="MHP Discovery" level="13" />
+			<select type="Class Feature" name="Discovery (Alchemist 17)" supports="MHP Discovery" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Evasion" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EVASION">
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure, unless Incapacitated.</p>
+		</description>
+		<sheet alt="Evasion">
+			<description>Dexterity saves for half damage: none on a success, half on a failure (not while Incapacitated).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Blast Coating" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_BLAST_COATING">
+		<description>
+			<p>You always succeed on saves against your own Bombs and take no damage from them.</p>
+		</description>
+		<sheet alt="Blast Coating">
+			<description>You succeed on saves against your own Bombs and take no damage from them.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Potion Mixologist" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_POTION_MIXOLOGIST">
+		<description>
+			<p>As a Bonus Action, mix two potions and drink them together for the effects of both, with no mishaps.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Potion Mixologist">
+			<description>Mix and drink two potions at once, safely.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Experimentalist" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EXPERIMENTALIST">
+		<description>
+			<p>After a Long Rest, you can change any of your Bomb Formulae and swap one discovery.</p>
+		</description>
+		<sheet alt="Experimentalist">
+			<description>After a Long Rest, change any Bomb Formulae and one discovery.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Alchemist 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Philosopher’s Stone" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_PHILOSOPHERS_STONE">
+		<description>
+			<p>You have a Philosopher’s Stone. While you possess it, you regain Reagents up to 6 when you roll Initiative with fewer, you can brew potions with the Utilize action, and you age one year for every ten. If it is destroyed, you can make another with Alchemist’s Supplies, 1,000+ GP of materials and 7 days of work.</p>
+		</description>
+		<sheet alt="Philosopher’s Stone">
+			<description>If you have fewer than 6 Reagents when you roll Initiative, regain up to 6. Brew potions with the Utilize action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Nuclear Bomb [Formula]" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_NUCLEAR_BOMB_FORMULA">
+		<description>
+			<p>You can build a Bomb around your Philosopher’s Stone, destroying the stone. You must use Explode. It deals 10d10 + 100 Force damage in a 1-mile-radius Sphere, and Evasion doesn’t help within 60 feet of the center.</p>
+		</description>
+		<sheet alt="Nuclear Bomb [Formula]">
+			<description>Destroy your Philosopher’s Stone to Explode for 10d10+100 Force damage in a 1-mile radius. No Evasion within 60 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Acid Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_ACID_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Acid damage, d8s. A target that is hit or fails its save has −3 AC until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Acid, d8s. Hit or failed save: −3 AC until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Bramble Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_BRAMBLE_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>No damage. Explode uses a Strength save and fills the area with brambles for 1 minute, making it Difficult Terrain. A target on the ground that is hit or fails has Speed 0. It can use an action to break free with a Strength (Athletics) check against your Alchemist save DC.</p>
+		</description>
+		<sheet>
+			<description>No damage. Explode: STR save; area is Difficult Terrain for 1 minute. Hit or failed save on the ground: Speed 0 until an action and Athletics check (DC {{alchemist:dc}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Concussion Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_CONCUSSION_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Thunder damage. Explode uses a Constitution save. A Huge or smaller target that is hit is pushed 10 feet from you; one that fails its save is pushed 10 feet from the center.</p>
+		</description>
+		<sheet>
+			<description>Thunder. Explode: CON save. Huge or smaller: pushed 10 ft. on a hit or failed save.</description>
+		</sheet>
+	</element>
+
+	<element name="Cryo Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_CRYO_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Cold damage, d8s. Explode uses a Constitution save. A target that is hit or fails has −3 to attack rolls until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Cold, d8s. Explode: CON save. Hit or failed save: −3 to attack rolls until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Fear Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_FEAR_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Psychic damage, d6s. Explode uses a Wisdom save. A target that is hit or fails is Frightened until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Psychic, d6s. Explode: WIS save. Hit or failed save: Frightened until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Holy Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_HOLY_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Radiant damage. The dice are d12s against Fiends and Undead.</p>
+		</description>
+		<sheet>
+			<description>Radiant. Dice are d12s against Fiends and Undead.</description>
+		</sheet>
+	</element>
+
+	<element name="Impact Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_IMPACT_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Force damage, d8s. Explode uses a Strength save. A Huge or smaller target that is hit or fails is knocked Prone.</p>
+		</description>
+		<sheet>
+			<description>Force, d8s. Explode: STR save. Huge or smaller: Prone on a hit or failed save.</description>
+		</sheet>
+	</element>
+
+	<element name="Incendiary Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_INCENDIARY_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Fire damage, d8s. Explode fills the area with flames until your next turn starts. A creature that enters or ends its turn there makes a Dexterity save or takes the Bomb’s damage dice as Fire damage.</p>
+		</description>
+		<sheet>
+			<description>Fire, d8s. Explode leaves flames until your next turn starts: DEX save on entering or ending a turn there, or take the Bomb’s dice again.</description>
+		</sheet>
+	</element>
+
+	<element name="Laughing Gas Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_LAUGHING_GAS_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Poison damage, d8s. Explode uses a Constitution save. A target that is hit or fails is Poisoned and can’t cast spells with Verbal components until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Poison, d8s. Explode: CON save. Hit or failed save: Poisoned, no Verbal spells until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Lightning Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_LIGHTNING_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Lightning damage. A target that is hit or fails its save can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Lightning. Hit or failed save: no Opportunity Attacks until the target’s next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Oil Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_OIL_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>No damage. The target, or each creature in the explosion, is coated in oil for 1 minute or until someone removes it with the Utilize action. The next time it takes Fire damage, you can treat rolls of 1–3 as 4s, which uses up the oil.</p>
+		</description>
+		<sheet>
+			<description>No damage. Coats targets in oil for 1 minute: on their next Fire damage, 1–3 on a die counts as 4.</description>
+		</sheet>
+	</element>
+
+	<element name="Paint Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_PAINT_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>No damage. A target that is hit or fails its save is painted until your next turn starts. It can’t benefit from being Invisible, and attacks against it have Advantage.</p>
+		</description>
+		<sheet>
+			<description>No damage. Hit or failed save: attacks against it have Advantage and it can’t benefit from Invisible until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Prismatic Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_PRISMATIC_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Roll for the damage type on a d6 (Acid, Cold, Fire, Lightning, Poison, Radiant) and for the save on another: 1–2 Dexterity, 3–4 Constitution, 5–6 Wisdom.</p>
+		</description>
+		<sheet>
+			<description>Roll d6 for type (Acid, Cold, Fire, Lightning, Poison, Radiant) and d6 for save (1–2 DEX, 3–4 CON, 5–6 WIS).</description>
+		</sheet>
+	</element>
+
+	<element name="Quiet Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_QUIET_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Bludgeoning damage. The blast is a dull thud heard within 10 feet, and smoke hides its light. When it drops a creature to 0 HP, you can leave it Unconscious at 1 HP until it regains HP or gets first aid (an action and a DC 10 Medicine check).</p>
+		</description>
+		<sheet>
+			<description>Bludgeoning. Heard only within 10 ft. Can knock out a creature instead of dropping it to 0 HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Seeking Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_SEEKING_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Your attack and the explosion ignore Half and Three-Quarters Cover.</p>
+		</description>
+		<sheet>
+			<description>Ignores Half and Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Smoke Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_SMOKE_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>No damage. Creates a Heavily Obscured Sphere of smoke with twice the explosion’s radius, for 1 minute or until strong wind clears it.</p>
+		</description>
+		<sheet>
+			<description>No damage. Heavily Obscured smoke in twice the radius for 1 minute.</description>
+		</sheet>
+	</element>
+
+	<element name="Teleportation Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_TELEPORTATION_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>No damage. You teleport to where the Bomb lands. This fails beyond 30 feet.</p>
+		</description>
+		<sheet>
+			<description>No damage. Teleport to the point of impact (within 30 ft.).</description>
+		</sheet>
+	</element>
+
+	<element name="Withering Bomb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_WITHERING_BOMB">
+		<supports>MHP Bomb Formula</supports>
+		<description>
+			<p>Necrotic damage, d8s. Explode uses a Constitution save. A target that is hit or fails has −3 to saves until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Necrotic, d8s. Explode: CON save. Hit or failed save: −3 to saves until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Alchemy of Alteration" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_ALCHEMY_OF_ALTERATION">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>You can have 2 more potions at a time. You have 4 extra Reagents that can only brew potions. Saves against these potions use your Alchemist save DC.</p>
+			<p class="indent">New potions (Reagents): level 5, Gaseous Form (2), Philter of Love (1), Mind Reading (1), Animal Friendship (1); level 9, Oil of Etherealness (3); level 13, Oil of Slipperiness (5).</p>
+		</description>
+		<sheet>
+			<description>+2 potions at a time and 4 extra Reagents for potions only. Brew Gaseous Form (2), Philter of Love, Mind Reading and Animal Friendship (1 each); from level 9 Oil of Etherealness (3); from 13 Oil of Slipperiness (5).</description>
+		</sheet>
+		<rules>
+			<stat name="alchemist potions:count" value="2" bonus="alteration" />
+		</rules>
+	</element>
+
+	<element name="Alchemy of Poison" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_ALCHEMY_OF_POISON">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>You can have 2 more potions at a time. You are proficient with the Poisoner’s Kit, and your Poison damage ignores Resistance. Saves against these poisons use your Alchemist save DC.</p>
+			<p class="indent">New poisons (Reagents): level 5, Carrion Crawler Mucus, Lolth’s Sting, Serpent Venom (2 each); level 9, Malice, Burnt Othur Fumes, Oil of Taggit (3 each); level 13, Wyvern Poison (4).</p>
+		</description>
+		<sheet>
+			<description>+2 potions at a time. Your Poison damage ignores Resistance. Brew Carrion Crawler Mucus, Lolth’s Sting, Serpent Venom (2 each); from level 9 Malice, Burnt Othur Fumes, Oil of Taggit (3); from 13 Wyvern Poison (4).</description>
+		</sheet>
+		<rules>
+			<stat name="alchemist potions:count" value="2" bonus="poison" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
+		</rules>
+	</element>
+
+	<element name="Alchemy of Restoration" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_ALCHEMY_OF_RESTORATION">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>You can have 2 more potions at a time. Healing, Greater Healing and Superior Healing potions you brew have two uses.</p>
+			<p class="indent">New potions (Reagents): level 5, Elixir of Health (2); level 9, Longevity (4); level 13, Vitality (4), Supreme Healing (6).</p>
+		</description>
+		<sheet>
+			<description>+2 potions at a time. Your healing potions (up to Superior) have two uses. Brew Elixir of Health (2); from level 9 Longevity (4); from 13 Vitality (4) and Supreme Healing (6).</description>
+		</sheet>
+		<rules>
+			<stat name="alchemist potions:count" value="2" bonus="restoration" />
+		</rules>
+	</element>
+
+	<element name="Arcane Studies" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_ARCANE_STUDIES">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>You learn two Wizard cantrips, and always have one level 1 and one level 2 Wizard spell prepared, using Intelligence. You can cast each once per Long Rest without a slot, or with slots. A Utilize action and Reagents equal to the spell’s level restore a use. You can swap one of the two spells for another of its level when you gain a level.</p>
+		</description>
+		<sheet>
+			<description>Cast your chosen level 1 and 2 spells once each per Long Rest without a slot (INT). Utilize action and Reagents equal to its level: restore a use.</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Arcane Studies)" supports="Wizard,0" number="2" />
+			<select type="Spell" name="Level 1 Spell (Arcane Studies)" supports="Wizard,1" />
+			<select type="Spell" name="Level 2 Spell (Arcane Studies)" supports="Wizard,2" />
+		</rules>
+	</element>
+
+	<element name="Combat Studies" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_COMBAT_STUDIES">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>You are proficient with Martial weapons and trained with Medium armor and Shields.</p>
+			<p class="indent"><b><i>Breacher.</i></b> As a Bonus Action, attack with a weapon that isn’t a Bomb and isn’t Heavy.</p>
+			<p class="indent"><b><i>Fire Brand.</i></b> When you hit with a Melee weapon, you can spend 1 Reagent to deal an extra 1d10 Fire damage.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Bonus Action: attack with a weapon that isn’t a Bomb or Heavy. On a Melee weapon hit, spend 1 Reagent for +1d10 Fire damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+		</rules>
+	</element>
+
+	<element name="Fundamental Alchemy" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_FUNDAMENTAL_ALCHEMY">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>For 1 Reagent, you can brew four vials of Acid, Alchemist’s Fire, Holy Water or Oil in any mix, counting as one potion. They use your Alchemist save DC and last until your next Long Rest.</p>
+			<p class="indent"><b><i>Quick Flask.</i></b> After priming a Bomb with the Attack action, you can throw one, or douse a space with Oil, as a Bonus Action.</p>
+			<p class="indent"><b><i>Potent Flasks.</i></b> Your Acid, Alchemist’s Fire (including its burning) and Holy Water deal one more damage die. Your burning Oil adds your Intelligence modifier.</p>
+		</description>
+		<sheet>
+			<description>1 Reagent: brew four vials of Acid, Alchemist’s Fire, Holy Water or Oil (counts as one potion). After priming a Bomb, throw one as a Bonus Action. They deal one more die; burning Oil adds {{intelligence:modifier}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Guided Explosives" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_GUIDED_EXPLOSIVES">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>You have +1 to attack rolls with Bombs, and their ranges double. When you miss with one, you can spend a Reagent to add 1d8 to the attack roll, which may make it hit.</p>
+		</description>
+		<sheet>
+			<description>+1 to attack rolls with Bombs (add by hand) and double range (60/180 ft.). After a miss, spend a Reagent to add 1d8 to the roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Homunculus" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_HOMUNCULUS">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>With 3 Reagents, 10+ GP of materials and 1 hour, possibly during a Short Rest, you create a homunculus. Making another destroys the first. It uses the Homunculus statistics from your Monster Manual, except that it has HP equal to five times your Alchemist level and is immune to your Bombs.</p>
+			<p class="indent">It acts just before or after you, but can’t attack on its turn. As a Bonus Action, have it attack with its Reaction, using your Intelligence modifier + Proficiency Bonus to hit.</p>
+			<p class="indent"><b><i>Elemental Infusion.</i></b> As a Magic action, spend 2 Reagents to infuse it for 1 hour with Acid, Cold, Fire, Lightning or Thunder: it resists that damage and deals an extra 2d8 of it.</p>
+		</description>
+		<sheet>
+			<description>{{homunculus:hp}} HP. Bonus Action: it attacks with its Reaction (+{{homunculus:attack}} to hit). Magic action and 2 Reagents: for 1 hour it resists one of Acid, Cold, Fire, Lightning or Thunder and deals +2d8 of it.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Homunculus" supports="MHP Homunculus" default="ID_MHP_CLS_COMPANION_HOMUNCULUS" />
+			<stat name="homunculus:hp" value="level:alchemist" />
+			<stat name="homunculus:hp" value="level:alchemist" />
+			<stat name="homunculus:hp" value="level:alchemist" />
+			<stat name="homunculus:hp" value="level:alchemist" />
+			<stat name="homunculus:hp" value="level:alchemist" />
+			<stat name="homunculus:attack" value="intelligence:modifier" bonus="ability" />
+			<stat name="homunculus:attack" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Necrobiology" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_NECROBIOLOGY">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p><b><i>Hemoreagent.</i></b> As a Bonus Action, spend Hit Point Dice to regain half as many Reagents (round down).</p>
+			<p class="indent"><b><i>Lazarus Bolt.</i></b> As a Magic action, revive a creature within 5 feet that died in the last minute. It has 1 HP and Temporary HP equal to twice your Alchemist level. This fails without a heart or vital organs, or after death from old age. Once per Long Rest, or spend 5 Reagents to use it again.</p>
+		</description>
+		<sheet>
+			<description>Bonus Action: spend Hit Point Dice to regain half as many Reagents. Magic action (1/Long Rest or 5 Reagents): revive a creature within 5 ft. dead up to 1 minute, with 1 HP and {{lazarus bolt:thp}} Temporary HP.</description>
+		</sheet>
+		<rules>
+			<stat name="lazarus bolt:thp" value="level:alchemist" />
+			<stat name="lazarus bolt:thp" value="level:alchemist" />
+		</rules>
+	</element>
+
+	<element name="Precision Explosives" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_PRECISION_EXPLOSIVES">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>Your Alchemist save DC increases by 1, or 2 from Alchemist level 11. When you use Explode, creatures you choose, up to your Intelligence modifier (minimum 1), succeed on their saves and take no damage.</p>
+		</description>
+		<sheet>
+			<description>When you use Explode, up to {{sculpt explosion:count}} chosen creatures are unharmed. Save DC bonus is included.</description>
+		</sheet>
+		<rules>
+			<stat name="alchemist:dc" value="1" bonus="precision" />
+			<stat name="alchemist:dc" value="2" bonus="precision" level="11" />
+			<stat name="sculpt explosion:count" value="1" bonus="base" />
+			<stat name="sculpt explosion:count" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Unconventional Explosives" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_UNCONVENTIONAL_EXPLOSIVES">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p>When you prime a Bomb, you can use a Bonus Action for one of these. Formulae still apply.</p>
+			<p class="indent"><b><i>Explosive Missile.</i></b> Launch it from a crossbow, using the crossbow’s range. You can’t use Explode.</p>
+			<p class="indent"><b><i>Fire Eater.</i></b> Drink it and spit out a 15-foot Cone, which replaces the explosion’s area. Reagents can expand it.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>When you prime a Bomb: launch it from a crossbow at the crossbow’s range (no Explode), or spit it as a 15-ft. Cone that Reagents can expand.</description>
+		</sheet>
+	</element>
+
+	<element name="Unconventional Potions" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_UNCONVENTIONAL_POTIONS">
+		<supports>MHP Discovery</supports>
+		<description>
+			<p><b><i>Potion Toss.</i></b> With the Utilize action, throw a potion to affect an ally within 30 feet as if they drank it.</p>
+			<p class="indent"><b><i>Reactionary Gulp.</i></b> Right after a creature you can see damages you, use a Reaction to drink a potion, even a healing potion when the damage drops you to 0 HP.</p>
+		</description>
+		<sheet>
+			<description>Utilize action: throw a potion to an ally within 30 ft. Reaction on taking damage from a creature you can see: drink a potion, even at 0 HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Homunculus (Alchemist)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOMUNCULUS">
+		<supports>MHP Homunculus</supports>
+		<description>
+			<p>An Alchemist’s creation (Class Update, p. 21). Check its Armor Class, Speed and attack against your Monster Manual.</p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">See your Monster Manual</set>
+			<set name="hp">Five times your Alchemist level</set>
+			<set name="speed">See your Monster Manual</set>
+			<set name="strength">4</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 10</set>
+			<set name="languages">Understands the languages you know</set>
+			<set name="challenge">0</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_HOMUNCULUS_BOMB_IMMUNITY</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_HOMUNCULUS_HOMUNCULUS_ATTACK</set>
+		</setters>
+		<rules>
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Bomb Immunity" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOMUNCULUS_BOMB_IMMUNITY">
+		<compendium display="false" />
+		<description>
+			<p>It succeeds on saves against your Bombs and takes no damage from them.</p>
+		</description>
+		<sheet>
+			<description>It succeeds on saves against your Bombs and takes no damage from them.</description>
+		</sheet>
+	</element>
+
+	<element name="Homunculus Attack" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_HOMUNCULUS_HOMUNCULUS_ATTACK">
+		<compendium display="false" />
+		<description>
+			<p>As a Reaction when you use a Bonus Action. To hit: your Intelligence modifier + Proficiency Bonus. Use the damage and effect in the Monster Manual.</p>
+		</description>
+		<sheet>
+			<description>As a Reaction when you use a Bonus Action. To hit: your Intelligence modifier + Proficiency Bonus. Use the damage and effect in the Monster Manual.</description>
+		</sheet>
+	</element>
+
+</elements>

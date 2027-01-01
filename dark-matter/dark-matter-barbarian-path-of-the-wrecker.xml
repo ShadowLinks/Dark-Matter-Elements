@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Wrecker</name>
+		<description>The Path of the Wrecker Barbarian subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-barbarian-path-of-the-wrecker.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-barbarian-path-of-the-wrecker.xml" />
+		</update>
+	</info>
+
+	<element name="Path of the Wrecker" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_BARBARIAN_PATH_OF_THE_WRECKER">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p>You trust muscle over machinery, and prove the point with your fists. (p. 91)</p>
+			<p class="flavor">Smash machines with your rage</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_DECONSTRUCTOR" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_LUDDITE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_PERCUSSIVE_MAINTENANCE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_DISARM_FOE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_STEEL_SHREDDER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_DECONSTRUCTOR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_LUDDITE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_PERCUSSIVE_MAINTENANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_DISARM_FOE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_STEEL_SHREDDER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Deconstructor" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_DECONSTRUCTOR">
+		<description>
+			<p>While raging, your melee weapon attacks and Unarmed Strikes add double your Rage Damage bonus against Constructs, and always score a Critical Hit when they hit an object.</p>
+		</description>
+		<sheet alt="Deconstructor">
+			<description>While raging, melee hits add {{wrecker:construct damage}} Rage Damage against Constructs, and hits on objects are Critical Hits.</description>
+		</sheet>
+		<rules>
+			<stat name="wrecker:construct damage" value="barbarian rage:damage" />
+			<stat name="wrecker:construct damage" value="barbarian rage:damage" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Luddite" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_LUDDITE">
+		<description>
+			<p>While raging, you have Advantage on saves against Magical Technology.</p>
+		</description>
+		<sheet alt="Luddite">
+			<description>Advantage on saves against Magical Technology while raging.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Percussive Maintenance" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_PERCUSSIVE_MAINTENANCE">
+		<description>
+			<p>You can hack a device by hitting it, rolling Strength (Athletics) instead of Intelligence (Data) and needing no Interface Rig. On a success, you perform one operation as if you had full access. Either way, the machine, or a part of it chosen by the GM, breaks and needs repair.</p>
+		</description>
+		<sheet alt="Percussive Maintenance">
+			<description>Hack a device with Strength (Athletics) and no Interface Rig. Success performs one operation. Either way, the machine then breaks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Disarm Foe" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_DISARM_FOE">
+		<description>
+			<p>When a melee attack drops an enemy to 0 HP, you can tear off a limb, then use a Bonus Action to move up to your Speed and attack with it. The limb is a Martial Melee weapon: 1d8 Bludgeoning, Versatile (1d10), Sap mastery.</p>
+			<p class="indent">You can use an action on a Bloodied Construct or Undead within 5 feet, Large or smaller. It makes a Strength save (DC 8 + Strength modifier + Proficiency Bonus) or loses a limb, and can’t attack or make checks with it; the GM may add penalties. Each creature can lose only one limb this way.</p>
+		</description>
+		<sheet alt="Disarm Foe">
+			<description>Drop an enemy with a melee attack to take a limb (1d8 Bludgeoning, Versatile 1d10, Sap), then Bonus Action: move and attack with it. Action: a Bloodied Construct or Undead within 5 ft. (Large or smaller) makes a STR save (DC {{wrecker:dc}}) or loses a limb.</description>
+		</sheet>
+		<rules>
+			<stat name="wrecker:dc" value="8" bonus="base" />
+			<stat name="wrecker:dc" value="strength:modifier" bonus="ability" />
+			<stat name="wrecker:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Steel Shredder" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_WRECKER_STEEL_SHREDDER">
+		<description>
+			<p>While raging, when you hit a creature with a melee weapon or Unarmed Strike, choose one:</p>
+			<p class="indent"><b><i>Crush Armor.</i></b> It has −3 AC until the end of your next turn. This doesn’t stack.</p>
+			<p class="indent"><b><i>Smash Tech.</i></b> One piece of Magical Technology it wears or carries is disabled for 1 minute, or until a creature in reach reboots it with the Utilize action.</p>
+		</description>
+		<sheet alt="Steel Shredder">
+			<description>While raging, on a melee hit choose: −3 AC until the end of your next turn (doesn’t stack), or disable one piece of its Magical Technology for 1 minute.</description>
+		</sheet>
+	</element>
+
+</elements>

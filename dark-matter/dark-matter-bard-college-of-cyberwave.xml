@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Cyberwave</name>
+		<description>The College of Cyberwave Bard subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-bard-college-of-cyberwave.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-bard-college-of-cyberwave.xml" />
+		</update>
+	</info>
+
+	<element name="College of Cyberwave" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_BARD_COLLEGE_OF_CYBERWAVE">
+		<supports>Bard Subclass</supports>
+		<description>
+			<p>You build and play an instrument that is half blaster, half synthesizer. (p. 92)</p>
+			<p class="flavor">Rock out with a blaster-synthesizer</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_ETHERADIO_TRANSMISSIONS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_WAVE_SYNTH" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_MODULATION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_POLYPHONIC_ECHO" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_ETHERADIO_TRANSMISSIONS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_WAVE_SYNTH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_MODULATION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_POLYPHONIC_ECHO" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Etheradio Transmissions" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_ETHERADIO_TRANSMISSIONS">
+		<description>
+			<p>As a Magic action, send a message of up to 25 words to someone you know who carries a Comms Set on your plane. They can reply at once. Once per Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Etheradio Transmissions">
+			<description>Send up to 25 words to someone you know who carries a Comms Set on your plane. They can reply at once.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Wave Synth" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_WAVE_SYNTH">
+		<description>
+			<p>You build a Musical Instrument that is also a blaster, usable only by Cyberwave Bards. It is a Simple Ranged weapon: range 80/320 feet, Firearm, Two-Handed, dealing two rolls of your Bardic Inspiration die in Thunder damage. You can use its Push mastery property without a Weapon Mastery choice.</p>
+			<p class="indent">Once per turn when you hit with it, you can spend a use of Bardic Inspiration to add the die + your Charisma modifier (minimum 1) to the damage. On a 1 or 2, the use isn’t spent.</p>
+			<p class="indent">Add the Wave Synth from the equipment list; its entry shows starting damage.</p>
+		</description>
+		<sheet alt="Wave Synth">
+			<description>Deals 2d{{bardic-inspiration:dice}} Thunder damage (80/320 ft., Push). 1/Turn on a hit: spend Bardic Inspiration to add 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} damage; a 1 or 2 doesn’t spend the use.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WAVE_SYNTH" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Modulation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_MODULATION">
+		<description>
+			<p>At the start of each of your turns, you can pick one module for your Wave Synth.</p>
+			<p class="indent"><b><i>Cone Resonator.</i></b> As a Magic action, make a separate ranged attack against each creature you choose in a 15-foot Cone.</p>
+			<p class="indent"><b><i>Direct Amplifier.</i></b> Hits deal an extra Bardic Inspiration die of damage without spending one.</p>
+			<p class="indent"><b><i>Harmonic Reverb.</i></b> You can swap its mastery property for Sap or Vex on an attack.</p>
+		</description>
+		<sheet alt="Modulation">
+			<description>At the start of your turn choose: Cone Resonator (Magic action: attack each chosen creature in a 15-ft. Cone), Direct Amplifier (+1d{{bardic-inspiration:dice}} damage on hits) or Harmonic Reverb (use Sap or Vex instead of Push).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Polyphonic Echo" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CYBERWAVE_POLYPHONIC_ECHO">
+		<description>
+			<p>Once on each of your turns when you miss with your Wave Synth, you can attack with it again as part of the same action.</p>
+			<p class="indent">When a Wave Synth damage die shows its highest number, add another Bardic Inspiration die, and keep going while you roll the highest. You can add up to your Charisma modifier in dice (minimum 1).</p>
+		</description>
+		<sheet alt="Polyphonic Echo">
+			<description>1/Turn: attack again after a miss with the Wave Synth. Each damage die showing its maximum adds 1d{{bardic-inspiration:dice}}, up to {{charisma:modifier}} extra dice (minimum 1).</description>
+		</sheet>
+	</element>
+
+</elements>

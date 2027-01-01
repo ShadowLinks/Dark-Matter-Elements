@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Configuration</name>
+		<description>The Circle of Configuration Druid subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-druid-circle-of-configuration.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-druid-circle-of-configuration.xml" />
+		</update>
+	</info>
+
+	<element name="Circle of Configuration" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_DRUID_CIRCLE_OF_CONFIGURATION">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p>You have left nature behind for the tireless forms of machines. (p. 101)</p>
+			<p class="flavor">Shape-shift into an adaptable machine</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_MACHINE_CODE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_CIRCLE_OF_CONFIGURATION_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_CONSTRUCT_FORM" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_SPEAKER_OF_STEEL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_PRISMATIC_MODULE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_MECHA_CONFIGURATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_MACHINE_CODE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_CIRCLE_OF_CONFIGURATION_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_CONSTRUCT_FORM" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_SPEAKER_OF_STEEL" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_PRISMATIC_MODULE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_MECHA_CONFIGURATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Machine Code" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_MACHINE_CODE">
+		<description>
+			<p>You know Machine Code, and through it the <i>Technomancy</i> cantrip.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Language" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" spellcasting="Druid" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of Configuration Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_CIRCLE_OF_CONFIGURATION_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Druid levels.</i></b> 3: <i>Circuit Breaker, Technical Difficulties</i>; 5: <i>Greater Mending</i>; 7: <i>Electromagical Pulse</i>; 9: <i>Simulation</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GREATER_MENDING" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SIMULATION" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Construct Form" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_CONSTRUCT_FORM">
+		<description>
+			<p>Wild Shape can turn you into a Construct Form, which doesn’t count against your known forms. You gain Temporary HP equal to three times your Druid level, and choose a configuration: Juggernaut, Mobile or Turret. You can switch as a Bonus Action.</p>
+			<p class="indent"><b><i>Statistics.</i></b> Medium Construct; AC 15 (18 Juggernaut); Speed 30 ft. (Mobile: 50 ft., Climb 50 ft., Swim 50 ft.); Str 16, Dex 16, Con 14, Int 6, Wis 10, Cha 3; Thermalsight 60 ft.</p>
+			<p class="indent"><b><i>Attacks.</i></b> Use your spell attack modifier. Slam: 1d8 + Wisdom modifier Bludgeoning. Photon Cannon (Turret): range 60/240 ft., 2d6 + Wisdom modifier Radiant. It makes two attacks at Druid level 5, three at 11 and four at 17.</p>
+			<p class="indent"><b><i>Druid level 10.</i></b> Mobile: Evasion on Dexterity saves. Juggernaut: the same for Constitution saves. Turret: Advantage on saves against conditions.</p>
+			<p class="indent"><b><i>Druid level 14.</i></b> Mobile: Fly 50 ft. Juggernaut: Resistance to Bludgeoning, Piercing and Slashing damage. Turret: Advantage on ranged attacks.</p>
+		</description>
+		<sheet usage="Wild Shape" alt="Construct Form">
+			<description>Gain {{construct form:thp}} Temporary HP. AC 15 (Juggernaut 18); Mobile: Speed, Climb and Swim 50 ft. {{construct form:attacks}} attack(s), +{{construct form:attack}} to hit: Slam 1d8+{{wisdom:modifier}} Bludgeoning; Photon Cannon (Turret, 60/240 ft.) 2d6+{{wisdom:modifier}} Radiant. Bonus Action: switch configuration.</description>
+		</sheet>
+		<rules>
+			<stat name="construct form:attack" value="wisdom:modifier" bonus="ability" />
+			<stat name="construct form:attack" value="proficiency" bonus="proficiency" />
+			<stat name="construct form:thp" value="level:druid" />
+			<stat name="construct form:thp" value="level:druid" />
+			<stat name="construct form:thp" value="level:druid" />
+			<stat name="construct form:attacks" value="1" level="3" bonus="base" />
+			<stat name="construct form:attacks" value="2" level="5" bonus="base" />
+			<stat name="construct form:attacks" value="3" level="11" bonus="base" />
+			<stat name="construct form:attacks" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Speaker of Steel" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_SPEAKER_OF_STEEL">
+		<description>
+			<p>When you fail an Intelligence (Data or Technology) check or a check to interact with a Construct, you can spend a use of Wild Shape to roll again, adding your Druid level. The second roll stands.</p>
+		</description>
+		<sheet usage="Wild Shape" alt="Speaker of Steel">
+			<description>Reroll a failed Data or Technology check, or a check to interact with a Construct, adding {{level:druid}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Prismatic Module" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_PRISMATIC_MODULE">
+		<description>
+			<p>When you use Wild Shape to shape-shift, choose Acid, Cold, Fire, Lightning, Poison or Thunder. You have Resistance to that damage while shape-shifted.</p>
+		</description>
+		<sheet alt="Prismatic Module">
+			<description>While shape-shifted, you have Resistance to your choice of Acid, Cold, Fire, Lightning, Poison or Thunder damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Mecha Configuration" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_CONFIGURATION_MECHA_CONFIGURATION">
+		<description>
+			<p>When you assume the Juggernaut configuration, you can become a Mecha for 10 minutes or until you end it. Once per Long Rest, or spend a level 5+ slot to use it again.</p>
+			<p class="indent">You are at least Large, have Advantage on Strength checks and saves, deal +1d6 Force damage with melee hits, and have the traits and actions of all three configurations.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Mecha Configuration">
+			<description>As a Juggernaut, become a Mecha for 10 minutes: Large, Advantage on STR checks and saves, +1d6 Force on melee hits, and all three configurations at once. Restore it with a level 5+ slot.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cyber Ninja</name>
+		<description>The Cyber Ninja Rogue subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-rogue-cyber-ninja.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-rogue-cyber-ninja.xml" />
+		</update>
+	</info>
+
+	<element name="Cyber Ninja" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_ROGUE_CYBER_NINJA">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p>High technology has honed your agility and precision to their limit. (p. 119)</p>
+			<p class="flavor">Wield your Cyber Katana with supernatural speed</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_CYBER_KATANA" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_NINJA_AGILITY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_ULTRA_SLASH" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_COVERT_TECHNIQUES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_OMNI_SLASH" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_CYBER_KATANA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_NINJA_AGILITY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_ULTRA_SLASH" level="9" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_COVERT_TECHNIQUES" level="13" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_OMNI_SLASH" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cyber Katana" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_CYBER_KATANA">
+		<description>
+			<p>You have a Cyber Katana: a Martial Melee weapon with Finesse and Versatile (1d10), dealing 1d8 Slashing or Lightning damage. You can use its Vex mastery property without a Weapon Mastery choice. Add it from the equipment list.</p>
+			<p class="indent">You have +1 to attack and damage rolls with it, +2 from Rogue level 9 and +3 from 17. You can rebuild a lost one with 100 CR and 8 hours, which can be during a Long Rest.</p>
+		</description>
+		<sheet alt="Cyber Katana">
+			<description>+{{cyber katana:bonus}} to attack and damage rolls with it. It deals Slashing or Lightning damage, and you can use its Vex mastery.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CYBER_KATANA" />
+			<stat name="cyber katana:bonus" value="1" level="3" bonus="base" />
+			<stat name="cyber katana:bonus" value="2" level="9" bonus="base" />
+			<stat name="cyber katana:bonus" value="3" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Ninja Agility" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_NINJA_AGILITY">
+		<description>
+			<p>As a Bonus Action, take the Dodge action, or Flash Step: move up to 30 feet in a straight line without provoking Opportunity Attacks. Uses equal your Dexterity modifier (minimum 1), regained on a Short or Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{ninja agility:usage}}/Short Rest" alt="Ninja Agility">
+			<description>Take the Dodge action, or move 30 ft. in a straight line without provoking Opportunity Attacks.</description>
+		</sheet>
+		<rules>
+			<stat name="ninja agility:usage" value="1" bonus="base" />
+			<stat name="ninja agility:usage" value="dexterity:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Ultra Slash" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_ULTRA_SLASH">
+		<description>
+			<p>Once on each of your turns with the Attack action, replace a Cyber Katana attack with a huge slash at up to three creatures you can see within 10 feet. Each makes a Dexterity save (DC 8 + Dexterity modifier + Proficiency Bonus), taking the katana’s damage plus half your Sneak Attack dice (round up) as Slashing or Lightning damage, or half on a success.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Ultra Slash">
+			<description>Replace a Cyber Katana attack: up to three creatures within 10 ft. make a DEX save (DC {{ultra slash:dc}}), taking katana damage + {{half sneak attack:dice}}d6 Slashing or Lightning, or half on a success.</description>
+		</sheet>
+		<rules>
+			<stat name="half sneak attack:dice" value="1" level="1" bonus="base" />
+			<stat name="half sneak attack:dice" value="2" level="5" bonus="base" />
+			<stat name="half sneak attack:dice" value="3" level="9" bonus="base" />
+			<stat name="half sneak attack:dice" value="4" level="13" bonus="base" />
+			<stat name="half sneak attack:dice" value="5" level="17" bonus="base" />
+			<stat name="ultra slash:dc" value="8" bonus="base" />
+			<stat name="ultra slash:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="ultra slash:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 13: Covert Techniques" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_COVERT_TECHNIQUES">
+		<description>
+			<p>These each spend a use of Ninja Agility.</p>
+			<p class="indent"><b><i>Cloaking Device.</i></b> As a Bonus Action, become Invisible until your next turn starts, or until you attack, deal damage or force a save.</p>
+			<p class="indent"><b><i>Uncanny Deflection.</i></b> When you use Uncanny Dodge while holding your katana, add 1d10 to your AC against that attack. If a ranged attack then misses, you can send it at a creature you can see within 60 feet, dealing damage of its type equal to half your Sneak Attack dice (round up).</p>
+		</description>
+		<sheet usage="Ninja Agility" alt="Covert Techniques">
+			<description>Cloaking Device (Bonus Action): Invisible until your next turn or you attack, deal damage or force a save. Uncanny Deflection: with Uncanny Dodge, +1d10 AC; a ranged attack that then misses deals {{half sneak attack:dice}}d6 to a creature within 60 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Omni Slash" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_CYBER_NINJA_OMNI_SLASH">
+		<description>
+			<p>When you use Ultra Slash, you can target up to six creatures within 30 feet and add all your Sneak Attack dice. Once per Short or Long Rest.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Omni Slash">
+			<description>Ultra Slash hits up to six creatures within 30 ft. with all your Sneak Attack dice ({{sneak-attack:count}}d6).</description>
+		</sheet>
+	</element>
+
+</elements>

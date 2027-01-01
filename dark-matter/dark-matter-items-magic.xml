@@ -1,0 +1,2026 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Magic Items</name>
+		<description>Magic items, blaster mods, artifacts and Construct grafts.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-items-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-magic.xml" />
+		</update>
+	</info>
+
+	<element name="Construct Grafts" type="Rule" source="Dark Matter" id="ID_MHP_DM_RULE_CONSTRUCT_GRAFTS">
+		<description>
+			<p>Grafts are magic items built into your body. Each takes one body slot (Arms, External, Head, Internal or Legs), and you can have one graft per slot.</p>
+			<p class="indent"><b><i>First graft in a slot.</i></b> This is surgery: 1 hour, possibly during a Short Rest, with a Healer’s Kit, a knife and someone else to do it. You lose half your Hit Points and all your Hit Point Dice. Later grafts in that slot avoid this and take 10 minutes.</p>
+			<p class="indent"><b><i>Permanent.</i></b> A graft stays until another replaces it. Grafts with built-in weapons also come as +1 (+550 CR), +2 (+5,500 CR) and +3 (+55,000 CR) (p. 175).</p>
+		</description>
+	</element>
+
+	<element name="Additional Arms (Arms Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ADDITIONAL_ARMS">
+		<description>
+			<p><b>Construct graft: Arms slot.</b> A second pair of arms can hold weapons and Shields, perform Somatic components and take part in other actions. They give you no extra actions or graft slots.</p>
+			<p class="indent">Not normally for sale. (p. 177)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">8000</set>
+		</setters>
+	</element>
+
+	<element name="Ancestral Laser Sword" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ANCESTRAL_LASER_SWORD">
+		<description>
+			<p>When you roll a 1 on an attack roll with this blade, you can reroll it and must use the new roll. From character level 5 you have +1 to attack and damage rolls with it, +2 from level 11 and +3 from level 17.</p>
+			<p class="indent">It also has one property, chosen or rolled by the GM: Blindsight 20 feet; Communion (10 minutes: gain proficiency, or Expertise, in Arcana, Data, History, Investigation, Nature, Religion or Technology until you choose another); Covert (when a Perception check finds you hidden, use a Reaction to Hide again, once per dawn); +10 feet Speed; Returning (Thrown 40/120, and a Bonus Action recalls it from 60 feet); or Telepathy 60 feet.</p>
+			<p class="indent">Not normally for sale. (p. 177)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Laser Sword or Laser Greatsword">Weapon</set>
+			<set name="weapon">Laser Sword||Laser Greatsword</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="name-format">Ancestral {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Android Skin (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ANDROID_SKIN">
+		<description>
+			<p><b>Construct graft: External slot.</b> You are indistinguishable from a human, and your other grafts are hidden. Each skin copies a particular person. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">450</set>
+		</setters>
+	</element>
+
+	<element name="Ankh of Ra" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ANKH_OF_RA">
+		<description>
+			<p>If you drop to 0 HP while wearing it, roll 4d10 and change your HP to that number. It then becomes nonmagical.</p>
+			<p class="indent"><b><i>Set.</i></b> With the Heretical Sunstaff of Ra and Solar Wings of Ra, all count as one attuned item. With at least one of them, the ankh recharges at dawn instead. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Carbine, +1" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ARCANE_CARBINE_1">
+		<description>
+			<p>This blaster can be your Spellcasting Focus. You have +1 to attack and damage rolls with it, and, while holding it, to your spell attack rolls and spell save DCs. The price is added to the weapon’s. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Antimatter Carbine or Standard Carbine">Weapon</set>
+			<set name="weapon">Antimatter Carbine||Standard Carbine</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">2500</set>
+			<set name="name-format">Arcane {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Carbine, +2" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ARCANE_CARBINE_2">
+		<description>
+			<p>This blaster can be your Spellcasting Focus. You have +2 to attack and damage rolls with it, and, while holding it, to your spell attack rolls and spell save DCs. The price is added to the weapon’s.</p>
+			<p class="indent">Not normally for sale. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Antimatter Carbine or Standard Carbine">Weapon</set>
+			<set name="weapon">Antimatter Carbine||Standard Carbine</set>
+			<set name="enhancement">2</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">25000</set>
+			<set name="name-format">Arcane {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Carbine, +3" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ARCANE_CARBINE_3">
+		<description>
+			<p>This blaster can be your Spellcasting Focus. You have +3 to attack and damage rolls with it, and, while holding it, to your spell attack rolls and spell save DCs. The price is added to the weapon’s.</p>
+			<p class="indent">Not normally for sale. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Antimatter Carbine or Standard Carbine">Weapon</set>
+			<set name="weapon">Antimatter Carbine||Standard Carbine</set>
+			<set name="enhancement">3</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">100000</set>
+			<set name="name-format">Arcane {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Resonator (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ARCANE_RESONATOR">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> You can attune to up to four magic items.</p>
+			<p class="indent">Not normally for sale. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">5500</set>
+		</setters>
+		<rules>
+			<stat name="attunement:max" value="4" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Arcane Terminal" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ARCANE_TERMINAL">
+		<description>
+			<p>A computer with any amount of storage. Authorized users search its data, and that of connected terminals, with the Utilize action. With an antenna, Datapads can connect within 1 mile. It can also run ships, doors and Constructs. Hacking it takes a DC 15 Intelligence (Data) check, or higher for secure systems. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">3000</set>
+			<set name="weight" lb="500">500 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Warhead" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ARCANE_WARHEAD">
+		<description>
+			<p>With its command code and key, you can arm it in 1 minute to explode on impact (at 0 HP) or after 1 minute, 10 minutes or 1 hour. It has AC 18, 100 HP and Immunity to Poison and Psychic damage.</p>
+			<p class="indent">Everything within 10 miles takes 10d10 + 200 Mega Radiant damage. Creatures from there out to 100 miles make a DC 20 Dexterity save, taking 10d10 + 50 Radiant damage or half on a success. This ignores Resistance and Immunity, and Poisons for 24 hours. The center becomes a Dead Magic Zone.</p>
+			<p class="indent">Not normally for sale. (p. 178)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="weight" lb="4000">4000 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Attractor Mine" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ATTRACTOR_MINE">
+		<description>
+			<p>Replace one attack to throw it to a space you can see within 30 feet, where it sticks. A creature other than you that enters or starts its turn in the 5-foot Cube on top of it makes a DC 13 Strength save or has Speed 0 until its next turn starts. It burns out after 10 minutes. (p. 179)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">50</set>
+		</setters>
+	</element>
+
+	<element name="Axe of the Mother Tree" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_AXE_OF_THE_MOTHER_TREE">
+		<description>
+			<p>When you score a Critical Hit, you regain HP equal to the Slashing damage dealt. From character level 5 you have +1 to attack and damage rolls with it, +2 from level 11 and +3 from level 17.</p>
+			<p class="indent">Not normally for sale. (p. 179)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Battleaxe or Greataxe">Weapon</set>
+			<set name="weapon">Battleaxe||Greataxe</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="name-format">{{parent}} of the Mother Tree</set>
+		</setters>
+	</element>
+
+	<element name="B.E.G." type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_B_E_G">
+		<description>
+			<p>The “Big Effing Gun.” As a Magic action, pick a point you can see within 120 feet. Creatures in a 30-foot-radius Sphere make a DC 18 Dexterity save, taking 10d10 + 50 Radiant damage or half on a success. Once per dawn.</p>
+			<p class="indent">Not normally for sale. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">100000</set>
+		</setters>
+	</element>
+
+	<element name="Black Box (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLACK_BOX">
+		<description>
+			<p><b>Construct graft: Head slot.</b> You perfectly recall everything you see or hear while it is installed. It survives almost anything. After your death, a DC 15 Intelligence (Technology) check recovers the memories, but failing it, or installing it in someone else, ruins them. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">500</set>
+		</setters>
+	</element>
+
+	<element name="Blaster for Dummies" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_FOR_DUMMIES">
+		<description>
+			<p>You are proficient with this blaster and can use its mastery property, without using a Weapon Mastery choice. It has 3 charges, regained at dawn: spend one after a miss to add +5 to the attack roll. A built-in AI praises your hits and mocks your misses. The price is added to the weapon’s. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Martial Blaster">Weapon</set>
+			<set name="weapon">Antimatter Carbine||Blitz Cannon||Concussion Rifle||Dueling Laser||Magnus||Plasma Launcher||REC Gun||Repeater||Swarm Pistol</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">650</set>
+			<set name="name-format">{{parent}} for Dummies</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Aimbot)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_AIMBOT">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. It has 5 charges and regains 1d4 + 1 at dawn. Spend one to treat an attack roll as a 10 on the die instead of rolling. With Advantage or Disadvantage, it replaces only one die. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">2000</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Antimatter Battery)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ANTIMATTER_BATTERY">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. The blaster deals Necrotic damage instead of its normal type and lowers the target’s Hit Point maximum by the same amount. A creature reduced to a maximum of 0 dies. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Beam Module)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_BEAM_MODULE">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. You can turn a ranged attack into a 5-foot-wide Line as long as the normal range. Creatures in it make a DC 15 Dexterity save, taking the weapon’s damage + 2d6 Radiant, or half on a success. The blaster can’t attack again until the end of your next turn. Once per dawn. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">850</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Dragonfire Break)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_DRAGONFIRE_BREAK">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. The blaster deals Fire damage instead of its normal type, and an extra 1d6 Fire damage on a hit. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">5000</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Electrocoil)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ELECTROCOIL">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. The blaster deals Lightning damage instead of its normal type. You can use the Jolt mastery property with it, without a Weapon Mastery choice, in place of its own. (p. 180)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">2500</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Enchanted Battery +1)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_1">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. You have +1 to ranged attack and damage rolls with the blaster. This doesn’t add to another such bonus. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Blaster">Weapon</set>
+			<set name="weapon">Antimatter Pistol||Avia-Ra Sunstaff||Bolt Caster||Ion Cannon||Phaser||Standard Carbine||Antimatter Carbine||Blitz Cannon||Concussion Rifle||Dueling Laser||Magnus||Plasma Launcher||REC Gun||Repeater||Swarm Pistol</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">550</set>
+			<set name="name-format">{{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Enchanted Battery +2)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_2">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. You have +2 to ranged attack and damage rolls with the blaster. This doesn’t add to another such bonus. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Blaster">Weapon</set>
+			<set name="weapon">Antimatter Pistol||Avia-Ra Sunstaff||Bolt Caster||Ion Cannon||Phaser||Standard Carbine||Antimatter Carbine||Blitz Cannon||Concussion Rifle||Dueling Laser||Magnus||Plasma Launcher||REC Gun||Repeater||Swarm Pistol</set>
+			<set name="enhancement">2</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">5500</set>
+			<set name="name-format">{{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Enchanted Battery +3)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_3">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. You have +3 to ranged attack and damage rolls with the blaster. This doesn’t add to another such bonus.</p>
+			<p class="indent">Not normally for sale. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Blaster">Weapon</set>
+			<set name="weapon">Antimatter Pistol||Avia-Ra Sunstaff||Bolt Caster||Ion Cannon||Phaser||Standard Carbine||Antimatter Carbine||Blitz Cannon||Concussion Rifle||Dueling Laser||Magnus||Plasma Launcher||REC Gun||Repeater||Swarm Pistol</set>
+			<set name="enhancement">3</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">55000</set>
+			<set name="name-format">{{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Extended Barrel)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_EXTENDED_BARREL">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. The blaster’s normal and long ranges double. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Magnetic Mount)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_MAGNETIC_MOUNT">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. As a Bonus Action, pull the blaster to your open hand from up to 60 feet if nobody is carrying it. You can’t be disarmed of it unless Incapacitated. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">75</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Overcharge Module)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_OVERCHARGE_MODULE">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. You can overcharge a ranged attack to deal an extra 6d6 damage on a hit. The blaster can’t attack again until the end of your next turn. Once per dawn. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Reinforced Frame)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_REINFORCED_FRAME">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. You can use the Bludgeon mastery property with the blaster, without a Weapon Mastery choice, in place of its own. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Ricochet Barrel)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_RICOCHET_BARREL">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. Your attacks ignore Half and Three-Quarters Cover if there is a surface to bounce the shot off. You can target a creature in Total Cover with Disadvantage, but must guess its location. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">550</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Scope)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_SCOPE">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. Long range doesn’t give Disadvantage, but attacks within normal range have it. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Silencer)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_SILENCER">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. Shots can be heard only within 10 feet and leave no visible streak, just a flash on impact. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Mod (Thermal Sights)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_THERMAL_SIGHTS">
+		<description>
+			<p><b>Blaster Mod.</b> Install or remove it with the Utilize action; a blaster holds up to three. While attacking, you have Thermalsight out to the normal range, in a narrow tunnel. Checks relying on it have Disadvantage. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Blaster Prototype" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BLASTER_PROTOTYPE">
+		<description>
+			<p>The first blaster ever made, powered by the soul of Vantha Glimwrought. You have +3 to attack and damage rolls with it. You can replace an attack roll of 9 or lower on the d20 with a 10, though Vantha may refuse, or make it a 1, if she objects to the target.</p>
+			<p class="indent">As a Magic action once per dawn, change its mastery property to that of any blaster; you can use it without a Weapon Mastery choice. The blaster can cast <i>Technomancy</i>.</p>
+			<p class="indent"><b><i>Sentience.</i></b> Chaotic Neutral; Int 16, Wis 10, Cha 15; hearing and Darkvision 120 feet. She speaks Common, Dwarven and Machine Code, and telepathically with you. She is upbeat, craves travel and company, and won’t fire on a Humanoid she thinks innocent. Overloading it from a Class 7 or 8 engine during a void jump destroys it.</p>
+			<p class="indent">Not normally for sale. (p. 181)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Repeater">Weapon</set>
+			<set name="weapon">Repeater</set>
+			<set name="enhancement">3</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="name-format">Blaster Prototype</set>
+		</setters>
+	</element>
+
+	<element name="Bottled Lightning" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BOTTLED_LIGHTNING">
+		<description>
+			<p>It sheds Bright Light for 10 feet and Dim Light for 10 more. Replace one attack to throw it at a target you can see within 20 feet. The target makes a Dexterity save (DC 8 + Dexterity modifier + Proficiency Bonus) or takes 2d8 Lightning damage and can’t make Opportunity Attacks until its next turn starts. (p. 182)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Bounty Hunter’s Carbine" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BOUNTY_HUNTERS_CARBINE">
+		<description>
+			<p>You have +1 to attack and damage rolls with it. When you hit a creature, you can mark it for 24 hours; the blaster then beeps to show its direction and distance on your plane. You can have one mark at a time. You can knock a creature out instead of dropping it to 0 HP.</p>
+			<p class="indent"><b><i>Set.</i></b> With the Bounty Hunter’s Vest, a Critical Hit or a hit that beats the target’s AC by 5+ forces a DC 15 Strength save, or it drops an object of your choice. (p. 182)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Standard Carbine">Weapon</set>
+			<set name="weapon">Standard Carbine</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="name-format">Bounty Hunter’s Carbine</set>
+		</setters>
+	</element>
+
+	<element name="Bounty Hunter’s Vest" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BOUNTY_HUNTERS_VEST">
+		<description>
+			<p>Its holsters hide two blasters and a Melee weapon in extradimensional space. You can draw them at any time, even outside your turn, without a Reaction.</p>
+			<p class="indent"><b><i>Set.</i></b> With the Bounty Hunter’s Carbine, you can treat an Initiative roll as 10 or as your character level + Dexterity modifier, whichever is higher. (p. 183)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Studded Leather Armor">Armor</set>
+			<set name="armor">Studded Leather||Tactical Nanofiber Vest</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="name-format">Bounty Hunter’s Vest</set>
+		</setters>
+	</element>
+
+	<element name="Brass Repeater" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_BRASS_REPEATER">
+		<description>
+			<p>When two or more damage dice show the same number, you can add your Dexterity modifier to the damage. From character level 5 you have +1 to attack and damage rolls with it, +2 from level 11 and +3 from level 17.</p>
+			<p class="indent">Not normally for sale. (p. 183)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Repeater">Weapon</set>
+			<set name="weapon">Repeater</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="name-format">Brass Repeater</set>
+		</setters>
+	</element>
+
+	<element name="Cantrip Module (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CANTRIP_MODULE">
+		<description>
+			<p><b>Construct graft: Head slot.</b> You know one Cleric, Druid or Wizard cantrip, set when the module is made. Choose its ability (Intelligence, Wisdom or Charisma) when you install it. (p. 183)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">250</set>
+		</setters>
+	</element>
+
+	<element name="Climbing Apparatus (Legs Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CLIMBING_APPARATUS">
+		<description>
+			<p><b>Construct graft: Legs slot.</b> You can move on walls and ceilings, with a Climb Speed equal to your Speed. (p. 183)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">800</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Clockwork Wings (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CLOCKWORK_WINGS">
+		<description>
+			<p><b>Construct graft: External slot.</b> Folding wings give you a Fly Speed equal to your Speed. Deploy or retract them as a Bonus Action, or deploy them as a Reaction when you fall.</p>
+			<p class="indent">Not normally for sale. (p. 183)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Concentration Module (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CONCENTRATION_MODULE">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> Use Intelligence, Wisdom or Charisma (chosen at installation) instead of Constitution for saves to keep Concentration. (p. 183)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">850</set>
+		</setters>
+	</element>
+
+	<element name="Concussion Grenade" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CONCUSSION_GRENADE">
+		<description>
+			<p>Throw it up to 30 feet with the Utilize action. It explodes at the start of your next turn, or at once if damaged (AC 13). Creatures in a 10-foot-radius Sphere make a DC 13 Dexterity save. On a failure, they take 6d6 Thunder damage and are Deafened for 1 minute. On a success, they only take half damage.</p>
+			<p class="indent">Other loose Concussion Grenades in the blast go off too. Each adds 1d6 damage and 5 feet of radius, to a maximum of 10d6 and 30 feet. (p. 184)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="weight" lb="2">2 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Contractor Nail" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CONTRACTOR_NAIL">
+		<description>
+			<p>Each 6 on its damage dice adds another d6, up to four d6s in total.</p>
+			<p class="indent"><b><i>Set.</i></b> Once on each of your turns, it deals +2d6 Radiant damage to a target already hit this turn with a Contractor Needle. (p. 184)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dueling Laser">Weapon</set>
+			<set name="weapon">Dueling Laser</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">900</set>
+			<set name="name-format">Contractor Nail</set>
+		</setters>
+	</element>
+
+	<element name="Contractor Needle" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CONTRACTOR_NEEDLE">
+		<description>
+			<p>Each 4 on its damage dice adds another d4, up to four d4s in total.</p>
+			<p class="indent"><b><i>Set.</i></b> Once on each of your turns, if you hit a target already hit this turn with a Contractor Nail, you can attack it once more with this weapon. (p. 184)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Swarm Pistol">Weapon</set>
+			<set name="weapon">Swarm Pistol</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">900</set>
+			<set name="name-format">Contractor Needle</set>
+		</setters>
+	</element>
+
+	<element name="Cryogenic Pod" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_CRYOGENIC_POD">
+		<description>
+			<p>Holds one Medium or smaller creature with endless air and heat. With the Utilize action, the occupant sets a time from 1 month to 1,000 years. Over 1 minute the pod locks and freezes it: Unconscious, ageless and needing no air, food or water. It thaws when time runs out, or when someone outside opens it with the Utilize action.</p>
+			<p class="indent">Not normally for sale. (p. 184)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">8500</set>
+		</setters>
+	</element>
+
+	<element name="Death Ray" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DEATH_RAY">
+		<description>
+			<p>You have +3 to attack and damage rolls with it. As a Magic action, cast <i>Disintegrate</i> (DC 17). Once per dawn.</p>
+			<p class="indent">Not normally for sale. (p. 185)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Repeater">Weapon</set>
+			<set name="weapon">Repeater</set>
+			<set name="enhancement">3</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">55000</set>
+			<set name="name-format">Death Ray</set>
+		</setters>
+	</element>
+
+	<element name="Deck of Holding" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DECK_OF_HOLDING">
+		<description>
+			<p>Holds up to 500 pounds or 64 cubic feet. As a Utilize action, touch a loose object under 4 feet in every dimension and 150 pounds to store it, or send one to your hands or the ground within 5 feet. Its screen lists the contents. If it is destroyed, they scatter across the Astral Plane. Putting it inside another extradimensional space destroys both and pulls everyone within 10 feet to the Astral Plane. (p. 185)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+	</element>
+
+	<element name="Deck of Holding (Expanded Storage)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DECK_OF_HOLDING_EXPANDED_STORAGE">
+		<description>
+			<p>Holds up to 2,000 pounds or 256 cubic feet. As a Utilize action, touch a loose object under 4 feet in every dimension and 150 pounds to store it, or send one to your hands or the ground within 5 feet. Its screen lists the contents. If it is destroyed, they scatter across the Astral Plane. Putting it inside another extradimensional space destroys both and pulls everyone within 10 feet to the Astral Plane. (p. 185)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Deck of Holding (Password Protected)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DECK_OF_HOLDING_PASSWORD_PROTECTED">
+		<description>
+			<p>Holds up to 500 pounds or 64 cubic feet, and only opens for someone with the password or a DC 18 Intelligence (Data) check. As a Utilize action, touch a loose object under 4 feet in every dimension and 150 pounds to store it, or send one to your hands or the ground within 5 feet. Its screen lists the contents. If it is destroyed, they scatter across the Astral Plane. Putting it inside another extradimensional space destroys both and pulls everyone within 10 feet to the Astral Plane. (p. 186)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Diode Beam" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DIODE_BEAM">
+		<description>
+			<p>A two-handed beam weapon with 3 charges, regained at dawn. With the Attack action, spend a charge to replace one attack with a 60-foot-long, 5-foot-wide Line. Creatures in it make a DC 13 Dexterity save, taking 3d8 Radiant damage or half on a success.</p>
+			<p class="indent">If you are proficient with Martial weapons, its save DC rises from 13 to 15 at character level 5, 17 at 11 and 18 at 17. (p. 186)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Dome Projector" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DOME_PROJECTOR">
+		<description>
+			<p>As an action, create a dome as if by <i>Geodesic Shield</i>, centered on the device. It burns out when the spell ends. (p. 186)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">150</set>
+		</setters>
+	</element>
+
+	<element name="Double Laser Sword" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DOUBLE_LASER_SWORD">
+		<description>
+			<p>You have +1 to attack and damage rolls with it. It is Two-Handed instead of Versatile. Right after you attack with it using the Attack action, you can use a Bonus Action to attack with it again. (p. 186)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Laser Sword">Weapon</set>
+			<set name="weapon">Laser Sword</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">3000</set>
+			<set name="name-format">Double Laser Sword</set>
+		</setters>
+	</element>
+
+	<element name="Drive Wheel" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DRIVE_WHEEL">
+		<description>
+			<p>Grip it to cast <i>Speedcycle</i> (DC 15). The motorcycle forms under you. Once per dawn. (p. 186)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Drone Controller" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_DRONE_CONTROLLER">
+		<description>
+			<p>Links to one drone: Assault, Medical or Shield. While attuned, use a Bonus Action to command it, or, within 120 feet, to see and hear through it until your next turn starts. It acts right before or after you and follows its last order.</p>
+			<p class="indent"><b><i>Drone.</i></b> Tiny Construct; AC 13; 10 HP; Speed 5 ft., Fly 40 ft. (hover); Dex 16; immune to Poison and Psychic damage; Thermalsight 60 ft.; doesn’t provoke when flying away. Assault: +5 to hit, range 30/120 ft., 2d4 Radiant. Medical: heals 2d8 HP within 5 ft. once per day. Shield: a creature within 5 ft. adds 1d6 to its AC against the next hit before the drone’s next turn.</p>
+			<p class="indent">At 0 HP it is disabled until a DC 12 Intelligence (Technology) check and 1 hour of work. A new drone costs 100 CR and links in 1 hour. (p. 186)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">750</set>
+		</setters>
+	</element>
+
+	<element name="Embedded Armor (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_EMBEDDED_ARMOR">
+		<description>
+			<p><b>Construct graft: External slot.</b> Your base AC is 13 + Dexterity modifier. You can wear armor over it and use either AC, and a Shield still works. (p. 187)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+		<rules>
+			<stat name="ac:embedded armor" value="13" bonus="base" />
+			<stat name="ac:embedded armor" value="dexterity:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:embedded armor" bonus="calculation" equipped="[armor:none]" alt="Embedded Armor" />
+		</rules>
+	</element>
+
+	<element name="Embedded Mini Fridge (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_EMBEDDED_MINI_FRIDGE">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> An insulated compartment that chills up to six cans, potions or similar drinks. (p. 187)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">75</set>
+		</setters>
+	</element>
+
+	<element name="Embedded Translator (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_EMBEDDED_TRANSLATOR">
+		<description>
+			<p><b>Construct graft: Head slot.</b> You understand any spoken language you hear. Creatures that know a language and hear or see you speak or sign can understand you. (p. 187)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">150</set>
+		</setters>
+	</element>
+
+	<element name="Embedded Weapon (Arms Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_EMBEDDED_WEAPON">
+		<description>
+			<p><b>Construct graft: Arms slot.</b> Build a Simple or Martial weapon into your arms, or two if neither is Two-Handed. Drawn, it replaces the hand: you can’t be disarmed of it or hold anything else there. Change it after a Long Rest. The price is added to the weapon’s. (p. 187)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+	</element>
+
+	<element name="Encyclopedia Multiplanaria" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ENCYCLOPEDIA_MULTIPLANARIA">
+		<description>
+			<p>A Datapad with 3 charges, regained at dawn. When you take the Study action, spend one to add +20 to the Intelligence checks you make for it.</p>
+			<p class="indent">Not normally for sale. (p. 187)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">80000</set>
+		</setters>
+	</element>
+
+	<element name="Escape Rope" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ESCAPE_ROPE">
+		<description>
+			<p>As a Magic action, calibrate it to your location. Later, as a Magic action or when you drop to 0 HP while attuned, it teleports you back there and makes you Stable, then burns out. It must be recalibrated if you go over 100 miles away or leave the plane. (p. 187)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4500</set>
+		</setters>
+	</element>
+
+	<element name="Etheradio" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ETHERADIO">
+		<description>
+			<p>With the Utilize action, send a recording of up to 10 minutes to another Etheradio or a station on your plane, or play back the last 10 hours received. Messages take 10 minutes to arrive. Once per day it can broadcast to every Etheradio on the plane. It needs 1 hour of recalibration if moved over 100 miles.</p>
+			<p class="indent">Not normally for sale. (p. 188)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">7000</set>
+			<set name="weight" lb="1000">1000 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Exo-Frame" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_EXO_FRAME">
+		<description>
+			<p>A walking suit that needs no armor training; enter or leave it with the Utilize action. Your AC is 18 (a Shield still works), you are at least Large, and you have Advantage on Strength checks and saves. You are proficient with its two built-in Battlefists and have the benefits of a Life Suit. (p. 188)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">5000</set>
+			<set name="weight" lb="2000">2000 lb.</set>
+		</setters>
+		<rules>
+			<stat name="ac:exo-frame" value="18" bonus="base" />
+			<stat name="ac:calculation" value="ac:exo-frame" bonus="calculation" equipped="[armor:none]" alt="Exo-Frame" />
+		</rules>
+	</element>
+
+	<element name="Final Word (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FINAL_WORD">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> When you die, you explode, and only <i>True Resurrection</i> or <i>Wish</i> can restore you. Creatures within 180 feet make a DC 19 Dexterity save, taking 1d4 Mega (1d4 × 100) Force damage or half on a success. Evasion doesn’t help within 60 feet.</p>
+			<p class="indent">Not normally for sale. (p. 188)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Finger Gun Glove" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FINGER_GUN_GLOVE">
+		<description>
+			<p>You can cast <i>Finger Guns</i> with your spellcasting ability, and use its mastery property. (p. 188)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+	</element>
+
+	<element name="Finger Picks (Arms Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FINGER_PICKS">
+		<description>
+			<p><b>Construct graft: Arms slot.</b> Thieves’ Tools slide out of your fingers as a Bonus Action and are undetectable when retracted. You are proficient with Thieves’ Tools, or double your Proficiency Bonus if you already were. (p. 188)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">800</set>
+		</setters>
+	</element>
+
+	<element name="Flamethrower" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FLAMETHROWER">
+		<description>
+			<p>It has 7 charges and regains 1d6 + 1 at dawn. With the Attack action, spend a charge to replace an attack with a 15-foot Cone of fire, as often as you have attacks. Creatures in it make a DC 13 Dexterity save, taking 3d6 Fire damage or half on a success.</p>
+			<p class="indent">If you are proficient with Martial weapons, its save DC rises from 13 to 15 at character level 5, 17 at 11 and 18 at 17. (p. 188)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">850</set>
+		</setters>
+	</element>
+
+	<element name="Flashback Polaroid" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FLASHBACK_POLAROID">
+		<description>
+			<p>Loaded with 1d6 + 2 photos. As a Magic action, take a picture to cast <i>Flashback</i>; the photo shows what changed. It is nonmagical once the film runs out. (p. 189)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">2200</set>
+		</setters>
+	</element>
+
+	<element name="Flashbang" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FLASHBANG">
+		<description>
+			<p>Throw it up to 30 feet with the Utilize action. Creatures in a 10-foot-radius Sphere make a DC 13 Constitution save or are Blinded and Deafened until your next turn starts. (p. 189)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Freeze Bomb" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_FREEZE_BOMB">
+		<description>
+			<p>Throw it up to 30 feet with the Utilize action. Creatures in a 10-foot-radius Sphere make a DC 13 Constitution save. On a failure, they take 3d8 Cold damage, and until your next turn starts have Speed 0 and Disadvantage on attack rolls. On a success, they only take half damage. (p. 189)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Gamestation" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GAMESTATION">
+		<description>
+			<p>Play it through a Short Rest to gain Advantage on one ability check before your next rest. (p. 189)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">75</set>
+		</setters>
+	</element>
+
+	<element name="Gamma Fragment" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GAMMA_FRAGMENT">
+		<description>
+			<p>It has 4 charges and regains 1d4 at dawn. Right after you roll a d20 for a D20 Test, spend any number to raise the die by that much, to a maximum of 20; this can cause a Critical Hit. If it improves an attack roll, the attack can deal Force damage.</p>
+			<p class="indent"><b><i>Set.</i></b> Several fragments count as one attuned item, pool their charges and regain 1d6 per fragment.</p>
+			<p class="indent">Not normally for sale. (p. 189)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">600</set>
+		</setters>
+	</element>
+
+	<element name="Gamma Pendant" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GAMMA_PENDANT">
+		<description>
+			<p>You have a Fly Speed equal to your Speed, can breathe underwater and in space, and ignore Extreme Temperatures and Vacuums. You have Advantage on saves against spells. Once per dawn, use a Reaction to cancel a spell a creature within 60 feet is casting; the pendant regains charges equal to its level, up to 20.</p>
+			<p class="indent"><b><i>Spells (DC 18, +10 to hit).</i></b> It has 10 charges and regains 1d6 + 4 at dawn. <i>Hardlight Blaster</i> or <i>Hardlight Chains</i> (2), <i>Hardlight Trap</i> (3), <i>Hardlight Construction</i> or <i>Hardlight Gauntlet</i> (5).</p>
+			<p class="indent"><b><i>Complete.</i></b> With three or more Gamma Fragments, it has their benefits, 20 charges (regaining 1d10 + 10), and can cast <i>Hardlight Frame</i> or <i>Wall of Force</i> (7) and <i>Orbital Hardlight Cannon</i> (13). Weapons you wield have +2 to attack and damage rolls and can deal Force damage.</p>
+			<p class="indent">Only being smashed between two planet-sized hardlight constructs can shatter it.</p>
+			<p class="indent">Not normally for sale. (p. 189)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:fly" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Ghost Suit" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GHOST_SUIT">
+		<description>
+			<p>Color-shifting Light armor. If you move 15 feet or less on your turn, you have Advantage on Stealth checks made to Hide. You can Hide while only Lightly Obscured. The price is added to the armor’s. (p. 190)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Any Light">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">2000</set>
+			<set name="name-format">{{parent}} Ghost Suit</set>
+		</setters>
+	</element>
+
+	<element name="Golem Arms (Arms Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GOLEM_ARMS">
+		<description>
+			<p><b>Construct graft: Arms slot.</b> Your reach is 5 feet longer for Melee weapon attacks and Unarmed Strikes, and you have Advantage on Strength checks and saves.</p>
+			<p class="indent">Not normally for sale. (p. 190)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">6000</set>
+		</setters>
+	</element>
+
+	<element name="Golem Skin" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GOLEM_SKIN">
+		<description>
+			<p>Armor with its own Arms, External, Head and Legs slots for Construct grafts. While you wear it, those grafts work in place of your own, except Internal ones. Don or doff it as a Bonus Action. (p. 190)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Any Light, Medium, or Heavy">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT||ID_INTERNAL_ARMOR_GROUP_MEDIUM||ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">3500</set>
+			<set name="name-format">Golem Skin ({{parent}})</set>
+		</setters>
+	</element>
+
+	<element name="Grasshopper" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GRASSHOPPER">
+		<description>
+			<p>Hits deal an extra 2d10 Radiant damage and push the target 10 feet. After any attack, it can’t attack again until the end of your next turn.</p>
+			<p class="indent">Not normally for sale. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dueling Laser">Weapon</set>
+			<set name="weapon">Dueling Laser</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">6000</set>
+			<set name="name-format">Grasshopper</set>
+		</setters>
+	</element>
+
+	<element name="Gravity Gun" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GRAVITY_GUN">
+		<description>
+			<p>It has 7 charges and regains 1d6 + 1 at dawn. As a Magic action, spend one to cast <i>Levitate</i> (DC 13), except that the target floats to a space within 5 feet of you.</p>
+			<p class="indent">As a Bonus Action, launch a levitating target within 5 feet up to 60 feet away, ending the spell. In Zero Gravity, everything counts as levitating. If it strikes something, both take 4d6 Bludgeoning, Piercing or Slashing damage (GM’s choice).</p>
+			<p class="indent">If you are proficient with Martial weapons, its save DC rises from 13 to 15 at character level 5, 17 at 11 and 18 at 17. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">900</set>
+		</setters>
+	</element>
+
+	<element name="Gravity Nullifier" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GRAVITY_NULLIFIER">
+		<description>
+			<p>As a Magic action, attach it to an object under 2,000 pounds to make it weightless, as if by <i>Levitate</i>, for 10 minutes. It then burns out and the object floats down. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="5">5 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Hacker Hands (Arms Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HACKER_HANDS">
+		<description>
+			<p><b>Construct graft: Arms slot.</b> Counts as an Interface Rig. Once per Long Rest, reroll a failed hacking attempt, using the new roll. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">150</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Bracer" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HARDLIGHT_BRACER">
+		<description>
+			<p>It has 20 charges and regains 1d10 + 10 at dawn. As a Bonus Action, spend one to create a Hardlight Dart in your open hand, which lasts 24 hours. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">350</set>
+		</setters>
+	</element>
+
+	<element name="Heart of Steel (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HEART_OF_STEEL">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> You don’t need sleep, and magic can’t put you to sleep. You finish a Long Rest after 4 hours of staying still while aware. Listed as Common in its entry and Uncommon in the price table. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">350</set>
+		</setters>
+	</element>
+
+	<element name="Heavy Legs (Legs Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HEAVY_LEGS">
+		<description>
+			<p><b>Construct graft: Legs slot.</b> As a Bonus Action, kick a Large or smaller creature within 5 feet: an Unarmed Strike that deals no damage but pushes it 5 feet on a hit. You count as one size larger for carrying capacity. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">500</set>
+		</setters>
+	</element>
+
+	<element name="Heretical Sunstaff of Ra" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HERETICAL_SUNSTAFF_OF_RA">
+		<description>
+			<p>Its Bludgeon mastery attacks deal an extra 1d6 Radiant damage. From character level 5 you have +1 to attack and damage rolls with it, +2 from level 11 and +3 from level 17.</p>
+			<p class="indent"><b><i>Set.</i></b> With the Ankh of Ra and Solar Wings of Ra, all count as one attuned item. With at least one of them, once per dawn you can use a Magic action to fire a 60-foot-long, 5-foot-wide Line: DC 15 Constitution save or Blinded until the end of your next turn.</p>
+			<p class="indent">Not normally for sale. (p. 191)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Avia-Ra Sunstaff">Weapon</set>
+			<set name="weapon">Avia-Ra Sunstaff</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="name-format">Heretical Sunstaff of Ra</set>
+		</setters>
+	</element>
+
+	<element name="Holo-Companion" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HOLO_COMPANION">
+		<description>
+			<p>As a Magic action, the orb projects a visible, translucent Humanoid that works like <i>Unseen Servant</i>. (p. 192)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+	</element>
+
+	<element name="Hoverboard" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HOVERBOARD">
+		<description>
+			<p>Mount or dismount as a Bonus Action. While riding, you have +10 feet Speed, ignore Difficult Terrain and can cross liquids. It can’t climb slopes over 45 degrees outside Zero Gravity. Use Acrobatics or Performance for tricks. (p. 192)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1800</set>
+		</setters>
+	</element>
+
+	<element name="Hullcutter" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HULLCUTTER">
+		<description>
+			<p>You have +1 to attack and damage rolls with it. A hit on a ship or Mega creature deals 1 Mega Hit Point of damage. The price is added to the weapon’s. (p. 192)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Plasma Cutter or Thermal Lance">Weapon</set>
+			<set name="weapon">Plasma Cutter||Thermal Lance</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">550</set>
+			<set name="name-format">Hullcutter ({{parent}})</set>
+		</setters>
+	</element>
+
+	<element name="Hyper-Krash" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_HYPER_KRASH">
+		<description>
+			<p>When you drink it, you gain an extra action this turn for one weapon attack or to Dash, Disengage, Hide or Utilize, and Advantage on attack rolls and ability checks until the turn ends. It can’t help you again for 1 hour. (p. 192)</p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">3500</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Impulse Unit (Legs Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_IMPULSE_UNIT">
+		<description>
+			<p><b>Construct graft: Legs slot.</b> Once on each of your turns after you move 15 feet in a straight line, move up to 10 more feet that way for free. Or spend 10 feet of movement to jump 10 feet straight up. (p. 192)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">750</set>
+		</setters>
+	</element>
+
+	<element name="Infrasight Eyes (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_INFRASIGHT_EYES">
+		<description>
+			<p><b>Construct graft: Head slot.</b> You have Darkvision out to 60 feet. (p. 193)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Invisibomb" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_INVISIBOMB">
+		<description>
+			<p>Throw it up to 30 feet with the Utilize action. Creatures and loose objects in a 30-foot-radius Sphere are Invisible until your next turn starts. It ends early for a creature that attacks, deals damage or casts a spell. (p. 193)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+	</element>
+
+	<element name="Jax" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_JAX">
+		<description>
+			<p>Inject it as a Bonus Action. For 1 hour your Strength and Dexterity each rise by 2, to a maximum of 22. You also make a DC 10 Constitution save, or drop to 0 HP, fall unconscious and can’t regain HP for 1 hour.</p>
+			<p class="indent">You can take up to three doses at once. Each extra dose adds another 2 to both scores, to a maximum of 26, and 5 to the DC, to a maximum of 25. (p. 193)</p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Jetpack" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_JETPACK">
+		<description>
+			<p>It has 4 charges and regains 1d4 at dawn. While wearing it, spend one as a Magic action for a Fly Speed equal to your Speed for 10 minutes. (p. 193)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Justiciar’s Gavel" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_JUSTICIARS_GAVEL">
+		<description>
+			<p>Once on each of your turns when you hit with a melee attack, deal an extra 1d4 Bludgeoning damage, or 1d6 if the target is Bloodied. From character level 5 you have +1 to attack and damage rolls with it, +2 from level 11 and +3 from level 17.</p>
+			<p class="indent">Not normally for sale. (p. 193)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Rocket Hammer">Weapon</set>
+			<set name="weapon">Rocket Hammer</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="name-format">Justiciar’s Gavel</set>
+		</setters>
+	</element>
+
+	<element name="Lazarus Unit (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_LAZARUS_UNIT">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> If you start your turn dead or at 0 HP, you revive with 1 HP. It fails without a heart or vital organs, or after death from old age. Once per Long Rest. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">6000</set>
+		</setters>
+	</element>
+
+	<element name="Logic Unit (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_LOGIC_UNIT">
+		<description>
+			<p><b>Construct graft: Head slot.</b> Add half your Proficiency Bonus (round down) to Intelligence checks that use a skill you aren’t proficient in. You know Machine Code, and through it <i>Technomancy</i>; choose its ability (Intelligence, Wisdom or Charisma) at installation. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">150</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_MHP_DM_LANGUAGE_MACHINE_CODE" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" />
+			<stat name="arcana:misc" value="proficiency:half" requirements="!ID_PROFICIENCY_SKILL_ARCANA" />
+			<stat name="history:misc" value="proficiency:half" requirements="!ID_PROFICIENCY_SKILL_HISTORY" />
+			<stat name="investigation:misc" value="proficiency:half" requirements="!ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<stat name="nature:misc" value="proficiency:half" requirements="!ID_PROFICIENCY_SKILL_NATURE" />
+			<stat name="religion:misc" value="proficiency:half" requirements="!ID_PROFICIENCY_SKILL_RELIGION" />
+			<stat name="dark matter data" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<stat name="dark matter technology" value="proficiency:half" requirements="!ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</element>
+
+	<element name="Motion Tracker" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_MOTION_TRACKER">
+		<description>
+			<p>While holding it, you know the location of anything within 60 feet that has moved since your last turn ended, even if Invisible or behind Total Cover. It can’t find creatures Invisible through the Hide action. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Nanobot Canister (Deconstructive)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_NANOBOT_CANISTER_DECONSTRUCTIVE">
+		<description>
+			<p>As a Magic action, throw the canister at a target within 30 feet. A DC 15 Intelligence (Technology) check tells the three kinds apart. The target makes a DC 15 Dexterity save or is covered for 1 minute, taking 1d10 Necrotic damage at the start of each of its turns. This ignores Resistance and Immunity. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1500</set>
+		</setters>
+	</element>
+
+	<element name="Nanobot Canister (Reconstructive)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_NANOBOT_CANISTER_RECONSTRUCTIVE">
+		<description>
+			<p>As a Magic action, throw the canister at a target within 30 feet. A DC 15 Intelligence (Technology) check tells the three kinds apart. For 1 minute, the target regains 1d6 HP at the start of each of its turns. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1500</set>
+		</setters>
+	</element>
+
+	<element name="Nanobot Canister (Transformative)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_NANOBOT_CANISTER_TRANSFORMATIVE">
+		<description>
+			<p>As a Magic action, throw the canister at a target within 30 feet. A DC 15 Intelligence (Technology) check tells the three kinds apart. A Nanite Blob forms and obeys your spoken orders, Dodging if you give none. It lasts 8 hours or until it drops to 0 HP. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1500</set>
+		</setters>
+	</element>
+
+	<element name="Overdrive Module (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_OVERDRIVE_MODULE">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> As a Bonus Action, until your next turn starts or you are Incapacitated, you have Advantage on D20 Tests and attacks against you have Disadvantage. When it ends, spend a Hit Point Die to extend it a round. Once per Long Rest, or spend a Hit Point Die to use it again. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Personality Module (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_PERSONALITY_MODULE">
+		<description>
+			<p><b>Construct graft: Head slot.</b> You take on someone’s personality: two skill proficiencies, two languages and a personality trait, all set by the module. (p. 195)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">300</set>
+		</setters>
+	</element>
+
+	<element name="Phase Suit" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_PHASE_SUIT">
+		<description>
+			<p>Light armor. You can move through solid objects and occupied spaces as Difficult Terrain. If you end your turn in one, you are moved to the last free space you were in. (p. 195)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Any Light">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">2500</set>
+			<set name="name-format">{{parent}} Phase Suit</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Liquid Air" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_POTION_OF_LIQUID_AIR">
+		<description>
+			<p>For 8 hours, you can breathe underwater or in space and are protected from Extreme Temperatures and Vacuums. (p. 195)</p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Solar Radiance" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_POTION_OF_SOLAR_RADIANCE">
+		<description>
+			<p>For 1 hour, you shed sunlight: Bright Light for 20 feet and Dim Light for 20 more. As a Bonus Action, deal 1d8 Radiant damage to each creature in the Bright Light. (p. 195)</p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">275</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Psionic Piercing" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_PSIONIC_PIERCING">
+		<description>
+			<p>Up to seven piercings count as one attuned item. Each gives you 1 point to spend on the properties below, which you can change at dawn. Spells use Intelligence, Wisdom or Charisma.</p>
+			<p class="indent"><b>1 point:</b> Empathy (Magic action: read the emotions of a creature you can see within 30 feet); Minor Kinesis (<i>Mage Hand</i>, with an Invisible hand); Psychic Resistance; Telepathy 60 feet.</p>
+			<p class="indent"><b>2 points:</b> Influence (<i>Detect Thoughts</i> and <i>Suggestion</i>, each once per dawn); Prescience (Bonus Action: glimpse a likely event in the next minute and have Advantage on related D20 Tests; uses per dawn equal your piercings).</p>
+			<p class="indent"><b>3 points:</b> <i>Telekinesis</i> once per dawn; Third Eye (Blindsight 20 feet).</p>
+			<p class="indent"><b>5 points:</b> Fly Speed equal to your Speed; Psiblast (once per dawn, 60-foot Cone, Intelligence save, DC 8 + Proficiency Bonus + Intelligence, Wisdom or Charisma modifier: 6d8 Psychic damage and Stunned for 1 minute, repeating the save each turn, or half damage on a success). (p. 196)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+	</element>
+
+	<element name="Rebounding Blade" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_REBOUNDING_BLADE">
+		<description>
+			<p>You have +2 to attack and damage rolls with it. It gains Thrown (40/120) and flies back to your hand after each throw. The price is added to the weapon’s.</p>
+			<p class="indent">Not normally for sale. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Laser Sword">Weapon</set>
+			<set name="weapon">Laser Sword</set>
+			<set name="enhancement">2</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">8000</set>
+			<set name="name-format">Rebounding Blade</set>
+		</setters>
+	</element>
+
+	<element name="Remote Eye (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_REMOTE_EYE">
+		<description>
+			<p><b>Construct graft: Head slot.</b> Remove or insert it as a Bonus Action. You still see through it within 120 feet. It can look in any direction but can’t move. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">300</set>
+		</setters>
+	</element>
+
+	<element name="Remote Piloting Apparatus" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_REMOTE_PILOTING_APPARATUS">
+		<description>
+			<p>Installed in a Fighter-sized ship with 1 hour of work, it lets you pilot that ship from a controller. Beyond 10 miles, the ship goes dormant until back in range.</p>
+			<p class="indent">Not normally for sale. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">5700</set>
+		</setters>
+	</element>
+
+	<element name="Replacement (Any Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_REPLACEMENT">
+		<description>
+			<p><b>Construct graft: Any slot.</b> A mechanical limb or organ. It takes the matching slot, but any number of Replacements can share one. It can’t revive the dead. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Resistance Plating: Acid (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RESISTANCE_PLATING_ACID">
+		<description>
+			<p><b>Construct graft: External slot.</b> You have Resistance to Acid damage. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Resistance Plating: Cold (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RESISTANCE_PLATING_COLD">
+		<description>
+			<p><b>Construct graft: External slot.</b> You have Resistance to Cold damage. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Resistance Plating: Fire (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RESISTANCE_PLATING_FIRE">
+		<description>
+			<p><b>Construct graft: External slot.</b> You have Resistance to Fire damage. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Resistance Plating: Lightning (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RESISTANCE_PLATING_LIGHTNING">
+		<description>
+			<p><b>Construct graft: External slot.</b> You have Resistance to Lightning damage. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Resistance Plating: Poison (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RESISTANCE_PLATING_POISON">
+		<description>
+			<p><b>Construct graft: External slot.</b> You have Resistance to Poison damage. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Resistance Plating: Thunder (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RESISTANCE_PLATING_THUNDER">
+		<description>
+			<p><b>Construct graft: External slot.</b> You have Resistance to Thunder damage. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Ring of Paradoxes" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RING_OF_PARADOXES">
+		<description>
+			<p>It has 3 charges. As a Magic action, spend one to cast <i>Paradox</i>. It becomes nonmagical when the last is spent.</p>
+			<p class="indent">Not normally for sale. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">100000</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Spacewalking" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_RING_OF_SPACEWALKING">
+		<description>
+			<p>You can breathe underwater or in space and are protected from Extreme Temperatures and Vacuums. In Zero Gravity, you have a Fly Speed equal to your Speed. (p. 197)</p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">350</set>
+		</setters>
+	</element>
+
+	<element name="Scout Scanner" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SCOUT_SCANNER">
+		<description>
+			<p>It has 3 charges, regained at dawn. As a Bonus Action, spend one on a creature you can see within 60 feet to learn two of these: AC, current HP, Immunities, Resistances, Vulnerabilities, or spells affecting it. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">2200</set>
+		</setters>
+	</element>
+
+	<element name="Shield Emitter" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SHIELD_EMITTER">
+		<description>
+			<p>As a Bonus Action, activate it: the next attack against you within 1 hour has −10 to hit. Once per dawn. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+	</element>
+
+	<element name="Shield Module (Internal Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SHIELD_MODULE">
+		<description>
+			<p><b>Construct graft: Internal slot.</b> Cast <i>Shield</i> without a slot, once per Long Rest. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">1000</set>
+		</setters>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" />
+		</rules>
+	</element>
+
+	<element name="Shipmending Spray" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SHIPMENDING_SPRAY">
+		<description>
+			<p>As a Magic action, from inside or outside, restore 3d6 Mega Hit Points to a damaged ship. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="20">20 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Greater Shipmending Spray" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_GREATER_SHIPMENDING_SPRAY">
+		<description>
+			<p>As a Magic action, from inside or outside, restore 6d6 Mega Hit Points to a damaged ship. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="weight" lb="20">20 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Superior Shipmending Spray" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SUPERIOR_SHIPMENDING_SPRAY">
+		<description>
+			<p>As a Magic action, from inside or outside, restore 12d6 Mega Hit Points to a damaged ship. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">450</set>
+			<set name="weight" lb="20">20 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Supreme Shipmending Spray" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SUPREME_SHIPMENDING_SPRAY">
+		<description>
+			<p>As a Magic action, from inside or outside, restore 18d6 Mega Hit Points to a damaged ship. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">1150</set>
+			<set name="weight" lb="20">20 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Shock Absorbers (Legs Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SHOCK_ABSORBERS">
+		<description>
+			<p><b>Construct graft: Legs slot.</b> Your Long and High Jumps reach 10 feet farther, and standing jumps are as good as running ones. When you fall, use a Reaction to reduce the damage by five times your Proficiency Bonus. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+	</element>
+
+	<element name="Shoulder Cannon" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SHOULDER_CANNON">
+		<description>
+			<p>Speak its command word as a Magic action to activate it for 1 minute, even if you fall. At the start of each of your turns, it attacks the nearest enemy it can see within 60 feet: +9 to hit, 3d8 Force damage. It has Darkvision and Thermalsight 120 feet and sees Invisible creatures. Once per dawn.</p>
+			<p class="indent">Not normally for sale. (p. 198)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">8500</set>
+		</setters>
+	</element>
+
+	<element name="Singularity Emitter" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SINGULARITY_EMITTER">
+		<description>
+			<p>It has 5 charges and regains 1d4 + 1 at dawn. As a Magic action, spend one to cast <i>Gravity Well</i> (DC 15) at level 3, plus one level per extra charge.</p>
+			<p class="indent">Not normally for sale. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">7500</set>
+		</setters>
+	</element>
+
+	<element name="Skeleton Keycard" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SKELETON_KEYCARD">
+		<description>
+			<p>As a Magic action, unlock and open any door that could be hacked, even without a card reader, as if by <i>Knock</i>.</p>
+			<p class="indent">Not normally for sale. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">80000</set>
+		</setters>
+	</element>
+
+	<element name="Solar Wings of Ra" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SOLAR_WINGS_OF_RA">
+		<description>
+			<p>In Bright Light, speak the cloak’s command word as a Magic action to gain radiant wings and a Fly Speed of 60 feet until you dismiss them. You lose the speed outside Bright Light.</p>
+			<p class="indent"><b><i>Set.</i></b> With the Ankh of Ra and Heretical Sunstaff of Ra, all count as one attuned item. With at least one of them, you can cast <i>Daylight</i> at will.</p>
+			<p class="indent">Not normally for sale. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">8000</set>
+		</setters>
+	</element>
+
+	<element name="Sorting Beast" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SORTING_BEAST">
+		<description>
+			<p>As a Magic action, this six-legged machine gathers and sorts loose valuables within 100 feet, up to 30 pounds each, and appraises them. Once per dawn it can cast <i>Identify</i> on an object you choose. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">750</set>
+		</setters>
+	</element>
+
+	<element name="Spacewalkers (Legs Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SPACEWALKERS">
+		<description>
+			<p><b>Construct graft: Legs slot.</b> You can breathe underwater or in space and are protected from Extreme Temperatures and Vacuums. In Zero Gravity, you have a Fly Speed equal to your Speed. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">500</set>
+		</setters>
+	</element>
+
+	<element name="Spider Pod" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SPIDER_POD">
+		<description>
+			<p>As a Magic action, throw it to unfold a Mechanical Spider that obeys you and acts right before or after you, or fold the spider back up. You can control three at once. One that drops to 0 HP can’t be repaired. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Spiked Skin (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_SPIKED_SKIN">
+		<description>
+			<p><b>Construct graft: External slot.</b> When a creature you can see within 5 feet hits you with a melee attack, use a Reaction to deal it 1d4 Piercing damage: 2d4 at character level 5, 3d4 at 11 and 4d4 at 17. (p. 199)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Tachyon Missile Launcher" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_TACHYON_MISSILE_LAUNCHER">
+		<description>
+			<p>As a Magic action, lock onto a ship or Mega creature you can see within 2,000 feet; it breaks the lock by leaving that range or taking Evasive Maneuvers. On a later turn, fire as a Magic action: +9 to hit, 3d10 Mega Necrotic damage. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4500</set>
+		</setters>
+	</element>
+
+	<element name="Terraforming Engine" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_TERRAFORMING_ENGINE">
+		<description>
+			<p>A 40-foot-tall machine that starts or stops with 1 hour of work. After a year on a Tier 4 or higher planet, it lowers the planet’s Tier by 1. Extra engines don’t add to this, and the change fades over 7 days if it stops. It does nothing on Tier 1 or X worlds.</p>
+			<p class="indent">Not normally for sale. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">100000</set>
+		</setters>
+	</element>
+
+	<element name="Thermalsight Eyes (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_THERMALSIGHT_EYES">
+		<description>
+			<p><b>Construct graft: Head slot.</b> You have Thermalsight out to 60 feet. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_MHP_DM_VISION_THERMALSIGHT" />
+			<stat name="thermalsight:range" value="60" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Thunder Rifle" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_THUNDER_RIFLE">
+		<description>
+			<p>You have +2 to attack and damage rolls with it, and can target an empty space. On a hit, creatures within 5 feet of the target make a DC 15 Dexterity save or take half the Force damage rolled.</p>
+			<p class="indent">Not normally for sale. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Concussion Rifle">Weapon</set>
+			<set name="weapon">Concussion Rifle</set>
+			<set name="enhancement">2</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">6500</set>
+			<set name="name-format">Thunder Rifle</set>
+		</setters>
+	</element>
+
+	<element name="Titan Armor (External Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_TITAN_ARMOR">
+		<description>
+			<p><b>Construct graft: External slot.</b> Your base AC is 17, unaffected by Dexterity. You can wear armor over it and use either AC, and a Shield still works. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">5000</set>
+		</setters>
+		<rules>
+			<stat name="ac:titan armor" value="17" bonus="base" />
+			<stat name="ac:calculation" value="ac:titan armor" bonus="calculation" equipped="[armor:none]" alt="Titan Armor" />
+		</rules>
+	</element>
+
+	<element name="Traction Spikes (Legs Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_TRACTION_SPIKES">
+		<description>
+			<p><b>Construct graft: Legs slot.</b> You ignore Difficult Terrain and have Advantage on saves to avoid being Prone. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">200</set>
+		</setters>
+	</element>
+
+	<element name="Un’s Codex" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_UNS_CODEX">
+		<description>
+			<p>An intricate disc whose puzzle unlocks the universe. Attuning does nothing by itself: each 8 hours you spend solving it unlocks one property of your choice, for you alone.</p>
+			<p class="indent"><b><i>Blink Step.</i></b> Cast <i>Misty Step</i> without a slot, even into an occupied space. The occupant makes a DC 17 Dexterity save. On a failure, it takes 4d6 Force damage and is pushed out. On a success, it takes half and you land in the nearest free space.</p>
+			<p class="indent"><b><i>Extradimensional Lodge.</i></b> Take yourself and up to six willing creatures within 30 feet to a staffed forest lodge. Leaving returns you to where you were.</p>
+			<p class="indent"><b><i>Magic Resistance.</i></b> Advantage on saves against spells and magical effects.</p>
+			<p class="indent"><b><i>Slip Gate.</i></b> It has 4 charges and regains 1 at dawn. As a Magic action, link two 10-foot portals at places you know on your plane for 1 minute.</p>
+			<p class="indent"><b><i>Universal Function.</i></b> As a Magic action, rewrite a law of nature within 15 feet for 1 minute, such as gravity, boiling points, the flow of time (<i>Haste</i> or <i>Slow</i>) or breathable air. The GM decides what is too much.</p>
+			<p class="indent">Only Old Un can destroy it. Thrown into a black hole or the Sepulcher Star, it is gone for 1d100 years.</p>
+			<p class="indent">Not normally for sale. (p. 200)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">0</set>
+		</setters>
+	</element>
+
+	<element name="Universal Translator" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_UNIVERSAL_TRANSLATOR">
+		<description>
+			<p>While holding it, you understand any spoken language you hear. Creatures that know a language and hear or see you speak or sign can understand you. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">250</set>
+		</setters>
+	</element>
+
+	<element name="Vari-Blaster" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_VARI_BLASTER">
+		<description>
+			<p>As a Bonus Action, set its damage type to Cold, Fire, Lightning, Necrotic or Radiant. Hits deal an extra 1d6 damage of that type.</p>
+			<p class="indent">Not normally for sale. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Blaster">Weapon</set>
+			<set name="weapon">Antimatter Pistol||Avia-Ra Sunstaff||Bolt Caster||Ion Cannon||Phaser||Standard Carbine||Antimatter Carbine||Blitz Cannon||Concussion Rifle||Dueling Laser||Magnus||Plasma Launcher||REC Gun||Repeater||Swarm Pistol</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">5750</set>
+			<set name="name-format">Vari-Blaster ({{parent}})</set>
+		</setters>
+	</element>
+
+	<element name="Voice Changer (Head Graft)" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_VOICE_CHANGER">
+		<description>
+			<p><b>Construct graft: Head slot.</b> Change your voice at will. You can perfectly mimic any voice or sound you have heard, and add synthetic effects. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Void Beacon" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_VOID_BEACON">
+		<description>
+			<p>Once activated, it broadcasts its coordinates and a message of up to 16 characters through the Void for 7 days, reaching tens of thousands of light-years, then burns out. Changing the message takes a Magic action. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">300</set>
+		</setters>
+	</element>
+
+	<element name="W-REC" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_W_REC">
+		<description>
+			<p>You have +2 to attack and damage rolls with it. If you are proficient with it, you can use both its Mounted and Automatic mastery properties, without a Weapon Mastery choice.</p>
+			<p class="indent">Once on each of your turns, if you hit a target with it two or more times, attack that target again with Disadvantage. Keep going on each hit, up to five attacks in total against it.</p>
+			<p class="indent">Not normally for sale. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="REC Gun">Weapon</set>
+			<set name="weapon">REC Gun</set>
+			<set name="enhancement">2</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">7000</set>
+			<set name="name-format">W-REC</set>
+		</setters>
+	</element>
+
+	<element name="Weapon Wheel" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_WEAPON_WHEEL">
+		<description>
+			<p>As a Magic action, store a held item of up to 100 pounds that fits in a 10-foot Cube, or unlink one. It holds nine. Once on each of your turns, for free, teleport a linked item to your hand; any other linked item you have out returns to the wheel. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">700</set>
+		</setters>
+	</element>
+
+	<element name="Zipgun" type="Magic Item" source="Dark Matter" id="ID_MHP_DM_MAGIC_ITEM_ZIPGUN">
+		<description>
+			<p>Good for one shot, which deals 6d6 Necrotic damage on a hit. It is then useless. (p. 202)</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Antimatter Pistol">Weapon</set>
+			<set name="weapon">Antimatter Pistol</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="name-format">Zipgun</set>
+		</setters>
+	</element>
+
+</elements>

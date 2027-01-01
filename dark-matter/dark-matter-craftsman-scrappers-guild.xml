@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Scrappers’ Guild</name>
+		<description>The Scrappers’ Guild Craftsman subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-craftsman-scrappers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-craftsman-scrappers-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Scrappers’ Guild" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_CRAFTSMAN_SCRAPPERS_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You forge deadly gear from sheet metal and a roll of vent tape. (p. 99)</p>
+			<p class="flavor">Build unpredictable equipment out of scrap</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_SCRAP_WEAPONS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_QUALITY_JUNK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_DISMANTLE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_MAKESHIFT_ARMOR" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_OVERDESIGNED_SCRAP" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_SCRAP_WEAPONS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_QUALITY_JUNK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_DISMANTLE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_MAKESHIFT_ARMOR" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_OVERDESIGNED_SCRAP" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Scrap Weapons" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_SCRAP_WEAPONS">
+		<description>
+			<p>After a Long Rest, use your Crafting Tools and scrap to make as many Masterwork scrap weapons as your Craftsman level. From Craftsman level 11, you can apply a Weapon Enchantment to each as you build it.</p>
+			<p class="indent">They break after your next Long Rest, or when you roll a 1 on an attack roll with them. When you deal damage with one, you can break it to turn one damage die, other than a d4, to its opposite face. Opposite faces add up to one more than the die’s size.</p>
+		</description>
+		<sheet alt="Scrap Weapons">
+			<description>After a Long Rest, build {{level:craftsman}} Masterwork scrap weapons. They break on a 1 or at your next Long Rest. Break one on dealing damage to flip a damage die (not a d4) to its opposite face.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Quality Junk" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_QUALITY_JUNK">
+		<description>
+			<p>You can use Instant Crafting five times instead of twice.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="instant crafting:usage" value="5" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Dismantle" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_DISMANTLE">
+		<description>
+			<p>When you hit a Construct with a Masterwork weapon, maximize one of its damage dice. Your Masterwork weapon hits on objects are Critical Hits.</p>
+		</description>
+		<sheet alt="Dismantle">
+			<description>Masterwork weapons: maximize one damage die against Constructs; hits on objects are Critical Hits.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Makeshift Armor" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_MAKESHIFT_ARMOR">
+		<description>
+			<p>When an attack hits you while you wear Masterwork armor, use a Reaction to make it miss and break the armor instead. Broken armor gives no AC until you repair it, which takes 1 minute.</p>
+		</description>
+		<sheet action="Reaction" alt="Makeshift Armor">
+			<description>When an attack hits you in Masterwork armor, it misses and your armor breaks (no AC) until repaired for 1 minute.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Overdesigned Scrap" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_SCRAPPERS_GUILD_OVERDESIGNED_SCRAP">
+		<description>
+			<p>Your scrap weapons’ damage die goes up two steps, to a maximum of d12 (d4, d6, d8, d10, d12), or one step each if they have two dice. When one would break, you can lower each die one step instead, to a minimum of d4.</p>
+		</description>
+		<sheet alt="Overdesigned Scrap">
+			<description>Scrap weapon dice go up two steps (max d12), or one step each with two dice. When one would break, lower its dice one step instead (min d4).</description>
+		</sheet>
+	</element>
+
+</elements>

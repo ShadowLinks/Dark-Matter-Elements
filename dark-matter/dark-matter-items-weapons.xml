@@ -1,0 +1,1435 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Weapons</name>
+		<description>Blasters, high-tech melee weapons and their mastery properties.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-items-weapons.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-weapons.xml" />
+		</update>
+	</info>
+
+	<element name="Blaster" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_BLASTER">
+		<description>
+			<p>A Ranged weapon that needs no ammunition. This counts as the Ammunition property. (p. 161)</p>
+		</description>
+	</element>
+
+	<element name="Cooldown" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN">
+		<description>
+			<p>You can fire it only once per action, Bonus Action or Reaction, however many attacks you have. This counts as the Loading property. (p. 161)</p>
+		</description>
+	</element>
+
+	<element name="Destructible" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE">
+		<description>
+			<p>It is destroyed after you attack with it. (p. 161)</p>
+		</description>
+	</element>
+
+	<element name="Firearm" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_FIREARM">
+		<description>
+			<p>You don’t add your ability modifier to its damage unless something says otherwise. (p. 161)</p>
+		</description>
+	</element>
+
+	<element name="Recoil" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_RECOIL">
+		<description>
+			<p>After you attack with it, you can’t make ranged attacks beyond the weapon’s normal range until the turn ends. (p. 161)</p>
+		</description>
+	</element>
+
+	<element name="Automatic" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_AUTOMATIC">
+		<description>
+			<p>You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Bludgeon" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_BLUDGEON">
+		<description>
+			<p>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Explode" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_EXPLODE">
+		<description>
+			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Jolt" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_JOLT">
+		<description>
+			<p>A creature you hit can’t make Opportunity Attacks until its next turn starts. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Mounted" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_MOUNTED">
+		<description>
+			<p>As a Bonus Action, mount it until your turn ends. It can’t move, and its ranged attacks deal 2d8 damage. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Overheat" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_OVERHEAT">
+		<description>
+			<p>On a hit, you can add your Proficiency Bonus to the damage. The weapon then can’t attack again until the end of your next turn. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Scatter" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_SCATTER">
+		<description>
+			<p>Enemies within 5 feet don’t give your ranged attacks with it Disadvantage. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Shift" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_SHIFT">
+		<description>
+			<p>After a hit, you can move 10 feet without provoking Opportunity Attacks. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Sighted" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_SIGHTED">
+		<description>
+			<p>Long range doesn’t give Disadvantage. When you hit at long range, you can reroll any damage dice, using the new rolls. (p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Antimatter Dagger" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ANTIMATTER_DAGGER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_NICK</supports>
+		<description>
+			<p>A handle that projects a short blade of crackling energy. (p. 158)</p>
+			<p class="indent"><b>Mastery: Nick.</b> You can make the Light property’s extra attack as part of the Attack action, once per turn.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="necrotic">1d4</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_DAGGER</set>
+		</setters>
+	</element>
+
+	<element name="Ballistic Glove" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_BALLISTIC_GLOVE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_SHIFT</supports>
+		<description>
+			<p>A glove whose force cells magnify each punch. (p. 158)</p>
+			<p class="indent"><b>Mastery: Shift.</b> After a hit, you can move 10 feet without provoking Opportunity Attacks.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="force">1d4</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="cost" currency="gp">55</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BALLISTIC_GLOVE</set>
+		</setters>
+	</element>
+
+	<element name="Skathári Warclub" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_SKATHARI_WARCLUB">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>A spiked club made to punch through shells. Not Magical Technology. (p. 160)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="piercing">1d8</set>
+			<set name="weight" lb="10">10 lb.</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SKATHARI_WARCLUB</set>
+		</setters>
+	</element>
+
+	<element name="Star Hammer" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_STAR_HAMMER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_WOTC_PHB24_WEAPON_PROPERTY_SAP</supports>
+		<description>
+			<p>A hammer ringed with jets of radiant energy. (p. 160)</p>
+			<p class="indent"><b>Mastery: Sap.</b> A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">1d6</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="cost" currency="gp">60</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STAR_HAMMER</set>
+		</setters>
+	</element>
+
+	<element name="Utility Axe" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_UTILITY_AXE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+		<description>
+			<p>A folding multitool that doubles as a weapon. Not Magical Technology. (p. 160)</p>
+			<p class="indent"><b>Mastery: Vex.</b> After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d6</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_UTILITY_AXE</set>
+		</setters>
+	</element>
+
+	<element name="Wrenchinator" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_WRENCHINATOR">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>An oversized ship wrench. Not Magical Technology. (p. 160)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="bludgeoning">1d8</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">30</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WRENCHINATOR</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Dart" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_HARDLIGHT_DART">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+		<description>
+			<p>A disposable dart of light that fades after impact. (p. 159)</p>
+			<p class="indent"><b>Mastery: Vex.</b> After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="force">1d6</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="0.25">0.25 lb.</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_HARDLIGHT_DART</set>
+		</setters>
+	</element>
+
+	<element name="Arc Baton" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ARC_BATON">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_LIGHTNING, ID_MHP_DM_WEAPON_PROPERTY_JOLT</supports>
+		<description>
+			<p>A steel baton tipped with live electrodes. (p. 158)</p>
+			<p class="indent"><b>Mastery: Jolt.</b> A creature you hit can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="lightning">1d8</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">175</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARC_BATON</set>
+		</setters>
+	</element>
+
+	<element name="Battlefist" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_BATTLEFIST">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_WOTC_PHB24_WEAPON_PROPERTY_SAP</supports>
+		<description>
+			<p>A powered gauntlet that mimics your hand. (p. 158)</p>
+			<p class="indent"><b>Mastery: Sap.</b> A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="bludgeoning">1d8</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEFIST</set>
+		</setters>
+	</element>
+
+	<element name="Laser Claws" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_LASER_CLAWS">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_WOTC_PHB24_WEAPON_PROPERTY_NICK</supports>
+		<description>
+			<p>A glove that projects blades of light from the fingertips. (p. 159)</p>
+			<p class="indent"><b>Mastery: Nick.</b> You can make the Light property’s extra attack as part of the Attack action, once per turn.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">1d6</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="cost" currency="gp">125</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_CLAWS</set>
+		</setters>
+	</element>
+
+	<element name="Laser Sword" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_LASER_SWORD">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_SAP</supports>
+		<description>
+			<p>A weightless laser blade projected from a metal hilt. (p. 159)</p>
+			<p class="indent"><b>Mastery: Sap.</b> A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">1d8</set>
+			<set name="versatile">1d10</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_SWORD</set>
+		</setters>
+	</element>
+
+	<element name="Laser Greatsword" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_LASER_GREATSWORD">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_CLEAVE</supports>
+		<description>
+			<p>The longest fixed laser blade around. (p. 159)</p>
+			<p class="indent"><b>Mastery: Cleave.</b> Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_GREATSWORD</set>
+		</setters>
+	</element>
+
+	<element name="Photonic Lash" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_PHOTONIC_LASH">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_WOTC_PHB24_WEAPON_PROPERTY_TOPPLE</supports>
+		<description>
+			<p>A whip of searing light favored by elves. (p. 160)</p>
+			<p class="indent"><b>Mastery: Topple.</b> A creature you hit makes a Constitution save (DC 8 + the ability modifier used + Proficiency Bonus) or is Prone.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">1d6</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHOTONIC_LASH</set>
+		</setters>
+	</element>
+
+	<element name="Plasma Cutter" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_PLASMA_CUTTER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_GRAZE</supports>
+		<description>
+			<p>A white-hot circular saw for cutting hull plates. (p. 160)</p>
+			<p class="indent"><b>Mastery: Graze.</b> On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d12</set>
+			<set name="weight" lb="10">10 lb.</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_CUTTER</set>
+		</setters>
+	</element>
+
+	<element name="Repulsor Mace" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_REPULSOR_MACE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_MACES, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>A mace studded with force cells. (p. 160)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="force">1d8</set>
+			<set name="versatile">1d10</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPULSOR_MACE</set>
+		</setters>
+	</element>
+
+	<element name="Riveter" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_RIVETER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>A tool that drives a bolt through nearly anything. (p. 160)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="piercing">1d12</set>
+			<set name="weight" lb="10">10 lb.</set>
+			<set name="cost" currency="gp">175</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_RIVETER</set>
+		</setters>
+	</element>
+
+	<element name="Rocket Hammer" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ROCKET_HAMMER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_CLEAVE</supports>
+		<description>
+			<p>A dwarven warhammer with a thruster in its head. (p. 160)</p>
+			<p class="indent"><b>Mastery: Cleave.</b> Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="bludgeoning">2d6</set>
+			<set name="weight" lb="18">18 lb.</set>
+			<set name="cost" currency="gp">300</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ROCKET_HAMMER</set>
+		</setters>
+	</element>
+
+	<element name="Thermal Lance" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_THERMAL_LANCE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_GRAZE</supports>
+		<description>
+			<p>A mining tool that burns with a stream of blue flame. (p. 160)</p>
+			<p class="indent"><b>Mastery: Graze.</b> On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="fire">1d10</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="cost" currency="gp">350</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_THERMAL_LANCE</set>
+		</setters>
+	</element>
+
+	<element name="Void Needle" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_VOID_NEEDLE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_MHP_DM_WEAPON_PROPERTY_SHIFT</supports>
+		<description>
+			<p>A hair-thin, easily hidden blade of antimatter. (p. 160)</p>
+			<p class="indent"><b>Mastery: Shift.</b> After a hit, you can move 10 feet without provoking Opportunity Attacks.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="necrotic">1d8</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE</set>
+		</setters>
+	</element>
+
+	<element name="Bomb" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_BOMB">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
+		<description>
+			<p>An apple-sized sphere of reactive chemicals. (p. 159)</p>
+			<p class="indent"><b>Mastery: Explode.</b> Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="fire">1d10</set>
+			<set name="range">30/90</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="cost" currency="gp">2</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB</set>
+		</setters>
+	</element>
+
+	<element name="Antimatter Pistol" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ANTIMATTER_PISTOL">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+		<description>
+			<p>A compact close-quarters backup. (p. 158)</p>
+			<p class="indent"><b>Mastery: Vex.</b> After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="necrotic">2d4</set>
+			<set name="range">30/120</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_PISTOL</set>
+		</setters>
+	</element>
+
+	<element name="Avia-Ra Sunstaff" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_AVIA_RA_SUNSTAFF">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_BLUDGEON</supports>
+		<description>
+			<p>A forked staff that also fires bursts of plasma. (p. 158)</p>
+			<p class="indent"><b>Mastery: Bludgeon.</b> You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="range">80/320</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_AVIA_RA_SUNSTAFF</set>
+		</setters>
+	</element>
+
+	<element name="Bolt Caster" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_BOLT_CASTER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>An early, reliable blaster shaped like a crossbow. (p. 158)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="force">2d6</set>
+			<set name="range">30/120</set>
+			<set name="weight" lb="5">5 lb.</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOLT_CASTER</set>
+		</setters>
+	</element>
+
+	<element name="Ion Cannon" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ION_CANNON">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_SCATTER</supports>
+		<description>
+			<p>Fires a bright, wide cone that is deadly up close. (p. 159)</p>
+			<p class="indent"><b>Mastery: Scatter.</b> Enemies within 5 feet don’t give your ranged attacks with it Disadvantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="cost" currency="gp">275</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ION_CANNON</set>
+		</setters>
+	</element>
+
+	<element name="Phaser" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_PHASER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_LIGHTNING, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_JOLT</supports>
+		<description>
+			<p>A portable sidearm built for self-defense. (p. 160)</p>
+			<p class="indent"><b>Mastery: Jolt.</b> A creature you hit can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="lightning">2d4</set>
+			<set name="range">30/120</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHASER</set>
+		</setters>
+	</element>
+
+	<element name="Standard Carbine" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_STANDARD_CARBINE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_SLOW</supports>
+		<description>
+			<p>The standard-issue blaster of Hegemony and Coalition troops. (p. 160)</p>
+			<p class="indent"><b>Mastery: Slow.</b> When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="range">80/320</set>
+			<set name="weight" lb="7">7 lb.</set>
+			<set name="cost" currency="gp">175</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STANDARD_CARBINE</set>
+		</setters>
+	</element>
+
+	<element name="Antimatter Carbine" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ANTIMATTER_CARBINE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_AUTOMATIC</supports>
+		<description>
+			<p>A carbine with a collapsible stock and short muzzle. (p. 158)</p>
+			<p class="indent"><b>Mastery: Automatic.</b> You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="necrotic">2d6</set>
+			<set name="range">80/320</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_CARBINE</set>
+		</setters>
+	</element>
+
+	<element name="Blitz Cannon" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_BLITZ_CANNON">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_SCATTER</supports>
+		<description>
+			<p>Sprays plasma bolts from a blocky muzzle. (p. 158)</p>
+			<p class="indent"><b>Mastery: Scatter.</b> Enemies within 5 feet don’t give your ranged attacks with it Disadvantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d8</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="7">7 lb.</set>
+			<set name="cost" currency="gp">650</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BLITZ_CANNON</set>
+		</setters>
+	</element>
+
+	<element name="Concussion Rifle" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_CONCUSSION_RIFLE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_SIGHTED</supports>
+		<description>
+			<p>Arcane capacitors compress each blast for long-range precision. (p. 159)</p>
+			<p class="indent"><b>Mastery: Sighted.</b> Long range doesn’t give Disadvantage. When you hit at long range, you can reroll any damage dice, using the new rolls.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="force">2d8</set>
+			<set name="range">90/360</set>
+			<set name="weight" lb="8">8 lb.</set>
+			<set name="cost" currency="gp">550</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CONCUSSION_RIFLE</set>
+		</setters>
+	</element>
+
+	<element name="Dueling Laser" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_DUELING_LASER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_BLUDGEON</supports>
+		<description>
+			<p>A pistol that fires one blinding shot, then cools. (p. 159)</p>
+			<p class="indent"><b>Mastery: Bludgeon.</b> You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="range">30/120</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="cost" currency="gp">350</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_DUELING_LASER</set>
+		</setters>
+	</element>
+
+	<element name="Magnus" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_MAGNUS">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_MHP_DM_WEAPON_PROPERTY_OVERHEAT</supports>
+		<description>
+			<p>A famously heavy handgun with famous stopping power. (p. 159)</p>
+			<p class="indent"><b>Mastery: Overheat.</b> On a hit, you can add your Proficiency Bonus to the damage. The weapon then can’t attack again until the end of your next turn.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d8</set>
+			<set name="range">30/120</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="cost" currency="gp">700</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_MAGNUS</set>
+		</setters>
+	</element>
+
+	<element name="Plasma Launcher" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_PLASMA_LAUNCHER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
+		<description>
+			<p>Lobs orbs of plasma that burst on contact. (p. 160)</p>
+			<p class="indent"><b>Mastery: Explode.</b> Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="fire">2d8</set>
+			<set name="range">80/320</set>
+			<set name="weight" lb="8">8 lb.</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_LAUNCHER</set>
+		</setters>
+	</element>
+
+	<element name="REC Gun" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_REC_GUN">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_MOUNTED</supports>
+		<description>
+			<p>A tripod-mounted cannon with revolving barrels. (p. 160)</p>
+			<p class="indent"><b>Mastery: Mounted.</b> As a Bonus Action, mount it until your turn ends. It can’t move, and its ranged attacks deal 2d8 damage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="range">100/400</set>
+			<set name="weight" lb="40">40 lb.</set>
+			<set name="cost" currency="gp">600</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REC_GUN</set>
+		</setters>
+	</element>
+
+	<element name="Repeater" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_REPEATER">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+		<description>
+			<p>The classic sidearm of the Galactic Frontier. (p. 160)</p>
+			<p class="indent"><b>Mastery: Vex.</b> After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d6</set>
+			<set name="range">60/240</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="cost" currency="gp">300</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPEATER</set>
+		</setters>
+	</element>
+
+	<element name="Swarm Pistol" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_SWARM_PISTOL">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_AUTOMATIC</supports>
+		<description>
+			<p>A handheld blaster with a very high rate of fire. (p. 160)</p>
+			<p class="indent"><b>Mastery: Automatic.</b> You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d4</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">350</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SWARM_PISTOL</set>
+		</setters>
+	</element>
+
+	<element name="Arm Blade" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ARM_BLADE">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_WOTC_PHB24_WEAPON_PROPERTY_SLOW</supports>
+		<description>
+			<p>Construct graft, Arms slot. Replaces an arm, so you can’t be disarmed of it or hold anything with that hand. (p. 179)</p>
+			<p class="indent"><b>Mastery: Slow.</b> When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d10</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="cost" currency="gp">450</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_BLADE</set>
+		</setters>
+	</element>
+
+	<element name="Arm Cannon" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_ARM_CANNON">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>Construct graft, Arms slot. Replaces an arm, so you can’t be disarmed of it or hold anything with that hand. (p. 179)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d8</set>
+			<set name="range">30/120</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="cost" currency="gp">800</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_CANNON</set>
+		</setters>
+	</element>
+
+	<element name="Laser Eyes" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_LASER_EYES">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+		<description>
+			<p>Construct graft, Head slot. You are proficient and can’t be disarmed of it, but can’t use it while Blinded. (p. 193)</p>
+			<p class="indent"><b>Mastery: Vex.</b> After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="radiant">2d4</set>
+			<set name="range">50/200</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_EYES</set>
+		</setters>
+	</element>
+
+	<element name="Cyber Katana" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_CYBER_KATANA">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+		<description>
+			<p>The Cyber Ninja’s blade. It can deal Lightning instead of Slashing damage. Apply a +1, +2 or +3 weapon enhancement to it at Rogue levels 3, 9 and 17. (p. 119)</p>
+			<p class="indent"><b>Mastery: Vex.</b> After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d8</set>
+			<set name="versatile">1d10</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CYBER_KATANA</set>
+		</setters>
+	</element>
+
+	<element name="Wave Synth" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_WAVE_SYNTH">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_THUNDER, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+		<description>
+			<p>The Cyberwave Bard’s instrument and blaster. It deals two rolls of your Bardic Inspiration die: 2d6, then 2d8 at Bard level 5, 2d10 at 10 and 2d12 at 15. (p. 93)</p>
+			<p class="indent"><b>Mastery: Push.</b> You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="thunder">2d6</set>
+			<set name="range">80/320</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WAVE_SYNTH</set>
+		</setters>
+	</element>
+
+	<element name="Antimatter Dagger (Nick)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ANTIMATTER_DAGGER_NICK">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_DAGGER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can make the Light property’s extra attack as part of the Attack action, once per turn.</p>
+		</description>
+		<sheet>
+			<description>You can make the Light property’s extra attack as part of the Attack action, once per turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Ballistic Glove (Shift)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BALLISTIC_GLOVE_SHIFT">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BALLISTIC_GLOVE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After a hit, you can move 10 feet without provoking Opportunity Attacks.</p>
+		</description>
+		<sheet>
+			<description>After a hit, you can move 10 feet without provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Skathári Warclub (Push)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_SKATHARI_WARCLUB_PUSH">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SKATHARI_WARCLUB</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Star Hammer (Sap)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_STAR_HAMMER_SAP">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STAR_HAMMER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Utility Axe (Vex)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_UTILITY_AXE_VEX">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_UTILITY_AXE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Wrenchinator (Push)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_WRENCHINATOR_PUSH">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WRENCHINATOR</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Hardlight Dart (Vex)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_HARDLIGHT_DART_VEX">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_HARDLIGHT_DART</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Arc Baton (Jolt)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ARC_BATON_JOLT">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARC_BATON</requirements>
+		<compendium display="false" />
+		<description>
+			<p>A creature you hit can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit can’t make Opportunity Attacks until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Battlefist (Sap)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BATTLEFIST_SAP">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEFIST</requirements>
+		<compendium display="false" />
+		<description>
+			<p>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Laser Claws (Nick)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_LASER_CLAWS_NICK">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_CLAWS</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can make the Light property’s extra attack as part of the Attack action, once per turn.</p>
+		</description>
+		<sheet>
+			<description>You can make the Light property’s extra attack as part of the Attack action, once per turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Laser Sword (Sap)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_LASER_SWORD_SAP">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_SWORD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Laser Greatsword (Cleave)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_LASER_GREATSWORD_CLEAVE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_GREATSWORD</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</p>
+		</description>
+		<sheet>
+			<description>Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</description>
+		</sheet>
+	</element>
+
+	<element name="Photonic Lash (Topple)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_PHOTONIC_LASH_TOPPLE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHOTONIC_LASH</requirements>
+		<compendium display="false" />
+		<description>
+			<p>A creature you hit makes a Constitution save (DC 8 + the ability modifier used + Proficiency Bonus) or is Prone.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit makes a Constitution save (DC 8 + the ability modifier used + Proficiency Bonus) or is Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Plasma Cutter (Graze)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_PLASMA_CUTTER_GRAZE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_CUTTER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</p>
+		</description>
+		<sheet>
+			<description>On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</description>
+		</sheet>
+	</element>
+
+	<element name="Repulsor Mace (Push)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_REPULSOR_MACE_PUSH">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPULSOR_MACE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Riveter (Push)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_RIVETER_PUSH">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_RIVETER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Rocket Hammer (Cleave)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ROCKET_HAMMER_CLEAVE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ROCKET_HAMMER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</p>
+		</description>
+		<sheet>
+			<description>Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</description>
+		</sheet>
+	</element>
+
+	<element name="Thermal Lance (Graze)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_THERMAL_LANCE_GRAZE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_THERMAL_LANCE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</p>
+		</description>
+		<sheet>
+			<description>On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</description>
+		</sheet>
+	</element>
+
+	<element name="Void Needle (Shift)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_VOID_NEEDLE_SHIFT">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After a hit, you can move 10 feet without provoking Opportunity Attacks.</p>
+		</description>
+		<sheet>
+			<description>After a hit, you can move 10 feet without provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Bomb (Explode)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BOMB_EXPLODE">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<sheet>
+			<description>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Antimatter Pistol (Vex)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ANTIMATTER_PISTOL_VEX">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_PISTOL</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Avia-Ra Sunstaff (Bludgeon)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_AVIA_RA_SUNSTAFF_BLUDGEON">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_AVIA_RA_SUNSTAFF</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</p>
+		</description>
+		<sheet>
+			<description>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</description>
+		</sheet>
+	</element>
+
+	<element name="Bolt Caster (Push)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BOLT_CASTER_PUSH">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOLT_CASTER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Ion Cannon (Scatter)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ION_CANNON_SCATTER">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ION_CANNON</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Enemies within 5 feet don’t give your ranged attacks with it Disadvantage.</p>
+		</description>
+		<sheet>
+			<description>Enemies within 5 feet don’t give your ranged attacks with it Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Phaser (Jolt)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_PHASER_JOLT">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHASER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>A creature you hit can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit can’t make Opportunity Attacks until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Standard Carbine (Slow)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_STANDARD_CARBINE_SLOW">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STANDARD_CARBINE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</p>
+		</description>
+		<sheet>
+			<description>When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</description>
+		</sheet>
+	</element>
+
+	<element name="Antimatter Carbine (Automatic)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ANTIMATTER_CARBINE_AUTOMATIC">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_CARBINE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced.</p>
+		</description>
+		<sheet>
+			<description>You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced.</description>
+		</sheet>
+	</element>
+
+	<element name="Blitz Cannon (Scatter)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BLITZ_CANNON_SCATTER">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BLITZ_CANNON</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Enemies within 5 feet don’t give your ranged attacks with it Disadvantage.</p>
+		</description>
+		<sheet>
+			<description>Enemies within 5 feet don’t give your ranged attacks with it Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Concussion Rifle (Sighted)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_CONCUSSION_RIFLE_SIGHTED">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CONCUSSION_RIFLE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Long range doesn’t give Disadvantage. When you hit at long range, you can reroll any damage dice, using the new rolls.</p>
+		</description>
+		<sheet>
+			<description>Long range doesn’t give Disadvantage. When you hit at long range, you can reroll any damage dice, using the new rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Dueling Laser (Bludgeon)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_DUELING_LASER_BLUDGEON">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_DUELING_LASER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</p>
+		</description>
+		<sheet>
+			<description>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</description>
+		</sheet>
+	</element>
+
+	<element name="Magnus (Overheat)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_MAGNUS_OVERHEAT">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_MAGNUS</requirements>
+		<compendium display="false" />
+		<description>
+			<p>On a hit, you can add your Proficiency Bonus to the damage. The weapon then can’t attack again until the end of your next turn.</p>
+		</description>
+		<sheet>
+			<description>On a hit, you can add your Proficiency Bonus to the damage. The weapon then can’t attack again until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Plasma Launcher (Explode)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_PLASMA_LAUNCHER_EXPLODE">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_LAUNCHER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<sheet>
+			<description>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="REC Gun (Mounted)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_REC_GUN_MOUNTED">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REC_GUN</requirements>
+		<compendium display="false" />
+		<description>
+			<p>As a Bonus Action, mount it until your turn ends. It can’t move, and its ranged attacks deal 2d8 damage.</p>
+		</description>
+		<sheet>
+			<description>As a Bonus Action, mount it until your turn ends. It can’t move, and its ranged attacks deal 2d8 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Repeater (Vex)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_REPEATER_VEX">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPEATER</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Swarm Pistol (Automatic)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_SWARM_PISTOL_AUTOMATIC">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SWARM_PISTOL</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced.</p>
+		</description>
+		<sheet>
+			<description>You can turn one attack with it into two. Both always have Disadvantage and can’t be replaced.</description>
+		</sheet>
+	</element>
+
+	<element name="Arm Blade (Slow)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ARM_BLADE_SLOW">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_BLADE</requirements>
+		<compendium display="false" />
+		<description>
+			<p>When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</p>
+		</description>
+		<sheet>
+			<description>When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</description>
+		</sheet>
+	</element>
+
+	<element name="Arm Cannon (Push)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ARM_CANNON_PUSH">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_CANNON</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Laser Eyes (Vex)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_LASER_EYES_VEX">
+		<supports>Weapon Mastery, Simple, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_EYES</requirements>
+		<compendium display="false" />
+		<description>
+			<p>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon Proficiency (Antimatter Dagger)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_DAGGER">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_NICK</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Ballistic Glove)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BALLISTIC_GLOVE">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_SHIFT</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Skathári Warclub)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SKATHARI_WARCLUB">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Star Hammer)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STAR_HAMMER">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_WOTC_PHB24_WEAPON_PROPERTY_SAP</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Utility Axe)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_UTILITY_AXE">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Wrenchinator)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WRENCHINATOR">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Hardlight Dart)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_HARDLIGHT_DART">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Arc Baton)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARC_BATON">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_LIGHTNING, ID_MHP_DM_WEAPON_PROPERTY_JOLT</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Battlefist)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEFIST">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_WOTC_PHB24_WEAPON_PROPERTY_SAP</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Laser Claws)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_CLAWS">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_WOTC_PHB24_WEAPON_PROPERTY_NICK</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Laser Sword)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_SWORD">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_SAP</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Laser Greatsword)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_GREATSWORD">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_CLEAVE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Photonic Lash)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHOTONIC_LASH">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_WOTC_PHB24_WEAPON_PROPERTY_TOPPLE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Plasma Cutter)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_CUTTER">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_GRAZE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Repulsor Mace)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPULSOR_MACE">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_MACES, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Riveter)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_RIVETER">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Rocket Hammer)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ROCKET_HAMMER">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_CLEAVE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Thermal Lance)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_THERMAL_LANCE">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_GRAZE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Void Needle)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_MHP_DM_WEAPON_PROPERTY_SHIFT</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Bomb)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Antimatter Pistol)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_PISTOL">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Avia-Ra Sunstaff)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_AVIA_RA_SUNSTAFF">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_BLUDGEON</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Bolt Caster)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOLT_CASTER">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Ion Cannon)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ION_CANNON">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_SCATTER</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Phaser)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHASER">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_LIGHTNING, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_JOLT</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Standard Carbine)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STANDARD_CARBINE">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_SLOW</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Antimatter Carbine)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_CARBINE">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_AUTOMATIC</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Blitz Cannon)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BLITZ_CANNON">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_SCATTER</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Concussion Rifle)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CONCUSSION_RIFLE">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_FORCE, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_SIGHTED</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Dueling Laser)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_DUELING_LASER">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_BLUDGEON</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Magnus)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_MAGNUS">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_MHP_DM_WEAPON_PROPERTY_OVERHEAT</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Plasma Launcher)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_LAUNCHER">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
+	</element>
+
+	<element name="Weapon Proficiency (REC Gun)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REC_GUN">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_MHP_DM_WEAPON_PROPERTY_MOUNTED</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Repeater)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPEATER">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Swarm Pistol)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SWARM_PISTOL">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_MHP_DM_WEAPON_PROPERTY_AUTOMATIC</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Arm Blade)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_BLADE">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_WOTC_PHB24_WEAPON_PROPERTY_SLOW</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Arm Cannon)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_CANNON">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_MHP_DM_WEAPON_PROPERTY_RECOIL, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Laser Eyes)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_EYES">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_RADIANT, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Cyber Katana)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CYBER_KATANA">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_VEX</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Wave Synth)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WAVE_SYNTH">
+		<supports>Weapon, Simple, Ranged, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_FIREARM, ID_INTERNAL_DAMAGE_TYPE_THUNDER, ID_MHP_DM_WEAPON_PROPERTY_BLASTER, ID_MHP_DM_WEAPON_PROPERTY_FIREARM, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_PROPERTY_PUSH</supports>
+	</element>
+
+	<append id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_MELEE_WEAPONS">
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_DAGGER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BALLISTIC_GLOVE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SKATHARI_WARCLUB" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STAR_HAMMER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_UTILITY_AXE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_WRENCHINATOR" />
+		</rules>
+	</append>
+
+	<append id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_RANGED_WEAPONS">
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_HARDLIGHT_DART" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_PISTOL" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_AVIA_RA_SUNSTAFF" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOLT_CASTER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ION_CANNON" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHASER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_STANDARD_CARBINE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_EYES" />
+		</rules>
+	</append>
+
+	<append id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_MELEE_WEAPONS">
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARC_BATON" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEFIST" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_CLAWS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_SWORD" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_GREATSWORD" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHOTONIC_LASH" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_CUTTER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPULSOR_MACE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_RIVETER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ROCKET_HAMMER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_THERMAL_LANCE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_BLADE" />
+		</rules>
+	</append>
+
+	<append id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_RANGED_WEAPONS">
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_CARBINE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BLITZ_CANNON" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_CONCUSSION_RIFLE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_DUELING_LASER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_MAGNUS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PLASMA_LAUNCHER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REC_GUN" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPEATER" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_SWARM_PISTOL" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_CANNON" />
+		</rules>
+	</append>
+
+</elements>

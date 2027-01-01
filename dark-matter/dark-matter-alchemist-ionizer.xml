@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ionizer</name>
+		<description>The Ionizer Alchemist subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-alchemist-ionizer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-alchemist-ionizer.xml" />
+		</update>
+	</info>
+
+	<element name="Ionizer" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_ALCHEMIST_IONIZER">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You command plasma, heatsinks and energy shields with a few thermodynamic tricks. (p. 88)</p>
+			<p class="flavor">Manipulate energy to defeat your foes</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_BONUS_PROFICIENCIES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_PLASMA_BOMB_FORMULA" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_HEATSINK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_ELECTROMAGNETIC_SHIELD" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_ENERGETIC_DISCHARGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_BONUS_PROFICIENCIES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_PLASMA_BOMB_FORMULA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_HEATSINK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_ELECTROMAGNETIC_SHIELD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_ENERGETIC_DISCHARGE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bonus Proficiencies" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_BONUS_PROFICIENCIES">
+		<description>
+			<p>You gain proficiency in Technology.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Plasma Bomb [Formula]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_PLASMA_BOMB_FORMULA">
+		<description>
+			<p>This extra formula deals Radiant damage with d8s. When you hit a target with it, every other creature within 5 feet of the target makes a Dexterity save against the Bomb’s Explode property. Reagents can widen this area as usual.</p>
+		</description>
+		<sheet alt="Plasma Bomb [Formula]">
+			<description>Radiant, d8s. On a hit, others within 5 ft. of the target make a DEX save (DC {{alchemist:dc}}) against the Explode damage. Reagents widen the area.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Heatsink" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_HEATSINK">
+		<description>
+			<p>As a Bonus Action, spend 1 Reagent on a weapon you can see within 60 feet.</p>
+			<p class="indent"><b><i>Overheat.</i></b> It can’t attack until the end of your next turn, and a creature holding it takes 1d12 Fire damage.</p>
+			<p class="indent"><b><i>Supercool.</i></b> This can’t target a Bomb. The weapon stops being Overheated, and the next time it deals damage before the end of your next turn, it deals an extra 1d12.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Reagent" alt="Heatsink">
+			<description>A weapon within 60 ft.: Overheat it (no attacks until the end of your next turn; its holder takes 1d12 Fire), or Supercool it (ends Overheated; next damage +1d12; not a Bomb).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Electromagnetic Shield" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_ELECTROMAGNETIC_SHIELD">
+		<description>
+			<p>When a ranged attack that deals Force, Lightning, Necrotic or Radiant damage hits you, roll a d6. On a 6, it misses.</p>
+		</description>
+		<sheet alt="Electromagnetic Shield">
+			<description>When a ranged attack dealing Force, Lightning, Necrotic or Radiant damage hits you, roll a d6. On a 6, it misses.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Energetic Discharge" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ALCHEMIST_IONIZER_ENERGETIC_DISCHARGE">
+		<description>
+			<p>When you hit with a Plasma Bomb, creatures you choose in the explosion are unharmed and become charged until your next turn starts. A charged creature can spend the charge when it deals damage to add 1d10 Radiant damage against one target.</p>
+		</description>
+		<sheet alt="Energetic Discharge">
+			<description>Chosen creatures in your Plasma Bomb’s blast are unharmed and charged until your next turn: +1d10 Radiant damage once.</description>
+		</sheet>
+	</element>
+
+</elements>

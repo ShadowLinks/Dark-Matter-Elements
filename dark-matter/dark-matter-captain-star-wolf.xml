@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Star Wolf</name>
+		<description>The Star Wolf Captain subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-captain-star-wolf.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-captain-star-wolf.xml" />
+		</update>
+	</info>
+
+	<element name="Star Wolf" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_CAPTAIN_STAR_WOLF">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>Your daring shooting and starship maneuvers keep you a hair ahead of your enemies. (p. 94)</p>
+			<p class="flavor">Lead your allies with formations and gunplay</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_DODGE_ROLL_MANEUVER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_GRAZING_SHOT_MANEUVER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_SQUADRON_LEADER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_TARGET_DESIGNATION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_SNAP_SHOT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_FOCUS_FIRE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_DODGE_ROLL_MANEUVER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_GRAZING_SHOT_MANEUVER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_SQUADRON_LEADER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_TARGET_DESIGNATION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_SNAP_SHOT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_FOCUS_FIRE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Dodge Roll [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_DODGE_ROLL_MANEUVER">
+		<description>
+			<p>As a Bonus Action, spend a Battle Die to move up to 15 feet and reload a Ranged weapon you are holding. This ignores Difficult Terrain and provokes no Opportunity Attacks.</p>
+		</description>
+		<sheet usage="Battle Die" action="Bonus Action" alt="Dodge Roll [Maneuver]">
+			<description>Move 15 ft., ignoring Difficult Terrain and without provoking, and reload a held Ranged weapon.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Grazing Shot [Maneuver]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_GRAZING_SHOT_MANEUVER">
+		<description>
+			<p>Once per turn when you miss with a ranged attack, spend a Battle Die (no action) to deal the roll + your Dexterity modifier damage of the weapon’s type.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Grazing Shot [Maneuver]">
+			<description>On a ranged miss, deal 1d{{battle dice:die}}+{{dexterity:modifier}} damage (1/Turn).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Squadron Leader" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_SQUADRON_LEADER">
+		<description>
+			<p>While you are a ship’s Pilot, use a Bonus Action to form up with up to five allied ships within 10,000 feet, for as long as they stay that close. Each has +2 AC and Advantage on Initiative. When you take the Move and Fire or Evasive Maneuvers action, each can do the same for free.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Squadron Leader">
+			<description>As Pilot, form up with up to five allied ships within 10,000 ft.: +2 AC, Advantage on Initiative, and they can copy your Move and Fire or Evasive Maneuvers.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Target Designation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_TARGET_DESIGNATION">
+		<description>
+			<p>As a Bonus Action, mark a target you can see within 60 feet for 1 minute or until you mark another. It has −2 AC and gains nothing from Half or Three-Quarters Cover. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Target Designation">
+			<description>Mark a target within 60 ft. for 1 minute: −2 AC, no Half or Three-Quarters Cover. Restore it with a Battle Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Snap Shot" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_SNAP_SHOT">
+		<description>
+			<p>When you roll Initiative, you can attack a target you can see within 60 feet with a Ranged weapon. If this deals damage, the target has Disadvantage on attacks in the first round.</p>
+		</description>
+		<sheet alt="Snap Shot">
+			<description>When you roll Initiative, make a Ranged weapon attack within 60 ft. If it deals damage, the target has Disadvantage on attacks in the first round.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Focus Fire" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CAPTAIN_STAR_WOLF_FOCUS_FIRE">
+		<description>
+			<p>When your Blitz directs an ally to attack with a weapon, it deals an extra 2d8 damage to the target of your Target Designation.</p>
+		</description>
+		<sheet alt="Focus Fire">
+			<description>Blitz weapon attacks deal +2d8 damage to your designated target.</description>
+		</sheet>
+	</element>
+
+</elements>

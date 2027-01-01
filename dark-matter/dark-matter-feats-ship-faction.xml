@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Ship and Faction Feats</name>
+		<description>Feats awarded by the GM, with items that unlock them.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-feats-ship-faction.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-ship-faction.xml" />
+		</update>
+	</info>
+
+	<element name="Artillerist" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_ARTILLERIST">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>Ship Weapon Mastery.</i></b> Use the mastery properties of two kinds of ship weapons you are proficient with. Change them after a Long Rest.</p>
+			<p class="indent"><b><i>Expanded Critical.</i></b> Ship weapon attacks score a Critical Hit on a 19 or 20. (p. 151)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>Use the mastery of two kinds of ship weapons (change after a Long Rest). Ship weapon attacks score Critical Hits on 19–20.</description>
+		</sheet>
+	</element>
+
+	<element name="Ace Pilot" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_ACE_PILOT">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>Expert Pilot.</i></b> You gain proficiency in Piloting, or Expertise if you already have it.</p>
+			<p class="indent"><b><i>Hard Turn.</i></b> Evasive Maneuvers also lets you shift the ship 1,000 feet, whichever way you like.</p>
+			<p class="indent"><b><i>Ramming Maneuver.</i></b> Advantage on attack rolls with ship Melee weapons made through the Pilot role. (p. 151)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>With Evasive Maneuvers, move the ship 1,000 ft. in any direction. Advantage on ship Melee weapon attacks as Pilot.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_PILOTING" />
+			<select type="Proficiency" name="Piloting Expertise (only if already proficient)" supports="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_PILOTING" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Arcane Cannoneer" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_ARCANE_CANNONEER">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>Mega Cantrip.</i></b> When the Arcane Cannon magnifies a damaging cantrip, add your Proficiency Bonus to the damage.</p>
+			<p class="indent"><b><i>Over-Cast.</i></b> When your Mega spell forces a save, give one target Disadvantage on saves against it. Once per Short or Long Rest. (p. 151)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>Cantrips magnified by the Arcane Cannon deal +{{proficiency}} damage. Over-Cast (1/Short Rest): one target has Disadvantage on saves against your Mega spell.</description>
+		</sheet>
+	</element>
+
+	<element name="Battleframe Dragoon" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_BATTLEFRAME_DRAGOON">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>Kaiju Slayer.</i></b> Once on each of your turns, gain Advantage on an attack roll against a Mega creature.</p>
+			<p class="indent"><b><i>Relentless Retaliation.</i></b> When a Battleframe you pilot drops to 0 Mega Hit Points, it can drop to 1 instead, and you can use a Reaction for a melee attack with a frame weapon. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>One Hundred to Oni.</i></b> Count each enemy you drop to 0 HP. At 100, you gain the Faction feat <i>Lakshay: Oni</i>. (p. 151)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>1/Turn: Advantage on an attack against a Mega creature. 1/Short Rest: your Battleframe drops to 1 MHP instead of 0, and you can make a melee attack as a Reaction. At 100 kills, gain Lakshay: Oni.</description>
+		</sheet>
+	</element>
+
+	<element name="Chief Engineer" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_CHIEF_ENGINEER">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>Technology Expert.</i></b> You gain proficiency in Technology, or Expertise if you already have it.</p>
+			<p class="indent"><b><i>Advanced Repairs.</i></b> With Emergency Repairs, try DC 20 instead of 15 to restore 10 extra Mega Hit Points.</p>
+			<p class="indent"><b><i>Ship Firewall.</i></b> While you are Engineer, the Pilot has Advantage on Intelligence, Wisdom and Charisma saves for the ship. (p. 152)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>Emergency Repairs at DC 20 restores 10 extra MHP. While you are Engineer, the Pilot has Advantage on INT, WIS and CHA saves for the ship.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<select type="Proficiency" name="Technology Expertise (only if already proficient)" supports="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_TECHNOLOGY" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Dogfighter" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_DOGFIGHTER">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>Barrel Roll.</i></b> While you pilot a Fighter, when a hit would drop it to 0 Mega Hit Points, use a Reaction to make the attack miss. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Precision Strike.</i></b> Advantage on attack rolls with the Targeted Strike action. (p. 152)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>Barrel Roll (Reaction, 1/Short Rest): in a Fighter, make an attack that would drop it to 0 MHP miss. Advantage on Targeted Strike attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Intrepid Captain" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_INTREPID_CAPTAIN">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p><b><i>All Hands on Deck.</i></b> After a Captain action, take another Captain action as a Bonus Action. Once per Short or Long Rest.</p>
+			<p class="indent"><b><i>Dauntless Command.</i></b> While you are Captain, the crew can’t be Frightened.</p>
+			<p class="indent"><b><i>Galactic Diplomat.</i></b> You gain proficiency in Persuasion, or Expertise if you already have it. (p. 152)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>After a Captain action, take another as a Bonus Action (1/Short Rest). While you are Captain, the crew can’t be Frightened.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<select type="Proficiency" name="Expertise (only if already proficient in Persuasion)" supports="Skill Expertise" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Versatile Passenger" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_VERSATILE_PASSENGER">
+		<supports>DM Ship Feat</supports>
+		<description>
+			<p>You can take the Help action to assist a crew member.</p>
+			<p class="indent"><b><i>Engineer.</i></b> Restore Shield Points equal to your Proficiency Bonus. Until your next turn starts, saves against the ship’s systems have Disadvantage.</p>
+			<p class="indent"><b><i>Gunner.</i></b> The Gunner has Advantage on attack rolls until your next turn starts.</p>
+			<p class="indent"><b><i>Pilot.</i></b> The Pilot has Advantage on saves for the ship. (p. 152)</p>
+			<p class="flavor">Ship Feat</p>
+		</description>
+		<sheet>
+			<description>Help the Engineer (regain {{proficiency}} Shield Points; Disadvantage on saves against the ship’s systems), the Gunner (Advantage on attacks) or the Pilot (Advantage on ship saves).</description>
+		</sheet>
+	</element>
+
+	<element name="Astrogations Inc.: Starguide" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_ASTROGATIONS_INC_STARGUIDE">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Momentary Prescience.</i></b> When you roll a d20 for a D20 Test, flip it to its opposite face (the two add up to 21). Once per Long Rest.</p>
+			<p class="indent"><b><i>Navigator’s Discount.</i></b> Star Charts from Astrogations Inc. cost you half. (p. 152)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you roll a D20 Test, flip the d20 to its opposite face. Astrogations Inc. Star Charts cost half.</description>
+		</sheet>
+	</element>
+
+	<element name="The Cabal: Soul Broker" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_THE_CABAL_SOUL_BROKER">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Soul Dividends.</i></b> Killing an enemy earns Soul Credits equal to its Challenge Rating (round down). Trade 10 for 100 CR.</p>
+			<p class="indent"><b><i>Moral Relativism.</i></b> Against a Hostile creature, take an Influence check with Advantage instead of Disadvantage. Once per Short or Long Rest. (p. 153)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet>
+			<description>Earn Soul Credits equal to the CR of enemies you kill (10 = 100 CR). 1/Short Rest: Advantage instead of Disadvantage on an Influence check against a Hostile creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Church of the Sun Above: Adherent" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_CHURCH_OF_THE_SUN_ABOVE_ADHERENT">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Dogma.</i></b> You are proficient in Religion.</p>
+			<p class="indent"><b><i>Solar Judgement.</i></b> When you damage a creature with a weapon, spell or Unarmed Strike, it takes an extra 1d8 Radiant damage. Uses equal your Proficiency Bonus, regained on a Long Rest. (p. 153)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you damage a creature with a weapon, spell or Unarmed Strike, deal an extra 1d8 Radiant damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+		</rules>
+	</element>
+
+	<element name="The Coalition: Recruit" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_THE_COALITION_RECRUIT">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Basic Training.</i></b> Gain one: proficiency in Athletics, proficiency with Martial weapons, training with Light armor or training with Shields. If you have them all, you can instead use the mastery property of the Repeater or Standard Carbine without a Weapon Mastery choice.</p>
+			<p class="indent"><b><i>Dive for Cover.</i></b> When you make a Dexterity save against an area of effect, use a Reaction to move up to 15 feet without provoking Opportunity Attacks, perhaps out of the area. Once per Long Rest. (p. 153)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>Dive for Cover: when you make a DEX save against an area, move 15 ft. without provoking, possibly leaving it.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Basic Training" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS|ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR|ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" optional="true" />
+			<select type="Class Feature" name="Basic Training Mastery (only if you have all four)" supports="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_REPEATER_VEX|ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_STANDARD_CARBINE_SLOW" optional="true" />
+		</rules>
+	</element>
+
+	<element name="DD&amp;D: Artifactor" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_DD_D_ARTIFACTOR">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Additional Attunement.</i></b> You can attune to up to four magic items.</p>
+			<p class="indent"><b><i>Eye for Quality.</i></b> You can cast <i>Identify</i> without a slot or components, and it also tells you the item’s market value. (p. 153)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet>
+			<description>Attune to four items. Cast Identify without a slot or components, and learn the item’s market value.</description>
+		</sheet>
+		<rules>
+			<stat name="attunement:max" value="4" bonus="base" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" />
+		</rules>
+	</element>
+
+	<element name="The Firm: Contractor" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_THE_FIRM_CONTRACTOR">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Backstabber.</i></b> When you hit with a Simple weapon that deals 1d4 damage, it deals 2d4 instead.</p>
+			<p class="indent"><b><i>Expertise.</i></b> You gain Expertise in one skill you are proficient in. (p. 153)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet>
+			<description>Simple weapons that deal 1d4 damage deal 2d4 instead.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Expertise (Contractor)" supports="Skill Expertise" />
+		</rules>
+	</element>
+
+	<element name="Galactic Bank: Trustee" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_GALACTIC_BANK_TRUSTEE">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Line of Credit.</i></b> You can spend up to 1,000 CR you don’t have: 10,000 from character level 5, 50,000 from 11 and 100,000 from 17. The debt grows by 100 CR for each ten days it goes unpaid.</p>
+			<p class="indent"><b><i>Platinum Member Discounts.</i></b> Items worth 100 CR or less cost you 20 percent less. (p. 153)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet>
+			<description>Line of credit: 1,000 CR (+100 CR debt per ten days unpaid). 20% off items worth 100 CR or less.</description>
+			<description level="5">Line of credit: 10,000 CR (+100 CR debt per ten days unpaid). 20% off items worth 100 CR or less.</description>
+			<description level="11">Line of credit: 50,000 CR (+100 CR debt per ten days unpaid). 20% off items worth 100 CR or less.</description>
+			<description level="17">Line of credit: 100,000 CR (+100 CR debt per ten days unpaid). 20% off items worth 100 CR or less.</description>
+		</sheet>
+	</element>
+
+	<element name="Grax’s Guys for Cheap: Grax’s Guy" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_GRAXS_GUYS_FOR_CHEAP_GRAXS_GUY">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Plucky.</i></b> When you roll a 1 on the d20 for a save, you gain Heroic Inspiration. You can’t use it on that save.</p>
+			<p class="indent"><b><i>Work Experience.</i></b> You gain proficiency in one skill and one tool, and learn one language. (p. 154)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet>
+			<description>When you roll a 1 on a save, gain Heroic Inspiration (not usable on that save).</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Grax’s Guy)" supports="Skill" />
+			<select type="Proficiency" name="Tool Proficiency (Grax’s Guy)" supports="Tool" />
+			<select type="Language" name="Language (Grax’s Guy)" supports="Standard||Exotic" />
+		</rules>
+	</element>
+
+	<element name="Lakshay: Oni" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_LAKSHAY_ONI">
+		<supports>DM Faction Feat</supports>
+		<requirements>ID_MHP_DM_FEAT_BATTLEFRAME_DRAGOON</requirements>
+		<prerequisite>Battleframe Dragoon Feat, One Hundred Confirmed Kills</prerequisite>
+		<description>
+			<p><b><i>Battleframe Expertise.</i></b> Advantage on Piloting checks for a Battleframe you pilot.</p>
+			<p class="indent"><b><i>Oni’s Skill.</i></b> Once per turn when you hit with a weapon, deal extra damage equal to your Proficiency Bonus. When you fail a save, you can use a Reaction to add your Proficiency Bonus to it. These share uses equal to your Proficiency Bonus, regained on a Long Rest. (p. 154)</p>
+			<p class="flavor">Faction Feat (Prerequisite: Battleframe Dragoon Feat, One Hundred Confirmed Kills)</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Add {{proficiency}} damage to a weapon hit (1/Turn), or as a Reaction add {{proficiency}} to a failed save. Advantage on Piloting checks for a Battleframe.</description>
+		</sheet>
+	</element>
+
+	<element name="S.S. St. Vincent: Archon" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_S_S_ST_VINCENT_ARCHON">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>First Aid.</i></b> You are proficient in Medicine, and know <i>Spare the Dying</i>, which you can cast as a Bonus Action.</p>
+			<p class="indent"><b><i>White Angel’s Vengeance.</i></b> When an enemy you can see within 60 feet makes you, or an ally you can see within 60 feet, Bloodied, use a Reaction. Your D20 Tests have Advantage through your next turn. Once per Long Rest. (p. 154)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>When an enemy within 60 ft. Bloodies you or an ally, gain Advantage on D20 Tests until the end of your next turn. Cast Spare the Dying as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" />
+		</rules>
+	</element>
+
+	<element name="Scale and Fang: Scaleguard" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_SCALE_AND_FANG_SCALEGUARD">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Block.</i></b> As a Bonus Action, protect an ally you can see: until your next turn starts, while within 5 feet of you, its AC equals yours if that is higher. This ends if either of you is Incapacitated.</p>
+			<p class="indent"><b><i>Quick Shield.</i></b> You can don or doff a Shield as a Bonus Action. (p. 154)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Until your next turn starts, an ally within 5 ft. uses your AC if it is higher. You can also don or doff a Shield as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Sepulcher Knight: Deputy" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_SEPULCHER_KNIGHT_DEPUTY">
+		<supports>DM Faction Feat</supports>
+		<description>
+			<p><b><i>Badge.</i></b> Show your badge at any time on your turn. Creatures react as they would to a Sepulcher Knight: law-abiding ones are often Friendly, criminals often Hostile.</p>
+			<p class="indent"><b><i>Cuffs.</i></b> You can use Manacles as a Bonus Action.</p>
+			<p class="indent"><b><i>Gun.</i></b> You are issued a Repeater, are proficient with it, and can use its mastery property without a Weapon Mastery choice. (p. 154)</p>
+			<p class="flavor">Faction Feat</p>
+		</description>
+		<sheet>
+			<description>Creatures that see your badge treat you as a Sepulcher Knight. Use Manacles as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPEATER" />
+			<grant type="Class Feature" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_REPEATER_VEX" />
+		</rules>
+	</element>
+
+	<element name="The Tower: Agent" type="Feat" source="Dark Matter" id="ID_MHP_DM_FEAT_THE_TOWER_AGENT">
+		<supports>DM Faction Feat</supports>
+		<requirements>ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE</requirements>
+		<prerequisite>Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p><b><i>Mark of Induction.</i></b> You have a tattoo only Tower Agents can see.</p>
+			<p class="indent"><b><i>Mage Cypher.</i></b> You can cast <i>Illusory Script</i> without a slot or Material components, using Intelligence.</p>
+			<p class="indent"><b><i>Subtle Spell.</i></b> Cast a spell without components, except Material ones that are consumed or have a cost. Uses equal your Proficiency Bonus, regained on a Long Rest. (p. 154)</p>
+			<p class="flavor">Faction Feat (Prerequisite: Spellcasting or Pact Magic Feature)</p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Cast a spell without components (except costly or consumed Material ones). Cast Illusory Script without a slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ILLUSORY_SCRIPT" />
+		</rules>
+	</element>
+
+	<element name="Ship Feat 1" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_SHIP_FEAT_1">
+		<description>
+			<p>Your GM can award a Ship feat for your role aboard a ship (p. 141). Equip this item, then choose the feat in the builder.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Ship Feat 1" supports="DM Ship Feat" />
+		</rules>
+	</element>
+
+	<element name="Ship Feat 2" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_SHIP_FEAT_2">
+		<description>
+			<p>Your GM can award a Ship feat for your role aboard a ship (p. 141). Equip this item, then choose the feat in the builder.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Ship Feat 2" supports="DM Ship Feat" />
+		</rules>
+	</element>
+
+	<element name="Ship Feat 3" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_SHIP_FEAT_3">
+		<description>
+			<p>Your GM can award a Ship feat for your role aboard a ship (p. 141). Equip this item, then choose the feat in the builder.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Ship Feat 3" supports="DM Ship Feat" />
+		</rules>
+	</element>
+
+	<element name="Faction Feat 1" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_FACTION_FEAT_1">
+		<description>
+			<p>Your GM can award a Faction feat for joining or serving a faction, or in place of your background’s feat (p. 141). Equip this item, then choose the feat in the builder.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Faction Feat 1" supports="DM Faction Feat" />
+		</rules>
+	</element>
+
+	<element name="Faction Feat 2" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_FACTION_FEAT_2">
+		<description>
+			<p>Your GM can award a Faction feat for joining or serving a faction, or in place of your background’s feat (p. 141). Equip this item, then choose the feat in the builder.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Faction Feat 2" supports="DM Faction Feat" />
+		</rules>
+	</element>
+
+	<element name="Faction Feat 3" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_FACTION_FEAT_3">
+		<description>
+			<p>Your GM can award a Faction feat for joining or serving a faction, or in place of your background’s feat (p. 141). Equip this item, then choose the feat in the builder.</p>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Faction Feat 3" supports="DM Faction Feat" />
+		</rules>
+	</element>
+
+</elements>

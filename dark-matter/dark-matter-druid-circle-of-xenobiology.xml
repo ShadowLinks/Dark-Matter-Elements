@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Circle of Xenobiology</name>
+		<description>The Circle of Xenobiology Druid subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-druid-circle-of-xenobiology.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-druid-circle-of-xenobiology.xml" />
+		</update>
+	</info>
+
+	<element name="Circle of Xenobiology" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_DRUID_CIRCLE_OF_XENOBIOLOGY">
+		<supports>Druid Subclass</supports>
+		<description>
+			<p>Part mystic and part scientist, you catalog alien life and borrow its best traits. (p. 102)</p>
+			<p class="flavor">Steal genetics and acquire mutations</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_CIRCLE_OF_XENOBIOLOGY_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_SPLICER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_ADAPTIVE_RESILIENCE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_GENETIC_LIBRARY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_WILD_MUTATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_CIRCLE_OF_XENOBIOLOGY_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_SPLICER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_ADAPTIVE_RESILIENCE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_GENETIC_LIBRARY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_WILD_MUTATION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of Xenobiology Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_CIRCLE_OF_XENOBIOLOGY_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Druid levels.</i></b> 3: <i>Aberrate, Alter Self, Jump, Longstrider</i>; 5: <i>Gaseous Form, Polybrachia</i>; 7: <i>Polymorph, Splice</i>; 9: <i>Awaken, Contagion</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_ABERRATE" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LONGSTRIDER" level="3" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_MHP_VSSPP_SPELL_POLYBRACHIA" level="5" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SPLICE" level="7" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AWAKEN" level="9" spellcasting="Druid" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Splicer" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_SPLICER">
+		<description>
+			<p>You can spend a use of Wild Shape to cast <i>Splice</i> without a slot or Material components. You must be the recipient, and you keep the traits and statistics in Wild Shape. Casting it again this way ends the last one.</p>
+		</description>
+		<sheet usage="Wild Shape" alt="Splicer">
+			<description>Cast Splice on yourself without a slot or Material components. You keep its benefits in Wild Shape.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SPLICE" spellcasting="Druid" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Adaptive Resilience" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_ADAPTIVE_RESILIENCE">
+		<description>
+			<p>Right after you fail a save, you can gain a bonus to saves with that ability equal to your Wisdom modifier (minimum +1) for 10 minutes, or until you use this for another save.</p>
+		</description>
+		<sheet alt="Adaptive Resilience">
+			<description>After failing a save, gain +{{adaptive resilience:bonus}} to saves with that ability for 10 minutes or until you switch.</description>
+		</sheet>
+		<rules>
+			<stat name="adaptive resilience:bonus" value="1" bonus="base" />
+			<stat name="adaptive resilience:bonus" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Genetic Library" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_GENETIC_LIBRARY">
+		<description>
+			<p>When you cast <i>Splice</i>, you can store the target’s genetic sample, and later use it in place of a target. You can hold samples equal to your Wisdom modifier, and delete one whenever you cast the spell.</p>
+			<p class="indent">As a Bonus Action, change which statistic <i>Splice</i> gives you: Speeds, Resistances or special senses.</p>
+		</description>
+		<sheet alt="Genetic Library">
+			<description>Store up to {{wisdom:modifier}} Splice samples to use in place of a target. Bonus Action: change which statistic Splice gives you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Wild Mutation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_DRUID_CIRCLE_OF_XENOBIOLOGY_WILD_MUTATION">
+		<description>
+			<p>When you Wild Shape into a Beast, you can cast <i>Mutate</i> on yourself as part of the same Bonus Action, without a slot or Concentration. It lasts as long as the form. Once per Long Rest, or spend a level 6+ slot to use it again.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Wild Mutation">
+			<description>When you Wild Shape into a Beast, also cast Mutate on yourself without a slot or Concentration. Restore it with a level 6+ slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_MUTATE" spellcasting="Druid" prepared="true" />
+		</rules>
+	</element>
+
+</elements>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cyberghoul</name>
+		<description>The Cyberghoul Necromancer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-necromancer-cyberghoul.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-necromancer-cyberghoul.xml" />
+		</update>
+	</info>
+
+	<element name="Cyberghoul" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_NECROMANCER_CYBERGHOUL">
+		<supports>MHP Necromancer Subclass</supports>
+		<description>
+			<p>You wire dead flesh with humming circuits until it stirs, and haunt machines with digital ghosts. (p. 112)</p>
+			<p class="flavor">Raise the dead with foul technology</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CYBER_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CONSTRUCT_CORPSES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CHARNEL_BLASTER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_GHOST_IN_THE_MACHINE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_DIGITAL_DEATH" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CYBER_LICH_LICHDOM" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CYBER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CONSTRUCT_CORPSES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CHARNEL_BLASTER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_GHOST_IN_THE_MACHINE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_DIGITAL_DEATH" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CYBER_LICH_LICHDOM" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cyber Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CYBER_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Necromancer levels.</i></b> 3: <i>Circuit Breaker, Flawed Reconstruction, Geodesic Shield, Technical Difficulties</i>; 5: <i>Greater Mending, Lightning Bolt</i>; 7: <i>Electromagical Pulse, Intensify Gravity</i>; 9: <i>Simulation, Wall of Force</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_VSSPP2_SPELL_FLAWED_RECONSTRUCTION" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GEODESIC_SHIELD" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GREATER_MENDING" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHTNING_BOLT" level="5" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_INTENSIFY_GRAVITY" level="7" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SIMULATION" level="9" spellcasting="Necromancer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" level="9" spellcasting="Necromancer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Construct Corpses" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CONSTRUCT_CORPSES">
+		<description>
+			<p>When you animate thralls with your ritual, you can make any of them Constructs, which still count as Undead for your features. Critical Hits against them become normal hits, and they have Thermalsight 60 feet.</p>
+		</description>
+		<sheet alt="Construct Corpses">
+			<description>Thralls you animate can be Constructs (still Undead for your features): Critical Hits against them are normal hits, and they have Thermalsight 60 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Charnel Blaster" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CHARNEL_BLASTER">
+		<description>
+			<p>You can use Charnel Touch as a ranged spell attack with a range of 30 feet, ignoring Half and Three-Quarters Cover.</p>
+		</description>
+		<sheet alt="Charnel Blaster">
+			<description>Charnel Touch can be a ranged spell attack (30 ft.) that ignores Half and Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Ghost in the Machine" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_GHOST_IN_THE_MACHINE">
+		<description>
+			<p>As a Bonus Action, infect Magical Technology you can see within 120 feet with a daemon, which stays until you infect something else or <i>Antivirus</i> or <i>Remove Curse</i> removes it. Then, and as a Bonus Action on later turns while on the same plane, do one of these:</p>
+			<p class="indent"><b><i>Shutdown.</i></b> Disable the device, or restore it.</p>
+			<p class="indent"><b><i>Hack.</i></b> Attempt a hack with Advantage and no Interface Rig.</p>
+			<p class="indent"><b><i>Remote Operation.</i></b> Operate it normally, or fully if you have hacked it.</p>
+			<p class="indent"><b><i>Autonomous Operation.</i></b> Leave up to eight instructions, each pairing a trigger with one of the other options.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Ghost in the Machine">
+			<description>Infect Magical Technology within 120 ft. Then, as a Bonus Action each turn on the same plane: shut it down or restore it, hack it (Advantage, no Interface Rig), operate it remotely, or leave up to eight trigger-and-response instructions.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Digital Death" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_DIGITAL_DEATH">
+		<description>
+			<p>When one of your thralls dies, you can cast <i>Animate Dead</i> as a Reaction, moving its spirit into a waiting corpse. A thrall that dropped to 0 HP can’t itself be raised.</p>
+		</description>
+		<sheet action="Reaction" alt="Digital Death">
+			<description>When a thrall dies, cast Animate Dead as a Reaction on a waiting corpse (not the fallen thrall).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Cyber Lich [Lichdom]" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_NECROMANCER_CYBERGHOUL_CYBER_LICH_LICHDOM">
+		<description>
+			<p>Your Lichdom gains more benefits.</p>
+			<p class="indent"><b><i>Soul Device.</i></b> Your spirit jar is a computer, such as an Arcane Terminal. A 10-minute upload moves your soul to a connected terminal or Datapad.</p>
+			<p class="indent"><b><i>Radiant Immunity.</i></b> You are immune to Radiant damage.</p>
+			<p class="indent"><b><i>Infect Construct.</i></b> As a Magic action, try to possess a Large or smaller Construct you can see within 10 feet. It makes a Charisma save, succeeding automatically at CR 10+. On a failure, you vanish into it and use its statistics, keeping your alignment, Intelligence, Wisdom, Charisma, class features and feats. It saves again every 8 hours. The possession also ends at 0 HP, if you are forced out, or as a Magic action. After a success, it is immune for 24 hours.</p>
+			<p class="indent"><b><i>Inhabit Technology.</i></b> As a Magic action, enter Magical Technology you can see within 5 feet. You can’t be targeted and can use all its functions without hacking. As a Bonus Action, move to a connected device or leave. You are ejected if it is destroyed or by effects such as <i>Antivirus</i>.</p>
+		</description>
+		<sheet action="Magic Action" alt="Cyber Lich [Lichdom]">
+			<description>Radiant immunity. Magic action: possess a Large or smaller Construct within 10 ft. (CHA save; CR 10+ succeeds), or inhabit Magical Technology within 5 ft., where you can’t be targeted and control it fully.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_RADIANT" />
+		</rules>
+	</element>
+
+</elements>

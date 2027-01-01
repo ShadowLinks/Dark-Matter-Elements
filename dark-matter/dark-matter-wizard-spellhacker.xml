@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spellhacker</name>
+		<description>The Spellhacker Wizard subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-wizard-spellhacker.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-wizard-spellhacker.xml" />
+		</update>
+	</info>
+
+	<element name="Spellhacker" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WIZARD_SPELLHACKER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p>You splice new code into your spells while you cast them. (p. 137)</p>
+			<p class="flavor">Master spellhacks to enhance your spells</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SPELLHACK_SAVANT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SPELL_PHREAK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_COUNTER_HACK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SLOT_DIVISION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_PERMANENT_SPELLHACK" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SPELLHACK_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SPELL_PHREAK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_COUNTER_HACK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SLOT_DIVISION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_PERMANENT_SPELLHACK" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellhack Savant" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SPELLHACK_SAVANT">
+		<description>
+			<p>These spells are added to your spellbook for free at the listed levels.</p>
+			<p class="indent"><b><i>Wizard levels.</i></b> 3: <i>Failsafe Spellhack, Imitation Spellhack, Ray Spellhack, Upgraded Spellhack</i>; 5: <i>Transferred Spellhack</i>; 7: <i>Sequenced Spellhack</i>; 9: <i>Improvised Spellhack</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_FAILSAFE_SPELLHACK" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_IMITATION_SPELLHACK" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_RAY_SPELLHACK" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_UPGRADED_SPELLHACK" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TRANSFERRED_SPELLHACK" level="5" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SEQUENCED_SPELLHACK" level="7" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_IMPROVISED_SPELLHACK" level="9" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spell Phreak" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SPELL_PHREAK">
+		<description>
+			<p>You can cast a spellhack that would use a level 1 slot without spending the slot. Two uses, regained on a Long Rest. You have 3 uses at Wizard level 5, 4 at 9, 5 at 13 and 6 at 17.</p>
+		</description>
+		<sheet usage="{{spell phreak:usage}}/Long Rest" alt="Spell Phreak">
+			<description>Cast a spellhack that would use a level 1 slot without spending it.</description>
+		</sheet>
+		<rules>
+			<stat name="spell phreak:usage" value="2" level="3" bonus="base" />
+			<stat name="spell phreak:usage" value="3" level="5" bonus="base" />
+			<stat name="spell phreak:usage" value="4" level="9" bonus="base" />
+			<stat name="spell phreak:usage" value="5" level="13" bonus="base" />
+			<stat name="spell phreak:usage" value="6" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Counter-Hack" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_COUNTER_HACK">
+		<description>
+			<p>You always have <i>Counterspell</i> prepared. When you cast it, choose one:</p>
+			<p class="indent"><b><i>Hijack.</i></b> If the target fails its save, you can take over its spell instead of stopping it, changing its targets or area. The caster can be a target.</p>
+			<p class="indent"><b><i>Imitate.</i></b> Cast <i>Imitation Spellhack</i> without a slot to memorize the triggering spell.</p>
+			<p class="indent"><b><i>Sabotage.</i></b> If the target is concentrating, it has Disadvantage on saves to keep that Concentration.</p>
+		</description>
+		<sheet alt="Counter-Hack">
+			<description>With Counterspell choose: Hijack (on a failed save, redirect the spell), Imitate (cast Imitation Spellhack on it without a slot) or Sabotage (Disadvantage on its Concentration saves).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" spellcasting="Wizard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Slot Division" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_SLOT_DIVISION">
+		<description>
+			<p>As a Magic action, spend a slot of level 5 or lower to regain two spent slots whose combined level is no higher than it.</p>
+		</description>
+		<sheet action="Magic Action" alt="Slot Division">
+			<description>Spend a slot of level 5 or lower to regain two spent slots with no greater combined level.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Permanent Spellhack" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_SPELLHACKER_PERMANENT_SPELLHACK">
+		<description>
+			<p>You can cast one of these spells on yourself over 1 hour with the listed slot, so that it needs no Concentration and lasts until dispelled: <i>Detect Magic</i>, <i>Expeditious Retreat</i>, <i>Alter Self</i> and <i>See Invisibility</i> (level 3+); <i>Protection from Energy</i>, <i>Spider Climb</i>, <i>Tongues</i> and <i>Vampiric Touch</i> (4+); <i>Enhance Ability</i> (5+); <i>Blur</i> and <i>Fly</i> (6+); <i>Telekinesis</i> (7+); <i>Haste</i> and <i>Stoneskin</i> (8+).</p>
+			<p class="indent">After each Long Rest, you must spend that slot again or the spell ends. You can have one permanent spell at a time.</p>
+		</description>
+		<sheet alt="Permanent Spellhack">
+			<description>Cast one listed spell on yourself over 1 hour, using a higher-level slot, to make it permanent. Spend the same slot after each Long Rest to keep it. One at a time.</description>
+		</sheet>
+	</element>
+
+</elements>

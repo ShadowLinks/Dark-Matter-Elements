@@ -4,7 +4,7 @@
 		<name>Gadgeteer</name>
 		<description>The Gadgeteer class from Dark Matter.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="dark-matter-class-gadgeteer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-gadgeteer.xml" />
 		</update>
 	</info>
@@ -575,9 +575,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Attractor Mine magic item (p. 179). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_ATTRACTOR_MINE" />
+			</div>
 		</description>
 		<sheet usage="3/Long Rest">
-			<description>You have the Attractor Mine magic item (p. 179). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Replace one attack to throw it to a space you can see within 30 feet, where it sticks. A creature other than you that enters or starts its turn in the 5-foot Cube on top of it makes a Strength save or has Speed 0 until its next turn starts. It burns out after 10 minutes. You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -585,9 +588,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Blaster Mod (Beam Module) magic item (p. 180). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_BEAM_MODULE" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Beam Module) magic item (p. 180). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>You can turn a ranged attack into a 5-foot-wide Line as long as the normal range. Creatures in it make a Dexterity save, taking the weapon’s damage + 2d6 Radiant, or half on a success. The blaster can’t attack again until the end of your next turn. Once per dawn. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -595,9 +601,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Blaster Mod (Enchanted Battery +1) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_1" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Enchanted Battery +1) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>You have +1 to ranged attack and damage rolls with the blaster. This doesn’t add to another such bonus. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -605,9 +614,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Blaster Mod (Extended Barrel) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_EXTENDED_BARREL" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Extended Barrel) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>The blaster’s normal and long ranges double. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -615,9 +627,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Blaster Mod (Ricochet Barrel) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_RICOCHET_BARREL" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Ricochet Barrel) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Your attacks ignore Half and Three-Quarters Cover if there is a surface to bounce the shot off. You can target a creature in Total Cover with Disadvantage, but must guess its location. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -625,9 +640,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Blaster Mod (Scope) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_SCOPE" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Scope) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Long range doesn’t give Disadvantage, but attacks within normal range have it. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -635,9 +653,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Blaster Mod (Thermal Sights) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_THERMAL_SIGHTS" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Thermal Sights) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>While attacking, you have Thermalsight out to the normal range, in a narrow tunnel. Checks relying on it have Disadvantage. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -645,9 +666,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Bottled Lightning magic item (p. 182). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BOTTLED_LIGHTNING" />
+			</div>
 		</description>
 		<sheet usage="3/Long Rest">
-			<description>You have the Bottled Lightning magic item (p. 182). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>It sheds Bright Light for 10 feet and Dim Light for 10 more. Replace one attack to throw it at a target you can see within 20 feet. The target makes a Dexterity save (DC 8 + Dexterity modifier + Proficiency Bonus) or takes 2d8 Lightning damage and can’t make Opportunity Attacks until its next turn starts. You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -655,9 +679,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Deck of Holding (Expanded Storage) magic item (p. 185). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_DECK_OF_HOLDING_EXPANDED_STORAGE" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Deck of Holding (Expanded Storage) magic item (p. 185). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Holds up to 2,000 pounds or 256 cubic feet. As a Utilize action, touch a loose object under 4 feet in every dimension and 150 pounds to store it, or send one to your hands or the ground within 5 feet. Its screen lists the contents. If it is destroyed, they scatter across the Astral Plane. Putting it inside another extradimensional space destroys both and pulls everyone within 10 feet to the Astral Plane. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -665,9 +692,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Dome Projector magic item (p. 186). You have 1, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_DOME_PROJECTOR" />
+			</div>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>You have the Dome Projector magic item (p. 186). You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As an action, create a dome as if by Geodesic Shield, centered on the device. It burns out when the spell ends. You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -675,9 +705,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Flashbang magic item (p. 189). You have 1, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_FLASHBANG" />
+			</div>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>You have the Flashbang magic item (p. 189). You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Throw it up to 30 feet with the Utilize action. Creatures in a 10-foot-radius Sphere make a Constitution save or are Blinded and Deafened until your next turn starts. You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -685,9 +718,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Gravity Nullifier magic item (p. 191). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_GRAVITY_NULLIFIER" />
+			</div>
 		</description>
 		<sheet usage="3/Long Rest">
-			<description>You have the Gravity Nullifier magic item (p. 191). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As a Magic action, attach it to an object under 2,000 pounds to make it weightless, as if by Levitate, for 10 minutes. It then burns out and the object floats down. You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -695,9 +731,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Holo-Companion magic item (p. 192). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_HOLO_COMPANION" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Holo-Companion magic item (p. 192). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As a Magic action, the orb projects a visible, translucent Humanoid that works like Unseen Servant. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -705,9 +744,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Invisibomb magic item (p. 193). You have 1, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_INVISIBOMB" />
+			</div>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>You have the Invisibomb magic item (p. 193). You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Throw it up to 30 feet with the Utilize action. Creatures and loose objects in a 30-foot-radius Sphere are Invisible until your next turn starts. It ends early for a creature that attacks, deals damage or casts a spell. You have 1, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -715,9 +757,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Motion Tracker magic item (p. 194). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_MOTION_TRACKER" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Motion Tracker magic item (p. 194). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>While holding it, you know the location of anything within 60 feet that has moved since your last turn ended, even if Invisible or behind Total Cover. It can’t find creatures Invisible through the Hide action. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -725,9 +770,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Shield Emitter magic item (p. 198). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_SHIELD_EMITTER" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Shield Emitter magic item (p. 198). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As a Bonus Action, activate it: the next attack against you within 1 hour has −10 to hit. Once per dawn. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -735,9 +783,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Spider Pod magic item (p. 199). You have 3, and regain those you used after a Long Rest. If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_SPIDER_POD" />
+			</div>
 		</description>
 		<sheet usage="3/Long Rest">
-			<description>You have the Spider Pod magic item (p. 199). You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As a Magic action, throw it to unfold a Mechanical Spider that obeys you and acts right before or after you, or fold the spider back up. You can control three at once. One that drops to 0 HP can’t be repaired. You have 3, and regain those you used after a Long Rest. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -745,9 +796,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Universal Translator magic item (p. 202). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_UNIVERSAL_TRANSLATOR" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Universal Translator magic item (p. 202). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>While holding it, you understand any spoken language you hear. Creatures that know a language and hear or see you speak or sign can understand you. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -755,9 +809,12 @@
 		<supports>DM Gadget</supports>
 		<description>
 			<p>You gain the Weapon Wheel magic item (p. 202). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_WEAPON_WHEEL" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Weapon Wheel magic item (p. 202). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As a Magic action, store a held item of up to 100 pounds that fits in a 10-foot Cube, or unlink one. It holds nine. Once on each of your turns, for free, teleport a linked item to your hand; any other linked item you have out returns to the wheel. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -767,9 +824,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Blaster Mod (Aimbot) magic item (p. 180). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_AIMBOT" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Aimbot) magic item (p. 180). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>It has 5 charges and regains 1d4 + 1 at dawn. Spend one to treat an attack roll as a 10 on the die instead of rolling. With Advantage or Disadvantage, it replaces only one die. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -779,9 +839,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Blaster Mod (Electrocoil) magic item (p. 180). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ELECTROCOIL" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Electrocoil) magic item (p. 180). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>The blaster deals Lightning damage instead of its normal type. You can use the Jolt mastery property with it, without a Weapon Mastery choice, in place of its own. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -791,9 +854,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Diode Beam magic item (p. 186). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_DIODE_BEAM" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Diode Beam magic item (p. 186). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>A two-handed beam weapon with 3 charges, regained at dawn. With the Attack action, spend a charge to replace one attack with a 60-foot-long, 5-foot-wide Line. Creatures in it make a Dexterity save, taking 3d8 Radiant damage or half on a success. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -803,9 +869,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Flamethrower magic item (p. 188). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_FLAMETHROWER" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Flamethrower magic item (p. 188). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>It has 7 charges and regains 1d6 + 1 at dawn. With the Attack action, spend a charge to replace an attack with a 15-foot Cone of fire, as often as you have attacks. Creatures in it make a Dexterity save, taking 3d6 Fire damage or half on a success. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -815,9 +884,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Gravity Gun magic item (p. 191). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_GRAVITY_GUN" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Gravity Gun magic item (p. 191). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>It has 7 charges and regains 1d6 + 1 at dawn. As a Magic action, spend one to cast Levitate , except that the target floats to a space within 5 feet of you. As a Bonus Action, launch a levitating target within 5 feet up to 60 feet away, ending the spell. In Zero Gravity, everything counts as levitating. If it strikes something, both take 4d6 Bludgeoning, Piercing or Slashing damage (GM’s choice). No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -827,9 +899,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Hoverboard magic item (p. 192). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_HOVERBOARD" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Hoverboard magic item (p. 192). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Mount or dismount as a Bonus Action. While riding, you have +10 feet Speed, ignore Difficult Terrain and can cross liquids. It can’t climb slopes over 45 degrees outside Zero Gravity. Use Acrobatics or Performance for tricks. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -839,9 +914,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Jetpack magic item (p. 193). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_JETPACK" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Jetpack magic item (p. 193). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>It has 4 charges and regains 1d4 at dawn. While wearing it, spend one as a Magic action for a Fly Speed equal to your Speed for 10 minutes. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -851,9 +929,12 @@
 		<description>
 			<p><em>Prerequisite: Level 5+ Gadgeteer</em></p>
 			<p class="indent">You gain the Scout Scanner magic item (p. 198). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_SCOUT_SCANNER" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Scout Scanner magic item (p. 198). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>It has 3 charges, regained at dawn. As a Bonus Action, spend one on a creature you can see within 60 feet to learn two of these: AC, current HP, Immunities, Resistances, Vulnerabilities, or spells affecting it. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -863,9 +944,12 @@
 		<description>
 			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
 			<p class="indent">You gain the Blaster Mod (Enchanted Battery +2) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_2" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Enchanted Battery +2) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>You have +2 to ranged attack and damage rolls with the blaster. This doesn’t add to another such bonus. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -875,9 +959,12 @@
 		<description>
 			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
 			<p class="indent">You gain the Drive Wheel magic item (p. 186). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_DRIVE_WHEEL" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Drive Wheel magic item (p. 186). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Grip it to cast Speedcycle . The motorcycle forms under you. Once per dawn. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -887,9 +974,12 @@
 		<description>
 			<p><em>Prerequisite: Level 11+ Gadgeteer</em></p>
 			<p class="indent">You gain the Shoulder Cannon magic item (p. 198). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_SHOULDER_CANNON" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Shoulder Cannon magic item (p. 198). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>Speak its command word as a Magic action to activate it for 1 minute, even if you fall. At the start of each of your turns, it attacks the nearest enemy it can see within 60 feet: +9 to hit, 3d8 Force damage. It has Darkvision and Thermalsight 120 feet and sees Invisible creatures. Once per dawn. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -899,9 +989,12 @@
 		<description>
 			<p><em>Prerequisite: Level 17+ Gadgeteer</em></p>
 			<p class="indent">You gain the Blaster Mod (Enchanted Battery +3) magic item (p. 181). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_BLASTER_MOD_ENCHANTED_BATTERY_3" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Blaster Mod (Enchanted Battery +3) magic item (p. 181). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>You have +3 to ranged attack and damage rolls with the blaster. This doesn’t add to another such bonus. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -911,9 +1004,12 @@
 		<description>
 			<p><em>Prerequisite: Level 17+ Gadgeteer</em></p>
 			<p class="indent">You gain the Death Ray magic item (p. 185). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_DEATH_RAY" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Death Ray magic item (p. 185). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>You have +3 to attack and damage rolls with it. As a Magic action, cast Disintegrate . Once per dawn. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 
@@ -923,9 +1019,12 @@
 		<description>
 			<p><em>Prerequisite: Level 17+ Gadgeteer</em></p>
 			<p class="indent">You gain the Skeleton Keycard magic item (p. 199). If it needs Attunement, it doesn’t count against your limit. Saves against it use your Gadget save DC.</p>
+			<div class="reference">
+				<div element="ID_MHP_DM_MAGIC_ITEM_SKELETON_KEYCARD" />
+			</div>
 		</description>
 		<sheet>
-			<description>You have the Skeleton Keycard magic item (p. 199). No attunement slot needed. Save DC {{gadget:dc}}.</description>
+			<description>As a Magic action, unlock and open any door that could be hacked, even without a card reader, as if by Knock. No attunement slot needed. Save DC {{gadget:dc}}.</description>
 		</sheet>
 	</element>
 

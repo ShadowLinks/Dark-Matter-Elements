@@ -4,7 +4,7 @@
 		<name>Mage Hand Press Classes: Spells</name>
 		<description>Spells and spell lists for the Investigator, Martyr, Warmage and Witch.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.2">
 			<file name="dark-matter-classes-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-spells.xml" />
 		</update>
 	</info>
@@ -108,7 +108,7 @@
 		</description>
 		<setters>
 			<set name="level">2</set>
-			<set name="school">Enchantment</set>
+			<set name="school">Illusion</set>
 			<set name="time">Action</set>
 			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
@@ -1423,7 +1423,10 @@
 	<element name="Corruption Curse" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_CORRUPTION_CURSE">
 		<supports>Witch</supports>
 		<description>
-			<p>A creature you can see is cursed and suffers one effect of your choice. See Class Update, p. 203 for the list of effects.</p>
+			<p>Dark ribbons curse a creature you can see, with no save. Choose one effect for the duration:</p>
+			<p class="indent"><b><i>Dull Reflexes.</i></b> Its Dexterity checks and saves have Disadvantage.</p>
+			<p class="indent"><b><i>Feeble Fortitude.</i></b> Its Constitution saves have Disadvantage, and it can’t regain HP.</p>
+			<p class="indent"><b><i>Weak Will.</i></b> Its Wisdom saves and spell attack rolls have Disadvantage (Class Update, p. 203).</p>
 		</description>
 		<setters>
 			<set name="level">6</set>

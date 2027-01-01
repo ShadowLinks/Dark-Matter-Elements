@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Dreadnought</name>
+		<description>The Path of the Dreadnought Barbarian subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-barbarian-path-of-the-dreadnought.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-barbarian-path-of-the-dreadnought.xml" />
+		</update>
+	</info>
+
+	<element name="Path of the Dreadnought" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_BARBARIAN_PATH_OF_THE_DREADNOUGHT">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p>You barrel through futuristic battlefields, shooting and bludgeoning with equal fury. (p. 90)</p>
+			<p class="flavor">Rip and tear across the ‘Verse</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_BRUTAL_GUNPLAY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_GLORY_KILL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_SHOCK_TROOPER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_ULTRAVIOLENCE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_VICIOUS_RAMPAGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_BRUTAL_GUNPLAY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_GLORY_KILL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_SHOCK_TROOPER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_ULTRAVIOLENCE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_VICIOUS_RAMPAGE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Brutal Gunplay" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_BRUTAL_GUNPLAY">
+		<description>
+			<p>You can use Strength instead of Dexterity for attack and damage rolls with Ranged weapons against targets within 20 feet. You can also choose Ranged weapons for your Weapon Mastery.</p>
+		</description>
+		<sheet alt="Brutal Gunplay">
+			<description>Use STR for Ranged weapon attack and damage rolls against targets within 20 ft. Weapon Mastery can include Ranged weapons.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Ranged Weapon Mastery (Brutal Gunplay)" supports="Weapon Mastery, Ranged" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Glory Kill" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_GLORY_KILL">
+		<description>
+			<p>Once on each of your turns while raging, when you score a Critical Hit against an enemy or drop it to 0 HP, you regain 1d6 + your Rage Damage bonus HP. You can then move up to your Speed and make one melee weapon attack or Unarmed Strike, with no action needed.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Glory Kill">
+			<description>While raging, on a Critical Hit or dropping an enemy to 0 HP: regain 1d6+{{barbarian rage:damage}} HP, move up to your Speed and make one melee attack.</description>
+			<description level="14">While raging, on a Critical Hit or dropping an enemy to 0 HP: regain 1d6+{{barbarian rage:damage}} HP, move up to your Speed and make one melee attack, which deals +1d10 damage. Not limited to once per turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Shock Trooper" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_SHOCK_TROOPER">
+		<description>
+			<p>Each melee attack on your turn can start with a lunge of up to 15 feet at a target in view, even through the air. This uses no movement and provokes no Opportunity Attacks. If airborne, you fall after the attack.</p>
+		</description>
+		<sheet alt="Shock Trooper">
+			<description>Before a melee attack on your turn, lunge up to 15 ft. toward the target, even through the air, without using movement or provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Ultraviolence" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_ULTRAVIOLENCE">
+		<description>
+			<p>When you activate your Rage, choose one benefit that lasts until your next turn starts. Once per Long Rest.</p>
+			<p class="indent"><b><i>Berserk.</i></b> Your Unarmed Strikes can deal 2d12 damage in place of their normal dice.</p>
+			<p class="indent"><b><i>Invulnerability.</i></b> Each attack that hits you deals only 1 damage, which can’t be reduced further.</p>
+			<p class="indent"><b><i>Quad Damage.</i></b> Your Rage Damage bonus is +8.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Ultraviolence">
+			<description>When you Rage, until your next turn starts choose: Berserk (Unarmed Strikes deal 2d12), Invulnerability (attacks that hit you deal 1 damage) or Quad Damage (Rage Damage is +8).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Vicious Rampage" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_DREADNOUGHT_VICIOUS_RAMPAGE">
+		<description>
+			<p>Glory Kill is no longer limited to once per turn, and its extra attack deals an extra 1d10 damage of its type.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+</elements>

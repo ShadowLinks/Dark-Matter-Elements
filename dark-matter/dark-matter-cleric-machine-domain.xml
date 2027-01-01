@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Machine Domain</name>
+		<description>The Machine Domain Cleric subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-cleric-machine-domain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-cleric-machine-domain.xml" />
+		</update>
+	</info>
+
+	<element name="Machine Domain" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_CLERIC_MACHINE_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p>You serve silent machine gods that speak through clockwork and current. (p. 96)</p>
+			<p class="flavor">Embrace machine perfection</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_MACHINE_DOMAIN_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_AUTOMATE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_GEARPRIEST" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_ANOINT_TECHNOLOGY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_SUBLIME_AUTOMATION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_MACHINE_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_AUTOMATE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_GEARPRIEST" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_ANOINT_TECHNOLOGY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_SUBLIME_AUTOMATION" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Machine Domain Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_MACHINE_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Cleric levels.</i></b> 3: <i>Antivirus, Circuit Breaker, Find Familiar, Heat Metal, Technical Difficulties, Technomancy</i>; 5: <i>Counterspell, Polybrachia</i>; 7: <i>Death Ward, Electromagical Pulse</i>; 9: <i>Animate Objects, Simulation</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ANTIVIRUS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CIRCUIT_BREAKER" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEAT_METAL" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNOMANCY" level="3" spellcasting="Cleric" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_MHP_VSSPP_SPELL_POLYBRACHIA" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_OBJECTS" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SIMULATION" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Automate" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_AUTOMATE">
+		<description>
+			<p>When you or a creature within 30 feet fails a D20 Test, you can spend a use of Channel Divinity to treat a d20 roll of 9 or lower as a 10, which may make it succeed. Helping another creature takes your Reaction.</p>
+		</description>
+		<sheet usage="Channel Divinity" alt="Automate">
+			<description>When you or a creature within 30 ft. fails a D20 Test, treat a d20 roll of 9 or lower as a 10. Takes a Reaction for another creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Gearpriest" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_GEARPRIEST">
+		<description>
+			<p><i>Find Familiar</i> can give you a Drone, Mechanical Spider, Single-Task Automaton, Software Bug or Wizmo. Normal familiar forms are Constructs for you.</p>
+			<p class="indent">You are proficient in Technology and add your Wisdom modifier (minimum +1) to checks with it.</p>
+		</description>
+		<sheet alt="Gearpriest">
+			<description>Your familiar can be a Drone, Mechanical Spider, Single-Task Automaton, Software Bug or Wizmo; other forms are Constructs.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY" />
+			<stat name="gearpriest:bonus" value="1" bonus="base" />
+			<stat name="gearpriest:bonus" value="wisdom:modifier" bonus="base" />
+			<stat name="dark matter technology" value="gearpriest:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Anoint Technology" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_ANOINT_TECHNOLOGY">
+		<description>
+			<p>As a Magic action, bless weapons within 30 feet for 10 minutes: up to your Wisdom modifier (minimum 1), each a magic item or Magical Technology. When an attack with one misses, its wielder can spend the blessing to reroll, using the new roll. If that hits, it deals +1d6 damage. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Anoint Technology">
+			<description>Bless {{anoint:count}} magic or Magical Technology weapons within 30 ft. for 10 minutes. Spend a blessing to reroll a miss; a hit then deals +1d6.</description>
+		</sheet>
+		<rules>
+			<stat name="anoint:count" value="1" bonus="base" />
+			<stat name="anoint:count" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Sublime Automation" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CLERIC_MACHINE_DOMAIN_SUBLIME_AUTOMATION">
+		<description>
+			<p>When you use Automate, you can treat the roll as a 20 instead of a 10. Once per Long Rest, or spend a level 4+ slot to use it again.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Sublime Automation">
+			<description>When you use Automate, treat the roll as a 20. Restore it with a level 4+ slot.</description>
+		</sheet>
+	</element>
+
+</elements>

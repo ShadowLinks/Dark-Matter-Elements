@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Chronology</name>
+		<description>The College of Chronology Bard subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-bard-college-of-chronology.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-bard-college-of-chronology.xml" />
+		</update>
+	</info>
+
+	<element name="College of Chronology" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_BARD_COLLEGE_OF_CHRONOLOGY">
+		<supports>Bard Subclass</supports>
+		<description>
+			<p>You study history firsthand through chronomancy, shuffling its events when needed. (p. 92)</p>
+			<p class="flavor">Manipulate time and reorder history</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_CHRONOMANTIC_SECRETS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_RETROACTIVE_INSPIRATION" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_BORROWED_TIME" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_REORDER_EVENTS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_CHRONOMANTIC_SECRETS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_RETROACTIVE_INSPIRATION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_BORROWED_TIME" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_REORDER_EVENTS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Chronomantic Secrets" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_CHRONOMANTIC_SECRETS">
+		<description>
+			<p>You know <i>Moment to Think</i>, which doesn’t count against your cantrips. You are proficient in History and add your Charisma modifier (minimum +1) to checks with it.</p>
+			<p class="indent">Chronomancy spells are on your spell list, including <i>Haste</i>, <i>Slow</i> and <i>Time Stop</i>. Choose two you have slots for: they are always prepared, and you can swap one whenever you gain a Bard level.</p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Bard" extend="true">
+			<extend>Chronomancy</extend>
+		</spellcasting>
+		<rules>
+			<grant type="Spell" id="ID_MHP_VSSPP_SPELL_MOMENT_TO_THINK" spellcasting="Bard" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<stat name="chronomantic secrets:bonus" value="1" bonus="base" />
+			<stat name="chronomantic secrets:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="history:misc" value="chronomantic secrets:bonus" />
+			<select type="Spell" name="Chronomancy Spell 1" supports="Chronomancy,$(spellcasting:slots)" spellcasting="Bard" prepared="true" />
+			<select type="Spell" name="Chronomancy Spell 2" supports="Chronomancy,$(spellcasting:slots)" spellcasting="Bard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Retroactive Inspiration" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_RETROACTIVE_INSPIRATION">
+		<description>
+			<p>When a creature within 60 feet that can see or hear you fails a D20 Test, you can use a Reaction and a use of Bardic Inspiration. It rolls the die at once and adds it, which may turn the failure into a success.</p>
+		</description>
+		<sheet action="Reaction" usage="Bardic Inspiration" alt="Retroactive Inspiration">
+			<description>When a creature within 60 ft. fails a D20 Test, it adds 1d{{bardic-inspiration:dice}} to the roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Borrowed Time" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_BORROWED_TIME">
+		<description>
+			<p>You always have <i>Action</i> and <i>Delay</i> prepared. When you cast either with a level 2+ slot, you can cast it as a Bonus Action.</p>
+		</description>
+		<sheet alt="Borrowed Time">
+			<description>Cast Action or Delay as a Bonus Action when you use a level 2+ slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_ACTION" spellcasting="Bard" prepared="true" />
+			<grant type="Spell" id="ID_MHP_VSSPP_SPELL_DELAY" spellcasting="Bard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Reorder Events" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_CHRONOLOGY_REORDER_EVENTS">
+		<description>
+			<p>When an enemy starts its turn, you can use a Reaction to take a whole extra turn first, during which you can’t cast spells with slots. Once per Long Rest, or spend a level 5+ slot to use it again, but never twice in one round.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Reorder Events">
+			<description>When an enemy starts its turn, take a second turn first (no spells with slots). Restore it with a level 5+ slot; once per round.</description>
+		</sheet>
+	</element>
+
+</elements>

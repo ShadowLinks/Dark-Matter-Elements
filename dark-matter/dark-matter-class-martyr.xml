@@ -4,7 +4,7 @@
 		<name>Martyr</name>
 		<description>The Martyr class by Mage Hand Press.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="dark-matter-class-martyr.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-martyr.xml" />
 		</update>
 	</info>
@@ -178,7 +178,7 @@
 	<element name="Level 3: Sacrifice" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_MARTYR_SACRIFICE">
 		<description>
 			<p><b><i>Sacrificial Strike.</i></b> When you damage a creature with a Melee weapon or Unarmed Strike, you can use a Bonus Action to take 5 Radiant damage and deal it 10 extra Radiant damage.</p>
-			<p class="indent"><b><i>Sacrificial Skill.</i></b> Once per turn when you fail a D20 Test, you can take 10 Radiant damage to add 5 to the roll. If it still fails, you take no damage.</p>
+			<p class="indent"><b><i>Sacrificial Skill.</i></b> Once per turn when you fail a D20 Test, you can pay with 10 Radiant damage to add 5 to the roll. If it still fails, you take no damage.</p>
 			<p class="indent">This damage ignores your Resistance and Immunity and bypasses Temporary HP.</p>
 		</description>
 		<sheet alt="Sacrifice">

@@ -1,0 +1,1454 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Captain</name>
+		<description>The Captain class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-captain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-captain.xml" />
+		</update>
+	</info>
+
+	<element name="Captain" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_CAPTAIN">
+		<description>
+			<p>Battlefield leaders who fight beside a loyal Cohort and turn allies into heroes. (Class Update, p. 33)</p>
+			<div class="sidebar">
+				<h5>CORE CAPTAIN TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Strength or Dexterity, and Charisma</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D8 per Captain level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Constitution and Charisma</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Captain list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple and Martial weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light, Medium and Heavy armor and Shields</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A, B or C:</i> (A) Chain Mail, Shield, Longsword, 6 Javelins, Explorer’s Pack and 27 GP; (B) Studded Leather Armor, 2 Shortswords, Longbow, 20 Arrows, Quiver, Explorer’s Pack and 13 GP; or (C) 140 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_BATTLE_TACTICS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_WEAPON_MASTERY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_COHORT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_FIGHTING_STYLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_CAPTAIN_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_BLITZ" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_VALIANT_SURGE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_COORDINATED_STRIKE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_LEAD_BY_EXAMPLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_TEAMWORK_MANEUVERS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_LEGENDARY_COMMANDER" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">An Inspiring Battlefield Leader</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" requirements="!ID_MHP_CLS_MULTICLASS_CAPTAIN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_CAPTAIN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_MHP_CLS_MULTICLASS_CAPTAIN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CHARISMA" requirements="!ID_MHP_CLS_MULTICLASS_CAPTAIN" />
+			<select type="Proficiency" name="Skill Proficiency (Captain)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_CAPTAIN" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_BATTLE_TACTICS" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_COHORT" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_FIGHTING_STYLE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_CAPTAIN_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_BLITZ" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_VALIANT_SURGE" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_COORDINATED_STRIKE" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_LEAD_BY_EXAMPLE" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_TEAMWORK_MANEUVERS" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_LEGENDARY_COMMANDER" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_CAPTAIN">
+			<prerequisite>Strength or Dexterity 13, and Charisma 13</prerequisite>
+			<requirements>(([str:13]||[dex:13]),[cha:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, Light and Medium armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Battle Tactics" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_BATTLE_TACTICS">
+		<description>
+			<p>You have two d6 Battle Dice, regained when you roll Initiative or finish a Short or Long Rest. You have 3 from Captain level 5, 4 from 13 and 5 from 17, and they become d8s at level 9. You spend them on five maneuvers: Bolster, Born Leader, Morale Boost, Rally and Staggering Strike.</p>
+			<p class="indent">Saves against maneuvers use DC 8 + Strength or Dexterity modifier + Proficiency Bonus (p. 34).</p>
+		</description>
+		<sheet usage="{{battle dice:count}}d{{battle dice:die}}/Short Rest" alt="Battle Tactics">
+			<description>Spend Battle Dice on maneuvers (save DC {{captain maneuver:dc}}). Regain all when you roll Initiative or finish a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="battle dice:count" value="2" level="1" bonus="base" />
+			<stat name="battle dice:count" value="3" level="5" bonus="base" />
+			<stat name="battle dice:count" value="4" level="13" bonus="base" />
+			<stat name="battle dice:count" value="5" level="17" bonus="base" />
+			<stat name="battle dice:die" value="6" level="1" bonus="base" />
+			<stat name="battle dice:die" value="8" level="9" bonus="base" />
+			<stat name="captain maneuver:dc" value="8" bonus="base" />
+			<stat name="captain maneuver:dc" value="strength:modifier" bonus="ability" />
+			<stat name="captain maneuver:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="captain maneuver:dc" value="proficiency" bonus="proficiency" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_BOLSTER" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_BORN_LEADER" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_MORALE_BOOST" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_RALLY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_STAGGERING_STRIKE" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons, and change your choices after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Captain 1)" supports="Weapon Mastery" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Cohort" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_COHORT">
+		<description>
+			<p>You gain a loyal Cohort; replacing it takes an 8-hour initiation. It is Friendly, obeys you, and acts just before or after you. It uses your Charisma for attack and damage rolls and your Proficiency Bonus. Its save DC is 8 + Charisma modifier + Proficiency Bonus. It improves at Captain levels 5, 9, 13 and 17.</p>
+			<p class="indent"><b><i>Species trait.</i></b> Pick one if it suits: Dragonborn (Resistance to Acid, Cold, Fire, Lightning or Poison), Dwarf (Poison Resistance, can’t be Poisoned), Elf (Advantage against Charmed), Gnome (proficiency in Intelligence, Wisdom or Charisma saves), Goliath (Advantage to escape Grappled, larger carrying capacity), Halfling (Advantage against Frightened), Human (one skill), Orc (once per day, 1 HP instead of 0) or Tiefling (Resistance to Fire, Necrotic or Poison) (pp. 34–42).</p>
+		</description>
+		<sheet alt="Cohort">
+			<description>Your Cohort obeys you and acts just before or after you. Attacks: +{{cohort:attack}} to hit, +{{charisma:modifier}} damage. Save DC {{cohort:dc}}.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Cohort" supports="MHP Captain Cohort" level="2" />
+			<stat name="cohort:attack" value="charisma:modifier" bonus="ability" />
+			<stat name="cohort:attack" value="proficiency" bonus="proficiency" />
+			<stat name="cohort:dc" value="8" bonus="base" />
+			<stat name="cohort:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="cohort:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Fighting Style" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_FIGHTING_STYLE">
+		<description>
+			<p>You gain a Fighting Style feat. You can swap it whenever you gain a Captain level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (Captain 2)" supports="Fighting Style" level="2" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Captain Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_CAPTAIN_SUBCLASS">
+		<description>
+			<p>You choose a Captain subclass, which grants features at later Captain levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Captain Subclass" supports="MHP Captain Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Captain levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Captain 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Captain 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Captain 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Captain 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Blitz" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_BLITZ">
+		<description>
+			<p>Once on each of your turns, direct your Cohort or an ally within 60 feet that can see or hear you. It can use its Reaction to move up to its Speed or make one weapon attack or Unarmed Strike.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Blitz">
+			<description>Your Cohort or an ally within 60 ft. can use its Reaction to move up to its Speed or make one attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Valiant Surge" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_VALIANT_SURGE">
+		<description>
+			<p>When you or your Cohort score a Critical Hit or drop an enemy to 0 HP, you regain a Battle Die.</p>
+		</description>
+		<sheet alt="Valiant Surge">
+			<description>When you or your Cohort score a Critical Hit or drop an enemy to 0 HP, regain a Battle Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Coordinated Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_COORDINATED_STRIKE">
+		<description>
+			<p>Once per turn when you hit with a weapon using the Attack action, deal an extra 2d8 damage if your Cohort has damaged the target since your last turn ended.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Coordinated Strike">
+			<description>On a weapon hit with the Attack action, +2d8 damage if your Cohort damaged the target since your last turn ended.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Lead by Example" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_LEAD_BY_EXAMPLE">
+		<description>
+			<p>When you or your Cohort score a Critical Hit, allies you choose within 30 feet gain Heroic Inspiration.</p>
+		</description>
+		<sheet alt="Lead by Example">
+			<description>When you or your Cohort score a Critical Hit, chosen allies within 30 ft. gain Heroic Inspiration.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Teamwork Maneuvers" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_TEAMWORK_MANEUVERS">
+		<description>
+			<p>A maneuver that targets an ally can also target a second ally in range at no extra cost.</p>
+		</description>
+		<sheet alt="Teamwork Maneuvers">
+			<description>Maneuvers that target an ally can target a second ally for free.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Captain 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Legendary Commander" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_LEGENDARY_COMMANDER">
+		<description>
+			<p>Right after another creature’s turn, you or an ally within 60 feet that can see or hear you can take a Legendary Action: Attack (one attack), Dash, Disengage, Dodge, Hide, Magic (one cantrip) or Utilize. Each creature can take one per round. Three uses, regained on a Short or Long Rest.</p>
+		</description>
+		<sheet usage="3/Short Rest" alt="Legendary Commander">
+			<description>After another creature’s turn, you or an ally within 60 ft. takes an action: one attack, Dash, Disengage, Dodge, Hide, one cantrip or Utilize. One per creature per round.</description>
+		</sheet>
+	</element>
+
+	<element name="Berserker (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">11 + your Charisma modifier</set>
+			<set name="hp">7 + 7 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">9</set>
+			<set name="skills">Athletics +5, Survival +2</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_BERSERKER_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_BLOODIED_FRENZY,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_MARTIAL_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_BLOODIED_RESOLVE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_BERSERKER_GREATAXE,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_HANDAXE,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_ADRENALINE_BURST_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_FURIOUS_STRIKE_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_BERSERKER_RETALIATION_REACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" bonus="base" />
+			<stat name="companion:ac" value="charisma:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="7" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Greataxe, 4 Handaxes. Proficiencies: Simple and Martial weapons; Shields.</p>
+		</description>
+		<sheet>
+			<description>Gear: Greataxe, 4 Handaxes. Proficiencies: Simple and Martial weapons; Shields.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Strength, Constitution.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Strength, Constitution.</description>
+		</sheet>
+	</element>
+
+	<element name="Bloodied Frenzy" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_BLOODIED_FRENZY">
+		<compendium display="false" />
+		<description>
+			<p>While Bloodied, it has Advantage on attack rolls and saves.</p>
+		</description>
+		<sheet>
+			<description>While Bloodied, it has Advantage on attack rolls and saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Bloodied Resolve" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_BLOODIED_RESOLVE">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) While Bloodied, it has Resistance to Bludgeoning, Piercing and Slashing damage.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) While Bloodied, it has Resistance to Bludgeoning, Piercing and Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Greataxe" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_GREATAXE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d12 + your Charisma modifier Slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d12 + your Charisma modifier Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Handaxe" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_HANDAXE">
+		<compendium display="false" />
+		<description>
+			<p>Melee or Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. or range 20/60 ft.. Hit: 1d6 + your Charisma modifier Slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. or range 20/60 ft.. Hit: 1d6 + your Charisma modifier Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Adrenaline Burst (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_ADRENALINE_BURST_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 5) It gains Temporary HP equal to half your Captain level.</p>
+		</description>
+		<sheet>
+			<description>(Level 5) It gains Temporary HP equal to half your Captain level.</description>
+		</sheet>
+	</element>
+
+	<element name="Furious Strike (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_FURIOUS_STRIKE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) A weapon hit deals an extra 1d10 damage.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) A weapon hit deals an extra 1d10 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Retaliation (Reaction)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_BERSERKER_RETALIATION_REACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) When a creature within 5 ft. damages it, it makes one melee attack.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) When a creature within 5 ft. damages it, it makes one melee attack.</description>
+		</sheet>
+	</element>
+
+	<element name="Champion (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">18</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">11</set>
+			<set name="skills">Animal Handling +2, Athletics +5</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_CHAMPION_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_MARTIAL_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_INDOMITABLE_2_DAY</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_CHAMPION_BATTLEAXE,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_JAVELIN,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_FLURRY_1_DAY,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_MULTIATTACK,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_SECOND_WIND_BONUS_ACTION_2_DAY,ID_MHP_CLS_COMPANION_COHORT_CHAMPION_KEEN_STRIKE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="18" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Battleaxe, Chain Mail, 4 Javelins, Shield. Proficiencies: Simple and Martial weapons; all armor and Shields.</p>
+		</description>
+		<sheet>
+			<description>Gear: Battleaxe, Chain Mail, 4 Javelins, Shield. Proficiencies: Simple and Martial weapons; all armor and Shields.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Strength, Constitution.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Strength, Constitution.</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Indomitable (2/Day)" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_INDOMITABLE_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) It rerolls a failed save, adding your Captain level.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) It rerolls a failed save, adding your Captain level.</description>
+		</sheet>
+	</element>
+
+	<element name="Battleaxe" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_BATTLEAXE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d8 + your Charisma modifier Slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d8 + your Charisma modifier Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Javelin" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_JAVELIN">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 30/120 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 30/120 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Flurry (1/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_FLURRY_1_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 5) Three attacks in any combination, all with Disadvantage.</p>
+		</description>
+		<sheet>
+			<description>(Level 5) Three attacks in any combination, all with Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) Two attacks in any combination.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) Two attacks in any combination.</description>
+		</sheet>
+	</element>
+
+	<element name="Second Wind (Bonus Action, 2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_SECOND_WIND_BONUS_ACTION_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>It regains HP equal to your Captain level.</p>
+		</description>
+		<sheet>
+			<description>It regains HP equal to your Captain level.</description>
+		</sheet>
+	</element>
+
+	<element name="Keen Strike (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CHAMPION_KEEN_STRIKE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) A weapon hit deals an extra 1d8 damage.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) A weapon hit deals an extra 1d8 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Cultist (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">16</set>
+			<set name="skills">Arcana +1, Deception +5</set>
+			<set name="senses">Passive Perception 9</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_CULTIST_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_CULTIST_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_CULTIST_ARCANE_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_CULTIST_GREATER_CURSE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_CULTIST_ELDRITCH_CURSE,ID_MHP_CLS_COMPANION_COHORT_CULTIST_VULNERABILITY_CURSE_2_DAY,ID_MHP_CLS_COMPANION_COHORT_CULTIST_HELLISH_REBUKE_REACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Studded Leather Armor, Wand. Proficiencies: Simple weapons; Light armor.</p>
+		</description>
+		<sheet>
+			<description>Gear: Studded Leather Armor, Wand. Proficiencies: Simple weapons; Light armor.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Wisdom, Charisma.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Wisdom, Charisma.</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_ARCANE_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to spell attack rolls and spell save DC from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to spell attack rolls and spell save DC from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Greater Curse" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_GREATER_CURSE">
+		<compendium display="false" />
+		<description>
+			<p>(Level 5) Eldritch Curse can add its Necrotic damage to another effect. That damage is 2d8 + your Charisma modifier from level 9.</p>
+		</description>
+		<sheet>
+			<description>(Level 5) Eldritch Curse can add its Necrotic damage to another effect. That damage is 2d8 + your Charisma modifier from level 9.</description>
+		</sheet>
+	</element>
+
+	<element name="Eldritch Curse" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_ELDRITCH_CURSE">
+		<compendium display="false" />
+		<description>
+			<p>A creature within 60 ft. makes a WIS save (Cohort save DC) or suffers one effect until the cultist’s next turn starts: Bleeding (+1d4 Necrotic whenever it takes damage), Evil Eye (Frightened) or Hobbled (Speed 10 ft.); or it takes 1d8 + your Charisma modifier Necrotic damage.</p>
+		</description>
+		<sheet>
+			<description>A creature within 60 ft. makes a WIS save (Cohort save DC) or suffers one effect until the cultist’s next turn starts: Bleeding (+1d4 Necrotic whenever it takes damage), Evil Eye (Frightened) or Hobbled (Speed 10 ft.); or it takes 1d8 + your Charisma modifier Necrotic damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Vulnerability Curse (2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_VULNERABILITY_CURSE_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) A creature within 60 ft. makes a CON save (Cohort save DC) or is Vulnerable to one damage type until it takes that damage or the cultist’s next turn starts.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) A creature within 60 ft. makes a CON save (Cohort save DC) or is Vulnerable to one damage type until it takes that damage or the cultist’s next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Hellish Rebuke (Reaction)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_CULTIST_HELLISH_REBUKE_REACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) It casts Hellish Rebuke using your Charisma.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) It casts Hellish Rebuke using your Charisma.</description>
+		</sheet>
+	</element>
+
+	<element name="Hunter (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft., Climb 30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +3, Survival +3</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_HUNTER_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_HUNTER_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_HUNTER_MARTIAL_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_HUNTER_ELUSIVE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_HUNTER_SCIMITAR,ID_MHP_CLS_COMPANION_COHORT_HUNTER_LONGBOW,ID_MHP_CLS_COMPANION_COHORT_HUNTER_TRICK_SHOT,ID_MHP_CLS_COMPANION_COHORT_HUNTER_ARCHERS_MARK_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_HUNTER_BULLSEYE_STRIKE_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_HUNTER_KILL_SHOT_BONUS_ACTION_1_DAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Longbow, Scimitar, Studded Leather Armor. Proficiencies: Simple and Martial weapons; Light and Medium armor, Shields.</p>
+		</description>
+		<sheet>
+			<description>Gear: Longbow, Scimitar, Studded Leather Armor. Proficiencies: Simple and Martial weapons; Light and Medium armor, Shields.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Strength, Dexterity.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Strength, Dexterity.</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Elusive" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_ELUSIVE">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) Ranged attacks against it have Disadvantage.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) Ranged attacks against it have Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Scimitar" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_SCIMITAR">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Longbow" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_LONGBOW">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 80/320 ft.. Hit: 1d8 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 80/320 ft.. Hit: 1d8 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Trick Shot" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_TRICK_SHOT">
+		<compendium display="false" />
+		<description>
+			<p>(Level 5) A creature in weapon range makes a DEX save (Cohort save DC) or is pushed 10 ft., knocked Prone, or has Disadvantage on its next attack before the hunter’s next turn.</p>
+		</description>
+		<sheet>
+			<description>(Level 5) A creature in weapon range makes a DEX save (Cohort save DC) or is pushed 10 ft., knocked Prone, or has Disadvantage on its next attack before the hunter’s next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Archer’s Mark (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_ARCHERS_MARK_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>After a Ranged weapon hit, it has Advantage on ranged attacks against that target for 1 minute or until it marks another.</p>
+		</description>
+		<sheet>
+			<description>After a Ranged weapon hit, it has Advantage on ranged attacks against that target for 1 minute or until it marks another.</description>
+		</sheet>
+	</element>
+
+	<element name="Bullseye Strike (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_BULLSEYE_STRIKE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) A Ranged weapon hit deals an extra 1d10 damage.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) A Ranged weapon hit deals an extra 1d10 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Kill Shot (Bonus Action, 1/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_HUNTER_KILL_SHOT_BONUS_ACTION_1_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) A Ranged weapon hit deals an extra 4d10 damage, and kills a target left with 50 HP or fewer.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) A Ranged weapon hit deals an extra 4d10 damage, and kills a target left with 50 HP or fewer.</description>
+		</sheet>
+	</element>
+
+	<element name="Mage (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">5 + 5 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">16</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">9</set>
+			<set name="skills">Arcana +5, History +5</set>
+			<set name="senses">Passive Perception 11</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_MAGE_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_MAGE_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_MAGE_ARCANE_EXCELLENCE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_MAGE_ARCANE_BURST,ID_MHP_CLS_COMPANION_COHORT_MAGE_SPELLCASTING,ID_MHP_CLS_COMPANION_COHORT_MAGE_MISTY_STEP_BONUS_ACTION_2_DAY,ID_MHP_CLS_COMPANION_COHORT_MAGE_SHIELD_REACTION_2_DAY,ID_MHP_CLS_COMPANION_COHORT_MAGE_COUNTERSPELL_REACTION_2_DAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Wand. Proficiencies: Simple weapons.</p>
+		</description>
+		<sheet>
+			<description>Gear: Wand. Proficiencies: Simple weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Intelligence, Wisdom.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Intelligence, Wisdom.</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_ARCANE_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to spell attack rolls and spell save DC from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to spell attack rolls and spell save DC from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Burst" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_ARCANE_BURST">
+		<compendium display="false" />
+		<description>
+			<p>Melee or Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. or range 120 ft. Hit: 1d10 + your Charisma modifier Force damage.</p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. or range 120 ft. Hit: 1d10 + your Charisma modifier Force damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Spellcasting" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_SPELLCASTING">
+		<compendium display="false" />
+		<description>
+			<p>Uses your Charisma. At will: Mage Armor (included), Prestidigitation. 2/day: Chromatic Orb; (5) Shatter; (9) Fireball. 1/day each: (13) Blight, Dimension Door; (17) Cone of Cold, Wall of Force.</p>
+		</description>
+		<sheet>
+			<description>Uses your Charisma. At will: Mage Armor (included), Prestidigitation. 2/day: Chromatic Orb; (5) Shatter; (9) Fireball. 1/day each: (13) Blight, Dimension Door; (17) Cone of Cold, Wall of Force.</description>
+		</sheet>
+	</element>
+
+	<element name="Misty Step (Bonus Action, 2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_MISTY_STEP_BONUS_ACTION_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 5) It casts Misty Step.</p>
+		</description>
+		<sheet>
+			<description>(Level 5) It casts Misty Step.</description>
+		</sheet>
+	</element>
+
+	<element name="Shield (Reaction, 2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_SHIELD_REACTION_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>It casts Shield.</p>
+		</description>
+		<sheet>
+			<description>It casts Shield.</description>
+		</sheet>
+	</element>
+
+	<element name="Counterspell (Reaction, 2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MAGE_COUNTERSPELL_REACTION_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) It casts Counterspell.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) It casts Counterspell.</description>
+		</sheet>
+	</element>
+
+	<element name="Minstrel (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">14</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">16</set>
+			<set name="skills">Performance +5, Persuasion +5</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_MINSTREL_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_MARTIAL_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_DRAMATIC_OPENING</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_MINSTREL_DAGGER,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_ENCOURAGING_TUNE,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_TAUNT,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_MULTIATTACK,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_PSYCHIC_STRIKE_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_MINSTREL_INSPIRING_SONG_BONUS_ACTION_1_DAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: 4 Daggers, Lute, Studded Leather Armor. Proficiencies: Simple weapons; Light armor.</p>
+		</description>
+		<sheet>
+			<description>Gear: 4 Daggers, Lute, Studded Leather Armor. Proficiencies: Simple weapons; Light armor.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Dexterity, Wisdom, Charisma (as listed in the book).</p>
+		</description>
+		<sheet>
+			<description>Proficient: Dexterity, Wisdom, Charisma (as listed in the book).</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Dramatic Opening" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_DRAMATIC_OPENING">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) In the first round, it has Advantage on D20 Tests and attacks against it have Disadvantage.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) In the first round, it has Advantage on D20 Tests and attacks against it have Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Dagger" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_DAGGER">
+		<compendium display="false" />
+		<description>
+			<p>Melee or Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. or range 20/60 ft.. Hit: 1d4 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft. or range 20/60 ft.. Hit: 1d4 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Encouraging Tune" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_ENCOURAGING_TUNE">
+		<compendium display="false" />
+		<description>
+			<p>A creature within 60 ft. that can see or hear it has Advantage on its next attack before the minstrel’s next turn.</p>
+		</description>
+		<sheet>
+			<description>A creature within 60 ft. that can see or hear it has Advantage on its next attack before the minstrel’s next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Taunt" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_TAUNT">
+		<compendium display="false" />
+		<description>
+			<p>A creature within 60 ft. that can hear it has Disadvantage on its next attack before the minstrel’s next turn.</p>
+		</description>
+		<sheet>
+			<description>A creature within 60 ft. that can hear it has Disadvantage on its next attack before the minstrel’s next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>(Level 5) Encouraging Tune or Taunt twice in any combination, or three times from level 13. A Dagger attack can replace one.</p>
+		</description>
+		<sheet>
+			<description>(Level 5) Encouraging Tune or Taunt twice in any combination, or three times from level 13. A Dagger attack can replace one.</description>
+		</sheet>
+	</element>
+
+	<element name="Psychic Strike (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_PSYCHIC_STRIKE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) A hit deals an extra 1d8 Psychic damage.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) A hit deals an extra 1d8 Psychic damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Inspiring Song (Bonus Action, 1/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_MINSTREL_INSPIRING_SONG_BONUS_ACTION_1_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) Creatures it chooses within 30 ft. gain Heroic Inspiration.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) Creatures it chooses within 30 ft. gain Heroic Inspiration.</description>
+		</sheet>
+	</element>
+
+	<element name="Priest (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">9</set>
+			<set name="wisdom">16</set>
+			<set name="charisma">10</set>
+			<set name="skills">Medicine +5, Religion +1</set>
+			<set name="senses">Passive Perception 13</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_PRIEST_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_PRIEST_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_PRIEST_DIVINE_EXCELLENCE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_PRIEST_MACE,ID_MHP_CLS_COMPANION_COHORT_PRIEST_RADIANT_FLARE,ID_MHP_CLS_COMPANION_COHORT_PRIEST_HEALING_HANDS_2_DAY,ID_MHP_CLS_COMPANION_COHORT_PRIEST_SPELLCASTING,ID_MHP_CLS_COMPANION_COHORT_PRIEST_DIVINE_WARD_BONUS_ACTION_2_DAY</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Chain Shirt, Holy Symbol, Mace, Shield. Proficiencies: Simple weapons; Light and Medium armor, Shields.</p>
+		</description>
+		<sheet>
+			<description>Gear: Chain Shirt, Holy Symbol, Mace, Shield. Proficiencies: Simple weapons; Light and Medium armor, Shields.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Wisdom, Charisma.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Wisdom, Charisma.</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_DIVINE_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to spell attack rolls and spell save DC from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to spell attack rolls and spell save DC from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Mace" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_MACE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d6 + your Charisma modifier Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d6 + your Charisma modifier Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Radiant Flare" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_RADIANT_FLARE">
+		<compendium display="false" />
+		<description>
+			<p>A creature within 60 ft. makes a DEX save (Cohort save DC), taking 1d8 + your Charisma modifier Radiant damage, or half on a success.</p>
+		</description>
+		<sheet>
+			<description>A creature within 60 ft. makes a DEX save (Cohort save DC), taking 1d8 + your Charisma modifier Radiant damage, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Healing Hands (2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_HEALING_HANDS_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>It or a creature it touches regains 2d8 + your Charisma modifier HP. 3/day from Captain level 5, 4 from 9, 5 from 13 and 6 from 17.</p>
+		</description>
+		<sheet>
+			<description>It or a creature it touches regains 2d8 + your Charisma modifier HP. 3/day from Captain level 5, 4 from 9, 5 from 13 and 6 from 17.</description>
+		</sheet>
+	</element>
+
+	<element name="Spellcasting" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_SPELLCASTING">
+		<compendium display="false" />
+		<description>
+			<p>Uses your Charisma. At will: Spare the Dying. 2/day each: Guiding Bolt; (5) Hold Person, Lesser Restoration; (9) Revivify. 1/day each: (13) Banishment, Death Ward; (17) Flame Strike, Mass Cure Wounds.</p>
+		</description>
+		<sheet>
+			<description>Uses your Charisma. At will: Spare the Dying. 2/day each: Guiding Bolt; (5) Hold Person, Lesser Restoration; (9) Revivify. 1/day each: (13) Banishment, Death Ward; (17) Flame Strike, Mass Cure Wounds.</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Ward (Bonus Action, 2/Day)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_PRIEST_DIVINE_WARD_BONUS_ACTION_2_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) Allies within 10 ft. add your Charisma modifier to AC and saves until the priest’s next turn starts.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) Allies within 10 ft. add your Charisma modifier to AC and saves until the priest’s next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Scoundrel (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">15</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">9</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">13</set>
+			<set name="skills">Acrobatics +5, Perception +2, Sleight of Hand +5, Stealth +5</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_MARTIAL_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_ASSASSINATE_1_DAY</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_SHORTSWORD,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_SHORTBOW,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_CUNNING_ACTION_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_POISON_STRIKE_BONUS_ACTION,ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_UNCANNY_DODGE_REACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Shortbow, 2 Shortswords, Studded Leather Armor. Proficiencies: Simple weapons, Finesse or Light Martial weapons; Light armor.</p>
+		</description>
+		<sheet>
+			<description>Gear: Shortbow, 2 Shortswords, Studded Leather Armor. Proficiencies: Simple weapons, Finesse or Light Martial weapons; Light armor.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Dexterity, Intelligence, Wisdom (as listed in the book).</p>
+		</description>
+		<sheet>
+			<description>Proficient: Dexterity, Intelligence, Wisdom (as listed in the book).</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Assassinate (1/Day)" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_ASSASSINATE_1_DAY">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) In the first round, it turns a hit into a Critical Hit.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) In the first round, it turns a hit into a Critical Hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Shortsword" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_SHORTSWORD">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Shortbow" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_SHORTBOW">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 80/320 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 80/320 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Cunning Action (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_CUNNING_ACTION_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>Dash, Disengage or Hide. From Captain level 5, also Dodge or Help.</p>
+		</description>
+		<sheet>
+			<description>Dash, Disengage or Hide. From Captain level 5, also Dodge or Help.</description>
+		</sheet>
+	</element>
+
+	<element name="Poison Strike (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_POISON_STRIKE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 9) A hit deals an extra 2d6 Poison damage.</p>
+		</description>
+		<sheet>
+			<description>(Level 9) A hit deals an extra 2d6 Poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Uncanny Dodge (Reaction)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_SCOUNDREL_UNCANNY_DODGE_REACTION">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) When hit by an attack roll, it halves the damage as a Reaction.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) When hit by an attack roll, it halves the damage as a Reaction.</description>
+		</sheet>
+	</element>
+
+	<element name="Templar (Cohort)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR">
+		<supports>MHP Captain Cohort</supports>
+		<description>
+			<p>A Captain’s Cohort (Class Update, pp. 36–42). Numbers in brackets are the Captain level needed. It uses your Proficiency Bonus.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Humanoid</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">16</set>
+			<set name="hp">6 + 6 times your Captain level (d8 Hit Dice equal to your Captain level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">13</set>
+			<set name="skills">Athletics +5, Religion +2</set>
+			<set name="senses">Passive Perception 10</set>
+			<set name="languages">Common and one other language</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_EQUIPMENT,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_SAVING_THROWS,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_MARTIAL_EXCELLENCE,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_ZEALOUS,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_BLESSED_BLADE,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_CHECK_WITH_YOUR_GM</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_GREATSWORD,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_JAVELIN,ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_SMITE_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="16" bonus="base" />
+			<stat name="companion:hp:max" value="6" bonus="base" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:hp:max" value="level:captain" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Equipment" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_EQUIPMENT">
+		<compendium display="false" />
+		<description>
+			<p>Gear: Chain Mail, 4 Javelins, Greatsword. Proficiencies: Simple and Martial weapons; all armor and Shields.</p>
+		</description>
+		<sheet>
+			<description>Gear: Chain Mail, 4 Javelins, Greatsword. Proficiencies: Simple and Martial weapons; all armor and Shields.</description>
+		</sheet>
+	</element>
+
+	<element name="Saving Throws" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_SAVING_THROWS">
+		<compendium display="false" />
+		<description>
+			<p>Proficient: Wisdom, Charisma.</p>
+		</description>
+		<sheet>
+			<description>Proficient: Wisdom, Charisma.</description>
+		</sheet>
+	</element>
+
+	<element name="Martial Excellence" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_MARTIAL_EXCELLENCE">
+		<compendium display="false" />
+		<description>
+			<p>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</p>
+		</description>
+		<sheet>
+			<description>It has +1 to attack and damage rolls from Captain level 5, +2 from 9 and +3 from 13.</description>
+		</sheet>
+	</element>
+
+	<element name="Zealous" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_ZEALOUS">
+		<compendium display="false" />
+		<description>
+			<p>(Level 13) It adds your Charisma modifier to its saves.</p>
+		</description>
+		<sheet>
+			<description>(Level 13) It adds your Charisma modifier to its saves.</description>
+		</sheet>
+	</element>
+
+	<element name="Blessed Blade" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_BLESSED_BLADE">
+		<compendium display="false" />
+		<description>
+			<p>(Level 17) It has Advantage on attack rolls.</p>
+		</description>
+		<sheet>
+			<description>(Level 17) It has Advantage on attack rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Check With Your GM" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_CHECK_WITH_YOUR_GM">
+		<compendium display="false" />
+		<description>
+			<p>Class Update 1.0 prints the scoundrel’s actions here by mistake. These attacks and Smite are rebuilt from the templar’s gear and traits.</p>
+		</description>
+		<sheet>
+			<description>Class Update 1.0 prints the scoundrel’s actions here by mistake. These attacks and Smite are rebuilt from the templar’s gear and traits.</description>
+		</sheet>
+	</element>
+
+	<element name="Greatsword" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_GREATSWORD">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 2d6 + your Charisma modifier Slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Charisma modifier + Proficiency Bonus, reach 5 ft.. Hit: 2d6 + your Charisma modifier Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Javelin" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_JAVELIN">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 30/120 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: your Charisma modifier + Proficiency Bonus, range 30/120 ft.. Hit: 1d6 + your Charisma modifier Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Smite (Bonus Action)" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_COHORT_TEMPLAR_SMITE_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>A weapon hit deals an extra 2d8 Radiant damage, 3d8 from Captain level 9 and 4d8 from 17.</p>
+		</description>
+		<sheet>
+			<description>A weapon hit deals an extra 2d8 Radiant damage, 3d8 from Captain level 9 and 4d8 from 17.</description>
+		</sheet>
+	</element>
+
+	<element name="Bolster" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_BOLSTER">
+		<description>
+			<p>As a Bonus Action, spend a Battle Die on an ally within 60 feet. It adds the die to the attack and damage rolls of its next attack before your next turn starts.</p>
+		</description>
+		<sheet usage="Battle Die" action="Bonus Action">
+			<description>An ally within 60 ft. adds 1d{{battle dice:die}} to the attack and damage of its next attack before your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Born Leader" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_BORN_LEADER">
+		<description>
+			<p>When you fail a Wisdom or Charisma check, spend a Battle Die to add it to the roll, which may make it succeed. Once per turn.</p>
+		</description>
+		<sheet usage="Battle Die">
+			<description>Add 1d{{battle dice:die}} to a failed WIS or CHA check (1/Turn).</description>
+		</sheet>
+	</element>
+
+	<element name="Morale Boost" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_MORALE_BOOST">
+		<description>
+			<p>When an ally you can see within 60 feet fails a save, use a Reaction and a Battle Die to add it to the roll, which may make it succeed.</p>
+		</description>
+		<sheet usage="Battle Die" action="Reaction">
+			<description>An ally within 60 ft. adds 1d{{battle dice:die}} to a failed save.</description>
+		</sheet>
+	</element>
+
+	<element name="Rally" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_RALLY">
+		<description>
+			<p>As a Bonus Action, spend a Battle Die on an ally within 60 feet that can see or hear you. It regains the roll + your Charisma modifier HP. This can’t help a creature at 0 HP.</p>
+		</description>
+		<sheet usage="Battle Die" action="Bonus Action">
+			<description>An ally within 60 ft. (not at 0 HP) regains 1d{{battle dice:die}}+{{charisma:modifier}} HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Staggering Strike" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CAPTAIN_MANEUVER_STAGGERING_STRIKE">
+		<description>
+			<p>When you hit with a Melee weapon or Unarmed Strike, use a Bonus Action and a Battle Die to add it to the damage. The target subtracts the die from its next attack roll before the end of your next turn.</p>
+		</description>
+		<sheet usage="Battle Die" action="Bonus Action">
+			<description>On a melee hit, +1d{{battle dice:die}} damage, and the target subtracts it from its next attack before the end of your next turn.</description>
+		</sheet>
+	</element>
+
+</elements>

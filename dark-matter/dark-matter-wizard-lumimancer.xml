@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lumimancer</name>
+		<description>The Lumimancer Wizard subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-wizard-lumimancer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-wizard-lumimancer.xml" />
+		</update>
+	</info>
+
+	<element name="Lumimancer" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WIZARD_LUMIMANCER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p>You shape light into blades, armor and machines. (p. 136)</p>
+			<p class="flavor">Destroy your foes with hardlight</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_MARTIAL_TRAINING" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_HARDLIGHT_RESERVOIR" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_PHOTONIC_SAVANT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_EXTRA_ATTACK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_HARDLIGHT_JUGGERNAUT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_LOW_ORBIT_HARDLIGHT_CANNON" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_MARTIAL_TRAINING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_HARDLIGHT_RESERVOIR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_PHOTONIC_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_EXTRA_ATTACK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_HARDLIGHT_JUGGERNAUT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_LOW_ORBIT_HARDLIGHT_CANNON" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Martial Training" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_MARTIAL_TRAINING">
+		<description>
+			<p>You are proficient with Martial Melee weapons that lack Heavy and Two-Handed. Any Melee weapon you are proficient with can be your Wizard Spellcasting Focus.</p>
+		</description>
+		<sheet alt="Martial Training">
+			<description>A Melee weapon you are proficient with can be your Spellcasting Focus.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEAXE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_FLAIL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MORNINGSTAR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SCIMITAR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_TRIDENT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WARHAMMER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WAR_PICK" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WHIP" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARC_BATON" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEFIST" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_CLAWS" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_LASER_SWORD" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_PHOTONIC_LASH" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_REPULSOR_MACE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE" />
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ARM_BLADE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hardlight Reservoir" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_HARDLIGHT_RESERVOIR">
+		<description>
+			<p>You have Hardlight Points equal to your Wizard level, regained when you use Arcane Recovery or finish a Long Rest.</p>
+			<p class="indent"><b><i>Emerald Armor.</i></b> As a Magic action, until your next Short or Long Rest you gain Temporary HP at the start of each of your turns equal to your remaining points. Spending points removes as many Temporary HP.</p>
+			<p class="indent"><b><i>Hardlight Casting.</i></b> Cast a spell below for points instead of a slot, if you have slots of its level. 2 points: <i>Hardlight Blaster</i>, <i>Hardlight Chains</i>. 3: <i>Hardlight Trap</i>, <i>Geodesic Shield</i>. 5: <i>Hardlight Construction</i>, <i>Hardlight Gauntlet</i>. 6: <i>Resilient Sphere</i>, <i>Summon Hardlight Spirit</i>. 7: <i>Hardlight Frame</i>, <i>Wall of Force</i>.</p>
+			<p class="indent"><b><i>Scintillating Strike.</i></b> When you hit with an attack roll, use a Bonus Action to spend 1 or 2 points, dealing +1d6 Force damage per point. The limit is 3 at Wizard level 5, 4 at 11 and 5 at 17.</p>
+		</description>
+		<sheet usage="{{level:wizard}}/Long Rest" alt="Hardlight Reservoir">
+			<description>Emerald Armor (Magic action): gain Temporary HP equal to your remaining points each turn. Hardlight Casting: 2 pts Blaster or Chains; 3 Trap or Geodesic Shield; 5 Construction or Gauntlet; 6 Resilient Sphere or Spirit; 7 Frame or Wall of Force. Scintillating Strike (Bonus Action on a hit): up to {{scintillating strike:points}} pts, +1d6 Force each.</description>
+		</sheet>
+		<rules>
+			<stat name="scintillating strike:points" value="2" level="3" bonus="base" />
+			<stat name="scintillating strike:points" value="3" level="5" bonus="base" />
+			<stat name="scintillating strike:points" value="4" level="11" bonus="base" />
+			<stat name="scintillating strike:points" value="5" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Photonic Savant" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_PHOTONIC_SAVANT">
+		<description>
+			<p>You know <i>Hardlight Object</i>. These spells are added to your spellbook for free at the listed levels.</p>
+			<p class="indent"><b><i>Wizard levels.</i></b> 3: <i>Hardlight Blaster, Hardlight Chains, Hardlight Trap, Geodesic Shield</i>; 5: <i>Hardlight Construction, Hardlight Gauntlet</i>; 7: <i>Resilient Sphere, Summon Hardlight Spirit</i>; 9: <i>Hardlight Frame, Wall of Force</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_OBJECT" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_BLASTER" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_CHAINS" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_TRAP" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GEODESIC_SHIELD" level="3" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_CONSTRUCTION" level="5" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_GAUNTLET" level="5" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_OTILUKES_RESILIENT_SPHERE" level="7" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SUMMON_HARDLIGHT_SPIRIT" level="7" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_FRAME" level="9" spellcasting="Wizard" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" level="9" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Extra Attack" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn, and can replace one attack with a cantrip that takes an action to cast.</p>
+		</description>
+		<sheet alt="Extra Attack">
+			<description>With the Attack action, you can replace one of your two attacks with a cantrip that takes an action.</description>
+		</sheet>
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Hardlight Juggernaut" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_HARDLIGHT_JUGGERNAUT">
+		<description>
+			<p>You can cast <i>Hardlight Frame</i> once per Long Rest without a slot or points. Whenever you start casting the spell, you can make it need no Concentration, but it then lasts 1 minute.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Hardlight Juggernaut">
+			<description>Cast Hardlight Frame without a slot or points. Any casting of it can skip Concentration but last 1 minute.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Low Orbit Hardlight Cannon" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WIZARD_LUMIMANCER_LOW_ORBIT_HARDLIGHT_CANNON">
+		<description>
+			<p>Cast <i>Orbital Hardlight Cannon</i> without a slot. It needs no Concentration, lasts until your next turn starts and deals 8d8 Radiant damage. Once per Long Rest, or spend 10 Hardlight Points to use it again.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Low Orbit Hardlight Cannon">
+			<description>Cast Orbital Hardlight Cannon without a slot or Concentration; it lasts until your next turn starts and deals 8d8. Restore it for 10 Hardlight Points.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ORBITAL_HARDLIGHT_CANNON" />
+		</rules>
+	</element>
+
+</elements>

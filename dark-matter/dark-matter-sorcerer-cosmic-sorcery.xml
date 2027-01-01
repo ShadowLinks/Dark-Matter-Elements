@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cosmic Sorcery</name>
+		<description>The Cosmic Sorcery Sorcerer subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-sorcerer-cosmic-sorcery.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-sorcerer-cosmic-sorcery.xml" />
+		</update>
+	</info>
+
+	<element name="Cosmic Sorcery" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_SORCERER_COSMIC_SORCERY">
+		<supports>Sorcerer Subclass</supports>
+		<description>
+			<p>Your magic comes from starlight, radiation or the pull of a black hole. (p. 122)</p>
+			<p class="flavor">Harness the forces of the cosmos</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_COSMIC_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_STARBORN" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_COSMIC_RAYS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_RADIATION_BURST" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_GRAVIMANCER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_STARDUST" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_COSMIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_STARBORN" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_COSMIC_RAYS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_RADIATION_BURST" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_GRAVIMANCER" level="14" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_STARDUST" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cosmic Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_COSMIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level. <i>Conjure Asteroid</i>, <i>Meteoroid Shower</i>, <i>Shield Burst</i>, <i>Eldritch Rift</i> and <i>Dark Matter Override</i> are Mega spells.</p>
+			<p class="indent"><b><i>Sorcerer levels.</i></b> 3: <i>Jump, Levitate, Worldseek, Solar Wind, Zone of Atmosphere, Conjure Asteroid, Meteoroid Shower</i>; 5: <i>Gravity Well, Protection from Energy, Shield Burst</i>; 7: <i>Intensify Gravity, Zero Gravity, Eldritch Rift</i>; 9: <i>Telekinesis, Teleportation Circle, Dark Matter Override</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_WORLDSEEK" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_SOLAR_WIND" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ZONE_OF_ATMOSPHERE" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_CONJURE_ASTEROID" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_METEOROID_SHOWER" level="3" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GRAVITY_WELL" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_SHIELD_BURST" level="5" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_INTENSIFY_GRAVITY" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_ZERO_GRAVITY" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELDRITCH_RIFT" level="7" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE" level="9" spellcasting="Sorcerer" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_DARK_MATTER_OVERRIDE" level="9" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Starborn" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_STARBORN">
+		<description>
+			<p>You can breathe underwater and in space, and are unaffected by Extreme Temperatures and Vacuums. In Zero Gravity, you have a Fly Speed equal to your Speed.</p>
+		</description>
+		<sheet alt="Starborn">
+			<description>Breathe underwater and in space. Ignore Extreme Temperatures and Vacuums. In Zero Gravity, Fly Speed equals your Speed.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Cosmic Rays" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_COSMIC_RAYS">
+		<description>
+			<p>Right after you cast a damaging Sorcerer spell with a slot, you can use a Bonus Action for a ranged spell attack, with a range of 60 feet, at a target in view. A hit deals 1d4 Radiant damage per level of the slot.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Cosmic Rays">
+			<description>After casting a damaging Sorcerer spell with a slot: ranged spell attack (+{{cosmic rays:attack}}) within 60 ft., 1d4 Radiant damage per slot level.</description>
+		</sheet>
+		<rules>
+			<stat name="cosmic rays:attack" value="charisma:modifier" bonus="ability" />
+			<stat name="cosmic rays:attack" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Radiation Burst" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_RADIATION_BURST">
+		<description>
+			<p>When an attacker you can see within 5 feet hits you, you can use a Reaction. Creatures you choose within 5 feet make a Constitution save or are Poisoned until the end of your next turn. If the attacker fails, its attack has Disadvantage, which may make it miss. Once per Long Rest, or spend 2 Sorcery Points to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Radiation Burst">
+			<description>When hit by an attacker within 5 ft.: chosen creatures within 5 ft. make a CON save (DC {{sorcerer:spellcasting:dc}}) or are Poisoned until the end of your next turn, giving the attack Disadvantage. Restore for 2 Sorcery Points.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Gravimancer" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_GRAVIMANCER">
+		<description>
+			<p>You always have <i>Reverse Gravity</i> prepared and can cast it once per Long Rest without a slot. As a Magic action, switch its effect to that of <i>Intensify Gravity</i> or <i>Zero Gravity</i>, or back, in the same area.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Gravimancer">
+			<description>Cast Reverse Gravity without a slot. Magic action: switch its effect to Intensify Gravity, Zero Gravity or back.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVERSE_GRAVITY" spellcasting="Sorcerer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Stardust" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_SORCERER_COSMIC_SORCERY_STARDUST">
+		<description>
+			<p>When you cast a spell with a slot, motes equal to half the slot’s level (round down) orbit you for 1 minute, up to 10 at a time. You can spend motes instead of Sorcery Points on Metamagic.</p>
+		</description>
+		<sheet alt="Stardust">
+			<description>Casting with a slot creates motes equal to half its level (max 10) for 1 minute. Spend them as Sorcery Points for Metamagic.</description>
+		</sheet>
+	</element>
+
+</elements>

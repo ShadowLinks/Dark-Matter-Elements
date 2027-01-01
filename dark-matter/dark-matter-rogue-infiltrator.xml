@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Infiltrator</name>
+		<description>The Infiltrator Rogue subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-rogue-infiltrator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-rogue-infiltrator.xml" />
+		</update>
+	</info>
+
+	<element name="Infiltrator" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_ROGUE_INFILTRATOR">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p>You treat security systems as an invitation. (p. 120)</p>
+			<p class="flavor">Hack the ‘Verse</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_CODEBREAKER" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_CYBERATTACK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_TECHNICAL_EXPLOITS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_ELECTROMAGICAL_BURST" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_MIND_HACK" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_CODEBREAKER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_CYBERATTACK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_TECHNICAL_EXPLOITS" level="9" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_ELECTROMAGICAL_BURST" level="13" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_MIND_HACK" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Codebreaker" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_CODEBREAKER">
+		<description>
+			<p>You gain proficiency in Data, or Expertise if you already have it. You can attempt a hack as a Utilize action instead of taking 1 minute.</p>
+			<p class="indent"><b><i>Autonomous Protocol.</i></b> After a successful hack, you can leave up to eight instructions, each pairing a trigger with an operation. The code deletes itself after 24 hours.</p>
+		</description>
+		<sheet alt="Codebreaker">
+			<description>Hack as a Utilize action. After a successful hack, leave up to eight trigger-and-response instructions, which last 24 hours.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_MHP_DM_PROFICIENCY_SKILL_DATA" />
+			<select type="Proficiency" name="Expertise (Codebreaker: only if already proficient in Data)" supports="ID_MHP_DM_PROFICIENCY_SKILL_EXPERTISE_DATA" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cyberattack" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_CYBERATTACK">
+		<description>
+			<p>Cast <i>Technical Difficulties</i> without a slot, using Intelligence. Uses equal your Intelligence modifier (minimum 1), regained on a Long Rest.</p>
+			<p class="indent">If a creature carries the affected device, it takes 2d6 Lightning damage and can’t make Opportunity Attacks until its next turn starts. The damage is 3d6 at Rogue level 5, 4d6 at 11 and 5d6 at 17.</p>
+		</description>
+		<sheet usage="{{cyberattack:usage}}/Long Rest" alt="Cyberattack">
+			<description>Cast Technical Difficulties without a slot (INT). A creature carrying the device takes {{cyberattack:dice}}d6 Lightning damage and can’t make Opportunity Attacks until its next turn starts.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_TECHNICAL_DIFFICULTIES" />
+			<stat name="cyberattack:dice" value="2" level="3" bonus="base" />
+			<stat name="cyberattack:dice" value="3" level="5" bonus="base" />
+			<stat name="cyberattack:dice" value="4" level="11" bonus="base" />
+			<stat name="cyberattack:dice" value="5" level="17" bonus="base" />
+			<stat name="cyberattack:usage" value="1" bonus="base" />
+			<stat name="cyberattack:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Technical Exploits" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_TECHNICAL_EXPLOITS">
+		<description>
+			<p><b><i>R-Virus.</i></b> When you hack a device, you also gain full access to similar devices connected to it within 300 feet.</p>
+			<p class="indent"><b><i>Thermalsight Static.</i></b> While entirely in a Heavily Obscured area, you are Invisible to creatures relying on Thermalsight to see you.</p>
+		</description>
+		<sheet alt="Technical Exploits">
+			<description>A successful hack also gives full access to similar connected devices within 300 ft. While Heavily Obscured, you are Invisible to Thermalsight.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Electromagical Burst" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_ELECTROMAGICAL_BURST">
+		<description>
+			<p>Cast <i>Electromagical Pulse</i> as a Bonus Action without a slot, using Intelligence. Once per Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Electromagical Burst">
+			<description>Cast Electromagical Pulse without a slot (INT).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_ELECTROMAGICAL_PULSE" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Mind Hack" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_ROGUE_INFILTRATOR_MIND_HACK">
+		<description>
+			<p>When you hit a creature with Sneak Attack, it makes an Intelligence save (DC 8 + Intelligence modifier + Proficiency Bonus) or is Charmed until the end of your next turn. It is Friendly to your side and does only what you command, with no action needed. Once a creature fails, you can’t use this again until a Long Rest.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Mind Hack">
+			<description>On a Sneak Attack hit, the target makes an INT save (DC {{mind hack:dc}}) or is Charmed and obeys your commands until the end of your next turn. Used up when a creature fails.</description>
+		</sheet>
+		<rules>
+			<stat name="mind hack:dc" value="8" bonus="base" />
+			<stat name="mind hack:dc" value="intelligence:modifier" bonus="ability" />
+			<stat name="mind hack:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+</elements>

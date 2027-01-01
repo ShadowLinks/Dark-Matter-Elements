@@ -1,0 +1,1300 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Spells</name>
+		<description>New and expanded spell lists from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-spells.xml" />
+		</update>
+	</info>
+
+	<element name="Antiballistics Field" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ANTIBALLISTICS_FIELD">
+		<supports>Cleric, Necromancer, Wizard, Firearm Spell</supports>
+		<description>
+			<p>A 40-foot Emanation foils projectiles. A Ranged weapon used to attack inside it jams: the attack is lost, and the weapon is useless until someone clears it with the Utilize action. Ranged weapon attacks that pass through the area have Disadvantage and deal half damage. (p. 382)</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of wet gunpowder</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Antivirus" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ANTIVIRUS">
+		<supports>Bard, Cleric, Druid, Investigator, Necromancer, Witch, Wizard</supports>
+		<description>
+			<p>A device you touch can’t be disabled by magic, infected by the N-Virus or inhabited by an AI or similar creature. Anything already inhabiting it is ejected into a space within 5 feet. Intelligence (Data) checks to hack it have Disadvantage. (p. 382)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action or Ritual</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isRitual">true</set>
+			<set name="duration">24 hours</set>
+		</setters>
+	</element>
+
+	<element name="Astrogation" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ASTROGATION">
+		<supports>Bard, Cleric, Druid, Necromancer, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>You perceive your route through the universe. A void jump you perform before the spell ends is an assisted jump. (p. 383)</p>
+		</description>
+		<setters>
+			<set name="level">7</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">rare spices and incense worth 100+ CR, which the spell consumes</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Autopilot" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_AUTOPILOT">
+		<supports>Bard, Cleric, Druid, Investigator, Necromancer, Witch, Wizard</supports>
+		<description>
+			<p>Name a known destination for a spaceship you touch. At the start of the Initiative order it moves there by the safest route, pausing while someone fills the Pilot role. Without a Pilot, it makes its own saves using your spellcasting ability modifier.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> 8 hours with a level 3+ slot. (p. 383)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action or Ritual</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a quartz crystal</set>
+			<set name="isRitual">true</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Awaken Machine" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_AWAKEN_MACHINE">
+		<supports>Bard, Druid, Witch, Wizard</supports>
+		<description>
+			<p>You fit an upgraded core into a piece of Magical Technology or a Construct with Charisma 3 or less. It gains Charisma 10, Intelligence 10 if lower, and one language you know; the GM picks suitable statistics. It is Friendly to you and your allies, or Indifferent if any of you have harmed it. (p. 383)</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Transmutation</set>
+			<set name="time">8 hours</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a diamond Construct core worth 1,000+ CR, which the spell consumes</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Ballistic Smite" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_BALLISTIC_SMITE">
+		<supports>Paladin, Firearm Spell, Damaging Spell</supports>
+		<description>
+			<p>Choose Acid, Cold, Fire, Lightning, Poison or Thunder. The target takes an extra 2d6 damage of that type, and the attack itself can deal that type instead of its own.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 1. (p. 383)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action, taken immediately after hitting a creature with a Ranged weapon</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Concealed Shot" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_CONCEALED_SHOT">
+		<supports>Bard, Druid, Necromancer, Sorcerer, Warlock, Warmage, Wizard, Firearm Spell</supports>
+		<description>
+			<p>Your ranged attacks with a Ranged weapon you touch are silent, without smoke or light, and the shot is Invisible until it hits or misses. If you are hidden and the target is at least 80 feet away, the attack doesn’t give away your position. (p. 384)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a Ranged weapon</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Cover" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_CONJURE_COVER">
+		<supports>Druid, Investigator, Paladin, Ranger, Sorcerer, Wizard, Firearm Spell</supports>
+		<description>
+			<p>A low wall of stone or sandbags rises from the ground: three connected segments, each 5 feet long, 3 feet high and 18 inches thick, with AC 10 and 30 HP. Crouching behind it gives a Medium creature Half Cover and a Small one Three-Quarters Cover. Leaping over it costs no extra movement. (p. 384)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a duck figurine</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Shuttle" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_CONJURE_SHUTTLE">
+		<supports>Bard, Cleric, Investigator, Necromancer, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>A holographic Shuttle appears, with a Fly Speed of 100 feet in atmosphere. Flying straight up for 5 minutes reaches space from most planets, and landing takes as long. It ends early at 0 Mega Hit Points or if you cast this again, and lowers its passengers gently if there is ground nearby. (p. 384)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Conjuration</set>
+			<set name="time">10 minutes</set>
+			<set name="range">100 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a starship’s launch button</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Create Vacuum" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_CREATE_VACUUM">
+		<supports>Cleric, Druid, Necromancer, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>The air leaves a 20-foot-radius Sphere. Gas, smoke and fog in it are destroyed and can’t enter, unless made by a higher-level spell. A creature without breathing gear that ends its turn there suffocates and gains 1 Exhaustion level; it loses these levels once it can breathe. (p. 385)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bit of kindling</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Digitize" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_DIGITIZE">
+		<supports>Cleric, Druid, Necromancer, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>You and up to eight willing creatures linking hands around a computer enter Cyberspace, or return from it to the Material Plane. Natives of Cyberspace brought out this way have hardlight bodies, with statistics chosen by the GM. (p. 385)</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an Arcane Terminal or similar computer</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Ear Worm" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_EAR_WORM">
+		<supports>Bard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Wisdom save. On a failure its Concentration ends, and for the duration it is Deafened and can’t concentrate. (p. 385)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Eye of Anubis" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_EYE_OF_ANUBIS">
+		<supports>Cleric, Necromancer, Witch, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>Two beams of moonlight leave your eyes. Make a spell attack for each, at the same target or different ones. A hit deals 1d4 Necrotic damage and subtracts 1d4 from the target’s next attack roll before your next turn starts, or 1d6 if both hit it.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> Each beam deals +1d4 damage at levels 5, 11 and 17. (p. 386)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a Holy Symbol</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Eye of Ra" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_EYE_OF_RA">
+		<supports>Cleric, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>Two beams of sunlight leave your eyes. Make a spell attack for each, at the same target or different ones. A hit deals 1d4 Radiant damage and adds 1d4 to the next weapon or Unarmed Strike attack against the target before your next turn starts, or 1d6 if both hit it.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> Each beam deals +1d4 damage at levels 5, 11 and 17. (p. 386)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a Holy Symbol</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Failsafe Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_FAILSAFE_SPELLHACK">
+		<supports>Necromancer, Sorcerer, Witch, Wizard, Spellhack</supports>
+		<description>
+			<p>You regain the slot of a spell that did nothing to anyone: no damage, every attack missed or every save succeeded without effect. The GM decides if it qualifies.</p>
+			<p class="indent">You can cast this and another spell with a slot on the same turn. (p. 387)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Bonus Action, taken immediately after you cast a spell with a slot that affects no creature</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Free Throw" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_FREE_THROW">
+		<supports>Bard, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Launch a loose object of up to 5 pounds from within 30 feet of you at a creature or point in range, steering it around corners. A target creature makes a Dexterity save, ignoring Half and Three-Quarters Cover, taking 5d4 Bludgeoning damage or half on a success.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +2d4 damage and +5 pounds per slot level above 1. (p. 388)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">150 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Geodesic Shield" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_GEODESIC_SHIELD">
+		<supports>Martyr, Paladin, Ranger</supports>
+		<description>
+			<p>Plates of force form a 15-foot Emanation around you or a point in range, with AC 10 and 20 HP. The air inside is clean, and the area protects against gas, Extreme Temperatures and Vacuums. Creatures can walk through it, but ranged attacks, spells and other effects are blocked. It ends at 0 HP.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1 AC and +10 HP per slot level above 2. (p. 388)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Gravity Well" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_GRAVITY_WELL">
+		<supports>Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Gravity surges in a 15-foot-radius Sphere, either inward or outward. Each creature there makes a Strength save. On a failure it takes 5d8 Force damage and is moved 15 feet in the chosen direction. On a success it only takes half damage.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 3. (p. 388)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a lodestone and iron filings</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Greater Mending" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_GREATER_MENDING">
+		<supports>Bard, Cleric, Druid, Martyr, Necromancer, Paladin, Ranger, Sorcerer, Witch, Wizard</supports>
+		<description>
+			<p>Fully repair a damaged object you can see, up to 10 feet in any dimension. This can fix a broken magic item if its magic was present when it broke, but doesn’t restore charges. A damaged ship regains 6d8 + your spellcasting ability modifier Mega Hit Points. (p. 388)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">two lodestones</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Blaster" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_BLASTER">
+		<supports>Bard, Necromancer, Ranger, Sorcerer, Warlock, Witch, Wizard, Firearm Spell, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>A blaster of light appears within 10 feet of you, fires once and vanishes. Make a ranged spell attack against a target within 60 feet of it, using the blaster’s line of sight instead of yours. On a hit, the target takes 3d6 Force damage.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 1. (p. 389)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Chains" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_CHAINS">
+		<supports>Bard, Necromancer, Sorcerer, Witch, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see makes a Strength save or is Restrained by chains of light. It can use an action to break free with a Strength (Athletics) check against your spell save DC.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> One more target per slot level above 1. (p. 389)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Construction" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_CONSTRUCTION">
+		<supports>Cleric, Sorcerer, Wizard</supports>
+		<description>
+			<p>Create a Huge or smaller hardlight object within a 15-foot Cube or 27 connected 5-foot Cubes, such as a bridge, tower or hull patch. It has AC 12 and HP equal to 30 + your spellcasting ability modifier, no moving parts, and can’t directly harm anyone. You can dismiss it on your turn.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +10 HP per slot level above 3. With a level 6+ slot, a Magic action reshapes it without restoring HP. (p. 389)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Frame" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_FRAME">
+		<supports>Sorcerer, Wizard, Spell Attack</supports>
+		<description>
+			<p>You wear power armor made of light. While it lasts:</p>
+			<p class="indent"><b><i>Defense.</i></b> You are at least Large, your AC is 17 (you can use a Shield), and you gain 10 Temporary HP at the start of each of your turns.</p>
+			<p class="indent"><b><i>Might.</i></b> You have Advantage on Strength checks and saves.</p>
+			<p class="indent"><b><i>Battlefists.</i></b> They are weapons you are proficient with: a melee spell attack with 10-foot reach, dealing 2d8 + your spellcasting ability modifier Force damage. You attack twice with the Attack action. (p. 389)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Gauntlet" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_GAUNTLET">
+		<supports>Paladin, Ranger, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>Make three melee spell attacks against one target. The first hit deals 1d12 Force damage, the second 2d12 and the third 3d12.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> Four attacks with a level 5–6 slot (fourth hit 4d12), or five with a level 7+ slot (fifth hit 5d12). (p. 390)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Object" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_OBJECT">
+		<supports>Necromancer, Sorcerer, Warmage, Wizard</supports>
+		<description>
+			<p>Create one of these from light: Bell, Chain, Crowbar, Flask, Grappling Hook, 10 Iron Spikes, Rope, Sack, Shovel or Signal Whistle. It sheds Dim Light for 5 feet. You can have three at a time and dismiss any on your turn. (p. 390)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Trap" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_TRAP">
+		<supports>Necromancer, Ranger, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Hidden hardlight traps fill a 20-foot Cube. When you cast this, and as a Bonus Action on later turns, set them off: creatures you choose there make a Dexterity save, taking 2d6 Force damage or half on a success.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 2. (p. 390)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Imitation Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_IMITATION_SPELLHACK">
+		<supports>Necromancer, Sorcerer, Witch, Wizard, Spellhack</supports>
+		<description>
+			<p>You have the spell you just saw prepared for the duration. Casting it ends this spellhack. (p. 390)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Reaction, taken when you see a creature within 60 feet cast a spell with components, of a level you can cast</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Improvised Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_IMPROVISED_SPELLHACK">
+		<supports>Bard, Necromancer, Sorcerer, Witch, Wizard, Spellhack</supports>
+		<description>
+			<p>Swap the spell you are casting for any spell of the same level on your spell list that takes an action to cast, even if it isn’t prepared.</p>
+			<p class="indent">You can cast this and another spell with a slot on the same turn. (p. 390)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action, taken when you cast a spell with a level 1–5 slot</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Ionize" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_IONIZE">
+		<supports>Druid, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Air in a 20-foot-radius Sphere turns to plasma and is Heavily Obscured. Creatures there when it appears, on first entering it on a turn or on ending their turn there make a Dexterity save (once per turn), taking 10d6 Fire damage or half on a success. The damage rises by 2d6 at the start of each of your turns, to a maximum of 20d6. (p. 391)</p>
+		</description>
+		<setters>
+			<set name="level">7</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">150 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a matchbox</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Jam Weapon" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_JAM_WEAPON">
+		<supports>Bard, Witch, Wizard, Firearm Spell</supports>
+		<description>
+			<p>The weapon jams and the attack fails. It can’t be used to attack until a creature clears it with the Utilize action. (p. 391)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Reaction, taken when a creature you can see within range attacks with a Ranged weapon</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of wet gunpowder</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Mutate" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_MUTATE">
+		<supports>Druid, Necromancer, Witch, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A Large or smaller Beast or familiar makes a Constitution save or becomes an Avian, Cephalopod or Insectoid mutant (your choice) under your command. It keeps its HP and gains Temporary HP equal to the mutant’s HP; the spell ends when those run out. It acts right after you, and Dodges if you give no orders.</p>
+			<p class="indent"><b><i>Mutant.</i></b> Large Monstrosity; AC 11 + spell level (+2 Insectoid); HP 60 + 10 per spell level above 6; Speed 40 ft., Climb 40 ft., Fly 60 ft. (Avian), Swim 60 ft. (Cephalopod); Str 20, Dex 13, Con 17, Int 9, Wis 14, Cha 5; Darkvision 60 ft. Advantage on attacks against creatures missing any HP. Avians don’t provoke Opportunity Attacks when flying away; Cephalopods breathe air and water.</p>
+			<p class="indent"><b><i>Attacks.</i></b> Half the spell level in attacks, using your spell attack modifier. Thrash: reach 10 ft., 1d10 + 5 + spell level Bludgeoning. Mandibles (Insectoid): 1d8 + 5 + spell level Slashing, and it regains 1d8 HP. Tentacles (Cephalopod): reach 10 ft., 1d8 + 5 + spell level Bludgeoning, and a Medium or smaller target is Grappled (escape DC equals your spell save DC).</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> The stat block uses the slot’s level. (p. 392)</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a sample of radium</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Orbital Hardlight Cannon" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ORBITAL_HARDLIGHT_CANNON">
+		<supports>Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A cannon a mile overhead fires a 15-foot-radius, mile-high Cylinder of light at a point in range. Creatures in it make a Dexterity save, taking 12d8 Radiant damage or half on a success, and loose flammable objects ignite. A Magic action on later turns moves the beam up to 60 feet. A creature saves again when the beam reaches it, when it enters, or when it ends its turn there, once per turn. (p. 393)</p>
+		</description>
+		<setters>
+			<set name="level">9</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">500 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Perforating Shot" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_PERFORATING_SHOT">
+		<supports>Martyr, Paladin, Ranger, Firearm Spell, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>The shot becomes a 5-foot-wide Line of energy as long as the weapon’s normal range, passing through the original target. Each creature in it makes a Dexterity save, taking Force damage equal to the weapon’s normal damage, or half on a success.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 1. (p. 394)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action, taken immediately after hitting or missing with a ranged weapon attack</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Ray Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_RAY_SPELLHACK">
+		<supports>Bard, Necromancer, Sorcerer, Witch, Wizard, Spellhack, Spell Attack</supports>
+		<description>
+			<p>Focus the spell into a ray instead of its normal area. Make a ranged spell attack against a target within 120 feet. On a hit, only it is affected, and it automatically fails its save. Legendary Resistance can turn the hit into a miss.</p>
+			<p class="indent">You can cast this and another spell with a slot on the same turn. (p. 394)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action, taken when you cast an instantaneous spell that requires a saving throw</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Sequenced Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SEQUENCED_SPELLHACK">
+		<supports>Sorcerer, Wizard, Spellhack</supports>
+		<description>
+			<p>Cast three different level 1–2 spells that take an action, spending the lowest slot each allows. They are stored instead of taking effect. Before this ends, one Magic action releases all three in the order you cast them, and you choose targets then. You can’t cast another spell with a slot that turn.</p>
+			<p class="indent">Only one sequence can be active at a time.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> With a level 6+ slot, store two level 3 spells, or one each of levels 3, 2 and 1. (p. 395)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a spell sequencer worth 5,000+ CR</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Simulation" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SIMULATION">
+		<supports>Cleric, Druid, Wizard</supports>
+		<description>
+			<p>A computer models the next 24 hours, and the GM summarizes the likely events. It uses only what you know, so it misses surprises such as an ambush, a traitor or any unlikely event. (p. 395)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Divination</set>
+			<set name="time">10 minutes</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an Arcane Terminal or similar computer</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Speedcycle" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SPEEDCYCLE">
+		<supports>Bard, Martyr, Paladin, Ranger, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A two-seat Medium motorcycle of force appears under a creature you touch. You or a creature you choose drives it with at least one hand. It has AC 15 and 40 HP; at 0 HP it coasts to a stop and the spell ends. Mounting or dismounting costs half your Speed. The driver can use one of these as a Bonus Action:</p>
+			<p class="indent"><b><i>Bail.</i></b> Driver and passenger dive off and are Prone. The cycle shoots up to 60 feet and explodes on the first Medium or larger obstacle: creatures in a 10-foot-radius Sphere make a Dexterity save, taking 6d6 Fire damage or half on a success. The spell ends.</p>
+			<p class="indent"><b><i>Driveby.</i></b> Move up to 40 feet without provoking Opportunity Attacks. Your melee attacks during the move have Advantage and deal +1d8 damage.</p>
+			<p class="indent"><b><i>Floor It.</i></b> Move up to 100 feet. Opportunity Attacks can target you or the cycle. Overland, this is 30 miles an hour, or 80 on a clear paved road. (p. 396)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a set of keys</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Splice" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SPLICE">
+		<supports>Druid, Necromancer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>Copy genetic material from a creature you can see in range, or a part of one that died within 10 days, to a recipient within 5 feet of you. The recipient gains one of the donor’s traits, chosen by the GM, and one of these: its Speeds, its Resistances or its special senses. Spells and gear don’t carry over. The recipient looks like a hybrid for the duration. (p. 397)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a glass syringe worth 1,000+ CR</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Summon Hardlight Spirit" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SUMMON_HARDLIGHT_SPIRIT">
+		<supports>Wizard</supports>
+		<description>
+			<p>A hardlight Construct appears in a space you can see and obeys your spoken orders. It acts right after you and Dodges if you give none. It vanishes at 0 HP.</p>
+			<p class="indent"><b><i>Hardlight Spirit.</i></b> Medium Construct; AC 12 + spell level; HP 40 + 10 per spell level above 4; Speed 30 ft.; Str 17, Dex 17, Con 16, Int 10, Wis 10, Cha 3; Resistance to Poison; immune to Charmed, Exhaustion, Frightened, Paralyzed and Poisoned; Darkvision 60 ft. At the start of its turn it picks one: +2 AC, Fly Speed 30 ft., or +1d6 to its first attack roll each turn.</p>
+			<p class="indent"><b><i>Attacks.</i></b> Half the spell level in attacks, using your spell attack modifier. Slam: 1d10 + 3 + spell level Bludgeoning. Hardlight Cannon: range 60/240 ft., 1d8 + 3 + spell level Force.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> The stat block uses the slot’s level. (p. 397)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Suspend" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SUSPEND">
+		<supports>Sorcerer, Warlock, Wizard, Chronomancy</supports>
+		<description>
+			<p>Pause one effect on a creature you can see: the Blinded, Deafened, Paralyzed, Petrified or Poisoned condition; one spell, which needs no Concentration and doesn’t run down while paused; a reduced ability score; or a reduced Hit Point maximum. It resumes when this spell ends. (p. 398)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Time Hop" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_TIME_HOP">
+		<supports>Sorcerer, Wizard, Chronomancy</supports>
+		<description>
+			<p>You skip 1, 2 or 3 rounds ahead. You vanish, then reappear at the start of your turn in the nearest unoccupied space. Until then you are outside time: you can’t act or be affected, and your spell effects are on hold.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> Skip 1 minute with a level 3–5 slot, or 1 hour with a level 5+ slot. (p. 398)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">the second hand of a clock</set>
+			<set name="duration">Special</set>
+		</setters>
+	</element>
+
+	<element name="Transfer Consciousness" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_TRANSFER_CONSCIOUSNESS">
+		<supports>Cleric, Necromancer, Wizard</supports>
+		<description>
+			<p>Move the soul of a willing or Unconscious creature into a machine. Choose one:</p>
+			<p class="indent"><b><i>Transfer Soul.</i></b> The soul moves into a waiting Construct body. The creature keeps its memories and abilities, but its species becomes vect. Its old body falls into permanent catatonia.</p>
+			<p class="indent"><b><i>Backup Soul.</i></b> A copy is stored in a computer. If the target dies and its soul is free and willing, it moves to the computer, and on into any connected Construct body, which erases the copy. It remembers nothing after the backup. (p. 399)</p>
+		</description>
+		<setters>
+			<set name="level">8</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a gold-plated cable worth 1,000+ CR, and a vect body worth 2,000+ CR or an Arcane Terminal or similar computer</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Transferred Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_TRANSFERRED_SPELLHACK">
+		<supports>Necromancer, Sorcerer, Witch, Wizard, Spellhack</supports>
+		<description>
+			<p>The spell passes to a willing creature instead of taking effect. The creature can use its Reaction at once to cast it without a slot or Material components, using your spell save DC and attack modifier, and holds any Concentration. It also has the spell prepared for the duration, cast with its own slots and ability. Casting this again ends that.</p>
+			<p class="indent">You can cast this and another spell with a slot on the same turn. (p. 399)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action, taken when you cast a level 1–3 spell with a slot and a casting time of an action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Upgraded Spellhack" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_UPGRADED_SPELLHACK">
+		<supports>Bard, Cleric, Druid, Necromancer, Sorcerer, Witch, Wizard, Spellhack</supports>
+		<description>
+			<p>The spell you are casting counts as one level higher, to a maximum of 9.</p>
+			<p class="indent">You can cast this and another spell with a slot on the same turn. (p. 399)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action, taken when you cast a spell with a slot</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="White Dwarf" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_WHITE_DWARF">
+		<supports>Cleric, Druid, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A 10-foot-radius star appears in an empty space you can see. A creature that enters or ends its turn within 60 feet of it makes a Constitution save. On a failure it takes 4d8 Radiant damage, or 8d8 within 15 feet, and is pulled 10 feet toward the star. On a success it only takes half damage. Touching the star deals 8d8 Radiant damage.</p>
+			<p class="indent">It sheds Bright Light for 1 mile and Dim Light for another mile, and dispels overlapping Darkness from spells of level 8 or lower. (p. 399)</p>
+		</description>
+		<setters>
+			<set name="level">8</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">1 mile</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pair of darkened spectacles</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Worldseek" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_WORLDSEEK">
+		<supports>Bard, Cleric, Druid, Investigator, Martyr, Necromancer, Paladin, Ranger, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>You know the direction and distance to the nearest planet, planetoid or moon. The spell fails if you are already on one. (p. 400)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Divination</set>
+			<set name="time">Action or Ritual</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a spyglass</set>
+			<set name="isRitual">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Zone of Atmosphere" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ZONE_OF_ATMOSPHERE">
+		<supports>Bard, Cleric, Druid, Investigator, Necromancer, Sorcerer, Warlock, Witch, Wizard</supports>
+		<description>
+			<p>Clean air fills a 30-foot-radius Sphere, or a 30-foot Emanation around an object nobody is wearing or carrying. Gas, smoke and fog there are destroyed and can’t enter, unless made by a higher-level spell. The area protects against Extreme Temperatures and Vacuums. (p. 400)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a glass fish bowl</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Conjure Asteroid" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_CONJURE_ASTEROID">
+		<supports>Mega</supports>
+		<description>
+			<p>A spherical asteroid of up to 1,500 feet in radius appears in an empty space. It has AC 15, 100 Mega Hit Points and Immunity to Poison and Psychic damage.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> One more asteroid per slot level above 1. (p. 402)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a rough stone</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Disable Weapon" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_DISABLE_WEAPON">
+		<supports>Mega</supports>
+		<description>
+			<p>A ship you can see makes a Wisdom save, repeated at the end of each of its turns. Until it succeeds, one installed weapon of your choice is disabled. A Magic action switches which one. (p. 402)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a cork stopper</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Recharge Shields" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_RECHARGE_SHIELDS">
+		<supports>Mega</supports>
+		<description>
+			<p>Your ship regains all its Shield Points. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bubble wand</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Turbulence" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_TURBULENCE">
+		<supports>Mega</supports>
+		<description>
+			<p>A ship you can see makes a Wisdom save. On a failure its Speed is halved and its Maneuverability can’t exceed 45 degrees. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a fan</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Hack System" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HACK_SYSTEM">
+		<supports>Mega</supports>
+		<description>
+			<p>A ship you can see makes a Wisdom save, repeated at the end of each of its turns. Until it succeeds, one system of your choice is disabled and can’t be repaired. (p. 403)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bit of frayed wire</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Local Jump" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_LOCAL_JUMP">
+		<supports>Mega</supports>
+		<description>
+			<p>Your ship teleports up to 3,000 feet in any direction and can face any way. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Meteoroid Shower" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_METEOROID_SHOWER">
+		<supports>Mega</supports>
+		<description>
+			<p>Micro-meteors fill a 2,000-foot Cube, making it Difficult Terrain. Mega targets there when it appears, on entering or on ending their turn there make a Dexterity save (once per turn), taking 2d4 Mega Bludgeoning damage or half on a success. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Overcharge Weapon" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_OVERCHARGE_WEAPON">
+		<supports>Mega</supports>
+		<description>
+			<p>Attacks with one of your ship’s installed weapons deal +1d6 Force damage on a hit. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Commandeer Ship" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_COMMANDEER_SHIP">
+		<supports>Mega</supports>
+		<description>
+			<p>A Fighter-sized ship you can see makes a Wisdom save, repeated whenever it takes damage, or its controls are yours. On its turn, you can use a Reaction to decide how it moves and what it attacks if you share a plane.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> Larger ships with a level 5–6 (Personal), 7–8 (Transport) or 9 (Corvette) slot. (p. 402)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a black flag</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Phase Shift" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_PHASE_SHIFT">
+		<supports>Mega</supports>
+		<description>
+			<p>Your ship is partly ethereal. Bludgeoning, Piercing and Slashing damage to it is reduced by your spellcasting ability modifier, and it can move through creatures and objects as Difficult Terrain. Ending its turn inside one deals 1d10 Mega Force damage to it. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a flawless crystal</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Shield Burst" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SHIELD_BURST">
+		<supports>Mega</supports>
+		<description>
+			<p>Needs at least 1 Shield Point. When your ship loses its last Shield Point, the spell ends and Mega targets within 3,000 feet make a Dexterity save, taking 5d8 Lightning damage or half on a success. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a handful of glass shards</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Antimatter Mine" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ANTIMATTER_MINE">
+		<supports>Mega</supports>
+		<description>
+			<p>A mine appears with AC 15, 10 Mega Hit Points and Immunity to Poison and Psychic damage. It explodes at 0 HP, or when a ship or Mega creature comes or ends its turn within 1,000 feet. Mega targets in that range make a Dexterity save, taking 4d12 Necrotic damage or half on a success.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> One more mine per slot level above 4. (p. 402)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a Caltrop</set>
+			<set name="duration">Until dispelled or triggered</set>
+		</setters>
+	</element>
+
+	<element name="Eldritch Rift" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_ELDRITCH_RIFT">
+		<supports>Mega</supports>
+		<description>
+			<p>Tentacles fill a 1,500-foot Sphere, making it Difficult Terrain. Mega targets there when it appears, on entering or on ending their turn there make a Dexterity save (once per turn). On a failure, a target takes 3d6 Mega Bludgeoning damage and its Speed is 0 until the spell ends or it takes the Dodge or Evasive Maneuvers action. (p. 403)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">9,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pickled tentacle</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Shield Disruption" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_SHIELD_DISRUPTION">
+		<supports>Mega</supports>
+		<description>
+			<p>Ships within 1,500 feet of yours lose their Shield Points and can’t regain them there. (p. 404)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a needle</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Dark Matter Override" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_DARK_MATTER_OVERRIDE">
+		<supports>Mega</supports>
+		<description>
+			<p>A Frigate or smaller ship you can see makes a Wisdom save, succeeding automatically if its engine can’t jump. On a failure, its Speed and Maneuverability are 0 until the end of its next turn, when it saves again. A second failure forces a blind void jump. (p. 402)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">6,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a dial with eleven levels</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Hardlight Battleframe" type="Spell" source="Dark Matter" id="ID_MHP_DM_SPELL_HARDLIGHT_BATTLEFRAME">
+		<supports>Mega</supports>
+		<description>
+			<p>You summon a hardlight Battleframe and teleport into its Pilot seat. It vanishes at 0 Mega Hit Points; its Escape Pod lasts 1 hour longer.</p>
+			<p class="indent"><b><i>Battleframe.</i></b> Fighter; AC 13 + spell level; MHP 50 + 10 per spell level above 5; Speed 3,000; Maneuverability 360. With the Attack action it makes half the spell level in attacks. Hardlight Blade: reach 500 ft., 1d6 + your spell attack modifier + spell level Force damage.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> The stat block uses the slot’s level. (p. 403)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">1,000 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">an emerald ring worth 30+ CR and a plastic figurine</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Dark Matter: Mega Spells" type="Option" source="Dark Matter" id="ID_MHP_DM_OPTION_MEGA_SPELLS">
+		<description>
+			<p>Lets spellcasters prepare Mega spells, which are cast through a ship’s Arcane Cannon (p. 401).</p>
+		</description>
+		<setters>
+			<set name="short">Prepare Mega spells equal to your spellcasting ability modifier, on top of your other spells.</set>
+		</setters>
+	</element>
+
+	<element name="Mega Spells" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_FEATURE_MEGA_SPELLS">
+		<compendium display="false" />
+		<description>
+			<p>With the Spellcasting or Pact Magic feature, you can prepare Mega spells up to your spellcasting ability modifier, of levels you have slots for. They don’t count against your prepared spells, and you can change them after a Long Rest.</p>
+			<p class="indent">You cast them only with a ship’s Arcane Cannon action. They fail in an atmosphere or strong gravity. Damage to the ship tests Concentration: DC 10 or half the Mega damage, whichever is higher, to a maximum of 30 (p. 401).</p>
+		</description>
+		<sheet>
+			<description>Cast Mega spells with a ship’s Arcane Cannon action. They fail in atmosphere or strong gravity. When the ship takes damage, make a CON save to keep Concentration: DC 10 or half the Mega damage (max 30).</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Mega Spell 1" supports="Mega" optional="true" />
+			<select type="Spell" name="Mega Spell 2" supports="Mega" optional="true" />
+			<select type="Spell" name="Mega Spell 3" supports="Mega" optional="true" />
+			<select type="Spell" name="Mega Spell 4" supports="Mega" optional="true" />
+			<select type="Spell" name="Mega Spell 5" supports="Mega" optional="true" />
+		</rules>
+	</element>
+
+	<append id="ID_INTERNAL_GRANTS_CHARACTER_BASE">
+		<rules>
+			<grant type="Class Feature" id="ID_MHP_DM_FEATURE_MEGA_SPELLS" requirements="ID_MHP_DM_OPTION_MEGA_SPELLS" />
+		</rules>
+	</append>
+
+	<append id="ID_MHP_CLS_SPELL_ACTION">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_CLS_SPELL_ARCANE_ANOMALY">
+		<supports>Investigator</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_CHEAT">
+		<supports>Bard, Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_COSMIC_HORROR">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_DELAY">
+		<supports>Necromancer, Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_DIRE_WARNING">
+		<supports>Necromancer, Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_FINGER_GUNS">
+		<supports>Firearm Spell</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_FLASHBACK">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_FLAWED_RECONSTRUCTION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_MEMORIZE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_MOMENT_TO_THINK">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_PARADOX">
+		<supports>Necromancer, Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_POLYBRACHIA">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP_SPELL_RECALL">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_RUSTING_GRASP">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_HASTE">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SLOW">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TIME_STOP">
+		<supports>Chronomancy</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_COUNTERSPELL">
+		<supports>Spellhack</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_GLYPH_OF_WARDING">
+		<supports>Spellhack</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CONTINGENCY">
+		<supports>Spellhack</supports>
+	</append>
+
+	<append id="ID_MHP_TGCVSS_SPELL_FINGER_GUNS">
+		<supports>Firearm Spell</supports>
+	</append>
+
+</elements>

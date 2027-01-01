@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Craftsman</name>
+		<description>The Craftsman class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-craftsman.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-craftsman.xml" />
+		</update>
+	</info>
+
+	<element name="Craftsman" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_CRAFTSMAN">
+		<description>
+			<p>Inventive artisans who forge, customize and enchant weapons and armor of their own design. (Class Update, p. 49)</p>
+			<div class="sidebar">
+				<h5>CORE CRAFTSMAN TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Strength or Dexterity</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D10 per Craftsman level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Constitution and Intelligence</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Craftsman list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple and Martial weapons</td></tr>
+					<tr><td><b>Tools</b></td><td class="left">All Artisan’s Tools</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light, Medium and Heavy armor and Shields</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A, B or C:</i> (A) Chain Mail, Shield, Warhammer, 6 Light Hammers, Explorer’s Pack and 18 GP; (B) Studded Leather Armor, 2 Shortswords, Heavy Crossbow, 20 Bolts, Crossbow Bolt Case, Explorer’s Pack and 13 GP; or (C) 140 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EXPERT_CRAFTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERWORK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_WEAPON_MASTERY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CUSTOMIZE_WEAPON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FIGHTING_STYLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CRAFTSMAN_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FOLDED_STEEL" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CUSTOMIZE_ARMOR" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FORTIFY_ARSENAL" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EYE_FOR_QUALITY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_WEAPON_ENCHANTMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ENCHANTMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FABRICATION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_IMPROVED_ENCHANTMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_SPELLWROUGHT_ARMOR" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MAGNUM_OPUS" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Virtuoso Weaponsmith and Armorer</set>
+			<set name="hd">d10</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" requirements="!ID_MHP_CLS_MULTICLASS_CRAFTSMAN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_CRAFTSMAN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_MHP_CLS_MULTICLASS_CRAFTSMAN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_MHP_CLS_MULTICLASS_CRAFTSMAN" />
+			<select type="Proficiency" name="Skill Proficiency (Craftsman)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_CRAFTSMAN" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EXPERT_CRAFTING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERWORK" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CUSTOMIZE_WEAPON" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FIGHTING_STYLE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CRAFTSMAN_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FOLDED_STEEL" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CUSTOMIZE_ARMOR" level="6" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FORTIFY_ARSENAL" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EYE_FOR_QUALITY" level="9" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_WEAPON_ENCHANTMENT" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ENCHANTMENT" level="13" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FABRICATION" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_IMPROVED_ENCHANTMENT" level="17" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_SPELLWROUGHT_ARMOR" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MAGNUM_OPUS" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_CRAFTSMAN">
+			<prerequisite>Strength 13 or Dexterity 13</prerequisite>
+			<requirements>([str:13]||[dex:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">All Artisan’s Tools, Martial weapons, Light and Medium armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Expert Crafting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EXPERT_CRAFTING">
+		<description>
+			<p>You have Crafting Tools, which work as any Artisan’s Tools.</p>
+			<p class="indent"><b><i>Instant Crafting.</i></b> With the Utilize action, produce a nonmagical item worth up to 50 GP that isn’t a weapon, armor, Shield or potion. It vanishes after your next Long Rest. Two uses, regaining one on a Short Rest and all on a Long Rest.</p>
+			<p class="indent"><b><i>Overnight Crafting.</i></b> During a Long Rest, make nonmagical items worth up to 10 GP per Craftsman level in total. Costlier ones can take several rests. You still need tools and materials. Weapons and armor you make resist damage.</p>
+		</description>
+		<sheet action="Utilize Action" usage="{{instant crafting:usage}}/Long Rest" alt="Expert Crafting">
+			<description>Instant Crafting: produce a nonmagical item worth up to 50 GP (not a weapon, armor, Shield or potion) until your next Long Rest. Regain one use on a Short Rest. Overnight Crafting: {{overnight crafting:gp}} GP of items per Long Rest.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_BREWERS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARPENTERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARTOGRAPHERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_COBBLERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_COOKS_UTENSILS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_GLASSBLOWERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_JEWELERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_LEATHERWORKERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_MASONS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_PAINTERS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POTTERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_TINKERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_WEAVERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_WOODCARVERS_TOOLS" />
+			<stat name="instant crafting:usage" value="2" level="1" bonus="base" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+			<stat name="overnight crafting:gp" value="level:craftsman" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Masterwork" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERWORK">
+		<description>
+			<p>Over two hours, possibly during a Long Rest, you can make a weapon or suit of armor Masterwork. Only you gain the bonus, which doesn’t add to another such bonus.</p>
+			<p class="indent"><b><i>Weapon.</i></b> +1 to attack and damage rolls, +2 from Craftsman level 5, +3 from 11 and +4 from 17.</p>
+			<p class="indent"><b><i>Armor.</i></b> +1 AC while you wear it.</p>
+			<p class="indent">Add Masterwork Weapon or Masterwork Armor from the magic items in your equipment, so the sheet includes the bonus (p. 50).</p>
+		</description>
+		<sheet alt="Masterwork">
+			<description>Masterwork weapons: +{{masterwork:bonus}} to attack and damage rolls. Masterwork armor: +1 AC. Only you gain these.</description>
+		</sheet>
+		<rules>
+			<stat name="masterwork:bonus" value="1" level="1" bonus="base" />
+			<stat name="masterwork:bonus" value="2" level="5" bonus="base" />
+			<stat name="masterwork:bonus" value="3" level="11" bonus="base" />
+			<stat name="masterwork:bonus" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons, and change your choices after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Craftsman 1)" supports="Weapon Mastery" number="2" />
+			<select type="Class Feature" name="Weapon Mastery (Craftsman 4)" supports="Weapon Mastery" level="4" />
+			<select type="Class Feature" name="Weapon Mastery (Craftsman 10)" supports="Weapon Mastery" level="10" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Customize Weapon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CUSTOMIZE_WEAPON">
+		<description>
+			<p>After a Long Rest, use Crafting Tools and 50+ GP of materials to change a weapon’s mastery property, give it a second one, or remove one. The weapon must meet the property’s prerequisite, and you use one per attack, not on extra attacks a mastery gives you.</p>
+			<p class="indent">Only you can use a second property or one that needs a Masterwork weapon. Anyone can use a single swapped property. The choices below put properties on your sheet; the full list is in the compendium (p. 51).</p>
+		</description>
+		<sheet alt="Customize Weapon">
+			<description>After a Long Rest and 50+ GP: change, add or remove a weapon’s mastery property (max two). Use one per attack.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Custom Mastery Property 1" supports="MHP Custom Mastery" optional="true" />
+			<select type="Class Feature" name="Custom Mastery Property 2" supports="MHP Custom Mastery" optional="true" />
+			<select type="Class Feature" name="Custom Mastery Property 3" supports="MHP Custom Mastery" optional="true" />
+			<select type="Class Feature" name="Custom Mastery Property 4" supports="MHP Custom Mastery" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Fighting Style" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FIGHTING_STYLE">
+		<description>
+			<p>You gain a Fighting Style feat (Defense is recommended). You can swap it whenever you gain a Craftsman level.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (Craftsman 2)" supports="Fighting Style" level="2" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Craftsman Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CRAFTSMAN_SUBCLASS">
+		<description>
+			<p>You choose a Craftsman subclass, which grants features at later Craftsman levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Craftsman Subclass" supports="MHP Craftsman Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Craftsman levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Craftsman 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Craftsman 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Craftsman 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Craftsman 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Folded Steel" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FOLDED_STEEL">
+		<description>
+			<p>When you customize a weapon, you can also make it deal Bludgeoning, Cold, Fire, Lightning, Piercing or Slashing damage, unless one of its mastery properties needs its current type.</p>
+		</description>
+		<sheet alt="Folded Steel">
+			<description>Customized weapons can deal Bludgeoning, Cold, Fire, Lightning, Piercing or Slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Customize Armor" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_CUSTOMIZE_ARMOR">
+		<description>
+			<p>After a Long Rest, use Crafting Tools and 100+ GP of materials to give a suit of armor one customization, or replace it (p. 52).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Armor Customization" supports="MHP Armor Customization" level="6" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Fortify Arsenal" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FORTIFY_ARSENAL">
+		<description>
+			<p>In 10 minutes, possibly during a Short Rest, choose one:</p>
+			<p class="indent"><b><i>Hone Weapons.</i></b> Up to five weapons have Advantage on attack rolls until they deal damage.</p>
+			<p class="indent"><b><i>Reinforce Armor.</i></b> Up to five suits of armor give their wearers Resistance to Bludgeoning, Piercing and Slashing damage until the wearer takes damage.</p>
+		</description>
+		<sheet alt="Fortify Arsenal">
+			<description>10 minutes: hone five weapons (Advantage on attacks until they deal damage) or reinforce five suits of armor (Resistance to Bludgeoning, Piercing and Slashing until the wearer takes damage).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Eye for Quality" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EYE_FOR_QUALITY">
+		<description>
+			<p>You can cast <i>Identify</i> and <i>Locate Object</i> without a slot or components, using Intelligence. <i>Identify</i> also tells you an item’s market value.</p>
+		</description>
+		<sheet alt="Eye for Quality">
+			<description>Cast Identify (with market value) and Locate Object without a slot or components.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Weapon Enchantment" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_WEAPON_ENCHANTMENT">
+		<description>
+			<p>After a Long Rest, enchant a Masterwork weapon. Only you gain the benefit, which lasts until you replace it (p. 52).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Weapon Enchantment" supports="MHP Weapon Enchantment" level="11" />
+		</rules>
+	</element>
+
+	<element name="Level 13: Armor Enchantment" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ENCHANTMENT">
+		<description>
+			<p>After a Long Rest, enchant a suit of Masterwork armor. Only you gain the benefit, which lasts until you replace it (p. 52).</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Armor Enchantment" supports="MHP Armor Enchantment" level="13" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Fabrication" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_FABRICATION">
+		<description>
+			<p>You can cast <i>Fabricate</i> without a slot or components, using Intelligence.</p>
+		</description>
+		<sheet alt="Fabrication">
+			<description>Cast Fabricate without a slot or components.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FABRICATE" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Improved Enchantment" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_IMPROVED_ENCHANTMENT">
+		<description>
+			<p>Your Weapon Enchantments deal two extra dice instead of one.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Spellwrought Armor" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_SPELLWROUGHT_ARMOR">
+		<description>
+			<p>While wearing Masterwork armor, you add your Masterwork Bonus to your saves.</p>
+		</description>
+		<sheet alt="Spellwrought Armor">
+			<description>In armor, your saves include your Masterwork Bonus (assumes your armor is Masterwork).</description>
+		</sheet>
+		<rules>
+			<stat name="strength:save:misc" value="masterwork:bonus" equipped="[armor:any]" alt="Spellwrought Armor" />
+			<stat name="dexterity:save:misc" value="masterwork:bonus" equipped="[armor:any]" alt="Spellwrought Armor" />
+			<stat name="constitution:save:misc" value="masterwork:bonus" equipped="[armor:any]" alt="Spellwrought Armor" />
+			<stat name="intelligence:save:misc" value="masterwork:bonus" equipped="[armor:any]" alt="Spellwrought Armor" />
+			<stat name="wisdom:save:misc" value="masterwork:bonus" equipped="[armor:any]" alt="Spellwrought Armor" />
+			<stat name="charisma:save:misc" value="masterwork:bonus" equipped="[armor:any]" alt="Spellwrought Armor" />
+		</rules>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Craftsman 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Magnum Opus" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MAGNUM_OPUS">
+		<description>
+			<p>Once, over 30 days, you can create a Very Rare or Legendary magic item of your choice. If it needs Attunement, you attune instantly, ignoring requirements and your limit, and nobody else can while you live. As a Bonus Action, call it to your hand or body from anywhere on your plane.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Magnum Opus">
+			<description>Call your magnum opus to your hand or body from anywhere on your plane. It doesn’t count against your attunement limit.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Bludgeon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_BLUDGEON">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Ranged weapon</em></p>
+			<p class="indent">You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</p>
+		</description>
+		<sheet>
+			<description>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Cleave" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_CLEAVE">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Heavy Melee weapon</em></p>
+			<p class="indent">Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</p>
+		</description>
+		<sheet>
+			<description>Once per turn after a melee hit, attack a second creature within 5 feet of the first and within your reach. It takes the weapon’s damage without your ability modifier, unless that is negative.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Graze" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_GRAZE">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Heavy Melee weapon</em></p>
+			<p class="indent">On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</p>
+		</description>
+		<sheet>
+			<description>On a miss, deal damage of the weapon’s type equal to the ability modifier you used.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Mounted" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_MOUNTED">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Heavy Ranged weapon</em></p>
+			<p class="indent">As a Bonus Action, mount it until your turn ends. It can’t move, and its damage dice go up one step for ranged attacks (maximum d12).</p>
+		</description>
+		<sheet>
+			<description>As a Bonus Action, mount it until your turn ends. It can’t move, and its damage dice go up one step for ranged attacks (maximum d12).</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Nick" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_NICK">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Light</em></p>
+			<p class="indent">You can make the Light property’s extra attack as part of the Attack action, once per turn.</p>
+		</description>
+		<sheet>
+			<description>You can make the Light property’s extra attack as part of the Attack action, once per turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Parry" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_PARRY">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Melee weapon without Two-Handed</em></p>
+			<p class="indent">Once per turn on a hit without a Shield, you gain +2 AC until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>Once per turn on a hit without a Shield, you gain +2 AC until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Push" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_PUSH">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Heavy, Two-Handed or Versatile</em></p>
+			<p class="indent">You can push a Large or smaller creature you hit up to 10 feet straight away.</p>
+		</description>
+		<sheet>
+			<description>You can push a Large or smaller creature you hit up to 10 feet straight away.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Sap" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_SAP">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Versatile or no property</em></p>
+			<p class="indent">A creature you hit has Disadvantage on its next attack roll before your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit has Disadvantage on its next attack roll before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Scatter" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_SCATTER">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Ammunition</em></p>
+			<p class="indent">Enemies within 5 feet don’t give your ranged attacks with it Disadvantage. Its range can’t exceed 20/60.</p>
+		</description>
+		<sheet>
+			<description>Enemies within 5 feet don’t give your ranged attacks with it Disadvantage. Its range can’t exceed 20/60.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Shift" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_SHIFT">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Light or Finesse Melee weapon</em></p>
+			<p class="indent">After a hit, you can move 10 feet without provoking Opportunity Attacks.</p>
+		</description>
+		<sheet>
+			<description>After a hit, you can move 10 feet without provoking Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Sighted" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_SIGHTED">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Ammunition and Two-Handed</em></p>
+			<p class="indent">Long range doesn’t give Disadvantage. When you hit at long range, you can reroll any damage dice, using the new rolls.</p>
+		</description>
+		<sheet>
+			<description>Long range doesn’t give Disadvantage. When you hit at long range, you can reroll any damage dice, using the new rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Slow" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_SLOW">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman</em></p>
+			<p class="indent">When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</p>
+		</description>
+		<sheet>
+			<description>When you damage a creature, you can cut its Speed by 10 feet until your next turn starts. This doesn’t stack.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Tension" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_TENSION">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Ammunition and Two-Handed</em></p>
+			<p class="indent">You can use Strength instead of Dexterity for its ranged attack and damage rolls.</p>
+		</description>
+		<sheet>
+			<description>You can use Strength instead of Dexterity for its ranged attack and damage rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Topple" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_TOPPLE">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Heavy, Reach or Versatile</em></p>
+			<p class="indent">A creature you hit makes a Constitution save (DC 8 + the ability modifier used + Proficiency Bonus) or is Prone.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit makes a Constitution save (DC 8 + the ability modifier used + Proficiency Bonus) or is Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Twinshot" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_TWINSHOT">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Ranged weapon with Ammunition</em></p>
+			<p class="indent">Once per turn after a ranged hit, attack a second creature within 10 feet of the first and in range. It takes the weapon’s damage without your ability modifier, unless that is negative.</p>
+		</description>
+		<sheet>
+			<description>Once per turn after a ranged hit, attack a second creature within 10 feet of the first and in range. It takes the weapon’s damage without your ability modifier, unless that is negative.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Vex" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_VEX">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Ammunition, Finesse or Light</em></p>
+			<p class="indent">After you damage a creature, your next attack against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>After you damage a creature, your next attack against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Overheat" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_OVERHEAT">
+		<supports>MHP Custom Mastery</supports>
+		<description>
+			<p><em>Prerequisite: Level 2+ Craftsman; Cooldown (futuristic settings)</em></p>
+			<p class="indent">On a hit, you can add your Proficiency Bonus to the damage. The weapon then can’t attack again until the end of your next turn.</p>
+		</description>
+		<sheet>
+			<description>On a hit, you can add your Proficiency Bonus to the damage. The weapon then can’t attack again until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Explode" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_EXPLODE">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Craftsman; Masterwork Ranged weapon dealing Fire damage</em></p>
+			<p class="indent">Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<sheet>
+			<description>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Flurry" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_FLURRY">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Craftsman; Masterwork weapon with Ammunition, Finesse, Light or Versatile</em></p>
+			<p class="indent">You can turn one attack into two. Both always have Disadvantage and can’t be replaced. On Ranged weapons, this is usually called Automatic.</p>
+		</description>
+		<sheet>
+			<description>You can turn one attack into two. Both always have Disadvantage and can’t be replaced. On Ranged weapons, this is usually called Automatic.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Follow-Through" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_FOLLOW_THROUGH">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Craftsman; Masterwork Heavy Melee weapon</em></p>
+			<p class="indent">Once per turn after a melee hit with the Attack action, give up one of your attacks to deal an extra 2d12 damage to that creature.</p>
+		</description>
+		<sheet>
+			<description>Once per turn after a melee hit with the Attack action, give up one of your attacks to deal an extra 2d12 damage to that creature.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Jolt" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_JOLT">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Craftsman; Masterwork weapon dealing Lightning damage</em></p>
+			<p class="indent">A creature you hit can’t make Opportunity Attacks until its next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit can’t make Opportunity Attacks until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Numb" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_NUMB">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:5]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 5+ Craftsman; Masterwork weapon dealing Cold damage</em></p>
+			<p class="indent">A creature you damage can’t Dash, Disengage, Dodge or have Advantage on attacks until your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you damage can’t Dash, Disengage, Dodge or have Advantage on attacks until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Crush" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_CRUSH">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Craftsman; Masterwork weapon dealing Bludgeoning damage</em></p>
+			<p class="indent">A creature you hit has −3 AC until the end of your next turn. This doesn’t stack.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit has −3 AC until the end of your next turn. This doesn’t stack.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Daze" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_DAZE">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Craftsman; Masterwork weapon</em></p>
+			<p class="indent">A creature you hit has Disadvantage on its next save before your next turn starts.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit has Disadvantage on its next save before your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Finisher" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_FINISHER">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Craftsman; Masterwork weapon</em></p>
+			<p class="indent">Once per turn, a hit that damages a Bloodied creature deals an extra 1d8 damage.</p>
+		</description>
+		<sheet>
+			<description>Once per turn, a hit that damages a Bloodied creature deals an extra 1d8 damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Puncture" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_PUNCTURE">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Craftsman; Masterwork weapon dealing Piercing damage</em></p>
+			<p class="indent">Attack rolls with it score a Critical Hit on 18–20.</p>
+		</description>
+		<sheet>
+			<description>Attack rolls with it score a Critical Hit on 18–20.</description>
+		</sheet>
+	</element>
+
+	<element name="Custom Mastery: Rake" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_MASTERY_CUSTOM_MASTERY_RAKE">
+		<supports>MHP Custom Mastery</supports>
+		<requirements>[level:craftsman:11]</requirements>
+		<description>
+			<p><em>Prerequisite: Level 11+ Craftsman; Masterwork weapon dealing Slashing damage</em></p>
+			<p class="indent">A creature you hit takes an extra 1d6 damage the next time you hit it with a weapon before the end of your next turn.</p>
+		</description>
+		<sheet>
+			<description>A creature you hit takes an extra 1d6 damage the next time you hit it with a weapon before the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Armor: Cast-Off" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ARMOR_CAST_OFF">
+		<supports>MHP Armor Customization</supports>
+		<description>
+			<p>You can doff this armor with the Utilize action.</p>
+		</description>
+		<sheet>
+			<description>You can doff this armor with the Utilize action.</description>
+		</sheet>
+	</element>
+
+	<element name="Armor: Climbing" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ARMOR_CLIMBING">
+		<supports>MHP Armor Customization</supports>
+		<description>
+			<p>While wearing it, you have a Climb Speed equal to your Speed.</p>
+		</description>
+		<sheet>
+			<description>While wearing it, you have a Climb Speed equal to your Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Armor: Diving" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ARMOR_DIVING">
+		<supports>MHP Armor Customization</supports>
+		<description>
+			<p>While wearing it, you have a Swim Speed equal to your Speed and can breathe underwater.</p>
+		</description>
+		<sheet>
+			<description>While wearing it, you have a Swim Speed equal to your Speed and can breathe underwater.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Armor: Integrated" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ARMOR_INTEGRATED">
+		<supports>MHP Armor Customization</supports>
+		<description>
+			<p>Build in a Simple or Martial weapon or a Shield, changed after a Long Rest. You can’t be disarmed of it. Once on each of your turns, you can don or doff the Shield for free.</p>
+		</description>
+		<sheet>
+			<description>Build in a Simple or Martial weapon or a Shield, changed after a Long Rest. You can’t be disarmed of it. Once on each of your turns, you can don or doff the Shield for free.</description>
+		</sheet>
+	</element>
+
+	<element name="Armor: Sleek" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ARMOR_ARMOR_SLEEK">
+		<supports>MHP Armor Customization</supports>
+		<description>
+			<p>It doesn’t give you Disadvantage on Stealth checks.</p>
+		</description>
+		<sheet>
+			<description>It doesn’t give you Disadvantage on Stealth checks.</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon: Blessed" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_WEAPON_BLESSED">
+		<supports>MHP Weapon Enchantment</supports>
+		<description>
+			<p>Your enchanted Masterwork weapon deals an extra 1d4 Radiant damage, or 1d10 against Fiends and Undead. This becomes 2d4 or 2d10 at Craftsman level 17.</p>
+		</description>
+		<sheet>
+			<description>Your enchanted weapon deals an extra 1d4 Radiant damage, or 1d10 against Fiends and Undead.</description>
+			<description level="17">Your enchanted weapon deals an extra 2d4 Radiant damage, or 2d10 against Fiends and Undead.</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon: Elemental" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_WEAPON_ELEMENTAL">
+		<supports>MHP Weapon Enchantment</supports>
+		<description>
+			<p>Your enchanted Masterwork weapon deals an extra 1d6 Acid, Cold, Fire, Lightning or Thunder damage (chosen when enchanting). This becomes 2d6 at Craftsman level 17.</p>
+		</description>
+		<sheet>
+			<description>Your enchanted weapon deals an extra 1d6 Acid, Cold, Fire, Lightning or Thunder damage (chosen when enchanting).</description>
+			<description level="17">Your enchanted weapon deals an extra 2d6 Acid, Cold, Fire, Lightning or Thunder damage (chosen when enchanting).</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon: Vampiric" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_WEAPON_VAMPIRIC">
+		<supports>MHP Weapon Enchantment</supports>
+		<description>
+			<p>Your enchanted Masterwork weapon deals an extra 1d4 Necrotic damage, and hitting an enemy heals you for that much. This becomes 2d4 at Craftsman level 17.</p>
+		</description>
+		<sheet>
+			<description>Your enchanted weapon deals an extra 1d4 Necrotic damage, and hitting an enemy heals you for that much.</description>
+			<description level="17">Your enchanted weapon deals an extra 2d4 Necrotic damage, and hitting an enemy heals you for that much.</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon: Venomous" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_WEAPON_VENOMOUS">
+		<supports>MHP Weapon Enchantment</supports>
+		<description>
+			<p>Your enchanted Masterwork weapon deals an extra 1d8 Poison damage. This becomes 2d8 at Craftsman level 17.</p>
+		</description>
+		<sheet>
+			<description>Your enchanted weapon deals an extra 1d8 Poison damage.</description>
+			<description level="17">Your enchanted weapon deals an extra 2d8 Poison damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Enchanted Armor: Adamantine" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_ADAMANTINE">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>Critical Hits against you become normal hits.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: Critical Hits against you become normal hits.</description>
+		</sheet>
+	</element>
+
+	<element name="Enchanted Armor: Cloaking" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_CLOAKING">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you can Hide as a Bonus Action, and have Advantage on Stealth checks to Hide during combat.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You can Hide as a Bonus Action, and have Advantage on Stealth checks to Hide during combat.</description>
+		</sheet>
+	</element>
+
+	<element name="Enchanted Armor: Winged" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_WINGED">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: as a Bonus Action, gain a Fly Speed equal to your Speed until your turn ends.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: As a Bonus Action, gain a Fly Speed equal to your Speed until your turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Enchanted Armor: Resistance (Acid)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_RESISTANCE_ACID">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you have Resistance to Acid damage.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You have Resistance to Acid damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Enchanted Armor: Resistance (Cold)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_RESISTANCE_COLD">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you have Resistance to Cold damage.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You have Resistance to Cold damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Enchanted Armor: Resistance (Fire)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_RESISTANCE_FIRE">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you have Resistance to Fire damage.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You have Resistance to Fire damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Enchanted Armor: Resistance (Lightning)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_RESISTANCE_LIGHTNING">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you have Resistance to Lightning damage.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You have Resistance to Lightning damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Enchanted Armor: Resistance (Poison)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_RESISTANCE_POISON">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you have Resistance to Poison damage.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You have Resistance to Poison damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Enchanted Armor: Resistance (Thunder)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_CRAFTSMAN_ENCHANT_ENCHANTED_ARMOR_RESISTANCE_THUNDER">
+		<supports>MHP Armor Enchantment</supports>
+		<description>
+			<p>While wearing your enchanted Masterwork armor: you have Resistance to Thunder damage.</p>
+		</description>
+		<sheet>
+			<description>In your enchanted armor: You have Resistance to Thunder damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Masterwork Weapon +1" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_MASTERWORK_WEAPON_1">
+		<description>
+			<p>A Craftsman’s Masterwork weapon from Craftsman level 1. Only its maker gains the bonus (Class Update, p. 51).</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="any">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="name-format">Masterwork {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Masterwork Weapon +2" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_MASTERWORK_WEAPON_2">
+		<description>
+			<p>A Craftsman’s Masterwork weapon from Craftsman level 5. Only its maker gains the bonus (Class Update, p. 51).</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="any">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="enhancement">2</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="name-format">Masterwork {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Masterwork Weapon +3" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_MASTERWORK_WEAPON_3">
+		<description>
+			<p>A Craftsman’s Masterwork weapon from Craftsman level 11. Only its maker gains the bonus (Class Update, p. 51).</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="any">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="enhancement">3</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="name-format">Masterwork {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Masterwork Weapon +4" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_MASTERWORK_WEAPON_4">
+		<description>
+			<p>A Craftsman’s Masterwork weapon from Craftsman level 17. Only its maker gains the bonus (Class Update, p. 51).</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="any">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="enhancement">4</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="name-format">Masterwork {{parent}} +{{enhancement}}</set>
+		</setters>
+	</element>
+
+	<element name="Masterwork Armor" type="Magic Item" source="Mage Hand Press Classes" id="ID_MHP_CLS_MAGIC_ITEM_MASTERWORK_ARMOR">
+		<description>
+			<p>A Craftsman’s Masterwork armor, giving its maker +1 AC (Class Update, p. 51).</p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="any">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT||ID_INTERNAL_ARMOR_GROUP_MEDIUM||ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
+			<set name="enhancement">1</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="slot">body</set>
+			<set name="name-format">Masterwork {{parent}}</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+</elements>

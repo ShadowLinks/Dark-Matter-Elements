@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Armor</name>
+		<description>Dark Matter names for the 2024 armor list.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-items-armor.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-armor.xml" />
+		</update>
+	</info>
+
+	<element name="Flight Jacket" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_FLIGHT_JACKET">
+		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
+		<description>
+			<p>Dark Matter’s name for Padded armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Light</set>
+			<set name="armorClass">11 + Dex modifier</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="8">8 lb.</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_PADDED</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="11" />
+		</rules>
+	</element>
+
+	<element name="Nanofiber Vest" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_NANOFIBER_VEST">
+		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
+		<description>
+			<p>Dark Matter’s name for Leather armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Light</set>
+			<set name="armorClass">11 + Dex modifier</set>
+			<set name="weight" lb="10">10 lb.</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_LEATHER</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:armor" value="11" />
+		</rules>
+	</element>
+
+	<element name="Tactical Nanofiber Vest" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_TACTICAL_NANOFIBER_VEST">
+		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
+		<description>
+			<p>Dark Matter’s name for Studded Leather armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Light</set>
+			<set name="armorClass">12 + Dex modifier</set>
+			<set name="weight" lb="13">13 lb.</set>
+			<set name="cost" currency="gp">45</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_STUDDED_LEATHER</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:armor" value="12" />
+		</rules>
+	</element>
+
+	<element name="Environ Suit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_ENVIRON_SUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
+		<description>
+			<p>Dark Matter’s name for Hide armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Medium</set>
+			<set name="armorClass">12 + Dex modifier (max 2)</set>
+			<set name="weight" lb="12">12 lb.</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_HIDE</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:armor" value="12" />
+		</rules>
+	</element>
+
+	<element name="Carbonic Suit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_CARBONIC_SUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
+		<description>
+			<p>Dark Matter’s name for Chain Shirt armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Medium</set>
+			<set name="armorClass">13 + Dex modifier (max 2)</set>
+			<set name="weight" lb="20">20 lb.</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_CHAIN_SHIRT</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:armor" value="13" />
+		</rules>
+	</element>
+
+	<element name="Monoplate Suit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_MONOPLATE_SUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
+		<description>
+			<p>Dark Matter’s name for Scale Mail armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Medium</set>
+			<set name="armorClass">14 + Dex modifier (max 2)</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="45">45 lb.</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_SCALE_MAIL</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="14" />
+		</rules>
+	</element>
+
+	<element name="Triplate Suit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_TRIPLATE_SUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
+		<description>
+			<p>Dark Matter’s name for Breastplate armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Medium</set>
+			<set name="armorClass">14 + Dex modifier (max 2)</set>
+			<set name="weight" lb="20">20 lb.</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_BREASTPLATE</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:armor" value="14" />
+		</rules>
+	</element>
+
+	<element name="Hexaplate Suit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_HEXAPLATE_SUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
+		<description>
+			<p>Dark Matter’s name for Half Plate armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Medium</set>
+			<set name="armorClass">15 + Dex modifier (max 2)</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="40">40 lb.</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_HALF_PLATE</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="15" />
+		</rules>
+	</element>
+
+	<element name="Ferrofiber Hardsuit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_FERROFIBER_HARDSUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
+		<description>
+			<p>Dark Matter’s name for Ring Mail armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Heavy</set>
+			<set name="armorClass">14</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="40">40 lb.</set>
+			<set name="cost" currency="gp">30</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_RING_MAIL</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="14" />
+		</rules>
+	</element>
+
+	<element name="Tactical Carbonic Hardsuit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_TACTICAL_CARBONIC_HARDSUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
+		<description>
+			<p>Dark Matter’s name for Chain Mail armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Heavy</set>
+			<set name="armorClass">16</set>
+			<set name="strength">13</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="55">55 lb.</set>
+			<set name="cost" currency="gp">75</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_CHAIN_MAIL</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="16" />
+			<stat name="innate speed" value="-10" bonus="armor" requirements="!([str:13]||ID_INTERNAL_GRANT_ARMOR_IGNORE_STRENGTH_REQUIREMENT)" />
+		</rules>
+	</element>
+
+	<element name="Starshield Hardsuit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_STARSHIELD_HARDSUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
+		<description>
+			<p>Dark Matter’s name for Splint armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Heavy</set>
+			<set name="armorClass">17</set>
+			<set name="strength">15</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="60">60 lb.</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_SPLINT</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="17" />
+			<stat name="innate speed" value="-10" bonus="armor" requirements="!([str:15]||ID_INTERNAL_GRANT_ARMOR_IGNORE_STRENGTH_REQUIREMENT)" />
+		</rules>
+	</element>
+
+	<element name="Adamant Hardsuit" type="Armor" source="Dark Matter" id="ID_MHP_DM_ARMOR_ADAMANT_HARDSUIT">
+		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
+		<description>
+			<p>Dark Matter’s name for Plate armor, with the same statistics (p. 165).</p>
+		</description>
+		<setters>
+			<set name="category">Armor</set>
+			<set name="armor">Heavy</set>
+			<set name="armorClass">18</set>
+			<set name="strength">15</set>
+			<set name="stealth">Disadvantage</set>
+			<set name="weight" lb="65">65 lb.</set>
+			<set name="cost" currency="gp">1500</set>
+			<set name="slot">body</set>
+			<set name="proficiency">ID_PROFICIENCY_ARMOR_PROFICIENCY_PLATE</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_STEALTH_DISADVANTAGE" />
+			<stat name="ac:armored:armor" value="18" />
+			<stat name="innate speed" value="-10" bonus="armor" requirements="!([str:15]||ID_INTERNAL_GRANT_ARMOR_IGNORE_STRENGTH_REQUIREMENT)" />
+		</rules>
+	</element>
+
+</elements>

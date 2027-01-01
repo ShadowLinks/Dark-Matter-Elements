@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Space Marine</name>
+		<description>The Space Marine Fighter subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-fighter-space-marine.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-fighter-space-marine.xml" />
+		</update>
+	</info>
+
+	<element name="Space Marine" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FIGHTER_SPACE_MARINE">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p>You drop onto the battlefield from above in heavily customized armor. (p. 104)</p>
+			<p class="flavor">Smash your foes in an advanced Impulse Frame</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_IMPULSE_FRAME" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_HELL_JUMP" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_FRAME_UPGRADE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_SUSTAINED_FLIGHT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_DRAGON_FRAME" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_IMPULSE_FRAME" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_HELL_JUMP" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_FRAME_UPGRADE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_SUSTAINED_FLIGHT" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_DRAGON_FRAME" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Impulse Frame" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_IMPULSE_FRAME">
+		<description>
+			<p>You have an Impulse Frame, a customized Starshield Hardsuit (Splint Armor). Add Splint Armor from the equipment list. While wearing it you have the benefits of a Life Suit, and can use a Bonus Action to gain a Fly Speed equal to your Speed until the turn ends.</p>
+			<p class="indent">You can turn another suit of armor into your frame with 100+ GP of materials and 8 hours, which can be during a Long Rest. The old one stops working.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Impulse Frame">
+			<description>While wearing it: Life Suit benefits. Bonus Action: Fly Speed equal to your Speed until the turn ends.</description>
+			<description level="15">While wearing it: Life Suit benefits. Bonus Action: Fly Speed equal to your Speed until you land.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Hell Jump" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_HELL_JUMP">
+		<description>
+			<p>While you aren’t Incapacitated, treat a fall as 60 feet shorter for falling damage. When you land after falling 20+ feet, you can make creatures within 5 feet save with Dexterity (DC 8 + Strength modifier + Proficiency Bonus) or be knocked Prone.</p>
+		</description>
+		<sheet alt="Hell Jump">
+			<description>Falls count as 60 ft. shorter for damage. Landing after 20+ ft.: creatures within 5 ft. make a DEX save (DC {{hell jump:dc}}) or are Prone.</description>
+		</sheet>
+		<rules>
+			<stat name="hell jump:dc" value="8" bonus="base" />
+			<stat name="hell jump:dc" value="strength:modifier" bonus="ability" />
+			<stat name="hell jump:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Frame Upgrade" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_FRAME_UPGRADE">
+		<description>
+			<p>Choose Heavy Frame, Skirmish Frame or Wraith Frame. You can change it after a Short or Long Rest.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Frame Upgrade (Space Marine)" supports="DM Frame Upgrade" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Sustained Flight" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_SUSTAINED_FLIGHT">
+		<description>
+			<p>The Fly Speed from your Impulse Pack lasts until you land.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Dragon Frame" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_DRAGON_FRAME">
+		<description>
+			<p>Your frame holds a pool that gains 5 Temporary HP at the start of each of your turns, up to 40. Right after you hit with a weapon attack, you can use a Bonus Action and spend 10 from the pool to deal an extra 2d8 Acid, Cold, Fire, Lightning or Thunder damage.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Dragon Frame">
+			<description>Gain 5 Temporary HP at the start of each of your turns (pool max 40). After a weapon hit, Bonus Action: spend 10 to deal +2d8 Acid, Cold, Fire, Lightning or Thunder damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Heavy Frame" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_FRAME_HEAVY_FRAME">
+		<supports>DM Frame Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>While you wear your Impulse Frame, you have +2 AC without a Shield, and Advantage on Strength checks and saves.</p>
+		</description>
+		<sheet>
+			<description>In your Impulse Frame: +2 AC without a Shield (included) and Advantage on STR checks and saves.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:misc" value="2" equipped="[armor:heavy],[shield:none]" alt="Heavy Frame" />
+		</rules>
+	</element>
+
+	<element name="Skirmish Frame" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_FRAME_SKIRMISH_FRAME">
+		<supports>DM Frame Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed increases by 10 feet. After you move at least 20 feet on your turn, your next attack that turn has Advantage.</p>
+		</description>
+		<sheet>
+			<description>+10 ft. Speed (included). After moving 20 ft. on your turn, your next attack that turn has Advantage.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:misc" value="10" />
+		</rules>
+	</element>
+
+	<element name="Wraith Frame" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_FIGHTER_SPACE_MARINE_FRAME_WRAITH_FRAME">
+		<supports>DM Frame Upgrade</supports>
+		<compendium display="false" />
+		<description>
+			<p>Heavy armor doesn’t give you Disadvantage on Stealth. As a Bonus Action, become Invisible for 1 minute, ending right after you attack or cast a spell. You regain this when you roll Initiative or finish a Short or Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>No Stealth Disadvantage from Heavy armor. Bonus Action: Invisible for 1 minute or until you attack or cast a spell. Regained on Initiative or a Short Rest.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Singularity Patron</name>
+		<description>The Singularity Patron Warlock subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-warlock-singularity-patron.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warlock-singularity-patron.xml" />
+		</update>
+	</info>
+
+	<element name="Singularity Patron" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WARLOCK_SINGULARITY_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p>Your power comes from the crushing dark at the heart of a singularity. (p. 130)</p>
+			<p class="flavor">Draw on the hunger of a black hole</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_SINGULARITY_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_ACCRETION_DISK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_WORMHOLE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_GRAVITATIONAL_RESISTANCE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_MICROSINGULARITY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_SINGULARITY_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_ACCRETION_DISK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_WORMHOLE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_GRAVITATIONAL_RESISTANCE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_MICROSINGULARITY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Singularity Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_SINGULARITY_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Warlock levels.</i></b> 3: <i>Arcane Anomaly, Bane, Darkness, Silence</i>; 5: <i>Cosmic Horror, Gravity Well</i>; 7: <i>Banishment, Intensify Gravity</i>; 9: <i>Telekinesis, Teleportation Circle</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_ARCANE_ANOMALY" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANE" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_MHP_VSSPP2_SPELL_COSMIC_HORROR" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GRAVITY_WELL" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_INTENSIFY_GRAVITY" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEKINESIS" level="9" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE" level="9" spellcasting="Warlock" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Accretion Disk" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_ACCRETION_DISK">
+		<description>
+			<p>Use a Reaction to take less Acid, Cold, Fire, Force, Lightning, Necrotic or Radiant damage, by your Charisma modifier (minimum 1). You can then surround yourself with a disk of that energy, a 10-foot Emanation, for 1 minute. It ends if you dismiss it, make another or are Incapacitated.</p>
+			<p class="indent">As a Bonus Action on each of your turns, creatures you choose in it make a Dexterity save or take 1d6 damage of that type. This is 2d6 at Warlock level 5, 3d6 at 11 and 4d6 at 17.</p>
+		</description>
+		<sheet action="Reaction" alt="Accretion Disk">
+			<description>On taking Acid, Cold, Fire, Force, Lightning, Necrotic or Radiant damage, reduce it by {{accretion disk:reduction}} and manifest a 10-ft. disk for 1 minute. Bonus Action: chosen creatures in it make a DEX save (DC {{warlock:spellcasting:dc}}) or take {{accretion disk:dice}}d6 of that type.</description>
+		</sheet>
+		<rules>
+			<stat name="accretion disk:reduction" value="1" bonus="base" />
+			<stat name="accretion disk:reduction" value="charisma:modifier" bonus="base" />
+			<stat name="accretion disk:dice" value="1" level="3" bonus="base" />
+			<stat name="accretion disk:dice" value="2" level="5" bonus="base" />
+			<stat name="accretion disk:dice" value="3" level="11" bonus="base" />
+			<stat name="accretion disk:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Wormhole" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_WORMHOLE">
+		<description>
+			<p>As a Bonus Action, teleport to an empty space you can see within 60 feet. Until the end of your next turn, an ally in the space you left can use a Bonus Action to follow you if the destination is free. Two uses, regaining one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="2/Long Rest" alt="Wormhole">
+			<description>Teleport 60 ft. to a space you can see. Until the end of your next turn, an ally in the space you left can follow as a Bonus Action. Regain one use on a Short Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Gravitational Resistance" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_GRAVITATIONAL_RESISTANCE">
+		<description>
+			<p>While your Accretion Disk is active, you have Resistance to the damage type it reduced. This doesn’t apply to the damage that triggered it.</p>
+		</description>
+		<sheet alt="Gravitational Resistance">
+			<description>While your Accretion Disk is active, you resist its damage type (not the triggering damage).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Microsingularity" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_SINGULARITY_PATRON_MICROSINGULARITY">
+		<description>
+			<p>As a Magic action, create a 2-foot Sphere in an empty space you can see within 60 feet, for 1 minute or until dismissed. At the start of each of your turns, you can move it 30 feet. When it enters a creature’s space, or a creature enters or ends its turn there, that creature makes a Dexterity save (once per turn), taking 6d6 Force damage or half on a success. It destroys nonmagical objects it fully engulfs.</p>
+			<p class="indent">Once per Long Rest, or spend a Pact Magic slot to use it again.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest" alt="Microsingularity">
+			<description>Create a 2-ft. Sphere within 60 ft. for 1 minute; move it 30 ft. at the start of your turns. Creatures it touches make a DEX save (DC {{warlock:spellcasting:dc}}), taking 6d6 Force or half on a success. Restore it with a Pact Magic slot.</description>
+		</sheet>
+	</element>
+
+</elements>

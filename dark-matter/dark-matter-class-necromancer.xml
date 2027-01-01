@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Necromancer</name>
+		<description>The Necromancer class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-necromancer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-necromancer.xml" />
+		</update>
+	</info>
+
+	<element name="Necromancer" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_NECROMANCER">
+		<description>
+			<p>Spellcasters who spend their own souls to raise and command small armies of the dead. (Class Update, p. 111)</p>
+			<div class="sidebar">
+				<h5>CORE NECROMANCER TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Intelligence</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D6 per Necromancer level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Constitution and Intelligence</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Necromancer list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">None</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) 2 Daggers, Arcane Focus (Rod), Robe, Sack, Shovel, Scholar’s Pack and 13 GP; or (B) 60 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_SPELLCASTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_CHARNEL_TOUCH" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_THRALLS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_DEAD_SPACE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_DARK_ARCANA" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_NECROMANCER_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_ANIMATE_DEAD" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_CRITICAL_SPELLCASTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_IMPROVED_THRALLS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_IMPROVED_CRITICAL_SPELLCASTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_UNDYING_SERVITUDE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_LICHDOM" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Commander of the Undead</set>
+			<set name="hd">d6</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_NECROMANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_MHP_CLS_MULTICLASS_NECROMANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_MHP_CLS_MULTICLASS_NECROMANCER" />
+			<select type="Proficiency" name="Skill Proficiency (Necromancer)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_STEALTH|ID_MHP_DM_PROFICIENCY_SKILL_DATA_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_PILOTING_CHOICE|ID_MHP_DM_PROFICIENCY_SKILL_TECHNOLOGY_CHOICE" number="2" requirements="!ID_MHP_CLS_MULTICLASS_NECROMANCER" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_SPELLCASTING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_CHARNEL_TOUCH" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_THRALLS" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_DEAD_SPACE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_DARK_ARCANA" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_NECROMANCER_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_ANIMATE_DEAD" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_CRITICAL_SPELLCASTING" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_IMPROVED_THRALLS" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_IMPROVED_CRITICAL_SPELLCASTING" level="14" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_UNDYING_SERVITUDE" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_LICHDOM" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_NECROMANCER">
+			<prerequisite>Intelligence 13</prerequisite>
+			<requirements>([int:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">None</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_SPELLCASTING">
+		<description>
+			<p>You cast Necromancer spells using Intelligence, with an Arcane Focus. You know three cantrips, plus one at Necromancer levels 4 and 10. You can swap one cantrip and one prepared spell whenever you gain a Necromancer level, and regain all slots on a Long Rest.</p>
+			<p class="indent"><i>Dancing Lights</i>, <i>Mending</i>, <i>Ray of Frost</i>, <i>Exhume</i>, <i>Mage Armor</i>, <i>Ray of Sickness</i> and <i>Silent Image</i> are recommended (p. 112).</p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>When you gain a Necromancer level, you can swap one cantrip and one prepared spell.</description>
+		</sheet>
+		<spellcasting name="Necromancer" ability="Intelligence" allowReplace="true">
+			<list>Necromancer</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_FULL" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="necromancer:spellcasting:slots:1" value="2" level="1" />
+			<stat name="necromancer:spellcasting:slots:1" value="1" level="2" />
+			<stat name="necromancer:spellcasting:slots:1" value="1" level="3" />
+			<stat name="necromancer:spellcasting:slots:2" value="2" level="3" />
+			<stat name="necromancer:spellcasting:slots:2" value="1" level="4" />
+			<stat name="necromancer:spellcasting:slots:3" value="2" level="5" />
+			<stat name="necromancer:spellcasting:slots:3" value="1" level="6" />
+			<stat name="necromancer:spellcasting:slots:4" value="1" level="7" />
+			<stat name="necromancer:spellcasting:slots:4" value="1" level="8" />
+			<stat name="necromancer:spellcasting:slots:4" value="1" level="9" />
+			<stat name="necromancer:spellcasting:slots:5" value="1" level="9" />
+			<stat name="necromancer:spellcasting:slots:5" value="1" level="10" />
+			<stat name="necromancer:spellcasting:slots:5" value="1" level="18" />
+			<stat name="necromancer:spellcasting:slots:6" value="1" level="11" />
+			<stat name="necromancer:spellcasting:slots:6" value="1" level="19" />
+			<stat name="necromancer:spellcasting:slots:7" value="1" level="13" />
+			<stat name="necromancer:spellcasting:slots:7" value="1" level="20" />
+			<stat name="necromancer:spellcasting:slots:8" value="1" level="15" />
+			<stat name="necromancer:spellcasting:slots:9" value="1" level="17" />
+			<select type="Spell" name="Cantrip (Necromancer 1)" supports="$(spellcasting:list),0" level="1" number="3" spellcasting="Necromancer" />
+			<select type="Spell" name="Cantrip (Necromancer 4)" supports="$(spellcasting:list),0" level="4" spellcasting="Necromancer" />
+			<select type="Spell" name="Cantrip (Necromancer 10)" supports="$(spellcasting:list),0" level="10" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 1)" supports="$(spellcasting:list),$(spellcasting:slots)" level="1" number="4" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 2)" supports="$(spellcasting:list),$(spellcasting:slots)" level="2" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 3)" supports="$(spellcasting:list),$(spellcasting:slots)" level="3" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 4)" supports="$(spellcasting:list),$(spellcasting:slots)" level="4" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 5)" supports="$(spellcasting:list),$(spellcasting:slots)" level="5" number="2" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 6)" supports="$(spellcasting:list),$(spellcasting:slots)" level="6" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 7)" supports="$(spellcasting:list),$(spellcasting:slots)" level="7" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 8)" supports="$(spellcasting:list),$(spellcasting:slots)" level="8" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 9)" supports="$(spellcasting:list),$(spellcasting:slots)" level="9" number="2" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 10)" supports="$(spellcasting:list),$(spellcasting:slots)" level="10" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 11)" supports="$(spellcasting:list),$(spellcasting:slots)" level="11" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 13)" supports="$(spellcasting:list),$(spellcasting:slots)" level="13" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 15)" supports="$(spellcasting:list),$(spellcasting:slots)" level="15" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 17)" supports="$(spellcasting:list),$(spellcasting:slots)" level="17" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 18)" supports="$(spellcasting:list),$(spellcasting:slots)" level="18" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 19)" supports="$(spellcasting:list),$(spellcasting:slots)" level="19" spellcasting="Necromancer" />
+			<select type="Spell" name="Spell (Necromancer 20)" supports="$(spellcasting:list),$(spellcasting:slots)" level="20" spellcasting="Necromancer" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Charnel Touch" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_CHARNEL_TOUCH">
+		<description>
+			<p>You have a pool of points equal to five times your Necromancer level, regained on a Long Rest. As a Magic action, choose up to five times your Proficiency Bonus and make a melee spell attack against a creature in reach. A hit deals that much Necrotic damage, doubled on a Critical Hit. A miss spends nothing.</p>
+		</description>
+		<sheet action="Magic Action" usage="{{charnel touch:pool}} Points/Long Rest" alt="Charnel Touch">
+			<description>Melee spell attack: spend up to {{charnel touch:max}} points to deal that much Necrotic damage (doubled on a Critical Hit). A miss spends nothing. On your thralls, heals instead, with no roll.</description>
+		</sheet>
+		<rules>
+			<stat name="charnel touch:pool" value="level:necromancer" />
+			<stat name="charnel touch:pool" value="level:necromancer" />
+			<stat name="charnel touch:pool" value="level:necromancer" />
+			<stat name="charnel touch:pool" value="level:necromancer" />
+			<stat name="charnel touch:pool" value="level:necromancer" />
+			<stat name="charnel touch:max" value="proficiency" />
+			<stat name="charnel touch:max" value="proficiency" />
+			<stat name="charnel touch:max" value="proficiency" />
+			<stat name="charnel touch:max" value="proficiency" />
+			<stat name="charnel touch:max" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Thralls" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_THRALLS">
+		<description>
+			<p>In a 10-minute ritual, possibly during a Short Rest, you raise the remains of Medium or Small Humanoids within 30 feet as Undead thralls, which you control indefinitely. You can have only so many, with a limited total Challenge Rating:</p>
+			<p class="indent">Level 2: one, CR 1/4. Level 3: two, CR 1/2. Level 5: two, CR 1. Level 7: three, CR 1. Level 9: three, CR 2. Level 11: four, CR 2. Level 13: four, CR 3. Level 15: five, CR 3. Level 17: five, CR 4. Level 19: six, CR 4.</p>
+			<p class="indent"><b><i>Combat.</i></b> You command them mentally with no action, and they act just before or after you. Together they share one Reaction and one Bonus Action per round. Their attacks use your spell attack modifier and their saves your spell save DC.</p>
+			<p class="indent"><b><i>Upkeep.</i></b> Charnel Touch heals them without an attack roll. A Magic action releases any you choose. Undead you make with spells count as thralls, and you can release others to stay within your limits. Thralls dropped to 0 HP can’t be raised again.</p>
+			<p class="indent">Choose the thrall shown on your companion page below; the rest are in the compendium (p. 113).</p>
+		</description>
+		<sheet alt="Thralls">
+			<description>Control up to 1 thrall, total CR 1/4. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="3">Control up to 2 thralls, total CR 1/2. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="5">Control up to 2 thralls, total CR 1. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="7">Control up to 3 thralls, total CR 1. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="9">Control up to 3 thralls, total CR 2. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="11">Control up to 4 thralls, total CR 2. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="13">Control up to 4 thralls, total CR 3. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="15">Control up to 5 thralls, total CR 3. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="17">Control up to 5 thralls, total CR 4. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+			<description level="19">Control up to 6 thralls, total CR 4. No action to command. They use your spell attack and save DC, and share one Reaction and one Bonus Action. Magic action: release any.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Thrall" supports="MHP Necromancer Thrall" default="ID_MHP_CLS_COMPANION_THRALL_SKELETON" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Dead Space" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_DEAD_SPACE">
+		<description>
+			<p>A bag, cloak, backpack or similar item opens into a space that holds 12 Medium or smaller corpses, bone piles or Undead. As a Magic action, store one or empty out what you choose within 5 feet. Stored thralls still count toward your limit. You can link a different item with a 1-hour ritual.</p>
+		</description>
+		<sheet action="Magic Action" alt="Dead Space">
+			<description>A linked item stores up to 12 Medium or smaller corpses, bone piles or willing Undead. Store one or empty any as a Magic action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Dark Arcana" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_DARK_ARCANA">
+		<description>
+			<p>As a Bonus Action, spend a spell slot to restore Charnel Touch points equal to your Intelligence modifier + 1d8 per slot level.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Dark Arcana">
+			<description>Spend a spell slot to restore {{intelligence:modifier}} + 1d8 per slot level Charnel Touch points.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Necromancer Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_NECROMANCER_SUBCLASS">
+		<description>
+			<p>You choose a Necromancer subclass, which grants features at later Necromancer levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Necromancer Subclass" supports="MHP Necromancer Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Necromancer levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Necromancer 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Necromancer 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Necromancer 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Necromancer 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Animate Dead" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_ANIMATE_DEAD">
+		<description>
+			<p>You always have <i>Animate Dead</i> prepared. You cast it as an action, can create a Spirit with it, and can use the corpse of any Medium or Small creature that isn’t Undead. The result is always a Skeleton, Spirit or Zombie.</p>
+		</description>
+		<sheet alt="Animate Dead">
+			<description>Cast Animate Dead as an action on any Medium or Small corpse (not Undead). It can also create a Spirit.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" spellcasting="Necromancer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Critical Spellcasting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_CRITICAL_SPELLCASTING">
+		<description>
+			<p>A creature that rolls a 1 on a save against your spell fails regardless of modifiers and takes double the spell’s damage dice. Your spell attacks score a Critical Hit on a 19 or 20.</p>
+			<p class="indent">From Necromancer level 14, these happen on a save roll of 1 or 2 and an attack roll of 18–20.</p>
+		</description>
+		<sheet alt="Critical Spellcasting">
+			<description>A 1 on a save against your spell fails and doubles its damage dice for that creature. Spell attacks score Critical Hits on 19–20.</description>
+			<description level="14">A 1 or 2 on a save against your spell fails and doubles its damage dice for that creature. Spell attacks score Critical Hits on 18–20.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Improved Thralls" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_IMPROVED_THRALLS">
+		<description>
+			<p>Your thralls take no damage on a successful save for half damage, and half on a failure. They can deal Necrotic damage instead of Bludgeoning, Piercing or Slashing. They are immune to being Charmed, Frightened or turned.</p>
+		</description>
+		<sheet alt="Improved Thralls">
+			<description>Thralls: no damage on a successful save for half (half on a failure); can deal Necrotic instead of Bludgeoning, Piercing or Slashing; immune to Charmed, Frightened and turning.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Improved Critical Spellcasting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_IMPROVED_CRITICAL_SPELLCASTING">
+		<description>
+			<p>Critical Spellcasting triggers on save rolls of 1 or 2 and attack rolls of 18–20.</p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Undying Servitude" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_UNDYING_SERVITUDE">
+		<description>
+			<p>When a thrall drops to 0 HP, you can use a Reaction to drop it to 1 HP instead, and it regains HP equal to twice your Necromancer level. Once per Long Rest, or spend a level 3+ slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest" alt="Undying Servitude">
+			<description>When a thrall drops to 0 HP, it drops to 1 HP instead and regains {{undying servitude:hp}} HP. Restore it with a level 3+ slot.</description>
+		</sheet>
+		<rules>
+			<stat name="undying servitude:hp" value="level:necromancer" />
+			<stat name="undying servitude:hp" value="level:necromancer" />
+		</rules>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Necromancer 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Lichdom" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_NECROMANCER_LICHDOM">
+		<description>
+			<p>A 30-day rite binds your soul to a spirit jar and makes you a lich. You are Undead but can’t be turned, have Truesight 120 feet, and are immune to Necrotic and Poison damage and to Exhaustion and the Poisoned condition.</p>
+			<p class="indent">At 0 HP, your body turns to dust. After 1d4 + 1 days you reform at full HP within 5 feet of the jar, without your gear. Work out the jar’s form and secret weakness with your GM (p. 115).</p>
+		</description>
+		<sheet alt="Lichdom">
+			<description>At 0 HP, you reform at full HP beside your spirit jar after 1d4 + 1 days. You are Undead, can’t be turned, and are immune to Exhaustion and Poisoned.</description>
+		</sheet>
+		<rules>
+			<grant type="Vision" id="ID_VISION_TRUESIGHT" />
+			<stat name="truesight:range" value="120" bonus="base" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_NECROTIC" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Skeleton (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_SKELETON">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">14</set>
+			<set name="hp">13 (2d8 + 4)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">10</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">5</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 9. Vulnerable to Bludgeoning</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="languages">Understands Common and one other language, but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_SKELETON_SHORTSWORD,ID_MHP_CLS_COMPANION_THRALL_SKELETON_SHORTBOW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="13" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Shortsword" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_SKELETON_SHORTSWORD">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d6 + 3 Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d6 + 3 Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Shortbow" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_SKELETON_SHORTBOW">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: your spell attack modifier, range 80/320 ft. Hit: 1d6 + 3 Piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: your spell attack modifier, range 80/320 ft. Hit: 1d6 + 3 Piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Spirit (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_SPIRIT">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">15</set>
+			<set name="hp">9 (2d8)</set>
+			<set name="speed">30 ft., Fly 30 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">16</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 10</set>
+			<set name="resistances">Bludgeoning, Piercing, Slashing</set>
+			<set name="immunities">Necrotic, Poison</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained</set>
+			<set name="languages">Understands Common and one other language, but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_THRALL_SPIRIT_INCORPOREAL_MOVEMENT</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_SPIRIT_GRAVE_TOUCH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="9" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Incorporeal Movement" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_SPIRIT_INCORPOREAL_MOVEMENT">
+		<compendium display="false" />
+		<description>
+			<p>It moves through creatures and objects as Difficult Terrain, taking 1d10 Force damage if it ends its turn inside an object.</p>
+		</description>
+		<sheet>
+			<description>It moves through creatures and objects as Difficult Terrain, taking 1d10 Force damage if it ends its turn inside an object.</description>
+		</sheet>
+	</element>
+
+	<element name="Grave Touch" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_SPIRIT_GRAVE_TOUCH">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d4 + 3 Necrotic damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d4 + 3 Necrotic damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Zombie (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_ZOMBIE">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">8</set>
+			<set name="hp">15 (2d8 + 6)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">5</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 8</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="languages">Understands Common and one other language, but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_THRALL_ZOMBIE_UNDEAD_FORTITUDE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_ZOMBIE_SLAM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="8" bonus="base" />
+			<stat name="companion:hp:max" value="15" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Undead Fortitude" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_ZOMBIE_UNDEAD_FORTITUDE">
+		<compendium display="false" />
+		<description>
+			<p>If damage drops it to 0 HP, it makes a CON save (DC 5 + the damage) to drop to 1 HP instead. This fails against Radiant damage or a Critical Hit.</p>
+		</description>
+		<sheet>
+			<description>If damage drops it to 0 HP, it makes a CON save (DC 5 + the damage) to drop to 1 HP instead. This fails against Radiant damage or a Critical Hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_ZOMBIE_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d8 + 1 Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d8 + 1 Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Bone Beast (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BONE_BEAST">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">14</set>
+			<set name="hp">27 (5d8 + 5)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">5</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 10. Vulnerable to Bludgeoning</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="languages">Understands Common and one other language, but can’t speak</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_THRALL_BONE_BEAST_PACK_TACTICS</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_BONE_BEAST_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" bonus="base" />
+			<stat name="companion:hp:max" value="27" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BONE_BEAST_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on attacks against a creature within 5 ft. of one of its allies that isn’t Incapacitated.</p>
+		</description>
+		<sheet>
+			<description>It has Advantage on attacks against a creature within 5 ft. of one of its allies that isn’t Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BONE_BEAST_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 2d6 + 3 Piercing damage, and a Large or smaller target is Prone.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 2d6 + 3 Piercing damage, and a Large or smaller target is Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Gorger (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_GORGER">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">8</set>
+			<set name="hp">36 (8d8)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">7</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="senses">Blindsight 10 ft., Darkvision 60 ft., Passive Perception 10</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="languages">Understands Common and one other language, but can’t speak</set>
+			<set name="challenge">1</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_GORGER_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="8" bonus="base" />
+			<stat name="companion:hp:max" value="36" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_GORGER_BITE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 2d6 + 3 Piercing damage, and a Large or smaller target is Grappled (escape DC 13).</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 2d6 + 3 Piercing damage, and a Large or smaller target is Grappled (escape DC 13).</description>
+		</sheet>
+	</element>
+
+	<element name="Deadnaught (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Lawful Evil</set>
+			<set name="ac">16</set>
+			<set name="hp">10 + five times your Necromancer level (d8 Hit Dice equal to your Necromancer level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="senses">Darkvision 60 ft., Passive Perception 10</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Poisoned</set>
+			<set name="languages">Understands the languages you know, but can’t speak</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_NECROMANTIC_BOND,ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_REGENERATION</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_MULTIATTACK,ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_WARHAMMER</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="16" bonus="base" />
+			<stat name="companion:hp:max" value="10" bonus="base" />
+			<stat name="companion:hp:max" value="level:necromancer" />
+			<stat name="companion:hp:max" value="level:necromancer" />
+			<stat name="companion:hp:max" value="level:necromancer" />
+			<stat name="companion:hp:max" value="level:necromancer" />
+			<stat name="companion:hp:max" value="level:necromancer" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Necromantic Bond" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_NECROMANTIC_BOND">
+		<compendium display="false" />
+		<description>
+			<p>Needs Necromancer level 7. While you control it, you can’t control other thralls.</p>
+		</description>
+		<sheet>
+			<description>Needs Necromancer level 7. While you control it, you can’t control other thralls.</description>
+		</sheet>
+	</element>
+
+	<element name="Regeneration" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_REGENERATION">
+		<compendium display="false" />
+		<description>
+			<p>It regains 5 HP at the start of each of its turns if it has at least 1 HP.</p>
+		</description>
+		<sheet>
+			<description>It regains 5 HP at the start of each of its turns if it has at least 1 HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The deadnaught makes two attacks, three from Necromancer level 13 and four from level 17.</p>
+		</description>
+		<sheet>
+			<description>The deadnaught makes two attacks, three from Necromancer level 13 and four from level 17.</description>
+		</sheet>
+	</element>
+
+	<element name="Warhammer" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_DEADNAUGHT_WARHAMMER">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d10 + 4 Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d10 + 4 Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Bloodlurk (Thrall)" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BLOODLURK">
+		<supports>MHP Necromancer Thrall</supports>
+		<description>
+			<p>An Undead thrall animated by your ritual (Class Update, pp. 126–129). Its attacks use your spell attack modifier and its saves use your spell save DC.</p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">10</set>
+			<set name="hp">75 (10d8 + 30)</set>
+			<set name="speed">20 ft., Climb 20 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">2</set>
+			<set name="skills">Stealth +3</set>
+			<set name="senses">Blindsight 60 ft., Passive Perception 8</set>
+			<set name="immunities">Necrotic, Poison</set>
+			<set name="conditionImmunities">Blinded, Charmed, Exhaustion, Frightened, Grappled, Poisoned, Prone, Restrained</set>
+			<set name="languages">None</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_THRALL_BLOODLURK_AMORPHOUS,ID_MHP_CLS_COMPANION_THRALL_BLOODLURK_SPIDER_CLIMB</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_THRALL_BLOODLURK_BLOOD_SPLASH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" bonus="base" />
+			<stat name="companion:hp:max" value="75" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:climb" value="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Amorphous" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BLOODLURK_AMORPHOUS">
+		<compendium display="false" />
+		<description>
+			<p>It can move through a space as narrow as 1 inch.</p>
+		</description>
+		<sheet>
+			<description>It can move through a space as narrow as 1 inch.</description>
+		</sheet>
+	</element>
+
+	<element name="Spider Climb" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BLOODLURK_SPIDER_CLIMB">
+		<compendium display="false" />
+		<description>
+			<p>It climbs difficult surfaces, even ceilings, without a check.</p>
+		</description>
+		<sheet>
+			<description>It climbs difficult surfaces, even ceilings, without a check.</description>
+		</sheet>
+	</element>
+
+	<element name="Blood Splash" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_THRALL_BLOODLURK_BLOOD_SPLASH">
+		<compendium display="false" />
+		<description>
+			<p>Creatures of its choice within 5 ft. make a CON save (your spell save DC), taking 5d6 Necrotic damage, or half on a success.</p>
+		</description>
+		<sheet>
+			<description>Creatures of its choice within 5 ft. make a CON save (your spell save DC), taking 5d6 Necrotic damage, or half on a success.</description>
+		</sheet>
+	</element>
+
+</elements>

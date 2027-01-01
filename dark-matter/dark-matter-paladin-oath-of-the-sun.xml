@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of the Sun</name>
+		<description>The Oath of the Sun Paladin subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-paladin-oath-of-the-sun.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-paladin-oath-of-the-sun.xml" />
+		</update>
+	</info>
+
+	<element name="Oath of the Sun" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_PALADIN_OATH_OF_THE_SUN">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p>You carry both the warmth and the fury of the sun to the edges of the ‘Verse. (p. 116)</p>
+			<p class="flavor">Spread the light of the Sun Above</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_OATH_OF_THE_SUN_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_SOLAR_FLARE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_AURA_OF_WARMTH" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_INCANDESCENT_STRIKES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_ZENITH" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_OATH_OF_THE_SUN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_SOLAR_FLARE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_AURA_OF_WARMTH" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_INCANDESCENT_STRIKES" level="15" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_ZENITH" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Oath of the Sun Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_OATH_OF_THE_SUN_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Paladin levels.</i></b> 3: <i>Burning Hands, Guiding Bolt</i>; 5: <i>Darkvision, Halo of Flame</i>; 9: <i>Daylight, Spirit Guardians</i>; 13: <i>Fire Shield, Wall of Fire</i>; 17: <i>Flame Strike, Hallow</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKVISION" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_HALO_OF_FLAME" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DAYLIGHT" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRIT_GUARDIANS" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLOW" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Solar Flare" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_SOLAR_FLARE">
+		<description>
+			<p>As a Magic action, spend a use of Channel Divinity. Creatures you choose in a 20-foot Emanation make a Constitution save or are Blinded for 1 minute, repeating the save at the end of each of their turns.</p>
+		</description>
+		<sheet action="Magic Action" usage="Channel Divinity" alt="Solar Flare">
+			<description>Chosen creatures within 20 ft. make a CON save (DC {{paladin:spellcasting:dc}}) or are Blinded for 1 minute, repeating the save each turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Aura of Warmth" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_AURA_OF_WARMTH">
+		<description>
+			<p>You and allies in your Aura of Protection have Resistance to Cold and Fire damage and are safe from Extreme Temperatures.</p>
+			<p class="indent">As a Bonus Action, turn on or off Bright Light in the aura, with Dim Light 10 feet beyond. The Bright Light is sunlight.</p>
+		</description>
+		<sheet alt="Aura of Warmth">
+			<description>You and allies in your aura resist Cold and Fire and ignore Extreme Temperatures. Bonus Action: fill the aura with sunlight, or end it.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Incandescent Strikes" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_INCANDESCENT_STRIKES">
+		<description>
+			<p>The extra damage of your Radiant Strikes becomes 1d10.</p>
+		</description>
+		<sheet alt="Incandescent Strikes">
+			<description>Radiant Strikes deal 1d10 extra Radiant damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Zenith" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_SUN_ZENITH">
+		<description>
+			<p>As a Bonus Action, gain these benefits for 10 minutes or until you end them. Once per Long Rest, or spend a level 5 slot to use it again.</p>
+			<p class="indent"><b><i>Flare Damage.</i></b> Each Fire or Radiant damage die that shows its highest number is rolled again and added, and can chain, up to your Charisma modifier in extra dice (minimum 1).</p>
+			<p class="indent"><b><i>Sunbeam.</i></b> Cast <i>Sunbeam</i> without a slot as part of the Bonus Action. On later turns, you can replace one attack with its Magic action.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Zenith">
+			<description>For 10 minutes: Fire and Radiant dice showing their maximum are rolled again and added (up to {{charisma:modifier}} extra dice, min. 1). Also cast Sunbeam without a slot; later replace one attack with its Magic action. Restore it with a level 5 slot.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUNBEAM" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+</elements>

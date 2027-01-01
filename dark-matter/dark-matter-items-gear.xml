@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Matter: Gear</name>
+		<description>Adventuring gear and equipment packs.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-items-gear.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-gear.xml" />
+		</update>
+	</info>
+
+	<element name="Bandolier" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_BANDOLIER">
+		<description>
+			<p>Six quick-access pouches for potions, grenades and similar items, holding up to 10 pounds. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">3</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Binoculars" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_BINOCULARS">
+		<description>
+			<p>Magnifies what you view ten times. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Comm Set" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_COMM_SET">
+		<description>
+			<p>Magical Technology. Talk with any creature within 1 mile that has one. Blocked by 1 foot of stone, 1 inch of metal, a thin sheet of lead, or 3 feet of wood or dirt. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Data Drive" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_DATA_DRIVE">
+		<description>
+			<p>Common magic item. A 1-inch drive that holds any amount of data. Transfers to or from a computer take 1 minute, and you can copy only what you have access to. Listed at 25 or 50 CR in different tables. (p. 184)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Datapad" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_DATAPAD">
+		<description>
+			<p>Common magic item. A tablet for notes, data and Credits. It can talk with other Datapads and Arcane Terminals within 1 mile, and search any terminal it connects to. Listed at 25 or 50 CR in different tables. (p. 185)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Flare" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_FLARE">
+		<description>
+			<p>Strike it with the Utilize action to burn for 10 minutes, even underwater or in vacuum: Bright Light for 40 feet, Dim Light for 20 more. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Flashlight" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_FLASHLIGHT">
+		<description>
+			<p>Magical Technology. Bright Light in a 60-foot Cone and Dim Light for 15 more feet, for 4 hours per 8-hour charge. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Holo-Sphere" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_HOLO_SPHERE">
+		<description>
+			<p>Common magic item. As a Magic action, deploy it within 15 feet to record up to 5 minutes of holograms in a 15-foot Emanation, or to pause, delete or replay. Strong magic scrambles the recording. (p. 192)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">75</set>
+			<set name="weight" lb="2">2 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Holster" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_HOLSTER">
+		<description>
+			<p>Holds one blaster that isn’t Two-Handed. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="0.5">0.5 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Hypodermic Needle" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_HYPODERMIC_NEEDLE">
+		<description>
+			<p>Load a potion as a Bonus Action, and inject a creature as another. An unwilling one avoids it with a Dexterity save (DC 8 + Intelligence modifier + Proficiency Bonus). (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="sp">5</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Igniter" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_IGNITER">
+		<description>
+			<p>Makes a small flame for lighting candles, torches and campfires. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Interface Rig" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_INTERFACE_RIG">
+		<description>
+			<p>Magical Technology. Lets you connect to a device that has no usable interface, which hacking often requires. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="0.5">0.5 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Krash" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_KRASH">
+		<description>
+			<p>Drink a can with the Utilize action to lower your Exhaustion level by 1 for 1 hour. Only one can works at a time. Six cans cost 1 CR. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="sp">2</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Life Suit" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_LIFE_SUIT">
+		<description>
+			<p>Common magic item. A jumpsuit with a domed helmet and 24 hours of air. It protects you from Extreme Temperatures and Vacuums, and fits under armor. Air refills over 2 hours while you aren’t wearing it. (p. 194)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="weight" lb="20">20 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Log Keeper" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_LOG_KEEPER">
+		<description>
+			<p>Magical Technology. Records up to 72 hours of audio, sorted by date, then erases the oldest. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="3">3 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Omnitool" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_OMNITOOL">
+		<description>
+			<p>Knives, hammer, screwdrivers, file, bottle and can openers, saw, wrench, wire-cutter and pliers in one gadget. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Quadcorder" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_QUADCORDER">
+		<description>
+			<p>Magical Technology. With the Utilize action, scan an object within 5 feet for temperature, density, conductivity and other physical properties. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">75</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Roach" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_ROACH">
+		<description>
+			<p>A creature eaten to improve the results of a void jump (see the Ships chapter). (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Weapon Sling (Strap)" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_WEAPON_SLING_STRAP">
+		<description>
+			<p>Keeps a dropped weapon hanging at your side, within reach. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="sp">5</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Tactical Vest" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_TACTICAL_VEST">
+		<description>
+			<p>Worn over armor. It carries a Two-Handed or Versatile Melee weapon on the back and a Dagger or Antimatter Dagger on the front, with two Holsters and one weapon sling. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">15</set>
+			<set name="weight" lb="6">6 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Vent Tape" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_VENT_TAPE">
+		<description>
+			<p>Strong adhesive tape. You can bind a Grappled, Incapacitated or Restrained creature; bound legs make it Restrained until it escapes with a DC 15 Strength (Athletics) check as an action. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="sp">1</set>
+			<set name="weight" lb="0.5">0.5 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Wristwatch" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_WRISTWATCH">
+		<description>
+			<p>Magical Technology. Tells the time in a way every major faction agrees on. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Star Chart (Fixed Route)" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_STAR_CHART_FIXED_ROUTE">
+		<description>
+			<p>Navigation data for one route (see the Ships chapter). (p. 171)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Star Chart (Territorial)" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_STAR_CHART_TERRITORIAL">
+		<description>
+			<p>Navigation data for a whole territory (see the Ships chapter). (p. 171)</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="weight" lb="0">0 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Engineer’s Pack" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_ENGINEERS_PACK">
+		<description>
+			<p>Contains: Backpack, Comm Set, Crowbar, Datapad, Flashlight, Igniter, Life Suit, Omnitool, 10 Vent Tape, Wristwatch, plus a hammer and assorted nuts and bolts. (p. 169)</p>
+		</description>
+		<setters>
+			<set name="category">Equipment Packs</set>
+			<set name="cost" currency="gp">198</set>
+			<set name="weight" lb="41">41 lb.</set>
+		</setters>
+		<extract>
+			<item>ID_WOTC_PHB24_ITEM_BACKPACK</item>
+			<item>ID_MHP_DM_ITEM_COMM_SET</item>
+			<item>ID_WOTC_PHB24_ITEM_CROWBAR</item>
+			<item>ID_MHP_DM_ITEM_DATAPAD</item>
+			<item>ID_MHP_DM_ITEM_FLASHLIGHT</item>
+			<item>ID_MHP_DM_ITEM_IGNITER</item>
+			<item>ID_MHP_DM_ITEM_LIFE_SUIT</item>
+			<item>ID_MHP_DM_ITEM_OMNITOOL</item>
+			<item amount="10">ID_MHP_DM_ITEM_VENT_TAPE</item>
+			<item>ID_MHP_DM_ITEM_WRISTWATCH</item>
+		</extract>
+	</element>
+
+	<element name="Marine’s Pack" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_MARINES_PACK">
+		<description>
+			<p>Contains: Backpack, Bedroll, Binoculars, Comm Set, Crowbar, Datapad, Flashlight, Igniter, Life Suit, 10 Rations, Rope, Tactical Vest, Vent Tape. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Equipment Packs</set>
+			<set name="cost" currency="gp">211</set>
+			<set name="weight" lb="66">66 lb.</set>
+		</setters>
+		<extract>
+			<item>ID_WOTC_PHB24_ITEM_BACKPACK</item>
+			<item>ID_WOTC_PHB24_ITEM_BEDROLL</item>
+			<item>ID_MHP_DM_ITEM_BINOCULARS</item>
+			<item>ID_MHP_DM_ITEM_COMM_SET</item>
+			<item>ID_WOTC_PHB24_ITEM_CROWBAR</item>
+			<item>ID_MHP_DM_ITEM_DATAPAD</item>
+			<item>ID_MHP_DM_ITEM_FLASHLIGHT</item>
+			<item>ID_MHP_DM_ITEM_IGNITER</item>
+			<item>ID_MHP_DM_ITEM_LIFE_SUIT</item>
+			<item amount="10">ID_WOTC_PHB24_ITEM_RATIONS</item>
+			<item>ID_WOTC_PHB24_ITEM_ROPE</item>
+			<item>ID_MHP_DM_ITEM_TACTICAL_VEST</item>
+			<item>ID_MHP_DM_ITEM_VENT_TAPE</item>
+		</extract>
+	</element>
+
+	<element name="Researcher’s Pack" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_RESEARCHERS_PACK">
+		<description>
+			<p>Contains: Backpack, Binoculars, Comm Set, Datapad, Flashlight, Holo-Sphere, Hypodermic Needle, Life Suit, Log Keeper, Omnitool, Quadcorder, Wristwatch. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Equipment Packs</set>
+			<set name="cost" currency="gp">377</set>
+			<set name="weight" lb="35">35 lb.</set>
+		</setters>
+		<extract>
+			<item>ID_WOTC_PHB24_ITEM_BACKPACK</item>
+			<item>ID_MHP_DM_ITEM_BINOCULARS</item>
+			<item>ID_MHP_DM_ITEM_COMM_SET</item>
+			<item>ID_MHP_DM_ITEM_DATAPAD</item>
+			<item>ID_MHP_DM_ITEM_FLASHLIGHT</item>
+			<item>ID_MHP_DM_ITEM_HOLO_SPHERE</item>
+			<item>ID_MHP_DM_ITEM_HYPODERMIC_NEEDLE</item>
+			<item>ID_MHP_DM_ITEM_LIFE_SUIT</item>
+			<item>ID_MHP_DM_ITEM_LOG_KEEPER</item>
+			<item>ID_MHP_DM_ITEM_OMNITOOL</item>
+			<item>ID_MHP_DM_ITEM_QUADCORDER</item>
+			<item>ID_MHP_DM_ITEM_WRISTWATCH</item>
+		</extract>
+	</element>
+
+	<element name="Spacer’s Pack" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_SPACERS_PACK">
+		<description>
+			<p>Contains: Backpack, Bandolier, Comm Set, Datapad, 2 Flashlight, Holo-Sphere, Interface Rig, 2 Krash, Life Suit, Log Keeper, Igniter, Omnitool, Quadcorder, 10 Vent Tape, Wristwatch. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Equipment Packs</set>
+			<set name="cost" currency="gp">241</set>
+			<set name="weight" lb="29">29 lb.</set>
+		</setters>
+		<extract>
+			<item>ID_WOTC_PHB24_ITEM_BACKPACK</item>
+			<item>ID_MHP_DM_ITEM_BANDOLIER</item>
+			<item>ID_MHP_DM_ITEM_COMM_SET</item>
+			<item>ID_MHP_DM_ITEM_DATAPAD</item>
+			<item amount="2">ID_MHP_DM_ITEM_FLASHLIGHT</item>
+			<item>ID_MHP_DM_ITEM_HOLO_SPHERE</item>
+			<item>ID_MHP_DM_ITEM_INTERFACE_RIG</item>
+			<item amount="2">ID_MHP_DM_ITEM_KRASH</item>
+			<item>ID_MHP_DM_ITEM_LIFE_SUIT</item>
+			<item>ID_MHP_DM_ITEM_LOG_KEEPER</item>
+			<item>ID_MHP_DM_ITEM_IGNITER</item>
+			<item>ID_MHP_DM_ITEM_OMNITOOL</item>
+			<item>ID_MHP_DM_ITEM_QUADCORDER</item>
+			<item amount="10">ID_MHP_DM_ITEM_VENT_TAPE</item>
+			<item>ID_MHP_DM_ITEM_WRISTWATCH</item>
+		</extract>
+	</element>
+
+	<element name="Surveyor’s Pack" type="Item" source="Dark Matter" id="ID_MHP_DM_ITEM_SURVEYORS_PACK">
+		<description>
+			<p>Contains: Backpack, Bandolier, Bedroll, Binoculars, Comm Set, Datapad, Flashlight, Log Keeper, Igniter, Life Suit, Quadcorder, 10 Rations, Rope, Wristwatch. (p. 170)</p>
+		</description>
+		<setters>
+			<set name="category">Equipment Packs</set>
+			<set name="cost" currency="gp">287</set>
+			<set name="weight" lb="66">66 lb.</set>
+		</setters>
+		<extract>
+			<item>ID_WOTC_PHB24_ITEM_BACKPACK</item>
+			<item>ID_MHP_DM_ITEM_BANDOLIER</item>
+			<item>ID_WOTC_PHB24_ITEM_BEDROLL</item>
+			<item>ID_MHP_DM_ITEM_BINOCULARS</item>
+			<item>ID_MHP_DM_ITEM_COMM_SET</item>
+			<item>ID_MHP_DM_ITEM_DATAPAD</item>
+			<item>ID_MHP_DM_ITEM_FLASHLIGHT</item>
+			<item>ID_MHP_DM_ITEM_LOG_KEEPER</item>
+			<item>ID_MHP_DM_ITEM_IGNITER</item>
+			<item>ID_MHP_DM_ITEM_LIFE_SUIT</item>
+			<item>ID_MHP_DM_ITEM_QUADCORDER</item>
+			<item amount="10">ID_WOTC_PHB24_ITEM_RATIONS</item>
+			<item>ID_WOTC_PHB24_ITEM_ROPE</item>
+			<item>ID_MHP_DM_ITEM_WRISTWATCH</item>
+		</extract>
+	</element>
+
+</elements>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of the Warped</name>
+		<description>The Warrior of the Warped Monk subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-monk-warrior-of-the-warped.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-monk-warrior-of-the-warped.xml" />
+		</update>
+	</info>
+
+	<element name="Warrior of the Warped" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_MONK_WARRIOR_OF_THE_WARPED">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p>Exposure to voidlight has made your body stretch like rubber. (p. 111)</p>
+			<p class="flavor">Wield warped, flexible limbs</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_FLEXILE_FISTS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_RUBBERY_BODY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_SPRING_KNEES" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_GATLING_STRIKES" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_FLEXILE_FISTS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_RUBBERY_BODY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_SPRING_KNEES" level="11" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_GATLING_STRIKES" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Flexile Fists" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_FLEXILE_FISTS">
+		<description>
+			<p>Your Unarmed Strikes have 5 feet more reach.</p>
+			<p class="indent"><b><i>Big Fists.</i></b> When you take the Attack action, spend 1 Focus Point to raise your Martial Arts die one step until your turn ends (1d6, 1d8, 1d10, 1d12, 2d6).</p>
+			<p class="indent"><b><i>Rebound Strike.</i></b> Once per turn, spend 1 Focus Point to reroll a missed Unarmed Strike, using the new roll.</p>
+		</description>
+		<sheet alt="Flexile Fists">
+			<description>Unarmed Strikes have +5 ft. reach. Big Fists (1 Focus): with the Attack action, Martial Arts die rises one step this turn. Rebound Strike (1 Focus, 1/Turn): reroll a missed Unarmed Strike.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Rubbery Body" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_RUBBERY_BODY">
+		<description>
+			<p>You can redirect an attack with Deflect Attacks even if you don’t reduce its damage to 0. The redirected damage is three rolls of your Martial Arts die, instead of two, + your Dexterity modifier.</p>
+		</description>
+		<sheet alt="Rubbery Body">
+			<description>Deflect Attacks can redirect without reducing damage to 0, and deals 3{{martial arts:dice}}+{{dexterity:modifier}} damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Spring Knees" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_SPRING_KNEES">
+		<description>
+			<p>As a Bonus Action, end the Grappled condition on yourself or escape nonmagical restraints. Opportunity Attacks against you have Disadvantage.</p>
+		</description>
+		<sheet alt="Spring Knees">
+			<description>Bonus Action: end Grappled on yourself or escape nonmagical restraints. Opportunity Attacks against you have Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Gatling Strikes" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_WARPED_GATLING_STRIKES">
+		<description>
+			<p>As a Magic action, spend 3 Focus Points to make two Unarmed Strikes against each creature in a 30-foot Cone, with separate attack rolls.</p>
+		</description>
+		<sheet action="Magic Action" usage="3 Focus Points" alt="Gatling Strikes">
+			<description>Make two Unarmed Strikes against each creature in a 30-ft. Cone.</description>
+		</sheet>
+	</element>
+
+</elements>

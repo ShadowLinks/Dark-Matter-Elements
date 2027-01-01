@@ -23,11 +23,18 @@ Restart Aurora after the download finishes. If you tested these files by hand, f
 These come from [Partnered Content](https://github.com/FreshRoyal/elements-partnered):
 
 - The Gunslinger Class: needed for the Laserist and Space Cowboy
-- Valda's Spire of Secrets Player Packs 1 and 2: needed for some class spells, familiars and the Quantum Mechanic
+- Valda's Spire of Secrets Player Packs 1 and 2: needed for 14 of the book's spells, 9 of its general feats, some familiars and the Quantum Mechanic
 
-## Optional rule
+The 2024 Dungeon Master's Guide and Monster Manual files add the Alchemist's potions and some Witch familiars.
 
-Turn on **Dark Matter: Futuristic Skills** to add Data, Piloting and Technology to class skill lists.
+## Optional rules
+
+- **Dark Matter: Futuristic Skills** adds Data, Piloting and Technology to class skill lists.
+- **Dark Matter: Mega Spells** lets spellcasters prepare Mega spells for ship combat.
+
+## Ship and Faction feats
+
+The GM awards these. Add a **Ship Feat** or **Faction Feat** item (category: Additional Feature) to your inventory, equip it, then choose the feat in the builder.
 
 ## Credits
 

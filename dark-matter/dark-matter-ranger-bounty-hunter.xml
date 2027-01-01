@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bounty Hunter</name>
+		<description>The Bounty Hunter Ranger subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-ranger-bounty-hunter.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-ranger-bounty-hunter.xml" />
+		</update>
+	</info>
+
+	<element name="Bounty Hunter" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_RANGER_BOUNTY_HUNTER">
+		<supports>Ranger Subclass</supports>
+		<description>
+			<p>You track criminals across star systems and bring them in. (p. 117)</p>
+			<p class="flavor">Hunt down fugitives with impunity</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_BOUNTY_HUNTERS_MARK" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_BOUNTY_HUNTER_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_CORNERED_QUARRY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_THREAT_ASSESSMENT" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_TAKEDOWN_TACTICS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_PERILOUS_DODGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_BOUNTY_HUNTERS_MARK" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_BOUNTY_HUNTER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_CORNERED_QUARRY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_THREAT_ASSESSMENT" level="7" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_TAKEDOWN_TACTICS" level="11" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_PERILOUS_DODGE" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bounty Hunter’s Mark" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_BOUNTY_HUNTERS_MARK">
+		<description>
+			<p>You can cast <i>Hunter’s Mark</i> over 10 minutes on a creature you know or have had described in detail. It then lasts up to 24 hours with Concentration, ending if the target drops to 0 HP.</p>
+			<p class="indent">While it lasts and you share a plane, your tracking fob beeps to show the target’s direction and distance.</p>
+		</description>
+		<sheet alt="Bounty Hunter’s Mark">
+			<description>Cast Hunter’s Mark over 10 minutes on a known or well-described creature: up to 24 hours (Concentration), and you know its direction and distance on your plane.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Bounty Hunter Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_BOUNTY_HUNTER_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Ranger levels.</i></b> 3: <i>Ensnaring Strike</i>; 5: <i>Gentle Repose</i>; 9: <i>Speak with Dead</i>; 13: <i>Locate Creature</i>; 17: <i>Hold Monster</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENSNARING_STRIKE" level="3" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="5" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" level="9" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="13" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" level="17" spellcasting="Ranger" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cornered Quarry" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_CORNERED_QUARRY">
+		<description>
+			<p>Once per turn when you hit a creature with a weapon, deal an extra 1d8 damage if none of its allies are within 5 feet of it.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Cornered Quarry">
+			<description>On a weapon hit, +1d8 damage if none of the target’s allies are within 5 ft. of it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Threat Assessment" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_THREAT_ASSESSMENT">
+		<description>
+			<p>You have Advantage on saves against effects caused by the creature marked by your <i>Hunter’s Mark</i>.</p>
+		</description>
+		<sheet alt="Threat Assessment">
+			<description>Advantage on saves against effects from your Hunter’s Mark target.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Takedown Tactics" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_TAKEDOWN_TACTICS">
+		<description>
+			<p>Once per turn when you damage your <i>Hunter’s Mark</i> target, you can deal an extra 2d6 Force damage and choose one effect. Uses equal your Wisdom modifier (minimum 1), regained on a Long Rest.</p>
+			<p class="indent"><b><i>Dazed.</i></b> Disadvantage on its next save before your next turn starts.</p>
+			<p class="indent"><b><i>Prone.</i></b> It is Prone if Huge or smaller.</p>
+			<p class="indent"><b><i>Hobbled.</i></b> Its Speed is 0 until your next turn starts.</p>
+		</description>
+		<sheet usage="{{takedown tactics:usage}}/Long Rest" alt="Takedown Tactics">
+			<description>1/Turn on damaging your marked target: +2d6 Force, and Disadvantage on its next save, Prone (Huge or smaller) or Speed 0 until your next turn starts.</description>
+		</sheet>
+		<rules>
+			<stat name="takedown tactics:usage" value="1" bonus="base" />
+			<stat name="takedown tactics:usage" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Perilous Dodge" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_RANGER_BOUNTY_HUNTER_PERILOUS_DODGE">
+		<description>
+			<p>When an attack roll hits you, you can use a Reaction to give it −10. Once per Short or Long Rest, or spend a level 2+ slot to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Perilous Dodge">
+			<description>When an attack hits you, it takes −10 to the roll. Restore it with a level 2+ slot.</description>
+		</sheet>
+	</element>
+
+</elements>

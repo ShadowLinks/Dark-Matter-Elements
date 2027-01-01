@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Star Patron</name>
+		<description>The Star Patron Warlock subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-warlock-star-patron.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warlock-star-patron.xml" />
+		</update>
+	</info>
+
+	<element name="Star Patron" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_WARLOCK_STAR_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p>You channel a sliver of a star’s endless inferno, whatever it costs your body. (p. 131)</p>
+			<p class="flavor">Burn with the heat of a star</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_STAR_SPELLS" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_NOVA" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_BLINDING_REBUKE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_RADIANT_RECOVERY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_SUPERNOVA" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_STAR_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_NOVA" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_BLINDING_REBUKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_RADIANT_RECOVERY" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_SUPERNOVA" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Star Spells" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_STAR_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Warlock levels.</i></b> 3: <i>Burning Hands, Continual Flame, Hellish Rebuke, Light, Scorching Ray</i>; 5: <i>Daylight, Fireball</i>; 7: <i>Death Ward, Fire Shield</i>; 9: <i>Contact Other Plane, Flame Strike</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTINUAL_FLAME" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DAYLIGHT" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTACT_OTHER_PLANE" level="9" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" level="9" spellcasting="Warlock" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Nova" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_NOVA">
+		<description>
+			<p>Once per turn when you hit with a ranged attack roll, you can burn yourself for 5 Radiant damage, adding 1d8 Radiant damage to the hit. The damage to you ignores your Resistance, Immunity and Temporary HP.</p>
+			<p class="indent">You can take more for a bigger burst: 10 for 2d8 from Warlock level 5, 15 for 3d8 from 11, and 20 for 4d8 from 17.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Nova">
+			<description>On a ranged hit, take 5 Radiant damage per extra 1d8 Radiant damage you deal (up to {{nova:dice}}d8). It ignores your Resistance, Immunity and Temporary HP.</description>
+		</sheet>
+		<rules>
+			<stat name="nova:dice" value="1" level="3" bonus="base" />
+			<stat name="nova:dice" value="2" level="5" bonus="base" />
+			<stat name="nova:dice" value="3" level="11" bonus="base" />
+			<stat name="nova:dice" value="4" level="17" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Blinding Rebuke" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_BLINDING_REBUKE">
+		<description>
+			<p>When you cast <i>Hellish Rebuke</i> with a Pact Magic slot, the target also makes a Constitution save or is Blinded until its next turn starts.</p>
+		</description>
+		<sheet alt="Blinding Rebuke">
+			<description>Hellish Rebuke cast with a Pact Magic slot also forces a CON save (DC {{warlock:spellcasting:dc}}) or the target is Blinded until its next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Radiant Recovery" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_RADIANT_RECOVERY">
+		<description>
+			<p>When you use Magical Cunning, you can also spend Hit Point Dice up to half your Warlock level (round down). You regain each roll + your Charisma modifier (minimum 1) HP, deciding after each roll whether to spend another.</p>
+		</description>
+		<sheet alt="Radiant Recovery">
+			<description>With Magical Cunning, spend up to {{level:warlock:half}} Hit Point Dice, regaining each roll+{{charisma:modifier}} HP (minimum 1).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Supernova" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_WARLOCK_STAR_PATRON_SUPERNOVA">
+		<description>
+			<p>Whenever you use Nova, choose one:</p>
+			<p class="indent"><b><i>Coronal Flare.</i></b> A creature within 5 feet of the target makes a Dexterity save, taking Nova’s extra damage too, or half on a success.</p>
+			<p class="indent"><b><i>Searing Radiance.</i></b> Treat any 1–3 on Nova’s dice as a 4.</p>
+		</description>
+		<sheet alt="Supernova">
+			<description>With Nova, choose: a creature within 5 ft. of the target makes a DEX save (DC {{warlock:spellcasting:dc}}) for the same extra damage, half on a success; or treat 1–3 on Nova’s dice as 4.</description>
+		</sheet>
+	</element>
+
+</elements>

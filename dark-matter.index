@@ -4,7 +4,7 @@
 		<name>Dark Matter (5.5e)</name>
 		<description>Dark Matter for the 2024 rules, with the Mage Hand Press classes it supports.</description>
 		<author url="https://github.com/ShadowLinks/Dark-Matter-Elements">ShadowLinks</author>
-		<update version="1.0.0">
+		<update version="1.0.2">
 			<file name="dark-matter.index" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter.index" />
 		</update>
 	</info>
@@ -16,7 +16,9 @@
 
 		<!-- Species, backgrounds and feats -->
 		<file name="dark-matter-backgrounds.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-backgrounds.xml" />
+		<file name="dark-matter-feats-general.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-general.xml" />
 		<file name="dark-matter-feats-origin.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-origin.xml" />
+		<file name="dark-matter-feats-ship-faction.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-ship-faction.xml" />
 		<file name="dark-matter-feats-species.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-feats-species.xml" />
 		<file name="dark-matter-race-amoeboid.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-amoeboid.xml" />
 		<file name="dark-matter-race-avia-ra.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-avia-ra.xml" />
@@ -29,15 +31,33 @@
 		<file name="dark-matter-race-wrothian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-race-wrothian.xml" />
 
 		<!-- Classes -->
+		<file name="dark-matter-class-alchemist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-alchemist.xml" />
+		<file name="dark-matter-class-captain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-captain.xml" />
+		<file name="dark-matter-class-craftsman.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-craftsman.xml" />
 		<file name="dark-matter-class-gadgeteer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-gadgeteer.xml" />
 		<file name="dark-matter-class-investigator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-investigator.xml" />
 		<file name="dark-matter-class-martyr.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-martyr.xml" />
+		<file name="dark-matter-class-necromancer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-necromancer.xml" />
 		<file name="dark-matter-class-vagabond.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-vagabond.xml" />
 		<file name="dark-matter-class-warden.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-warden.xml" />
 		<file name="dark-matter-class-warmage.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-warmage.xml" />
 		<file name="dark-matter-class-witch.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-witch.xml" />
 
 		<!-- Subclasses -->
+		<file name="dark-matter-alchemist-ionizer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-alchemist-ionizer.xml" />
+		<file name="dark-matter-barbarian-path-of-the-dreadnought.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-barbarian-path-of-the-dreadnought.xml" />
+		<file name="dark-matter-barbarian-path-of-the-wrecker.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-barbarian-path-of-the-wrecker.xml" />
+		<file name="dark-matter-bard-college-of-chronology.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-bard-college-of-chronology.xml" />
+		<file name="dark-matter-bard-college-of-cyberwave.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-bard-college-of-cyberwave.xml" />
+		<file name="dark-matter-captain-star-wolf.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-captain-star-wolf.xml" />
+		<file name="dark-matter-cleric-evolution-domain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-cleric-evolution-domain.xml" />
+		<file name="dark-matter-cleric-machine-domain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-cleric-machine-domain.xml" />
+		<file name="dark-matter-craftsman-luminaries-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-craftsman-luminaries-guild.xml" />
+		<file name="dark-matter-craftsman-scrappers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-craftsman-scrappers-guild.xml" />
+		<file name="dark-matter-druid-circle-of-configuration.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-druid-circle-of-configuration.xml" />
+		<file name="dark-matter-druid-circle-of-xenobiology.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-druid-circle-of-xenobiology.xml" />
+		<file name="dark-matter-fighter-cybernetic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-fighter-cybernetic.xml" />
+		<file name="dark-matter-fighter-space-marine.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-fighter-space-marine.xml" />
 		<file name="dark-matter-gadgeteer-ai-futurist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-ai-futurist.xml" />
 		<file name="dark-matter-gadgeteer-cyber-surgeon.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-cyber-surgeon.xml" />
 		<file name="dark-matter-gadgeteer-drone-jockey.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gadgeteer-drone-jockey.xml" />
@@ -49,14 +69,35 @@
 		<file name="dark-matter-gunslinger-space-cowboy.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-gunslinger-space-cowboy.xml" />
 		<file name="dark-matter-investigator-decommissioner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-investigator-decommissioner.xml" />
 		<file name="dark-matter-martyr-burden-of-awakening.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-martyr-burden-of-awakening.xml" />
+		<file name="dark-matter-monk-warrior-of-gravity.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-monk-warrior-of-gravity.xml" />
+		<file name="dark-matter-monk-warrior-of-the-warped.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-monk-warrior-of-the-warped.xml" />
+		<file name="dark-matter-necromancer-cyberghoul.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-necromancer-cyberghoul.xml" />
+		<file name="dark-matter-necromancer-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-necromancer-spells.xml" />
+		<file name="dark-matter-paladin-oath-of-the-gamma-knight.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-paladin-oath-of-the-gamma-knight.xml" />
+		<file name="dark-matter-paladin-oath-of-the-sun.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-paladin-oath-of-the-sun.xml" />
+		<file name="dark-matter-ranger-bounty-hunter.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-ranger-bounty-hunter.xml" />
+		<file name="dark-matter-ranger-freerunner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-ranger-freerunner.xml" />
+		<file name="dark-matter-rogue-cyber-ninja.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-rogue-cyber-ninja.xml" />
+		<file name="dark-matter-rogue-infiltrator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-rogue-infiltrator.xml" />
+		<file name="dark-matter-sorcerer-cosmic-sorcery.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-sorcerer-cosmic-sorcery.xml" />
+		<file name="dark-matter-sorcerer-nanite-sorcery.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-sorcerer-nanite-sorcery.xml" />
 		<file name="dark-matter-vagabond-digital-nomad.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-vagabond-digital-nomad.xml" />
 		<file name="dark-matter-vagabond-experiment-x.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-vagabond-experiment-x.xml" />
 		<file name="dark-matter-warden-steel-shepherd.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warden-steel-shepherd.xml" />
+		<file name="dark-matter-warlock-singularity-patron.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warlock-singularity-patron.xml" />
+		<file name="dark-matter-warlock-star-patron.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warlock-star-patron.xml" />
 		<file name="dark-matter-warmage-coalition-arcanist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warmage-coalition-arcanist.xml" />
 		<file name="dark-matter-warmage-house-of-lancers.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-warmage-house-of-lancers.xml" />
 		<file name="dark-matter-witch-lunar-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-witch-lunar-magic.xml" />
+		<file name="dark-matter-wizard-lumimancer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-wizard-lumimancer.xml" />
+		<file name="dark-matter-wizard-spellhacker.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-wizard-spellhacker.xml" />
 
 		<!-- Spells and equipment -->
 		<file name="dark-matter-classes-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-spells.xml" />
+		<file name="dark-matter-items-armor.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-armor.xml" />
+		<file name="dark-matter-items-gear.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-gear.xml" />
+		<file name="dark-matter-items-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-magic.xml" />
+		<file name="dark-matter-items-weapons.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-weapons.xml" />
+		<file name="dark-matter-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-spells.xml" />
 	</files>
 </index>

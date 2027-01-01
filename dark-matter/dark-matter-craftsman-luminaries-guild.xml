@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Luminaries’ Guild</name>
+		<description>The Luminaries’ Guild Craftsman subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-craftsman-luminaries-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-craftsman-luminaries-guild.xml" />
+		</update>
+	</info>
+
+	<element name="Luminaries’ Guild" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_CRAFTSMAN_LUMINARIES_GUILD">
+		<supports>MHP Craftsman Subclass</supports>
+		<description>
+			<p>You shape light itself into your creations. (p. 98)</p>
+			<p class="flavor">Conjure weapons and armor from hardlight</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_PROJECTOR" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_RADIANT_SHELL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_WALL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_IMPROVED_RADIANT_SHELL" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_EDGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_PROJECTOR" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_RADIANT_SHELL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_WALL" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_IMPROVED_RADIANT_SHELL" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_EDGE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hardlight Projector" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_PROJECTOR">
+		<description>
+			<p>You have a projector; replacing it takes a Long Rest and 100+ GP of materials. As a Magic action, conjure a Masterwork weapon or armor of hardlight, which can appear already worn. It weighs half as much and sheds Bright Light for 20 feet and Dim Light for 20 more. Once you have them, you can apply Customize Armor and your enchantments as you conjure it.</p>
+			<p class="indent">While holding the projector, you can cast <i>Hardlight Object</i>, using Intelligence.</p>
+		</description>
+		<sheet action="Magic Action" alt="Hardlight Projector">
+			<description>Conjure a Masterwork weapon or armor of hardlight (armor can appear worn), with your customizations and enchantments. Cast Hardlight Object while holding the projector.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_HARDLIGHT_OBJECT" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Radiant Shell" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_RADIANT_SHELL">
+		<description>
+			<p>While holding your projector, use a Magic action to gain Temporary HP equal to your Craftsman level. You can use a Bonus Action instead a number of times equal to your Masterwork Bonus, regained on a Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{masterwork:bonus}}/Long Rest" alt="Radiant Shell">
+			<description>Gain {{level:craftsman}} Temporary HP as a Magic action, or as a Bonus Action with limited uses.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Hardlight Wall" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_WALL">
+		<description>
+			<p>As a Bonus Action, raise a translucent wall up to 60 feet long, 20 feet high and 1 foot thick for 1 minute or until dismissed. Creatures in the way are pushed to a side you choose. It has AC 15, 50 HP and Immunity to Poison and Psychic damage. Once per Short or Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest" alt="Hardlight Wall">
+			<description>Raise a wall up to 60 × 20 ft. and 1 ft. thick for 1 minute (AC 15, 50 HP), pushing creatures to a side you choose.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Improved Radiant Shell" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_IMPROVED_RADIANT_SHELL">
+		<description>
+			<p>While you have Temporary HP, you have +2 AC. When damage removes the last of them, creatures you choose within 5 feet make a Strength save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus) or are pushed 10 feet and knocked Prone.</p>
+		</description>
+		<sheet alt="Improved Radiant Shell">
+			<description>+2 AC while you have Temporary HP (add by hand). When damage removes the last, chosen creatures within 5 ft. make a STR save (DC {{radiant shell:dc}}) or are pushed 10 ft. and Prone.</description>
+		</sheet>
+		<rules>
+			<stat name="radiant shell:dc" value="8" bonus="base" />
+			<stat name="radiant shell:dc" value="strength:modifier" bonus="ability" />
+			<stat name="radiant shell:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="radiant shell:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Hardlight Edge" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_CRAFTSMAN_LUMINARIES_GUILD_HARDLIGHT_EDGE">
+		<description>
+			<p>When you deal damage with a weapon, spend Temporary HP up to your Craftsman level to deal an extra 1d8 Force damage for every 5 spent.</p>
+		</description>
+		<sheet alt="Hardlight Edge">
+			<description>On weapon damage, spend up to {{level:craftsman}} Temporary HP: +1d8 Force per 5 spent.</description>
+		</sheet>
+	</element>
+
+</elements>

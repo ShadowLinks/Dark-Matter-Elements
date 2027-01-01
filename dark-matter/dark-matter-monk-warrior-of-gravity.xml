@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of Gravity</name>
+		<description>The Warrior of Gravity Monk subclass from Dark Matter.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-monk-warrior-of-gravity.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-monk-warrior-of-gravity.xml" />
+		</update>
+	</info>
+
+	<element name="Warrior of Gravity" type="Archetype" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_MONK_WARRIOR_OF_GRAVITY">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p>You throw your own center of mass around in defiance of physics. (p. 110)</p>
+			<p class="flavor">Manipulate gravity through your focus</p>
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SINGULARITY_STRIKE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SUBJECTIVE_GRAVITY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_PLUNGING_STRIKE" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_DISTORT_GRAVITY" />
+			<div element="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SUPERMASSIVE_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SINGULARITY_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SUBJECTIVE_GRAVITY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_PLUNGING_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_DISTORT_GRAVITY" level="11" />
+			<grant type="Archetype Feature" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SUPERMASSIVE_STRIKE" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Singularity Strike" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SINGULARITY_STRIKE">
+		<description>
+			<p>Once per turn when you damage a creature with an Unarmed Strike, you can spend 1 Focus Point to trap it in gravity. Its Speed is 0 until your next turn starts unless it takes the Disengage action.</p>
+		</description>
+		<sheet usage="Focus Point — 1/Turn" alt="Singularity Strike">
+			<description>When you damage a creature with an Unarmed Strike, its Speed is 0 until your next turn starts unless it Disengages.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Subjective Gravity" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SUBJECTIVE_GRAVITY">
+		<description>
+			<p>As a Bonus Action, spend 1 Focus Point to make a solid surface within 30 feet your personal “down” for 10 minutes. You fall to it, and can follow its curves but not corners of 90 degrees or more. Only you and what you carry are affected.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Focus Point" alt="Subjective Gravity">
+			<description>For 10 minutes, a solid surface within 30 ft. is “down” for you. You can follow curves but not 90-degree corners.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Plunging Strike" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_PLUNGING_STRIKE">
+		<description>
+			<p>Unarmed Strikes you make while falling have Advantage. Once per turn when one hits, it deals an extra 1d6 Bludgeoning damage per 10 feet you fall, to a maximum of 3d6.</p>
+		</description>
+		<sheet alt="Plunging Strike">
+			<description>Unarmed Strikes while falling have Advantage. 1/Turn on a hit: +1d6 Bludgeoning per 10 ft. fallen (max 3d6).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Distort Gravity" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_DISTORT_GRAVITY">
+		<description>
+			<p>Spend 3 Focus Points to cast <i>Intensify Gravity</i> or <i>Zero Gravity</i> without a slot, using Wisdom. You can choose to be unaffected.</p>
+		</description>
+		<sheet usage="3 Focus Points" alt="Distort Gravity">
+			<description>Cast Intensify Gravity or Zero Gravity without a slot (DC {{monks focus:dc}}). You can be unaffected.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_INTENSIFY_GRAVITY" />
+			<grant type="Spell" id="ID_MHP_CLS_SPELL_ZERO_GRAVITY" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Supermassive Strike" type="Archetype Feature" source="Dark Matter" id="ID_MHP_DM_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_GRAVITY_SUPERMASSIVE_STRIKE">
+		<description>
+			<p>When you use Singularity Strike, you can spend 4 Focus Points to cast <i>Gravity Well</i> centered on the target, using Wisdom. You automatically succeed on the save and take no damage.</p>
+		</description>
+		<sheet usage="4 Focus Points" alt="Supermassive Strike">
+			<description>With Singularity Strike, cast Gravity Well on the target (DC {{monks focus:dc}}). You are unharmed.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_MHP_DM_SPELL_GRAVITY_WELL" />
+		</rules>
+	</element>
+
+</elements>

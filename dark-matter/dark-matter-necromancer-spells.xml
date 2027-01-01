@@ -1,0 +1,780 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Necromancer: Spells</name>
+		<description>Necromancer spells and spell list from the Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-necromancer-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-necromancer-spells.xml" />
+		</update>
+	</info>
+
+	<element name="Spark of Life" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_SPARK_OF_LIFE">
+		<supports>Necromancer, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>The corpse of a Huge or smaller creature that died within the last hour stands, moves up to 15 feet and makes one melee attack using your spell attack modifier, then collapses. A hit deals Bludgeoning damage by size: Tiny 1d4, Small 1d6, Medium 1d8, Large 1d10 or Huge 1d12. It doesn’t become Undead.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> One more damage die at levels 5, 11 and 17. (Class Update, p. 226)</p>
+		</description>
+		<setters>
+			<set name="level">0</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Dead Mist Lash" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_DEAD_MIST_LASH">
+		<supports>Necromancer, Damaging Spell, Spell Attack</supports>
+		<description>
+			<p>Make a ranged spell attack against a creature you can see. On a hit, it takes 3d8 Necrotic damage.</p>
+			<p class="indent">When you deal this damage, you can also take 5, 10 or 15 Necrotic damage, ignoring Resistance and Immunity, to add 1d8 for each 5. The total can’t exceed 10d8.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 1. (Class Update, p. 205)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Exhume" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_EXHUME">
+		<supports>Cleric, Necromancer, Wizard</supports>
+		<description>
+			<p>A pile of Humanoid bones rises into an empty 20-foot square of ground without disturbing it. In a graveyard or other burial place, 1d4 corpses or bone piles appear instead. (Class Update, p. 207)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action or Ritual</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a Shovel</set>
+			<set name="isRitual">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Gahoul’s Shrieking Skull" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_GAHOULS_SHRIEKING_SKULL">
+		<supports>Necromancer, Damaging Spell</supports>
+		<description>
+			<p>Throw a cackling skull at a point you can see. Each creature in a 10-foot Cube takes 3d4 Thunder damage, with no save. The shriek carries 300 feet.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d4 damage per slot level above 1. (Class Update, p. 210)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a skull</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Lashing Tendrils" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_LASHING_TENDRILS">
+		<supports>Necromancer, Sorcerer, Warlock, Wizard, Damaging Spell</supports>
+		<description>
+			<p>Tendrils whip around you in a 5-foot Emanation. When it enters a creature’s space, or a creature enters it or ends its turn there, you can deal it 2d4 Bludgeoning damage, once per turn.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d4 damage per slot level above 1. (Class Update, p. 216)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">the tip of an octopus tentacle</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Might of the Abyss" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_MIGHT_OF_THE_ABYSS">
+		<supports>Cleric, Necromancer</supports>
+		<description>
+			<p>Three creatures other than you deal an extra 1d4 Necrotic damage whenever they deal damage with a weapon.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> One more creature per slot level above 1. (Class Update, p. 218)</p>
+		</description>
+		<setters>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">15 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a strip of black ribbon</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Pit Trap" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_PIT_TRAP">
+		<supports>Bard, Necromancer, Ranger, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A hidden 5-foot-square lid covers a 10-foot-deep extradimensional pit in an empty space you can see. It opens into any space below instead. A Study action and an Intelligence (Investigation) check against your spell save DC reveals it.</p>
+			<p class="indent">A Large or smaller creature that steps on the lid makes a Dexterity save. On a failure it falls, taking 1d6 Bludgeoning damage per 10 feet. On a success it moves to an adjacent space. The spell ends 1 minute after something falls in, returning everything inside to the surface.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> 10 feet deeper per slot level above 2. (Class Update, p. 220)</p>
+		</description>
+		<setters>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a Shovel</set>
+			<set name="duration">8 hours</set>
+		</setters>
+	</element>
+
+	<element name="Dead Fog" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_DEAD_FOG">
+		<supports>Necromancer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Fog fills a 10-foot-radius Sphere and is Heavily Obscured; strong wind ends it. Creatures there when it appears, when it reaches them, on entering or on ending their turn there make a Constitution save (once per turn), taking 3d6 Necrotic damage or half on a success. A Magic action moves it 30 feet.</p>
+			<p class="indent">When you cast it, you can take 10, 20 or 30 Necrotic damage, ignoring Resistance and Immunity, to add 1d6 for each 10. The total can’t exceed 10d6.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 3. (Class Update, p. 203)</p>
+		</description>
+		<setters>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Grasp of the Grave" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_GRASP_OF_THE_GRAVE">
+		<supports>Necromancer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Skeletal arms cover a 15-foot-radius circle of ground, which becomes Difficult Terrain. Creatures you choose there make a Strength save or take 3d6 Force damage and fall Prone; you can force the same save when a creature enters or ends its turn there, once per turn. When one tries to leave, you can force a Strength save, or its Speed is 0 until its next turn starts.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d6 damage per slot level above 4. (Class Update, p. 211)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a shrunken hand</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Hunger of the Earth" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_HUNGER_OF_THE_EARTH">
+		<supports>Druid, Necromancer, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature on the ground makes a Strength save. On a success, its Speed is 0 until your next turn starts. On a failure, it is dragged under: Blinded, Restrained, unable to teleport and in Total Cover. It takes 4d6 Bludgeoning damage at the end of each of its turns, then saves again to escape.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> One more target per slot level above 4. (Class Update, p. 214)</p>
+		</description>
+		<setters>
+			<set name="level">4</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+			<set name="isConcentration">true</set>
+		</setters>
+	</element>
+
+	<element name="Flawed Resurrection" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_FLAWED_RESURRECTION">
+		<supports>Necromancer</supports>
+		<description>
+			<p>A Humanoid dead for 10 days or less returns with 1 HP as an intelligent Undead. Mortal wounds close, but missing parts stay missing. It is immune to Poison damage and the Poisoned condition and needs no food, drink, sleep or air, though a Long Rest still takes 8 hours.</p>
+			<p class="indent">After each Long Rest, its Hit Point maximum drops by 1 until restored by <i>Greater Restoration</i>. If it dies, magic such as <i>Resurrection</i> can return it to its original type. (Class Update, p. 208)</p>
+		</description>
+		<setters>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">1 hour</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a drop of blood, a piece of flesh and a pinch of bone dust</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Gahoul’s Spectral Scythe" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_GAHOULS_SPECTRAL_SCYTHE">
+		<supports>Necromancer, Warlock, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Throw a phantom scythe along a 60-foot-long, 10-foot-wide Line, where it hovers at the end. Creatures in its path make a Dexterity save, taking 6d8 Necrotic damage or half on a success. One whose space it stops in has Disadvantage. If you are within 120 feet when your next turn starts, it flies back to you along a 10-foot-wide Line, forcing the same save.</p>
+			<p class="indent"><b><i>Higher-Level Slot.</i></b> +1d8 damage per slot level above 6. (Class Update, p. 210)</p>
+		</description>
+		<setters>
+			<set name="level">6</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Gahoul’s Glorious Gothic" type="Spell" source="Mage Hand Press Classes" id="ID_MHP_CLS_SPELL_GAHOULS_GLORIOUS_GOTHIC">
+		<supports>Necromancer</supports>
+		<description>
+			<p>Raise a gothic manor of up to five floors and 50 connected 10-foot Cubes, in a fenced 200-foot-square courtyard. Harmless specters escort out anyone already there. You design it once; the miniature then records the plan. It holds food for its guests and a staff of 50 obedient Skeletons. Objects it creates vanish if taken off the grounds. (Class Update, p. 210)</p>
+		</description>
+		<setters>
+			<set name="level">8</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 hour</set>
+			<set name="range">1 mile</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a decorated gothic manor miniature worth 1,000+ GP</set>
+			<set name="duration">7 days</set>
+		</setters>
+	</element>
+
+	<append id="ID_WOTC_PHB24_SPELL_ALARM">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_BANE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_COMMAND">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_EXPEDITIOUS_RETREAT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FALSE_LIFE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FEATHER_FALL">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FOG_CLOUD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_GREASE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TASHAS_HIDEOUS_LAUGHTER">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_IDENTIFY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ILLUSORY_SCRIPT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_JUMP">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MAGE_ARMOR">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SILENT_IMAGE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SLEEP">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_THUNDERWAVE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ACID_SPLASH">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_BLADE_WARD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DANCING_LIGHTS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_LIGHT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MAGE_HAND">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MENDING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MESSAGE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_POISON_SPRAY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_PRESTIDIGITATION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_RAY_OF_FROST">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SHOCKING_GRASP">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TRUE_STRIKE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FEAR">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FLY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_LIGHTNING_BOLT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_NONDETECTION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_REVIVIFY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_SEANCE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SENDING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_STINKING_CLOUD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TONGUES">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MELFS_ACID_ARROW">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ARCANE_LOCK">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_BLINDNESS_DEAFNESS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DARKNESS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DARKVISION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ENHANCE_ABILITY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ENLARGE_REDUCE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_HOLD_PERSON">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_INVISIBILITY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_KNOCK">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MISTY_STEP">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_PROTECT_THRESHOLD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SHATTER">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SILENCE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_STONE_BONES">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_WEB">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_COUNTERSPELL">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CHAIN_LIGHTNING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CIRCLE_OF_DEATH">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CONTINGENCY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CREATE_UNDEAD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_EYEBITE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FLESH_TO_STONE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_FRENZY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_HARM">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MAGIC_JAR">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TRUE_SEEING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ETHEREALNESS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FINGER_OF_DEATH">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_PLANE_SHIFT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SEQUESTER">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TELEPORT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ANTIMAGIC_FIELD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CLONE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DOMINATE_MONSTER">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MAZE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MIND_BLANK">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_POWER_WORD_STUN">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_ROCKS_FALL">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ASTRAL_PROJECTION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_FORESIGHT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_POWER_WORD_KILL">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_STORM_OF_VENGEANCE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_WEIRD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ARCANE_EYE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_BANISHMENT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_BLIGHT">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DEATH_WARD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_PHANTASMAL_KILLER">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_LEOMUNDS_SECRET_CHEST">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_MHP_VSSPP2_SPELL_SOUL_EFFIGY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_ANTILIFE_SHELL">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CLOUDKILL">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_CONTAGION">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_DREAM">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_GEAS">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_MODIFY_MEMORY">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SCRYING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_SEEMING">
+		<supports>Necromancer</supports>
+	</append>
+
+	<append id="ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE">
+		<supports>Necromancer</supports>
+	</append>
+
+</elements>
