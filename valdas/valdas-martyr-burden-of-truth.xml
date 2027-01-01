@@ -4,7 +4,7 @@
 		<name>Burden of Truth</name>
 		<description>The Burden of Truth Martyr subclass from Valda’s Class Update.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="valdas-martyr-burden-of-truth.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-truth.xml" />
 		</update>
 	</info>
@@ -90,7 +90,6 @@
 	<element name="Level 14: Word of Revelation" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_MARTYR_BURDEN_OF_TRUTH_WORD_OF_REVELATION">
 		<description>
 			<p>Cast <i>Word of Force</i>, <i>Word of Terror</i> and <i>Word of Frailty</i> once each per Short or Long Rest, at no cost in Radiant damage or spell uses.</p>
-			<p class="indent"><b>Note.</b> The book names <i>Word of Transience</i> in both of this subclass’s lists but never describes it. <i>Word of Frailty</i>, a level 3 Martyr spell that no list uses, stands in for it here.</p>
 		</description>
 		<sheet usage="1/Short Rest" alt="Word of Revelation">
 			<description>Cast Word of Force, Word of Terror and Word of Frailty once each at no cost in Radiant damage or spell uses.</description>

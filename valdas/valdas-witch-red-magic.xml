@@ -4,7 +4,7 @@
 		<name>Red Magic</name>
 		<description>The Red Magic Witch subclass from Valda’s Class Update.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="valdas-witch-red-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-red-magic.xml" />
 		</update>
 	</info>
@@ -33,13 +33,12 @@
 	<element name="Level 3: Red Magic Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WITCH_RED_MAGIC_RED_MAGIC_SPELLS">
 		<description>
 			<p>You always have these spells prepared once you reach the listed level.</p>
-			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Acid Arrow, Burning Hands, Hex: Imperil, Magic Missile, Scorching Ray</i>; 5: <i>Fireball, Protection from Energy</i>; 7: <i>Ice Storm, Wall of Fire</i>; 9: <i>Cone of Cold, Telekinesis</i></p>
-			<p class="indent"><b>Note.</b> The Class Update’s Red Magic table is missing from the text these files were made from. This list comes from the older <i>Valda’s Spire of Secrets</i>, so check it against your copy of p. 178.</p>
+			<p class="indent"><b><i>Witch levels.</i></b> 3: <i>Burning Hands, Dragon’s Breath, Hex: Imperil, Magic Missile, Scorching Ray</i>; 5: <i>Fireball, Protection from Energy</i>; 7: <i>Ice Storm, Wall of Fire</i>; 9: <i>Cone of Cold, Telekinesis</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
-			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MELFS_ACID_ARROW" level="3" spellcasting="Witch" prepared="true" />
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" level="3" spellcasting="Witch" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" level="3" spellcasting="Witch" prepared="true" />
 			<grant type="Spell" id="ID_MHP_CLS_SPELL_HEX_IMPERIL" level="3" spellcasting="Witch" />
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_MISSILE" level="3" spellcasting="Witch" prepared="true" />
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" level="3" spellcasting="Witch" prepared="true" />

@@ -29,6 +29,7 @@ Restart Aurora after the download finishes. If you tested these files by hand, f
 | Alchemist | Amorist, Apothecary, Dynamo Engineer, Mad Bomber, Mutagenist, Ooze Rancher, Venomsmith, Xenoalchemist |
 | Captain | Daggermark, Dragon Banner, Eagle Banner, Holy Icon, Jolly Roger, Lion Banner, Tower Banner |
 | Craftsman | Arcane Maesters', Armigers', Bladeworkers', Calibarons', Forgeknights', Mechanauts', Thunderlords' and Trappers' Guilds |
+| Dancer | Acrobat, Courtesan, Fencer |
 | Gunslinger (needs the Gunslinger class from Partnered Content) | Gun Tank, Gun-Ko Master, Musketeer |
 | Investigator | Antiquarian, Archivist, Detective, Exterminator, Inquisitor, Medium, Occultist, Spy |
 | Martyr | Burdens of Atonement, Discord, the End, Mercy, Rebirth, Revolution, Truth and Tyranny |
@@ -37,6 +38,8 @@ Restart Aurora after the download finishes. If you tested these files by hand, f
 | Warden | Beastblood Guardian, Drake-Blooded, Godsworn, Grey Watchman, Nightgaunt, Stoneheart Defender, Storm Sentinel, Verdant Protector |
 | Warmage | Houses of Bishops, Cards, Darts, Dice, Kings, Knights, Pawns and Rooks |
 | Witch | Black, Blood, Green, Purple, Red, Steel, Tea, Technicolor and White Magic |
+| Cleric | Pestilence Domain |
+| Warlock | Vampiric Patron |
 
 It also has the spells and class options these need, plus the monstrous grafts.
 
@@ -67,11 +70,10 @@ The 2024 Dungeon Master's Guide and Monster Manual files add the Alchemist's pot
 
 ## Check with your GM
 
-The Class Update has a few gaps and misprints. These files handle them like this:
+The Class Update PDF has a few misprints. These files handle them like this:
 
-- **Occultist:** its Pact Magic table doesn't match its rules text, so slots and spells follow the older *Valda's Spire of Secrets* table.
-- **Burden of Truth:** the book lists *Word of Transience* but never describes it. *Word of Frailty* stands in.
-- **Red Magic:** the spell list comes from the older book. Check it against your copy.
+- **Occultist, Burden of Truth and Red Magic:** the spell tables follow the corrected pages on MageHandPress.com.
+- **Dancer:** its page doesn't say what you gain when multiclassing into it. These files ask for Dexterity 13 and Charisma 13 and give Light armor training.
 - **Templar Cohort:** rebuilt, because the book prints another Cohort's actions.
 
 ## Optional rules (Dark Matter index only)
@@ -85,6 +87,6 @@ The GM awards these. Add a **Ship Feat** or **Faction Feat** item (category: Add
 
 ## Credits
 
-*Dark Matter*, *Valda's Spire of Secrets*, *Valda's Class Update* and the Vagabond class are by [Mage Hand Press](https://magehandpress.com). Support them at [their store](https://magehandpress.com/store/). The Vagabond class, its three subclasses here and the cross-compatible rules are free to read [on their site](https://magehandpress.com/2025/08/vagabond-base-class-5e2024/).
+*Dark Matter*, *Valda's Spire of Secrets*, *Valda's Class Update* and the Vagabond class are by [Mage Hand Press](https://magehandpress.com). Support them at [their store](https://magehandpress.com/store/). The Dancer and Vagabond classes, their subclasses here, the Pestilence Domain, the Vampiric Patron and the cross-compatible rules are free to read [on their site](https://magehandpress.com/categories/).
 
 This is a free, non-commercial fan project. Neither it nor its author is endorsed by or affiliated with Mage Hand Press, Wizards of the Coast or Aurora.

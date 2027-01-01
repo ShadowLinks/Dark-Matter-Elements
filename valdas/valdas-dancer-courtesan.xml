@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Courtesan</name>
+		<description>The Courtesan Dancer subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-dancer-courtesan.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-dancer-courtesan.xml" />
+		</update>
+	</info>
+
+	<element name="Courtesan" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_DANCER_COURTESAN">
+		<supports>MHP Dancer Subclass</supports>
+		<description>
+			<p>Every eye in the room is on you, and you know what each of them wants. (MageHandPress.com)</p>
+			<p class="flavor">Enthrall others with your grace</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_ENTHRALLING_MOVEMENT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_HONEYED_WORDS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_SOCIABLE_START" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_BEGUILING_CHARM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_HEARTBREAKER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_ENTHRALLING_MOVEMENT" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_HONEYED_WORDS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_SOCIABLE_START" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_BEGUILING_CHARM" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_HEARTBREAKER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Enthralling Movement [Dance Style]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_ENTHRALLING_MOVEMENT">
+		<description>
+			<p>When you choose this style, and at the start of each of your turns while it is active, choose a creature within 30 feet that can see you. It makes a Wisdom save (DC 8 + Charisma modifier + Proficiency Bonus) or is Charmed until your next turn starts.</p>
+		</description>
+		<sheet alt="Enthralling Movement">
+			<description>When you choose this style, and at the start of each of your turns while it is active, choose a creature within 30 feet that can see you. It makes a Wisdom save (DC {{enthralling movement:dc}}) or is Charmed until your next turn starts.</description>
+		</sheet>
+		<rules>
+			<stat name="enthralling movement:dc" value="8" bonus="base" />
+			<stat name="enthralling movement:dc" value="charisma:modifier" bonus="ability" />
+			<stat name="enthralling movement:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Honeyed Words" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_HONEYED_WORDS">
+		<description>
+			<p>You gain proficiency in Deception and Persuasion, and know two languages of your choice.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<select type="Language" name="Language (Honeyed Words)" supports="Standard||Exotic" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Sociable Start" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_SOCIABLE_START">
+		<description>
+			<p>In the first round of combat, you can take the Influence action as a Bonus Action, with Advantage on its ability checks.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Sociable Start">
+			<description>In the first round of combat, you can take the Influence action as a Bonus Action, with Advantage on its ability checks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Beguiling Charm" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_BEGUILING_CHARM">
+		<description>
+			<p>When you charm a creature, choose an effect that lasts as long as the charm.</p>
+			<p class="indent"><b><i>Bad Influence.</i></b> It subtracts a Dance Die from its Intelligence, Wisdom and Charisma saves.</p>
+			<p class="indent"><b><i>Friend of My Friends.</i></b> It subtracts a Dance Die from its attack rolls.</p>
+		</description>
+		<sheet alt="Beguiling Charm">
+			<description>When you charm a creature, choose an effect that lasts as long as the charm. Bad Influence. It subtracts a 1d{{dance:die}} from its Intelligence, Wisdom and Charisma saves. Friend of My Friends. It subtracts a 1d{{dance:die}} from its attack rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Heartbreaker" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_COURTESAN_HEARTBREAKER">
+		<description>
+			<p>Whether a creature saves against your Enthralling Movement or not, you can deal it two rolls of your Dance Die in Psychic damage.</p>
+		</description>
+		<sheet alt="Heartbreaker">
+			<description>Whether a creature saves against your Enthralling Movement or not, you can deal it 2d{{dance:die}} Psychic damage.</description>
+		</sheet>
+	</element>
+
+</elements>

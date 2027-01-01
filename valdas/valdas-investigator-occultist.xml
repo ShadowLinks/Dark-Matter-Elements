@@ -4,7 +4,7 @@
 		<name>Occultist</name>
 		<description>The Occultist Investigator subclass from Valda’s Class Update.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="valdas-investigator-occultist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-occultist.xml" />
 		</update>
 	</info>
@@ -45,8 +45,8 @@
 	<element name="Level 3: Pact Magic" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_INVESTIGATOR_OCCULTIST_PACT_MAGIC">
 		<description>
 			<p>You cast Warlock spells with Intelligence. An Arcane Focus works as your focus. You know two Warlock cantrips (<i>Eldritch Blast</i> and <i>Minor Illusion</i> are recommended) and a third at Investigator level 10, and can swap one each time you gain an Investigator level.</p>
-			<p class="indent">You have two Pact Magic slots, regained on a Short or Long Rest. They are level 1, rising to 2 at Investigator level 7, 3 at 13 and 4 at 19. You start with two level 1 Warlock spells (<i>Charm Person</i> and <i>Hex</i> are recommended), learn more at levels 5, 7, 9, 11, 13, 15, 17, 19 and 20, and can swap one each time you gain an Investigator level.</p>
-			<p class="indent"><b>About this table.</b> The Class Update’s Occultist table doesn’t match its own rules text, so slots and spells here follow the older table in <i>Valda’s Spire of Secrets</i>, which does. Check with your GM.</p>
+			<p class="indent">You have one Pact Magic slot, and two from Investigator level 5, regained on a Short or Long Rest. They are level 1, rising to 2 at Investigator level 7, 3 at 13 and 4 at 19. You start with three level 1 Warlock spells, gain more as you level, and can swap one each time you gain an Investigator level.</p>
+			<p class="indent"><b>About this table.</b> The table in the Class Update PDF has misplaced columns. Slots and spells here follow the corrected one on MageHandPress.com.</p>
 		</description>
 		<sheet alt="Pact Magic">
 			<description>Cast Warlock spells with INT. Regain your Pact Magic slots on a Short or Long Rest.</description>
@@ -57,7 +57,8 @@
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE" />
 			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_SOLO" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
-			<stat name="occultist:spellcasting:slots:1" value="2" level="3" />
+			<stat name="occultist:spellcasting:slots:1" value="1" level="3" />
+			<stat name="occultist:spellcasting:slots:1" value="1" level="5" />
 			<stat name="occultist:spellcasting:slots:1" value="-2" level="7" />
 			<stat name="occultist:spellcasting:slots:2" value="2" level="7" />
 			<stat name="occultist:spellcasting:slots:2" value="-2" level="13" />
@@ -66,14 +67,15 @@
 			<stat name="occultist:spellcasting:slots:4" value="2" level="19" />
 			<select type="Spell" name="Cantrip (Occultist 3)" supports="Warlock,0" level="3" number="2" spellcasting="Occultist" />
 			<select type="Spell" name="Cantrip (Occultist 10)" supports="Warlock,0" level="10" spellcasting="Occultist" />
-			<select type="Spell" name="Spell (Occultist 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="2" spellcasting="Occultist" />
-			<select type="Spell" name="Spell (Occultist 5)" supports="$(spellcasting:list), $(spellcasting:slots)" level="5" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 4)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Occultist" />
 			<select type="Spell" name="Spell (Occultist 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Occultist" />
-			<select type="Spell" name="Spell (Occultist 9)" supports="$(spellcasting:list), $(spellcasting:slots)" level="9" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 8)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 10)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Occultist" />
 			<select type="Spell" name="Spell (Occultist 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Occultist" />
 			<select type="Spell" name="Spell (Occultist 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Occultist" />
-			<select type="Spell" name="Spell (Occultist 15)" supports="$(spellcasting:list), $(spellcasting:slots)" level="15" spellcasting="Occultist" />
-			<select type="Spell" name="Spell (Occultist 17)" supports="$(spellcasting:list), $(spellcasting:slots)" level="17" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 14)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Occultist" />
+			<select type="Spell" name="Spell (Occultist 16)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Occultist" />
 			<select type="Spell" name="Spell (Occultist 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Occultist" />
 			<select type="Spell" name="Spell (Occultist 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Occultist" />
 		</rules>

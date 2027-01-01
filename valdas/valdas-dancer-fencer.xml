@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fencer</name>
+		<description>The Fencer Dancer subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-dancer-fencer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-dancer-fencer.xml" />
+		</update>
+	</info>
+
+	<element name="Fencer" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_DANCER_FENCER">
+		<supports>MHP Dancer Subclass</supports>
+		<description>
+			<p>You learned the waltz and the longsword from the same teacher. (MageHandPress.com)</p>
+			<p class="flavor">Parry and thrust with lethal poise</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_DUELING_STANCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_PANACHE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_FENCING_MANEUVERS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_PARRY_AND_RIPOSTE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_SUPERIOR_FLOURISH" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_DUELING_STANCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_PANACHE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_FENCING_MANEUVERS" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_PARRY_AND_RIPOSTE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_SUPERIOR_FLOURISH" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Dueling Stance [Dance Style]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_DUELING_STANCE">
+		<description>
+			<p>While this style is active and you hold one Melee weapon in one hand and no others, add a Dance Die to its damage rolls.</p>
+		</description>
+		<sheet alt="Dueling Stance">
+			<description>While this style is active and you hold one Melee weapon in one hand and no others, add a 1d{{dance:die}} to its damage rolls.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Panache" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_PANACHE">
+		<description>
+			<p>You gain proficiency in Persuasion, and add your Dexterity modifier (minimum +1) to Persuasion checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<stat name="panache:bonus" value="1" bonus="base" />
+			<stat name="panache:bonus" value="dexterity:modifier" bonus="base" />
+			<stat name="persuasion:misc" value="panache:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Fencing Maneuvers" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_FENCING_MANEUVERS">
+		<description>
+			<p>While you dance, you can use these as a Bonus Action.</p>
+			<p class="indent"><b><i>Disarm.</i></b> A creature you can see within 5 feet makes a Strength save (DC 8 + Dexterity modifier + Proficiency Bonus) or drops a held item of your choice up to 10 feet away.</p>
+			<p class="indent"><b><i>En Garde.</i></b> Goad an enemy that can see or hear you. Until your next turn starts, it has Disadvantage on attacks against others while within 5 feet of you.</p>
+			<p class="indent"><b><i>Lunge.</i></b> Until your next turn starts, you have 5 feet more reach with weapons that are neither Two-Handed nor Versatile.</p>
+			<p class="indent">En Garde and Lunge end early if your Dance does.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Fencing Maneuvers">
+			<description>While you dance, you can use these as a Bonus Action. Disarm. A creature you can see within 5 feet makes a Strength save (DC {{fencing:dc}}) or drops a held item of your choice up to 10 feet away. En Garde. Goad an enemy that can see or hear you. Until your next turn starts, it has Disadvantage on attacks against others while within 5 feet of you. Lunge. Until your next turn starts, you have 5 feet more reach with weapons that are neither Two-Handed nor Versatile. En Garde and Lunge end early if your Dance does.</description>
+		</sheet>
+		<rules>
+			<stat name="fencing:dc" value="8" bonus="base" />
+			<stat name="fencing:dc" value="dexterity:modifier" bonus="ability" />
+			<stat name="fencing:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Parry and Riposte" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_PARRY_AND_RIPOSTE">
+		<description>
+			<p>When you use Graceful Dodge, add a second Dance Die to your AC against that attack.</p>
+			<p class="indent">From Dancer level 11, if the attack then misses, the same Reaction also lets you use Graceful Retaliation. Uses equal your Dexterity modifier (minimum 1); regain one on a Short Rest and all on a Long Rest.</p>
+		</description>
+		<sheet action="Reaction" usage="{{parry and riposte:usage}}/Long Rest" alt="Parry and Riposte">
+			<description>When you use Graceful Dodge, add a second 1d{{dance:die}} to your AC against that attack. From Dancer level 11, if the attack then misses, the same Reaction also lets you use Graceful Retaliation. Uses equal your Dexterity modifier (minimum 1); regain one on a Short Rest and all on a Long Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="parry and riposte:usage" value="1" bonus="base" />
+			<stat name="parry and riposte:usage" value="dexterity:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Superior Flourish" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_DANCER_FENCER_SUPERIOR_FLOURISH">
+		<description>
+			<p>When you score a Critical Hit or drop an enemy to 0 HP on your turn, regain up to 15 feet of spent movement and make another attack. You can gain up to three attacks a turn this way.</p>
+		</description>
+		<sheet usage="3/Turn" alt="Superior Flourish">
+			<description>When you score a Critical Hit or drop an enemy to 0 HP on your turn, regain up to 15 feet of spent movement and make another attack. You can gain up to three attacks a turn this way.</description>
+		</sheet>
+	</element>
+
+</elements>

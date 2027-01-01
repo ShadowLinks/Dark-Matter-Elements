@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dancer</name>
+		<description>The Dancer class by Mage Hand Press.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-class-dancer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-dancer.xml" />
+		</update>
+	</info>
+
+	<element name="Dancer" type="Class" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_DANCER">
+		<description>
+			<p>Graceful fighters whose every step is a weapon. (MageHandPress.com)</p>
+			<div class="sidebar">
+				<h5>CORE DANCER TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Dexterity and Charisma</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D8 per Dancer level</td></tr>
+					<tr><td><b>Saving Throws</b></td><td class="left">Dexterity and Charisma</td></tr>
+					<tr><td><b>Skills</b></td><td class="left">Choose 2 from the Dancer list</td></tr>
+					<tr><td><b>Weapons</b></td><td class="left">Simple weapons, and Martial weapons with Finesse or Light</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left">Choose A or B: (A) Studded Leather Armor, 3 Daggers, 4 Darts, Whip, Explorer’s Pack and 12 GP; or (B) 75 GP</td></tr>
+				</table>
+			</div>
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_FINESSE_FIGHTING" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_UNARMORED_DEFENSE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_WEAPON_MASTERY" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCE_STYLES" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_NIMBLE_START" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_FAST_MOVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCER_SUBCLASS" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_MULTI_TARGET_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_EXTRA_ATTACK" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_EVASION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_HEROIC_DANCE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_GRACEFUL_RETALIATION" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_FREESTYLE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_FIERCE_START" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_INVIGORATING_DANCE" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_EPIC_BOON" />
+			<div element="ID_MHP_CLS_CLASS_FEATURE_DANCER_GRAND_FINALE" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Graceful Performer with Deadly Momentum</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_HAND" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SCIMITAR" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WHIP" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_DEXTERITY" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CHARISMA" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<select type="Proficiency" name="Skill Proficiency (Dancer)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND|ID_PROFICIENCY_SKILL_STEALTH" number="2" requirements="!ID_MHP_CLS_MULTICLASS_DANCER" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FINESSE_FIGHTING" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_UNARMORED_DEFENSE" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_WEAPON_MASTERY" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCE" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCE_STYLES" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_NIMBLE_START" level="2" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FAST_MOVEMENT" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCER_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_MULTI_TARGET_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_EVASION" level="7" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_HEROIC_DANCE" level="9" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_GRACEFUL_RETALIATION" level="11" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FREESTYLE" level="13" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FIERCE_START" level="15" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_INVIGORATING_DANCE" level="18" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_GRAND_FINALE" level="20" />
+		</rules>
+		<multiclass id="ID_MHP_CLS_MULTICLASS_DANCER">
+			<prerequisite>Dexterity 13 and Charisma 13</prerequisite>
+			<requirements>([dex:13],[cha:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Light armor</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Finesse Fighting" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FINESSE_FIGHTING">
+		<description>
+			<p><b><i>Deadly D4s.</i></b> Damage rolls of 1d4 or 1d6 with a weapon, and those of your Unarmed Strikes, can be 2d4 for you instead.</p>
+			<p class="indent"><b><i>Dexterous Unarmed Strikes.</i></b> Unarmed Strikes can use your Dexterity modifier for attack and damage.</p>
+			<p class="indent"><b><i>Extra Finesse Weapons.</i></b> Weapons that deal 1d4 or 1d6 damage have the Finesse property for you.</p>
+			<p class="indent"><b><i>D4 Firearms.</i></b> In settings with Firearms, weapon damage rolls of 2d4 can be 3d4.</p>
+		</description>
+		<sheet alt="Finesse Fighting">
+			<description>Deadly D4s. Damage rolls of 1d4 or 1d6 with a weapon, and those of your Unarmed Strikes, can be 2d4 for you instead. Dexterous Unarmed Strikes. Unarmed Strikes can use your Dexterity modifier for attack and damage. Extra Finesse Weapons. Weapons that deal 1d4 or 1d6 damage have the Finesse property for you. D4 Firearms. In settings with Firearms, weapon damage rolls of 2d4 can be 3d4.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 1: Unarmored Defense" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_UNARMORED_DEFENSE">
+		<description>
+			<p>Without armor or a Shield, your base AC is 10 + Dexterity modifier + Charisma modifier.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="ac:unarmored defense dancer" value="10" bonus="base" />
+			<stat name="ac:unarmored defense dancer" value="dexterity:modifier" bonus="primary ability" />
+			<stat name="ac:unarmored defense dancer" value="charisma:modifier" bonus="secondary ability" />
+			<stat name="ac:calculation" value="ac:unarmored defense dancer" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Unarmored Defense (Dancer)" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_WEAPON_MASTERY">
+		<description>
+			<p>You can use the mastery properties of two kinds of weapons, and change your choices after a Long Rest.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>You can change your weapon masteries after a Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Dancer 1)" supports="Weapon Mastery" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Dance" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCE">
+		<description>
+			<p>Start dancing for 1 minute. You can’t be in Heavy armor or wielding a Shield. It ends early if you are Incapacitated, your Speed is 0 or you choose to stop.</p>
+			<p class="indent">You have two uses, three from Dancer level 5, four from 9, five from 13 and six from 17. You regain one on a Short Rest and all on a Long Rest. Your Dance Die is a d4, then a d6 at Dancer level 7, a d8 at 13 and a d10 at 19.</p>
+			<p class="indent"><b><i>Graceful Dodge.</i></b> When a creature you can see hits you while you dance, add a Dance Die to your AC against that attack, no action required. If you also use a Reaction that raises your AC, only the higher bonus counts.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{dance:count}}/Long Rest" alt="Dance">
+			<description>Dance for 1 minute (no Heavy armor or Shield; ends if Incapacitated, Speed 0 or you stop). Graceful Dodge: when a creature you can see hits you, add 1d{{dance:die}} to your AC against that attack. Regain one use on a Short Rest.</description>
+		</sheet>
+		<rules>
+			<stat name="dance:count" value="2" level="2" bonus="base" />
+			<stat name="dance:count" value="3" level="5" bonus="base" />
+			<stat name="dance:count" value="4" level="9" bonus="base" />
+			<stat name="dance:count" value="5" level="13" bonus="base" />
+			<stat name="dance:count" value="6" level="17" bonus="base" />
+			<stat name="dance:die" value="4" level="2" bonus="base" />
+			<stat name="dance:die" value="6" level="7" bonus="base" />
+			<stat name="dance:die" value="8" level="13" bonus="base" />
+			<stat name="dance:die" value="10" level="19" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Dance Styles" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCE_STYLES">
+		<description>
+			<p>When your Dance begins, choose a style. You can switch with a Bonus Action.</p>
+			<p class="indent"><b><i>Agile Movement.</i></b> Your movement provokes no Opportunity Attacks.</p>
+			<p class="indent"><b><i>Elegant Form.</i></b> When you fail a save, or a Dexterity or Charisma check, add a Dance Die to it.</p>
+			<p class="indent"><b><i>Retaliatory Swipe.</i></b> When a creature within 5 feet hits you with a melee attack, it takes two rolls of your Dance Die in damage of a type dealt by your held weapon or Unarmed Strike.</p>
+			<p class="indent"><b><i>Spinning Shot.</i></b> Add a Dance Die to ranged attack rolls with Thrown weapons.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Dance Styles">
+			<description>When your Dance begins, choose a style. You can switch with a Bonus Action. Agile Movement. Your movement provokes no Opportunity Attacks. Elegant Form. When you fail a save, or a Dexterity or Charisma check, add a 1d{{dance:die}} to it. Retaliatory Swipe. When a creature within 5 feet hits you with a melee attack, it takes 2d{{dance:die}} damage of a type dealt by your held weapon or Unarmed Strike. Spinning Shot. Add a 1d{{dance:die}} to ranged attack rolls with Thrown weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Nimble Start" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_NIMBLE_START">
+		<description>
+			<p>In the first round of combat, attacks against you have Disadvantage.</p>
+		</description>
+		<sheet alt="Nimble Start">
+			<description>In the first round of combat, attacks against you have Disadvantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Fast Movement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FAST_MOVEMENT">
+		<description>
+			<p>Your Speed is 10 feet faster while you aren’t wearing Heavy armor.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="innate speed:misc" value="10" equipped="![armor:heavy]" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Dancer Subclass" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_DANCER_SUBCLASS">
+		<description>
+			<p>You choose a Dancer subclass, which grants features at later Dancer levels.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Dancer Subclass" supports="MHP Dancer Subclass" level="3" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for, and again at Dancer levels 8, 12 and 16.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Dancer 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Dancer 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Dancer 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Dancer 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Multi-Target Extra Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_MULTI_TARGET_EXTRA_ATTACK">
+		<description>
+			<p>When every attack of your Attack action has a different target, you can attack three times. This becomes four times at Dancer level 11 and five at 17.</p>
+		</description>
+		<sheet alt="Multi-Target Extra Attack">
+			<description level="5">Attack three times with the Attack action if every attack has a different target.</description>
+			<description level="11">Attack four times with the Attack action if every attack has a different target.</description>
+			<description level="17">Attack five times with the Attack action if every attack has a different target.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_EXTRA_ATTACK">
+		<description>
+			<p>You attack twice when you take the Attack action on your turn.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Evasion" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_EVASION">
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated.</p>
+		</description>
+		<sheet alt="Evasion">
+			<description>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Heroic Dance" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_HEROIC_DANCE">
+		<description>
+			<p>If you don’t have Heroic Inspiration, you can gain it when you begin your Dance.</p>
+		</description>
+		<sheet alt="Heroic Dance">
+			<description>If you don’t have Heroic Inspiration, you can gain it when you begin your Dance.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Graceful Retaliation" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_GRACEFUL_RETALIATION">
+		<description>
+			<p>After a creature you can see within 30 feet attacks you, hit or miss, make one attack against it with a Finesse or Light weapon or an Unarmed Strike.</p>
+		</description>
+		<sheet action="Reaction" alt="Graceful Retaliation">
+			<description>After a creature you can see within 30 feet attacks you, hit or miss, make one attack against it with a Finesse or Light weapon or an Unarmed Strike.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Freestyle" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FREESTYLE">
+		<description>
+			<p>Choose two Dance Styles when your Dance begins. A Bonus Action swaps one of them.</p>
+		</description>
+		<sheet alt="Freestyle">
+			<description>Choose two Dance Styles when your Dance begins. A Bonus Action swaps one of them.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Fierce Start" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_FIERCE_START">
+		<description>
+			<p>In the first round of combat, your weapons and Unarmed Strikes deal extra damage equal to your Charisma modifier.</p>
+		</description>
+		<sheet alt="Fierce Start">
+			<description>In the first round of combat, your weapons and Unarmed Strikes deal extra damage equal to {{charisma:modifier}}.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Invigorating Dance" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_INVIGORATING_DANCE">
+		<description>
+			<p>When you begin your Dance, gain Temporary HP equal to your Dancer level + Charisma modifier.</p>
+		</description>
+		<sheet alt="Invigorating Dance">
+			<description>When you begin your Dance, gain Temporary HP equal to your Dancer level + Charisma modifier ({{invigorating dance:thp}}).</description>
+		</sheet>
+		<rules>
+			<stat name="invigorating dance:thp" value="level:dancer" />
+			<stat name="invigorating dance:thp" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Dancer 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Grand Finale" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_CLASS_FEATURE_DANCER_GRAND_FINALE">
+		<description>
+			<p>When you take the Attack action while dancing, make it a finale. Until the turn ends, your hits are Critical Hits, and you can make two more attacks as a Bonus Action. Your Dance then ends. You can’t do this in the first round of combat. Once per Long Rest, or spend two uses of Dance to do it again.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Grand Finale">
+			<description>When you take the Attack action while dancing, make it a finale. Until the turn ends, your hits are Critical Hits, and you can make two more attacks as a Bonus Action. Your Dance then ends. You can’t do this in the first round of combat. Once per Long Rest, or spend two uses of Dance to do it again.</description>
+		</sheet>
+	</element>
+
+</elements>

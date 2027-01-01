@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Pestilence Domain</name>
+		<description>The Pestilence Domain Cleric subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-cleric-pestilence-domain.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-cleric-pestilence-domain.xml" />
+		</update>
+	</info>
+
+	<element name="Pestilence Domain" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CLERIC_PESTILENCE_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p>You are never sick. Everyone you meet is. (MageHandPress.com)</p>
+			<p class="flavor">Spread infections and disease</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_CARRIER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PESTILENCE_DOMAIN_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_INFECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_FESTER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_EPIDEMIC_INFECTION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_CARRIER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PESTILENCE_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_INFECTION" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_FESTER" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_EPIDEMIC_INFECTION" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Carrier" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_CARRIER">
+		<description>
+			<p><b><i>Ignore Poison Immunity.</i></b> Your Cleric spells and features ignore Immunity to the Poisoned condition, and treat Immunity to Poison damage as Resistance.</p>
+			<p class="indent"><b><i>Inoculate.</i></b> As a Magic action, touch a creature to end its Poisoned condition and magical contagions. It has Resistance to Poison damage for 1 minute.</p>
+		</description>
+		<sheet action="Magic Action" alt="Carrier">
+			<description>Ignore Poison Immunity. Your Cleric spells and features ignore Immunity to the Poisoned condition, and treat Immunity to Poison damage as Resistance. Inoculate. As a Magic action, touch a creature to end its Poisoned condition and magical contagions. It has Resistance to Poison damage for 1 minute.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Pestilence Domain Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_PESTILENCE_DOMAIN_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Cleric levels.</i></b> 3: <i>Blindness/Deafness, Detect Poison and Disease, Poison Spray, Ray of Enfeeblement, Ray of Sickness</i>; 5: <i>Bestow Curse, Remove Curse</i>; 7: <i>Blight, Confusion</i>; 9: <i>Contagion, Insect Plague</i></p>
+			<p class="indent">You also show a harmless symptom. Choose one or roll a d8: (1) a loud, constant cough; (2) a withered, blackened limb that still works; (3) blood-red eyes; (4) fits of shivering; (5) lumpy growths and a hunched back; (6) boils and sores; (7) a skeletal frame; (8) a fever that leaves you soaked in sweat.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINDNESS_DEAFNESS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POISON_SPRAY" level="3" spellcasting="Cleric" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INSECT_PLAGUE" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Infection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_INFECTION">
+		<description>
+			<p>Present your Holy Symbol and spend a use of Channel Divinity. A creature you can see within 30 feet makes a Constitution save (your spell save DC) or is Poisoned for 1 minute, saving again at the end of each of its turns. While Poisoned, it also has one contagion of your choice.</p>
+			<p class="indent"><b><i>Bloodmore.</i></b> Bludgeoning, Piercing and Slashing damage it takes comes with an extra 1d6 Necrotic damage.</p>
+			<p class="indent"><b><i>Joint Lock.</i></b> Its Speed drops by 15 feet, to a minimum of 5 feet.</p>
+			<p class="indent"><b><i>Ruby Eye.</i></b> It is Blinded to anything more than 5 feet away.</p>
+		</description>
+		<sheet action="Magic Action" usage="Channel Divinity" alt="Infection">
+			<description>Present your Holy Symbol and spend a use of Channel Divinity. A creature you can see within 30 feet makes a Constitution save (DC {{cleric:spellcasting:dc}}) or is Poisoned for 1 minute, saving again at the end of each of its turns. While Poisoned, it also has one contagion of your choice. Bloodmore. Bludgeoning, Piercing and Slashing damage it takes comes with an extra 1d6 Necrotic damage. Joint Lock. Its Speed drops by 15 feet, to a minimum of 5 feet. Ruby Eye. It is Blinded to anything more than 5 feet away.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Fester" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_FESTER">
+		<description>
+			<p>When your Cleric spell or feature forces Constitution saves, you can give one creature Disadvantage on its save.</p>
+		</description>
+		<sheet alt="Fester">
+			<description>When your Cleric spell or feature forces Constitution saves, you can give one creature Disadvantage on its save.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Epidemic Infection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CLERIC_PESTILENCE_DOMAIN_EPIDEMIC_INFECTION">
+		<description>
+			<p><b><i>Cursed Infection.</i></b> Choose an ability for each creature you infect. It has Disadvantage on checks and saves with that ability while infected.</p>
+			<p class="indent"><b><i>Viral Infection.</i></b> Anyone infected spreads the disease in a 5-foot Emanation. When it reaches a creature you can see, or one enters it or ends its turn there, you can make that creature save against your Infection too. On a failure, it catches the same contagion and becomes a carrier.</p>
+		</description>
+		<sheet alt="Epidemic Infection">
+			<description>Cursed Infection. Choose an ability for each creature you infect. It has Disadvantage on checks and saves with that ability while infected. Viral Infection. Anyone infected spreads the disease in a 5-foot Emanation. When it reaches a creature you can see, or one enters it or ends its turn there, you can make that creature save against your Infection too. On a failure, it catches the same contagion and becomes a carrier.</description>
+		</sheet>
+	</element>
+
+</elements>

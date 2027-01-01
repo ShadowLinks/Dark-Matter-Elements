@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vampiric Patron</name>
+		<description>The Vampiric Patron Warlock subclass from MageHandPress.com.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-warlock-vampiric-patron.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warlock-vampiric-patron.xml" />
+		</update>
+	</info>
+
+	<element name="Vampiric Patron" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_WARLOCK_VAMPIRIC_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p>Your patron hasn’t seen the sun in centuries and doesn’t miss it. (MageHandPress.com)</p>
+			<p class="flavor">Drain blood and become one with the night</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRIC_SPELLS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRE_BITE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_NOSFERATUS_TRANCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_TRANSFORMATION_OF_THE_NIGHT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRIC_THRALLS" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRIC_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRE_BITE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_NOSFERATUS_TRANCE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_TRANSFORMATION_OF_THE_NIGHT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRIC_THRALLS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vampiric Spells" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRIC_SPELLS">
+		<description>
+			<p>You always have these spells prepared once you reach the listed level.</p>
+			<p class="indent"><b><i>Warlock levels.</i></b> 3: <i>Chill Touch, Command, Darkness, Inflict Wounds, Spider Climb</i>; 5: <i>Gaseous Form, Vampiric Touch</i>; 7: <i>Death Ward, Dominate Beast</i>; 9: <i>Contagion, Dominate Person</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB" level="3" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" level="5" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" level="7" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTAGION" level="9" spellcasting="Warlock" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="9" spellcasting="Warlock" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vampire Bite" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRE_BITE">
+		<description>
+			<p>Bite as an Unarmed Strike that can use Charisma. A hit deals 2d4 + your Charisma modifier Necrotic damage instead of its usual damage, and you regain that many HP. A miss doesn’t spend a use.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{vampire bite:usage}}/Long Rest" alt="Vampire Bite">
+			<description>Bite as an Unarmed Strike that can use Charisma (+{{vampire bite:attack}}). A hit deals 2d4 + {{charisma:modifier}} Necrotic damage instead of its usual damage, and you regain that many HP. A miss doesn’t spend a use.</description>
+		</sheet>
+		<rules>
+			<stat name="vampire bite:attack" value="charisma:modifier" bonus="ability" />
+			<stat name="vampire bite:attack" value="proficiency" bonus="proficiency" />
+			<stat name="vampire bite:usage" value="1" bonus="base" />
+			<stat name="vampire bite:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Nosferatu’s Trance" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_NOSFERATUS_TRANCE">
+		<description>
+			<p>A creature damaged by your Vampire Bite has Disadvantage on attacks against you until your next turn starts.</p>
+		</description>
+		<sheet alt="Nosferatu’s Trance">
+			<description>A creature damaged by your Vampire Bite has Disadvantage on attacks against you until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Transformation of the Night" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_TRANSFORMATION_OF_THE_NIGHT">
+		<description>
+			<p>Become a monstrous bat hybrid for 10 minutes. It ends early if you dismiss it, are Incapacitated or use this again. Once per Long Rest, or spend a Pact Magic slot to use it again.</p>
+			<p class="indent">You keep your mind, voice and gear. You gain Temporary HP equal to your Warlock level + Charisma modifier, become Large if smaller, and have a Fly Speed equal to your Speed. Strength-based D20 Tests can use Charisma, and Vampire Bite costs no uses.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Transformation of the Night">
+			<description>Become a monstrous bat hybrid for 10 minutes. It ends early if you dismiss it, are Incapacitated or use this again. Once per Long Rest, or spend a Pact Magic slot to use it again. You keep your mind, voice and gear. You gain Temporary HP equal to your Warlock level + Charisma modifier ({{night form:thp}}), become Large if smaller, and have a Fly Speed equal to your Speed. Strength-based D20 Tests can use Charisma, and Vampire Bite costs no uses.</description>
+		</sheet>
+		<rules>
+			<stat name="night form:thp" value="level:warlock" />
+			<stat name="night form:thp" value="charisma:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Vampiric Thralls" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_WARLOCK_VAMPIRIC_PATRON_VAMPIRIC_THRALLS">
+		<description>
+			<p>When Necrotic damage from a Warlock spell or feature drops a Humanoid to 0 HP, you can raise it as a Ghoul under your control, as with <i>Create Undead</i>. It lasts 24 hours. You can have as many as your Charisma modifier, and a new one replaces an old one. Each has extra HP equal to twice your Warlock level, attacks with your spell attack modifier and adds your Charisma modifier to damage.</p>
+		</description>
+		<sheet alt="Vampiric Thralls">
+			<description>When Necrotic damage from a Warlock spell or feature drops a Humanoid to 0 HP, you can raise it as a Ghoul under your control, as with Create Undead. It lasts 24 hours. You can have {{charisma:modifier}}, and a new one replaces an old one. Each has extra HP equal to twice your Warlock level ({{vampiric thralls:hp}}), attacks with your spell attack modifier and adds your Charisma modifier to damage.</description>
+		</sheet>
+		<rules>
+			<stat name="vampiric thralls:hp" value="level:warlock" />
+			<stat name="vampiric thralls:hp" value="level:warlock" />
+		</rules>
+	</element>
+
+</elements>
