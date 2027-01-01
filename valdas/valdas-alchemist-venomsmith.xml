@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Venomsmith</name>
+		<description>The Venomsmith Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-venomsmith.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-venomsmith.xml" />
+		</update>
+	</info>
+
+	<element name="Venomsmith" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_VENOMSMITH">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>Your finest work is never noticed until it is too late. (Class Update, p. 29)</p>
+			<p class="flavor">Cripple your foes with deadly poisons</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_POISONER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_LAUGHING_GAS_BOMBS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_ALCHEMICAL_ASSASSIN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_MITHRIDATISM" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_TOXIC_RECOMPENSE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_POISONER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_LAUGHING_GAS_BOMBS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_ALCHEMICAL_ASSASSIN" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_MITHRIDATISM" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_TOXIC_RECOMPENSE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Poisoner" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_POISONER">
+		<description>
+			<p>You gain the Alchemy of Poison discovery as an extra, can’t swap it out, and can brew poisons before Alchemist level 5.</p>
+		</description>
+		<sheet alt="Poisoner">
+			<description>You gain the Alchemy of Poison discovery as an extra, can’t swap it out, and can brew poisons before Alchemist level 5.</description>
+		</sheet>
+		<rules>
+			<grant type="Class Feature" id="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_DISCOVERY_ALCHEMY_OF_POISON" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Laughing Gas Bombs" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_LAUGHING_GAS_BOMBS">
+		<description>
+			<p>You gain the Laughing Gas Bomb formula as an extra, or another formula if you already have it. Your Laughing Gas Bombs use d10s for damage.</p>
+			<p class="indent">A creature that rolls a 1 on its save against the bomb’s Explode property falls Prone, and its Speed is 0 until your next turn starts.</p>
+		</description>
+		<sheet alt="Laughing Gas Bombs">
+			<description>You gain the Laughing Gas Bomb formula as an extra, or another formula if you already have it. Your Laughing Gas Bombs use d10s for damage. A creature that rolls a 1 on its save against the bomb’s Explode property falls Prone, and its Speed is 0 until your next turn starts.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Bomb Formula (Venomsmith)" supports="MHP Bomb Formula" default="ID_MHP_CLS_CLASS_FEATURE_ALCHEMIST_FORMULA_LAUGHING_GAS_BOMB" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Alchemical Assassin" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_ALCHEMICAL_ASSASSIN">
+		<description>
+			<p>Your needle ring deals 1 Piercing damage to a creature within 5 feet and exposes it to the contact or injury poison on the needle. You have Advantage on Sleight of Hand and Stealth checks to hide or use the ring.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Alchemical Assassin">
+			<description>Your needle ring deals 1 Piercing damage to a creature within 5 feet and exposes it to the contact or injury poison on the needle. You have Advantage on Sleight of Hand and Stealth checks to hide or use the ring.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Mithridatism" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_MITHRIDATISM">
+		<description>
+			<p>You are immune to Poison damage and the Poisoned condition.</p>
+		</description>
+		<sheet alt="Mithridatism">
+			<description>You are immune to Poison damage and the Poisoned condition.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Toxic Recompense" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_VENOMSMITH_TOXIC_RECOMPENSE">
+		<description>
+			<p>When a creature within 5 feet hits you with a melee attack, it makes a Constitution save (your Alchemist save DC) or is Poisoned for 1 minute. While Poisoned this way, it takes 1d10 Poison damage at the start of each of its turns. It saves again at the end of each turn.</p>
+		</description>
+		<sheet action="Reaction" alt="Toxic Recompense">
+			<description>When a creature within 5 feet hits you with a melee attack, it makes a Constitution save (DC {{alchemist:dc}}) or is Poisoned for 1 minute. While Poisoned this way, it takes 1d10 Poison damage at the start of each of its turns. It saves again at the end of each turn.</description>
+		</sheet>
+	</element>
+
+</elements>

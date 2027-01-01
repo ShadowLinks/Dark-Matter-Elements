@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Xenoalchemist</name>
+		<description>The Xenoalchemist Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-xenoalchemist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-xenoalchemist.xml" />
+		</update>
+	</info>
+
+	<element name="Xenoalchemist" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_XENOALCHEMIST">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You improve the body, yours included, with parts that used to be someone else’s. (Class Update, p. 30)</p>
+			<p class="flavor">Harvest monsters and attach grafts</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_XENOBIOLOGY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_MAD_SCIENTIST" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_SLEEP_BOMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_SURGICAL_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_NECROMANTIC_ORGANS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_ITS_ALIVE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_XENOBIOLOGY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_MAD_SCIENTIST" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_SLEEP_BOMB" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_SURGICAL_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_NECROMANTIC_ORGANS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_ITS_ALIVE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Xenobiology" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_XENOBIOLOGY">
+		<description>
+			<p>You gain proficiency in Arcana, Medicine or Nature. You have Advantage on ability checks to identify or research monsters.</p>
+		</description>
+		<sheet alt="Xenobiology">
+			<description>Advantage on ability checks to identify or research monsters.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Xenobiology)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mad Scientist" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_MAD_SCIENTIST">
+		<description>
+			<p><b><i>Two Grafts.</i></b> You gain two Common or Uncommon monstrous grafts (p. 237). Beast’s Hide, which the book’s graft list calls Monstrous Hide, and Climbing Apparatus are recommended. Add them from the equipment list.</p>
+			<p class="indent"><b><i>Painless Attachment.</i></b> Installing or removing grafts costs you no Hit Point Dice and no recovery time.</p>
+			<p class="indent"><b><i>Intelligent Grafts.</i></b> Unarmed Strikes improved by a graft can use Intelligence for attack and damage. Saves against your grafts use your Alchemist save DC.</p>
+		</description>
+		<sheet alt="Mad Scientist">
+			<description>Two Grafts. You gain two Common or Uncommon monstrous grafts (p. 237). Beast’s Hide, which the book’s graft list calls Monstrous Hide, and Climbing Apparatus are recommended. Add them from the equipment list. Painless Attachment. Installing or removing grafts costs you no Hit Point Dice and no recovery time. Intelligent Grafts. Unarmed Strikes improved by a graft can use Intelligence for attack and damage. Saves against your grafts use your Alchemist save DC ({{alchemist:dc}}).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Sleep Bomb [Formula]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_SLEEP_BOMB">
+		<description>
+			<p>No damage. Explode uses a Wisdom save. A target that is hit or fails is Incapacitated until the end of its next turn, then saves again. On a second failure it is Unconscious for 1 minute, until it takes damage or someone within 5 feet uses an action to wake it.</p>
+			<p class="indent">Creatures that don’t sleep or can’t suffer Exhaustion save automatically. A successful save gives immunity for 24 hours. Uses per Long Rest equal your Intelligence modifier (minimum 1).</p>
+		</description>
+		<sheet usage="{{sleep bomb:usage}}/Long Rest" alt="Sleep Bomb">
+			<description>No damage. Explode uses a Wisdom save. A target that is hit or fails is Incapacitated until the end of its next turn, then saves again. On a second failure it is Unconscious for 1 minute, until it takes damage or someone within 5 feet uses an action to wake it. Creatures that don’t sleep or can’t suffer Exhaustion save automatically. A successful save gives immunity for 24 hours. Uses per Long Rest equal your Intelligence modifier (minimum 1).</description>
+		</sheet>
+		<rules>
+			<stat name="sleep bomb:usage" value="1" bonus="base" />
+			<stat name="sleep bomb:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Surgical Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_SURGICAL_STRIKE">
+		<description>
+			<p>Take the Study action as a Bonus Action to examine a creature. You learn its creature type and make a DC 15 Intelligence check. If you succeed, learn one of these: its AC, its Immunities, its Resistances or whether it is Bloodied.</p>
+			<p class="indent"><b>Arcana:</b> Aberrations, Constructs, Elementals, Fey, Monstrosities. <b>History:</b> Giants, Humanoids. <b>Nature:</b> Beasts, Dragons, Oozes, Plants. <b>Religion:</b> Celestials, Fiends, Undead.</p>
+			<p class="indent">Either way, you can’t examine that kind of creature again until you finish a Short or Long Rest.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Surgical Strike">
+			<description>Take the Study action as a Bonus Action to examine a creature. You learn its creature type and make a DC 15 Intelligence check. If you succeed, learn one of these: its AC, its Immunities, its Resistances or whether it is Bloodied. Arcana: Aberrations, Constructs, Elementals, Fey, Monstrosities. History: Giants, Humanoids. Nature: Beasts, Dragons, Oozes, Plants. Religion: Celestials, Fiends, Undead. Either way, you can’t examine that kind of creature again until you finish a Short or Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Necromantic Organs" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_NECROMANTIC_ORGANS">
+		<description>
+			<p>When you would drop to 0 HP without being killed outright, you drop to HP equal to your Alchemist level instead.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Necromantic Organs">
+			<description>When you would drop to 0 HP without being killed outright, you drop to {{level:alchemist}} HP instead.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: It’s Alive!" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_XENOALCHEMIST_ITS_ALIVE">
+		<description>
+			<p>With three Humanoid corpses and 8 hours of work, possibly during a Long Rest, you build an Alchemy Golem. Making another destroys the first. You can give it up to three monstrous grafts.</p>
+			<p class="indent">It acts right before or after you. As a Bonus Action, command it from up to 500 feet away. Without orders, it Dodges and avoids harm.</p>
+			<p class="indent">If it died within the last hour, touch it as a Magic action and spend 1 Reagent to restore it with 1d10 + your Intelligence modifier HP.</p>
+		</description>
+		<sheet action="Bonus Action" alt="It’s Alive!">
+			<description>With three Humanoid corpses and 8 hours of work, possibly during a Long Rest, you build an Alchemy Golem. Making another destroys the first. You can give it up to three monstrous grafts. It acts right before or after you. As a Bonus Action, command it from up to 500 feet away. Without orders, it Dodges and avoids harm. If it died within the last hour, touch it as a Magic action and spend 1 Reagent to restore it with 1d10 + {{intelligence:modifier}} HP.</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Alchemy Golem" supports="MHP Alchemy Golem" default="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM" />
+		</rules>
+	</element>
+
+	<element name="Alchemy Golem" type="Companion" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM">
+		<supports>MHP Alchemy Golem</supports>
+		<description>
+			<p>A golem stitched from corpses, made with the Xenoalchemist’s It’s Alive! feature (Class Update, p. 31).</p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">13 + your Intelligence modifier</set>
+			<set name="hp">5 + five times your Alchemist level (d8 Hit Dice equal to your Alchemist level)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="senses">Blindsight 30 ft., Passive Perception 10</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned</set>
+			<set name="languages">Understands the languages you know, but can’t speak</set>
+			<set name="challenge">None</set>
+			<set name="traits">ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_ALCHEMICAL_BOND,ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_MAGIC_RESISTANCE</set>
+			<set name="actions">ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_MULTIATTACK,ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_SLAM,ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_UNARMED_STRIKE</set>
+		</setters>
+		<rules>
+			<stat name="companion:hp:max" value="5" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:hp:max" value="level:alchemist" />
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:ac" value="intelligence:modifier" bonus="ability" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+		</rules>
+	</element>
+
+	<element name="Alchemical Bond" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_ALCHEMICAL_BOND">
+		<compendium display="false" />
+		<description>
+			<p>Add your Proficiency Bonus to its ability checks and saving throws.</p>
+		</description>
+		<sheet>
+			<description>Add your Proficiency Bonus to its ability checks and saving throws.</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on saves against spells and other magical effects.</p>
+		</description>
+		<sheet>
+			<description>It has Advantage on saves against spells and other magical effects.</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The golem makes one Slam and one Unarmed Strike.</p>
+		</description>
+		<sheet>
+			<description>The golem makes one Slam and one Unarmed Strike.</description>
+		</sheet>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_SLAM">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 1d8 + 3 + your Intelligence modifier Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 1d8 + 3 + your Intelligence modifier Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Unarmed Strike" type="Companion Action" source="Mage Hand Press Classes" id="ID_MHP_CLS_COMPANION_ALCHEMY_GOLEM_UNARMED_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + 3 + your Intelligence modifier Bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your Intelligence modifier + Proficiency Bonus, reach 5 ft. Hit: 1d6 + 3 + your Intelligence modifier Bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+</elements>

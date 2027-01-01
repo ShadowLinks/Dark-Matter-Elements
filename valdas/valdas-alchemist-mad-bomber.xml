@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mad Bomber</name>
+		<description>The Mad Bomber Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-mad-bomber.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-mad-bomber.xml" />
+		</update>
+	</info>
+
+	<element name="Mad Bomber" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_MAD_BOMBER">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You know there are few problems that more black powder can’t solve. (Class Update, p. 26)</p>
+			<p class="flavor">Blow things up</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLASTING_SPECIALTY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLACK_POWDER_BOMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_TIMED_DEMOLITION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLAST_SHIELD" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_OVERLOADED_CHARGE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLASTING_SPECIALTY" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLACK_POWDER_BOMB" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_TIMED_DEMOLITION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLAST_SHIELD" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_OVERLOADED_CHARGE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blasting Specialty" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLASTING_SPECIALTY">
+		<description>
+			<p>Your Bombs deal double damage to objects and structures.</p>
+		</description>
+		<sheet alt="Blasting Specialty">
+			<description>Your Bombs deal double damage to objects and structures.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Black Powder Bomb [Formula]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLACK_POWDER_BOMB">
+		<description>
+			<p>All damage dice are d12s. Resistance to Fire doesn’t apply, and Immunity to Fire counts as Resistance. Uses per Long Rest equal your Intelligence modifier (minimum 1).</p>
+		</description>
+		<sheet usage="{{black powder bomb:usage}}/Long Rest" alt="Black Powder Bomb">
+			<description>All damage dice are d12s. Resistance to Fire doesn’t apply, and Immunity to Fire counts as Resistance. Uses per Long Rest equal your Intelligence modifier (minimum 1).</description>
+		</sheet>
+		<rules>
+			<stat name="black powder bomb:usage" value="1" bonus="base" />
+			<stat name="black powder bomb:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Timed Demolition" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_TIMED_DEMOLITION">
+		<description>
+			<p>When you prime a Bomb, you can set a timer of up to 10 minutes, in rounds. It then Explodes at the end of your turn. A creature caught by several Bombs at once is affected by only one, which you choose.</p>
+		</description>
+		<sheet alt="Timed Demolition">
+			<description>When you prime a Bomb, you can set a timer of up to 10 minutes, in rounds. It then Explodes at the end of your turn. A creature caught by several Bombs at once is affected by only one, which you choose.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Blast Shield" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_BLAST_SHIELD">
+		<description>
+			<p>You have Resistance to Acid, Cold, Fire, Lightning or Thunder damage. Choose again after each Short or Long Rest.</p>
+		</description>
+		<sheet alt="Blast Shield">
+			<description>You have Resistance to Acid, Cold, Fire, Lightning or Thunder damage. Choose again after each Short or Long Rest.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Blast Shield" supports="MHP Blast Shield" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Overloaded Charge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MAD_BOMBER_OVERLOADED_CHARGE">
+		<description>
+			<p>When you empower a Bomb with Reagents equal to your Proficiency Bonus, you get 2 more that you can add to it at once, going past the usual limit.</p>
+		</description>
+		<sheet alt="Overloaded Charge">
+			<description>When you empower a Bomb with Reagents equal to your Proficiency Bonus ({{proficiency}}), you get 2 more that you can add to it at once, going past the usual limit.</description>
+		</sheet>
+	</element>
+
+	<element name="Blast Shield: Acid" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_BLAST_SHIELD_BLAST_SHIELD_ACID">
+		<supports>MHP Blast Shield</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Acid damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Acid damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Blast Shield: Cold" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_BLAST_SHIELD_BLAST_SHIELD_COLD">
+		<supports>MHP Blast Shield</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Cold damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Cold damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Blast Shield: Fire" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_BLAST_SHIELD_BLAST_SHIELD_FIRE">
+		<supports>MHP Blast Shield</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Fire damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Fire damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Blast Shield: Lightning" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_BLAST_SHIELD_BLAST_SHIELD_LIGHTNING">
+		<supports>MHP Blast Shield</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Lightning damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Lightning damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Blast Shield: Thunder" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_BLAST_SHIELD_BLAST_SHIELD_THUNDER">
+		<supports>MHP Blast Shield</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Thunder damage.</p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Thunder damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+</elements>

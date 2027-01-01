@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Apothecary</name>
+		<description>The Apothecary Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-apothecary.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-apothecary.xml" />
+		</update>
+	</info>
+
+	<element name="Apothecary" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_APOTHECARY">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You put your alchemy to work mending bodies. (Class Update, p. 24)</p>
+			<p class="flavor">Heal the sick and wounded</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_PHYSICIANS_STUDIES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_PAINKILLER_BOMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_CONCENTRATED_HEALING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_SELF_MEDICATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_ALCHEMICAL_RESURRECTION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_PHYSICIANS_STUDIES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_PAINKILLER_BOMB" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_CONCENTRATED_HEALING" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_SELF_MEDICATION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_ALCHEMICAL_RESURRECTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Physician’s Studies" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_PHYSICIANS_STUDIES">
+		<description>
+			<p>You gain proficiency in Medicine, and add your Intelligence modifier (minimum +1) to Medicine checks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<stat name="physicians studies:bonus" value="1" bonus="base" />
+			<stat name="physicians studies:bonus" value="intelligence:modifier" bonus="base" />
+			<stat name="medicine:misc" value="physicians studies:bonus" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Painkiller Bomb [Formula]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_PAINKILLER_BOMB">
+		<description>
+			<p>No damage. The target, or each creature in the Explode area, gains Temporary HP equal to your Alchemist level, plus 1d10 for each Reagent you spend on Empowered Bomb. Uses per Long Rest equal your Intelligence modifier (minimum 1).</p>
+		</description>
+		<sheet usage="{{painkiller bomb:usage}}/Long Rest" alt="Painkiller Bomb">
+			<description>No damage. The target, or each creature in the Explode area, gains Temporary HP equal to your Alchemist level ({{level:alchemist}}), plus 1d10 for each Reagent you spend on Empowered Bomb. Uses per Long Rest equal your Intelligence modifier (minimum 1).</description>
+		</sheet>
+		<rules>
+			<stat name="painkiller bomb:usage" value="1" bonus="base" />
+			<stat name="painkiller bomb:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Concentrated Healing" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_CONCENTRATED_HEALING">
+		<description>
+			<p>When someone regains HP from a potion you brewed, they can set up to half of its dice to their highest number.</p>
+		</description>
+		<sheet alt="Concentrated Healing">
+			<description>When someone regains HP from a potion you brewed, they can set up to half of its dice to their highest number.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Self-Medication" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_SELF_MEDICATION">
+		<description>
+			<p>After you drink a potion that restores HP, even at full health, you have Advantage on saves until the end of your next turn.</p>
+		</description>
+		<sheet alt="Self-Medication">
+			<description>After you drink a potion that restores HP, even at full health, you have Advantage on saves until the end of your next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Alchemical Resurrection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_APOTHECARY_ALCHEMICAL_RESURRECTION">
+		<description>
+			<p>As a Magic action, mix 1,000+ GP of diamond dust into a <i>Potion of Superior Healing</i> or <i>Supreme Healing</i> to make a Potion of Resurrection, which doesn’t go inert after 24 hours.</p>
+			<p class="indent"><b><i>Potion of Resurrection</i></b> (Very Rare). As a Bonus Action, give it to a dead creature to grant it the effect of <i>Raise Dead</i>.</p>
+		</description>
+		<sheet action="Magic Action" alt="Alchemical Resurrection">
+			<description>As a Magic action, mix 1,000+ GP of diamond dust into a Potion of Superior Healing or Supreme Healing to make a Potion of Resurrection, which doesn’t go inert after 24 hours. Potion of Resurrection (Very Rare). As a Bonus Action, give it to a dead creature to grant it the effect of Raise Dead.</description>
+		</sheet>
+	</element>
+
+</elements>

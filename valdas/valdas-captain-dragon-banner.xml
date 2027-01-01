@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dragon Banner</name>
+		<description>The Dragon Banner Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-dragon-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-dragon-banner.xml" />
+		</update>
+	</info>
+
+	<element name="Dragon Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_DRAGON_BANNER">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>You cut through the front line before your banner has finished unfurling. (Class Update, p. 43)</p>
+			<p class="flavor">Defeat your foes with an arsenal of maneuvers</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_CRITICAL_FOCUS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_RAMPAGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_MARTIAL_RECOVERY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_BLOODY_SPECTACLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_COUP_DE_GR_CE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_CRITICAL_FOCUS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_RAMPAGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_MARTIAL_RECOVERY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_BLOODY_SPECTACLE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_COUP_DE_GR_CE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Critical Focus" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_CRITICAL_FOCUS">
+		<description>
+			<p>Your attacks with weapons and Unarmed Strikes score a Critical Hit on a 19 or 20.</p>
+			<p class="indent">Each time you drop an enemy to 0 HP or score a Critical Hit on one, the range grows: 18–20, then 17–20, then 16–20. It resets after 1 minute or when you are Incapacitated.</p>
+		</description>
+		<sheet alt="Critical Focus">
+			<description>Your attacks with weapons and Unarmed Strikes score a Critical Hit on a 19 or 20. Each time you drop an enemy to 0 HP or score a Critical Hit on one, the range grows: 18–20, then 17–20, then 16–20. It resets after 1 minute or when you are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Rampage [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_RAMPAGE">
+		<description>
+			<p>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, spend a Battle Die to move up to your Speed and make a melee attack. Add the Battle Die to its damage.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Rampage">
+			<description>Once on each of your turns, right after a melee attack drops an enemy to 0 HP or scores a Critical Hit, spend a Battle Die to move up to your Speed and make a melee attack. Add the 1d{{battle dice:die}} to its damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Martial Recovery" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_MARTIAL_RECOVERY">
+		<description>
+			<p>Regain all your spent Battle Dice.</p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest" alt="Martial Recovery">
+			<description>Regain all your spent Battle Dice.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Bloody Spectacle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_BLOODY_SPECTACLE">
+		<description>
+			<p>When you drop an enemy to 0 HP or score a Critical Hit on one, creatures you choose within 30 feet make a Wisdom save (your maneuver save DC) or are Frightened for 1 minute. They save again at the end of each of their turns. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Bloody Spectacle">
+			<description>When you drop an enemy to 0 HP or score a Critical Hit on one, creatures you choose within 30 feet make a Wisdom save (DC {{captain maneuver:dc}}) or are Frightened for 1 minute. They save again at the end of each of their turns. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Coup de Grâce [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DRAGON_BANNER_COUP_DE_GR_CE">
+		<description>
+			<p>When you hit with a weapon or Unarmed Strike, spend two Battle Dice and add both to the damage. If this drops the target to 0 HP, you don’t lose the dice.</p>
+		</description>
+		<sheet action="Bonus Action" usage="2 Battle Dice" alt="Coup de Grâce">
+			<description>When you hit with a weapon or Unarmed Strike, spend two Battle Dice and add both to the damage. If this drops the target to 0 HP, you don’t lose the dice.</description>
+		</sheet>
+	</element>
+
+</elements>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mutagenist</name>
+		<description>The Mutagenist Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-mutagenist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-mutagenist.xml" />
+		</update>
+	</info>
+
+	<element name="Mutagenist" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_MUTAGENIST">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>Your own body is your favorite experiment. (Class Update, p. 27)</p>
+			<p class="flavor">Mutate yourself to adapt to any situation</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_BONUS_PROFICIENCIES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_MUTAGENS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_SHARED_MUTAGEN" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_ADVANCED_MUTATION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_MUTATED_BLOOD" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_BONUS_PROFICIENCIES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_MUTAGENS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_SHARED_MUTAGEN" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_ADVANCED_MUTATION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_MUTATED_BLOOD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bonus Proficiencies" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_BONUS_PROFICIENCIES">
+		<description>
+			<p>You gain proficiency in Acrobatics or Athletics.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Mutagenist)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ATHLETICS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mutagens" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_MUTAGENS">
+		<description>
+			<p>Inject yourself to gain one benefit for 1 minute, or until you inject a different Mutagen.</p>
+			<p class="indent"><b><i>Strength.</i></b> +3 Strength (maximum 23). You grow a natural weapon: Unarmed Strikes can use Dexterity and deal 1d8 + Strength or Dexterity modifier Bludgeoning, Piercing or Slashing damage.</p>
+			<p class="indent"><b><i>Dexterity.</i></b> +3 Dexterity (maximum 23) and +10 feet of Speed.</p>
+			<p class="indent"><b><i>Constitution.</i></b> +3 Constitution (maximum 23). Instead of more HP, you gain Temporary HP equal to your level, or twice your level if your modifier rises by 2.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Mutagens">
+			<description>Inject yourself to gain one benefit for 1 minute, or until you inject a different Mutagen. Strength. +3 Strength (maximum 23). You grow a natural weapon: Unarmed Strikes can use Dexterity and deal 1d8 + Strength or Dexterity modifier Bludgeoning, Piercing or Slashing damage. Dexterity. +3 Dexterity (maximum 23) and +10 feet of Speed. Constitution. +3 Constitution (maximum 23). Instead of more HP, you gain Temporary HP equal to your level, or twice your level if your modifier rises by 2.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Shared Mutagen" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_SHARED_MUTAGEN">
+		<description>
+			<p>Inject an ally within 5 feet with a Mutagen. A creature can have one Mutagen at a time, and you can’t inject another creature until the first one’s Mutagen ends.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Reagent" alt="Shared Mutagen">
+			<description>Inject an ally within 5 feet with a Mutagen. A creature can have one Mutagen at a time, and you can’t inject another creature until the first one’s Mutagen ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Advanced Mutation" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_ADVANCED_MUTATION">
+		<description>
+			<p>When you inject yourself, also choose one mutation.</p>
+			<p class="indent"><b><i>Hyperelastic.</i></b> +5 feet of reach, and Advantage on checks to end being Grappled or slip nonmagical restraints.</p>
+			<p class="indent"><b><i>Mucilaginous.</i></b> Climb Speed equal to your Speed, including on ceilings with your hands free.</p>
+			<p class="indent"><b><i>Polybrachia.</i></b> Two working extra arms. They can hold weapons and Shields and perform Somatic components, but give no extra actions.</p>
+		</description>
+		<sheet alt="Advanced Mutation">
+			<description>When you inject yourself, also choose one mutation. Hyperelastic. +5 feet of reach, and Advantage on checks to end being Grappled or slip nonmagical restraints. Mucilaginous. Climb Speed equal to your Speed, including on ceilings with your hands free. Polybrachia. Two working extra arms. They can hold weapons and Shields and perform Somatic components, but give no extra actions.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Mutated Blood" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTAGENIST_MUTATED_BLOOD">
+		<description>
+			<p>Increase your Strength, Dexterity or Constitution by 2, to a maximum of 22, or 25 while a Mutagen affects it. You can change the choice after a Long Rest.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Mutated Blood" supports="MHP Mutated Blood" />
+		</rules>
+	</element>
+
+	<element name="Strength" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTATED_BLOOD_STRENGTH">
+		<supports>MHP Mutated Blood</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Strength score increases by 2, to a maximum of 22 (25 while a Mutagen affects it).</p>
+		</description>
+		<sheet>
+			<description>Your Strength score increases by 2, to a maximum of 22 (25 while a Mutagen affects it).</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="2" />
+			<stat name="strength:max:extra" value="2" />
+		</rules>
+	</element>
+
+	<element name="Dexterity" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTATED_BLOOD_DEXTERITY">
+		<supports>MHP Mutated Blood</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity score increases by 2, to a maximum of 22 (25 while a Mutagen affects it).</p>
+		</description>
+		<sheet>
+			<description>Your Dexterity score increases by 2, to a maximum of 22 (25 while a Mutagen affects it).</description>
+		</sheet>
+		<rules>
+			<stat name="dexterity" value="2" />
+			<stat name="dexterity:max:extra" value="2" />
+		</rules>
+	</element>
+
+	<element name="Constitution" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_MUTATED_BLOOD_CONSTITUTION">
+		<supports>MHP Mutated Blood</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution score increases by 2, to a maximum of 22 (25 while a Mutagen affects it).</p>
+		</description>
+		<sheet>
+			<description>Your Constitution score increases by 2, to a maximum of 22 (25 while a Mutagen affects it).</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="2" />
+			<stat name="constitution:max:extra" value="2" />
+		</rules>
+	</element>
+
+</elements>

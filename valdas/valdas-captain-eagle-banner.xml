@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Eagle Banner</name>
+		<description>The Eagle Banner Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-eagle-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-eagle-banner.xml" />
+		</update>
+	</info>
+
+	<element name="Eagle Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_EAGLE_BANNER">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>From a rooftop or across a table, you don’t miss. (Class Update, p. 44)</p>
+			<p class="flavor">Deliver shots with pinpoint accuracy</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_EAGLE_EYE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_VANTAGE_POINT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_COUNTER_SHOT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_EAGLE_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_VANTAGE_POINT" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_COUNTER_SHOT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eagle Eye [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_EAGLE_EYE">
+		<description>
+			<p>Once per turn when you miss with a ranged attack, add a Battle Die to the roll.</p>
+		</description>
+		<sheet usage="Battle Die" alt="Eagle Eye">
+			<description>Once per turn when you miss with a ranged attack, add a 1d{{battle dice:die}} to the roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Close-Quarters Shooting" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_CLOSE_QUARTERS_SHOOTING">
+		<description>
+			<p>Enemies within 5 feet don’t give you or your Cohort Disadvantage on ranged attacks with Ranged weapons.</p>
+		</description>
+		<sheet alt="Close-Quarters Shooting">
+			<description>Enemies within 5 feet don’t give you or your Cohort Disadvantage on ranged attacks with Ranged weapons.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Vantage Point" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_VANTAGE_POINT">
+		<description>
+			<p>You have a Climb Speed equal to your Speed. Ranged attacks against targets at least 15 feet below you have Advantage.</p>
+		</description>
+		<sheet alt="Vantage Point">
+			<description>You have a Climb Speed equal to your Speed. Ranged attacks against targets at least 15 feet below you have Advantage.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Counter-Shot [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_COUNTER_SHOT">
+		<description>
+			<p>When an enemy you can see hits with a ranged attack, subtract a Battle Die from its roll. You must be holding a Ranged weapon with the enemy in range.</p>
+		</description>
+		<sheet action="Reaction" usage="Battle Die" alt="Counter-Shot">
+			<description>When an enemy you can see hits with a ranged attack, subtract a 1d{{battle dice:die}} from its roll. You must be holding a Ranged weapon with the enemy in range.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Hundred-Arrow Volley" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_EAGLE_BANNER_HUNDRED_ARROW_VOLLEY">
+		<description>
+			<p>When you take the Attack action with a Ranged weapon, replace one attack with a volley. Roll a separate attack against each target in the area.</p>
+			<p class="indent"><b><i>Arrow Rain.</i></b> A 10-foot-radius, 40-foot-high Cylinder on a point in range.</p>
+			<p class="indent"><b><i>Scatter Shot.</i></b> A 20-foot Cone.</p>
+		</description>
+		<sheet alt="Hundred-Arrow Volley">
+			<description>When you take the Attack action with a Ranged weapon, replace one attack with a volley. Roll a separate attack against each target in the area. Arrow Rain. A 10-foot-radius, 40-foot-high Cylinder on a point in range. Scatter Shot. A 20-foot Cone.</description>
+		</sheet>
+	</element>
+
+</elements>

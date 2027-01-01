@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dynamo Engineer</name>
+		<description>The Dynamo Engineer Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-dynamo-engineer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-dynamo-engineer.xml" />
+		</update>
+	</info>
+
+	<element name="Dynamo Engineer" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_DYNAMO_ENGINEER">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You store spells inside handheld devices instead of learning magic the hard way. (Class Update, p. 25)</p>
+			<p class="flavor">Build gadgets for arcane magic</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_SPECTRUM_ANALYZER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_SPELL_DYNAMOS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_ARCANO_BOMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_COUNTER_DISCHARGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_ARCANE_RECYCLER" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_SPECTRUM_ANALYZER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_SPELL_DYNAMOS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_ARCANO_BOMB" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_COUNTER_DISCHARGE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_ARCANE_RECYCLER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spectrum Analyzer" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_SPECTRUM_ANALYZER">
+		<description>
+			<p>Your magic-sensing monocle casts <i>Detect Magic</i> without a slot or components.</p>
+		</description>
+		<sheet usage="1/Short Rest" alt="Spectrum Analyzer">
+			<description>Your magic-sensing monocle casts Detect Magic without a slot or components.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Spell Dynamos" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_SPELL_DYNAMOS">
+		<description>
+			<p>You cast Wizard spells from handheld Spell Dynamos, using Intelligence. An Arcane Focus works as your focus. Each dynamo holds one spell slot, and all are the same level. You regain them on a Long Rest.</p>
+			<p class="indent">After a Long Rest, set each dynamo to one of your prepared spells. After a Short Rest, you can reset the unspent ones.</p>
+			<p class="indent"><b>Dynamos:</b> 2 at Alchemist level 3, 3 at 4, 4 at 7, 5 at 10, 6 at 16 and 7 at 19. <b>Slot level:</b> 1, then 2 at Alchemist level 7, 3 at 13 and 4 at 19. You prepare three spells at level 3 (<i>Feather Fall</i>, <i>Grease</i> and <i>Magic Missile</i> are recommended), more as you level, and can swap one each time you gain an Alchemist level.</p>
+		</description>
+		<sheet alt="Spell Dynamos">
+			<description>Your spell slots are Spell Dynamos, all the same level. After a Long Rest, set each to a prepared spell. After a Short or Long Rest, you can reset unspent dynamos.</description>
+		</sheet>
+		<spellcasting name="Dynamo Engineer" ability="Intelligence" allowReplace="true">
+			<list>Wizard</list>
+		</spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<stat name="dynamo engineer:spellcasting:slots:1" value="2" level="3" />
+			<stat name="dynamo engineer:spellcasting:slots:1" value="1" level="4" />
+			<stat name="dynamo engineer:spellcasting:slots:1" value="-3" level="7" />
+			<stat name="dynamo engineer:spellcasting:slots:2" value="4" level="7" />
+			<stat name="dynamo engineer:spellcasting:slots:2" value="1" level="10" />
+			<stat name="dynamo engineer:spellcasting:slots:2" value="-5" level="13" />
+			<stat name="dynamo engineer:spellcasting:slots:3" value="5" level="13" />
+			<stat name="dynamo engineer:spellcasting:slots:3" value="1" level="16" />
+			<stat name="dynamo engineer:spellcasting:slots:3" value="-6" level="19" />
+			<stat name="dynamo engineer:spellcasting:slots:4" value="7" level="19" />
+			<select type="Spell" name="Spell (Dynamo Engineer 3)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 4)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 7)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 8)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 10)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 11)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 13)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 14)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 16)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 19)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Dynamo Engineer" />
+			<select type="Spell" name="Spell (Dynamo Engineer 20)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Dynamo Engineer" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Arcano Bomb [Formula]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_ARCANO_BOMB">
+		<description>
+			<p>Load an unspent Spell Dynamo into a Bomb, expending it. The Bomb deals Force damage with d12s, plus one extra die.</p>
+		</description>
+		<sheet usage="Spell Dynamo" alt="Arcano Bomb">
+			<description>Load an unspent Spell Dynamo into a Bomb, expending it. The Bomb deals Force damage with d12s, plus one extra die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Counter-Discharge" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_COUNTER_DISCHARGE">
+		<description>
+			<p>When a creature you can see within 60 feet casts a spell that affects you, expend a Spell Dynamo. You have Advantage on saves against the spell and Resistance to its damage.</p>
+		</description>
+		<sheet action="Reaction" usage="Spell Dynamo" alt="Counter-Discharge">
+			<description>When a creature you can see within 60 feet casts a spell that affects you, expend a Spell Dynamo. You have Advantage on saves against the spell and Resistance to its damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Arcane Recycler" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_DYNAMO_ENGINEER_ARCANE_RECYCLER">
+		<description>
+			<p>Right after a creature casts a spell that targets you or catches you in its area, store that spell in an expended Spell Dynamo (or expend one now). The dynamo is ready again and holds that spell at the level it was cast, even if it isn’t a Wizard spell.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Arcane Recycler">
+			<description>Right after a creature casts a spell that targets you or catches you in its area, store that spell in an expended Spell Dynamo (or expend one now). The dynamo is ready again and holds that spell at the level it was cast, even if it isn’t a Wizard spell.</description>
+		</sheet>
+	</element>
+
+</elements>

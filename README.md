@@ -1,18 +1,44 @@
 # Dark Matter Elements
 
-Dark Matter (5.5e) content files for the [Aurora Builder](https://aurorabuilder.com).
+*Dark Matter* (5.5e) and the Mage Hand Press base classes for the [Aurora Builder](https://aurorabuilder.com), using the 2024 rules.
 
 Descriptions are condensed rules summaries with page references. You need your own copy of the books for the full text.
 
 ## Install
 
-In Aurora, open **Additional Content** and add this index URL:
+In Aurora, open **Additional Content** and add **one** of these index URLs. The first already includes everything in the second, so adding both would give you duplicates.
+
+**Everything:** Dark Matter, the Mage Hand Press classes and all their subclasses
 
 ```
 https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter.index
 ```
 
-Restart Aurora after the download finishes. If you tested these files by hand, first delete any `dark-matter-*.xml` files from `5e Character Builder/custom/user`.
+**Valda's classes only:** no Dark Matter content, and nothing that is already in Partnered Content
+
+```
+https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas-classes.index
+```
+
+Restart Aurora after the download finishes. If you tested these files by hand, first delete any `dark-matter-*.xml` and `valdas-*.xml` files from `5e Character Builder/custom/user`.
+
+## What is in the Valda's index
+
+| Class | Subclasses |
+|---|---|
+| Alchemist | Amorist, Apothecary, Dynamo Engineer, Mad Bomber, Mutagenist, Ooze Rancher, Venomsmith, Xenoalchemist |
+| Captain | Daggermark, Dragon Banner, Eagle Banner, Holy Icon, Jolly Roger, Lion Banner, Tower Banner |
+| Craftsman | Arcane Maesters', Armigers', Bladeworkers', Calibarons', Forgeknights', Mechanauts', Thunderlords' and Trappers' Guilds |
+| Gunslinger (needs the Gunslinger class from Partnered Content) | Gun Tank, Gun-Ko Master, Musketeer |
+| Investigator | Antiquarian, Archivist, Detective, Exterminator, Inquisitor, Medium, Occultist, Spy |
+| Martyr | Burdens of Atonement, Discord, the End, Mercy, Rebirth, Revolution, Truth and Tyranny |
+| Necromancer | Blood Ascendant, Death Knight, Overlord, Pale Master, Pharaoh, Plague Lord, Reanimator, Reaper |
+| Vagabond | None. The free class page has no subclasses, and the two here are from *Dark Matter* |
+| Warden | Beastblood Guardian, Drake-Blooded, Godsworn, Grey Watchman, Nightgaunt, Stoneheart Defender, Storm Sentinel, Verdant Protector |
+| Warmage | Houses of Bishops, Cards, Darts, Dice, Kings, Knights, Pawns and Rooks |
+| Witch | Black, Blood, Green, Purple, Red, Steel, Tea, Technicolor and White Magic |
+
+It also has the spells and class options these need, plus the monstrous grafts.
 
 ## Required content
 
@@ -22,22 +48,31 @@ Restart Aurora after the download finishes. If you tested these files by hand, f
 
 These come from [Partnered Content](https://github.com/FreshRoyal/elements-partnered):
 
-- The Gunslinger Class: needed for the Laserist and Space Cowboy
-- Valda's Spire of Secrets Player Packs 1 and 2: needed for 14 of the book's spells, 9 of its general feats, some familiars and the Quantum Mechanic
+- **The Gunslinger Class:** needed for all Gunslinger subclasses
+- **Valda's Spire of Secrets Player Packs 1 and 2:** needed for some spells, including *Memorize*, *Finger Guns*, *Arc Blade*, *Burning Blade* and *Frigid Blade*. *Dark Matter* also uses them for some general feats, familiars and the Quantum Mechanic
 
-The 2024 Dungeon Master's Guide and Monster Manual files add the Alchemist's potions and some Witch familiars.
+The 2024 Dungeon Master's Guide and Monster Manual files add the Alchemist's potions and some familiars.
 
-## Optional rules
+## Check with your GM
+
+The Class Update has a few gaps and misprints. These files handle them like this:
+
+- **Occultist:** its Pact Magic table doesn't match its rules text, so slots and spells follow the older *Valda's Spire of Secrets* table.
+- **Burden of Truth:** the book lists *Word of Transience* but never describes it. *Word of Frailty* stands in.
+- **Red Magic:** the spell list comes from the older book. Check it against your copy.
+- **Templar Cohort:** rebuilt, because the book prints another Cohort's actions.
+
+## Optional rules (Dark Matter index only)
 
 - **Dark Matter: Futuristic Skills** adds Data, Piloting and Technology to class skill lists.
 - **Dark Matter: Mega Spells** lets spellcasters prepare Mega spells for ship combat.
 
-## Ship and Faction feats
+## Ship and Faction feats (Dark Matter index only)
 
 The GM awards these. Add a **Ship Feat** or **Faction Feat** item (category: Additional Feature) to your inventory, equip it, then choose the feat in the builder.
 
 ## Credits
 
-*Dark Matter*, *Valda's Spire of Secrets* and the Vagabond class are by [Mage Hand Press](https://magehandpress.com). Support them at [their store](https://magehandpress.com/store/). The Vagabond class is free to read [on their site](https://magehandpress.com/2025/08/vagabond-base-class-5e2024/).
+*Dark Matter*, *Valda's Spire of Secrets*, *Valda's Class Update* and the Vagabond class are by [Mage Hand Press](https://magehandpress.com). Support them at [their store](https://magehandpress.com/store/). The Vagabond class is free to read [on their site](https://magehandpress.com/2025/08/vagabond-base-class-5e2024/).
 
 This is a free, non-commercial fan project. Neither it nor its author is endorsed by or affiliated with Mage Hand Press, Wizards of the Coast or Aurora.

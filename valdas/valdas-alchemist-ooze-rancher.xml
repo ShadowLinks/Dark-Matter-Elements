@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Ooze Rancher</name>
+		<description>The Ooze Rancher Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-ooze-rancher.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-ooze-rancher.xml" />
+		</update>
+	</info>
+
+	<element name="Ooze Rancher" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_OOZE_RANCHER">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You raise slimes, jellies and puddings, and they seem fond of you. (Class Update, p. 28)</p>
+			<p class="flavor">Brew bottled Ooze minions</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_OOZE_RESILIENCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_SLIME_BOMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_BOTTLED_OOZES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_SACRIFICIAL_SLIME" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_ELEMENTAL_OOZES" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_OOZE_RESILIENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_SLIME_BOMB" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_BOTTLED_OOZES" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_SACRIFICIAL_SLIME" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_ELEMENTAL_OOZES" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Ooze Resilience" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_OOZE_RESILIENCE">
+		<description>
+			<p>You have Resistance to Acid damage. An Ooze that tries to attack you makes a Wisdom save (your Alchemist save DC) or misses. If it saves, it is immune to this for 24 hours.</p>
+		</description>
+		<sheet alt="Ooze Resilience">
+			<description>You have Resistance to Acid damage. An Ooze that tries to attack you makes a Wisdom save (DC {{alchemist:dc}}) or misses. If it saves, it is immune to this for 24 hours.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Slime Bomb [Formula]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_SLIME_BOMB">
+		<description>
+			<p>No damage. The target, or each creature in the Explode area, is coated in slime for 1 minute and can’t take Bonus Actions or the Dash, Disengage or Dodge action. Anyone can clean it off with the Utilize action.</p>
+		</description>
+		<sheet alt="Slime Bomb">
+			<description>No damage. The target, or each creature in the Explode area, is coated in slime for 1 minute and can’t take Bonus Actions or the Dash, Disengage or Dodge action. Anyone can clean it off with the Utilize action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Bottled Oozes" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_BOTTLED_OOZES">
+		<description>
+			<p>When you brew potions, spend Reagents to bottle an Ooze. It goes inert after your next Long Rest. Gray Ooze: 2 Reagents. From Alchemist level 9, Ochre Jelly or Gelatinous Cube: 4. From level 13, Black Pudding: 6.</p>
+			<p class="indent">As a Bonus Action, throw the bottle up to 60 feet to release the Ooze. It is friendly to you and your allies, attacks the nearest other creature it detects, and otherwise follows you. It dissolves after 1 hour or when you release another.</p>
+			<p class="indent">It uses its Monster Manual stat block with your Intelligence modifier + Proficiency Bonus to hit and your Alchemist save DC, and it can’t Split.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Bottled Oozes">
+			<description>When you brew potions, spend Reagents to bottle an Ooze. It goes inert after your next Long Rest. Gray Ooze: 2 Reagents. From Alchemist level 9, Ochre Jelly or Gelatinous Cube: 4. From level 13, Black Pudding: 6. As a Bonus Action, throw the bottle up to 60 feet to release the Ooze. It is friendly to you and your allies, attacks the nearest other creature it detects, and otherwise follows you. It dissolves after 1 hour or when you release another. It uses its Monster Manual stat block with +{{bottled ooze:attack}} to hit and save DC {{alchemist:dc}}, and it can’t Split.</description>
+		</sheet>
+		<rules>
+			<stat name="bottled ooze:attack" value="intelligence:modifier" bonus="ability" />
+			<stat name="bottled ooze:attack" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Sacrificial Slime" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_SACRIFICIAL_SLIME">
+		<description>
+			<p>When an attack targets you, an allied Ooze within 5 feet takes the attack instead.</p>
+		</description>
+		<sheet action="Reaction" usage="{{sacrificial slime:usage}}/Long Rest" alt="Sacrificial Slime">
+			<description>When an attack targets you, an allied Ooze within 5 feet takes the attack instead.</description>
+		</sheet>
+		<rules>
+			<stat name="sacrificial slime:usage" value="1" bonus="base" />
+			<stat name="sacrificial slime:usage" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Elemental Oozes" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_OOZE_RANCHER_ELEMENTAL_OOZES">
+		<description>
+			<p>When you make a Bottled Ooze, choose Acid, Cold, Fire, Lightning, Poison or Thunder. The Ooze is immune to that damage and regains HP equal to half of any it would have taken.</p>
+		</description>
+		<sheet alt="Elemental Oozes">
+			<description>When you make a Bottled Ooze, choose Acid, Cold, Fire, Lightning, Poison or Thunder. The Ooze is immune to that damage and regains HP equal to half of any it would have taken.</description>
+		</sheet>
+	</element>
+
+</elements>

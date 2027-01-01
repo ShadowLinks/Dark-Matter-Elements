@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Amorist</name>
+		<description>The Amorist Alchemist subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-alchemist-amorist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-amorist.xml" />
+		</update>
+	</info>
+
+	<element name="Amorist" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_ALCHEMIST_AMORIST">
+		<supports>MHP Alchemist Subclass</supports>
+		<description>
+			<p>You brew charm, scent and romance into your alchemy. (Class Update, p. 23)</p>
+			<p class="flavor">Wield the power of pheromones</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_CHARMER" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_PHEROMONE_BOMB" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_MAGNETIC_PERSONALITY" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_BEGUILING_PERFUME" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_ALCHEMICAL_ROMANCE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_CHARMER" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_PHEROMONE_BOMB" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_MAGNETIC_PERSONALITY" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_BEGUILING_PERFUME" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_ALCHEMICAL_ROMANCE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Charmer" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_CHARMER">
+		<description>
+			<p>You gain proficiency in Deception and Persuasion, and can use Intelligence in place of Charisma for checks with them.</p>
+			<p class="indent">You can brew a <i>Philter of Love</i> for 1 Reagent.</p>
+		</description>
+		<sheet alt="Charmer">
+			<description>You gain proficiency in Deception and Persuasion, and can use Intelligence in place of Charisma for checks with them. You can brew a Philter of Love for 1 Reagent.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Pheromone Bomb [Formula]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_PHEROMONE_BOMB">
+		<description>
+			<p>No damage. Explode uses a Wisdom save. A target that is hit or fails is Charmed by you until your next turn starts or it takes damage.</p>
+		</description>
+		<sheet alt="Pheromone Bomb">
+			<description>No damage. Explode uses a Wisdom save (DC {{alchemist:dc}}). A target that is hit or fails is Charmed by you until your next turn starts or it takes damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Magnetic Personality" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_MAGNETIC_PERSONALITY">
+		<description>
+			<p>You can take the Influence action as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Magnetic Personality">
+			<description>You can take the Influence action as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Beguiling Perfume" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_BEGUILING_PERFUME">
+		<description>
+			<p>When an enemy within 5 feet targets you with an attack roll, it makes a Wisdom save (your Alchemist save DC). On a failure it picks another target or wastes the attack. Dealing damage to a creature makes it immune to this for 1 hour.</p>
+		</description>
+		<sheet alt="Beguiling Perfume">
+			<description>When an enemy within 5 feet targets you with an attack roll, it makes a Wisdom save (DC {{alchemist:dc}}). On a failure it picks another target or wastes the attack. Dealing damage to a creature makes it immune to this for 1 hour.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Alchemical Romance" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_ALCHEMIST_AMORIST_ALCHEMICAL_ROMANCE">
+		<description>
+			<p>When you use a Pheromone Bomb, spend 1 to 4 Reagents to add that many of these effects.</p>
+			<p class="indent"><b><i>Dreamy Haze.</i></b> One charmed creature sees everyone it looks at as its charmer.</p>
+			<p class="indent"><b><i>Extended Charm.</i></b> For one creature, the charm lasts 1 minute or until it takes damage.</p>
+			<p class="indent"><b><i>Ignore Immunity.</i></b> Immunity to being Charmed doesn’t help.</p>
+			<p class="indent"><b><i>Toxic Love.</i></b> Targets hit or failing the save take 4d8 + your Intelligence modifier Poison damage, and those that save take half. This doesn’t end the charm.</p>
+		</description>
+		<sheet usage="Reagents" alt="Alchemical Romance">
+			<description>When you use a Pheromone Bomb, spend 1 to 4 Reagents to add that many of these effects. Dreamy Haze. One charmed creature sees everyone it looks at as its charmer. Extended Charm. For one creature, the charm lasts 1 minute or until it takes damage. Ignore Immunity. Immunity to being Charmed doesn’t help. Toxic Love. Targets hit or failing the save take 4d8 + {{intelligence:modifier}} Poison damage, and those that save take half. This doesn’t end the charm.</description>
+		</sheet>
+	</element>
+
+</elements>

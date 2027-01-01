@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Lion Banner</name>
+		<description>The Lion Banner Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-lion-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-lion-banner.xml" />
+		</update>
+	</info>
+
+	<element name="Lion Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_LION_BANNER">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>You are first into battle and last to leave, with your banner held high. (Class Update, p. 47)</p>
+			<p class="flavor">Lead with heroism and zeal</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_COMMANDING_PRESENCE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_CHALLENGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_HIGH_MORALE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_VENGEFUL_GAMBIT" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_HEROIC_LEADERSHIP" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_COMMANDING_PRESENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_CHALLENGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_HIGH_MORALE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_VENGEFUL_GAMBIT" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_HEROIC_LEADERSHIP" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Commanding Presence" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_COMMANDING_PRESENCE">
+		<description>
+			<p>If a check still fails after you use Born Leader, you keep the Battle Die.</p>
+		</description>
+		<sheet alt="Commanding Presence">
+			<description>If a check still fails after you use Born Leader, you keep the Battle Die.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Challenge [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_CHALLENGE">
+		<description>
+			<p>When you hit with a Melee weapon or Unarmed Strike, add a Battle Die to the damage. Until your next turn starts, the target has Disadvantage on attacks against anyone else while you are within 5 feet of it.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Challenge">
+			<description>When you hit with a Melee weapon or Unarmed Strike, add a 1d{{battle dice:die}} to the damage. Until your next turn starts, the target has Disadvantage on attacks against anyone else while you are within 5 feet of it.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: High Morale" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_HIGH_MORALE">
+		<description>
+			<p>When several creatures fail a save against the same effect, one Battle Die spent on Morale Boost helps them all, including you.</p>
+		</description>
+		<sheet alt="High Morale">
+			<description>When several creatures fail a save against the same effect, one Battle Die spent on Morale Boost helps them all, including you.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Vengeful Gambit" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_VENGEFUL_GAMBIT">
+		<description>
+			<p>When a creature affected by your Challenge hits you, you have Resistance to that attack’s damage and can attack the creature with a weapon or Unarmed Strike.</p>
+		</description>
+		<sheet action="Reaction" alt="Vengeful Gambit">
+			<description>When a creature affected by your Challenge hits you, you have Resistance to that attack’s damage and can attack the creature with a weapon or Unarmed Strike.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Heroic Leadership" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_LION_BANNER_HEROIC_LEADERSHIP">
+		<description>
+			<p>The target of your Bolster or Rally maneuver also gains Heroic Inspiration.</p>
+		</description>
+		<sheet alt="Heroic Leadership">
+			<description>The target of your Bolster or Rally maneuver also gains Heroic Inspiration.</description>
+		</sheet>
+	</element>
+
+</elements>

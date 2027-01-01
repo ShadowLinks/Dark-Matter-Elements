@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Jolly Roger</name>
+		<description>The Jolly Roger Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-jolly-roger.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-jolly-roger.xml" />
+		</update>
+	</info>
+
+	<element name="Jolly Roger" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_JOLLY_ROGER">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>You fight dirty, sail fast and always have a crew behind you. (Class Update, p. 46)</p>
+			<p class="flavor">Command your crew on the high seas</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_SKIRMISH" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_SCALLYWAG" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_FANCY_FOOTWORK" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_DIRTY_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_ALL_HANDS_ON_DECK" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_SKIRMISH" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_SCALLYWAG" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_FANCY_FOOTWORK" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_DIRTY_TACTICS" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_ALL_HANDS_ON_DECK" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Skirmish [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_SKIRMISH">
+		<description>
+			<p>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Skirmish">
+			<description>When you attack with a weapon, you can make another weapon attack later this turn. One must be melee and the other ranged.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Scallywag" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_SCALLYWAG">
+		<description>
+			<p>You and your Cohort each have a Swim Speed equal to your Speed.</p>
+		</description>
+		<sheet alt="Scallywag">
+			<description>You and your Cohort each have a Swim Speed equal to your Speed.</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Fancy Footwork" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_FANCY_FOOTWORK">
+		<description>
+			<p>When you hit a Large or smaller creature with a Melee weapon, you can shift it to an empty space within 5 feet of it and move 5 feet yourself. Neither provokes Opportunity Attacks.</p>
+		</description>
+		<sheet alt="Fancy Footwork">
+			<description>When you hit a Large or smaller creature with a Melee weapon, you can shift it to an empty space within 5 feet of it and move 5 feet yourself. Neither provokes Opportunity Attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Dirty Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_DIRTY_TACTICS">
+		<description>
+			<p>Once per turn when you hit with a Melee weapon, choose one.</p>
+			<p class="indent"><b><i>Flank.</i></b> Your Cohort’s next melee attack on the target has Advantage, if you are within 5 feet of it. This lasts until the end of your next turn.</p>
+			<p class="indent"><b><i>Pocket Sand.</i></b> Through your next turn, the target’s next attack has Disadvantage.</p>
+			<p class="indent"><b><i>Trip.</i></b> A Large or smaller target falls Prone.</p>
+		</description>
+		<sheet usage="1/Turn" alt="Dirty Tactics">
+			<description>Once per turn when you hit with a Melee weapon, choose one. Flank. Your Cohort’s next melee attack on the target has Advantage, if you are within 5 feet of it. This lasts until the end of your next turn. Pocket Sand. Through your next turn, the target’s next attack has Disadvantage. Trip. A Large or smaller target falls Prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: All Hands on Deck" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_JOLLY_ROGER_ALL_HANDS_ON_DECK">
+		<description>
+			<p>Allies within 30 feet that can see or hear you have Advantage on their next D20 Test before your next turn starts.</p>
+		</description>
+		<sheet action="Bonus Action" usage="{{all hands on deck:usage}}/Long Rest" alt="All Hands on Deck">
+			<description>Allies within 30 feet that can see or hear you have Advantage on their next D20 Test before your next turn starts.</description>
+		</sheet>
+		<rules>
+			<stat name="all hands on deck:usage" value="1" bonus="base" />
+			<stat name="all hands on deck:usage" value="charisma:modifier" bonus="base" />
+		</rules>
+	</element>
+
+</elements>

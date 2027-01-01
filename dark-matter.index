@@ -2,9 +2,9 @@
 <index>
 	<info>
 		<name>Dark Matter (5.5e)</name>
-		<description>Dark Matter for the 2024 rules, with the Mage Hand Press classes it supports.</description>
+		<description>Dark Matter for the 2024 rules, with the Mage Hand Press classes and subclasses it supports.</description>
 		<author url="https://github.com/ShadowLinks/Dark-Matter-Elements">ShadowLinks</author>
-		<update version="1.0.2">
+		<update version="1.0.4">
 			<file name="dark-matter.index" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter.index" />
 		</update>
 	</info>
@@ -42,6 +42,8 @@
 		<file name="dark-matter-class-warden.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-warden.xml" />
 		<file name="dark-matter-class-warmage.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-warmage.xml" />
 		<file name="dark-matter-class-witch.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-class-witch.xml" />
+		<file name="dark-matter-classes-weapons.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-weapons.xml" />
+		<file name="valdas-warmage-house-tricks.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-tricks.xml" />
 
 		<!-- Subclasses -->
 		<file name="dark-matter-alchemist-ionizer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-alchemist-ionizer.xml" />
@@ -91,6 +93,81 @@
 		<file name="dark-matter-witch-lunar-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-witch-lunar-magic.xml" />
 		<file name="dark-matter-wizard-lumimancer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-wizard-lumimancer.xml" />
 		<file name="dark-matter-wizard-spellhacker.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-wizard-spellhacker.xml" />
+		<file name="valdas-alchemist-amorist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-amorist.xml" />
+		<file name="valdas-alchemist-apothecary.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-apothecary.xml" />
+		<file name="valdas-alchemist-dynamo-engineer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-dynamo-engineer.xml" />
+		<file name="valdas-alchemist-mad-bomber.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-mad-bomber.xml" />
+		<file name="valdas-alchemist-mutagenist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-mutagenist.xml" />
+		<file name="valdas-alchemist-ooze-rancher.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-ooze-rancher.xml" />
+		<file name="valdas-alchemist-venomsmith.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-venomsmith.xml" />
+		<file name="valdas-alchemist-xenoalchemist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-alchemist-xenoalchemist.xml" />
+		<file name="valdas-captain-daggermark.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-daggermark.xml" />
+		<file name="valdas-captain-dragon-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-dragon-banner.xml" />
+		<file name="valdas-captain-eagle-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-eagle-banner.xml" />
+		<file name="valdas-captain-holy-icon.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-holy-icon.xml" />
+		<file name="valdas-captain-jolly-roger.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-jolly-roger.xml" />
+		<file name="valdas-captain-lion-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-lion-banner.xml" />
+		<file name="valdas-captain-tower-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-tower-banner.xml" />
+		<file name="valdas-craftsman-arcane-maesters-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-arcane-maesters-guild.xml" />
+		<file name="valdas-craftsman-armigers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-armigers-guild.xml" />
+		<file name="valdas-craftsman-bladeworkers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-bladeworkers-guild.xml" />
+		<file name="valdas-craftsman-calibarons-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-calibarons-guild.xml" />
+		<file name="valdas-craftsman-forgeknights-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-forgeknights-guild.xml" />
+		<file name="valdas-craftsman-mechanauts-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-mechanauts-guild.xml" />
+		<file name="valdas-craftsman-thunderlords-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-thunderlords-guild.xml" />
+		<file name="valdas-craftsman-trappers-guild.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-craftsman-trappers-guild.xml" />
+		<file name="valdas-gunslinger-gun-ko-master.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-gun-ko-master.xml" />
+		<file name="valdas-gunslinger-gun-tank.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-gun-tank.xml" />
+		<file name="valdas-gunslinger-musketeer.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-gunslinger-musketeer.xml" />
+		<file name="valdas-investigator-antiquarian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-antiquarian.xml" />
+		<file name="valdas-investigator-archivist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-archivist.xml" />
+		<file name="valdas-investigator-detective.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-detective.xml" />
+		<file name="valdas-investigator-exterminator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-exterminator.xml" />
+		<file name="valdas-investigator-inquisitor.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-inquisitor.xml" />
+		<file name="valdas-investigator-medium.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-medium.xml" />
+		<file name="valdas-investigator-occultist.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-occultist.xml" />
+		<file name="valdas-investigator-spy.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-investigator-spy.xml" />
+		<file name="valdas-martyr-burden-of-atonement.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-atonement.xml" />
+		<file name="valdas-martyr-burden-of-discord.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-discord.xml" />
+		<file name="valdas-martyr-burden-of-mercy.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-mercy.xml" />
+		<file name="valdas-martyr-burden-of-rebirth.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-rebirth.xml" />
+		<file name="valdas-martyr-burden-of-revolution.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-revolution.xml" />
+		<file name="valdas-martyr-burden-of-the-end.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-the-end.xml" />
+		<file name="valdas-martyr-burden-of-truth.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-truth.xml" />
+		<file name="valdas-martyr-burden-of-tyranny.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-martyr-burden-of-tyranny.xml" />
+		<file name="valdas-necromancer-blood-ascendant.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-blood-ascendant.xml" />
+		<file name="valdas-necromancer-death-knight.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-death-knight.xml" />
+		<file name="valdas-necromancer-overlord.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-overlord.xml" />
+		<file name="valdas-necromancer-pale-master.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-pale-master.xml" />
+		<file name="valdas-necromancer-pharaoh.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-pharaoh.xml" />
+		<file name="valdas-necromancer-plague-lord.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-plague-lord.xml" />
+		<file name="valdas-necromancer-reanimator.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-reanimator.xml" />
+		<file name="valdas-necromancer-reaper.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-necromancer-reaper.xml" />
+		<file name="valdas-warden-beastblood-guardian.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-beastblood-guardian.xml" />
+		<file name="valdas-warden-drake-blooded.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-drake-blooded.xml" />
+		<file name="valdas-warden-godsworn.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-godsworn.xml" />
+		<file name="valdas-warden-grey-watchman.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-grey-watchman.xml" />
+		<file name="valdas-warden-nightgaunt.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-nightgaunt.xml" />
+		<file name="valdas-warden-stoneheart-defender.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-stoneheart-defender.xml" />
+		<file name="valdas-warden-storm-sentinel.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-storm-sentinel.xml" />
+		<file name="valdas-warden-verdant-protector.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warden-verdant-protector.xml" />
+		<file name="valdas-warmage-house-of-bishops.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-bishops.xml" />
+		<file name="valdas-warmage-house-of-cards.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-cards.xml" />
+		<file name="valdas-warmage-house-of-darts.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-darts.xml" />
+		<file name="valdas-warmage-house-of-dice.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-dice.xml" />
+		<file name="valdas-warmage-house-of-kings.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-kings.xml" />
+		<file name="valdas-warmage-house-of-knights.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-knights.xml" />
+		<file name="valdas-warmage-house-of-pawns.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-pawns.xml" />
+		<file name="valdas-warmage-house-of-rooks.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-warmage-house-of-rooks.xml" />
+		<file name="valdas-witch-black-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-black-magic.xml" />
+		<file name="valdas-witch-blood-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-blood-magic.xml" />
+		<file name="valdas-witch-green-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-green-magic.xml" />
+		<file name="valdas-witch-purple-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-purple-magic.xml" />
+		<file name="valdas-witch-red-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-red-magic.xml" />
+		<file name="valdas-witch-steel-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-steel-magic.xml" />
+		<file name="valdas-witch-tea-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-tea-magic.xml" />
+		<file name="valdas-witch-technicolor-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-technicolor-magic.xml" />
+		<file name="valdas-witch-white-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-witch-white-magic.xml" />
 
 		<!-- Spells and equipment -->
 		<file name="dark-matter-classes-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-spells.xml" />
@@ -99,5 +176,6 @@
 		<file name="dark-matter-items-magic.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-magic.xml" />
 		<file name="dark-matter-items-weapons.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-weapons.xml" />
 		<file name="dark-matter-spells.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-spells.xml" />
+		<file name="valdas-items-grafts.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-items-grafts.xml" />
 	</files>
 </index>

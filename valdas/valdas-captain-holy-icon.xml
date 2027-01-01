@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Holy Icon</name>
+		<description>The Holy Icon Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-holy-icon.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-holy-icon.xml" />
+		</update>
+	</info>
+
+	<element name="Holy Icon" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_HOLY_ICON">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>Your faith gives your soldiers the strength to march on. (Class Update, p. 44)</p>
+			<p class="flavor">Champion a divine cause</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_THEOLOGICAL_STUDIES" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_MINOR_MIRACLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_ZEALOUS_FERVOR" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_AURA_OF_REPRIEVE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_RAISE_COHORT" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_THEOLOGICAL_STUDIES" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_MINOR_MIRACLE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_ZEALOUS_FERVOR" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_AURA_OF_REPRIEVE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_RAISE_COHORT" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Theological Studies" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_THEOLOGICAL_STUDIES">
+		<description>
+			<p>You gain proficiency in Religion, and add your Charisma modifier (minimum +1) to Religion checks.</p>
+			<p class="indent">You know two Cleric cantrips, cast with Charisma.</p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Holy Icon" ability="Charisma" allowReplace="true">
+			<list>Cleric</list>
+		</spellcasting>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<stat name="theological studies:bonus" value="1" bonus="base" />
+			<stat name="theological studies:bonus" value="charisma:modifier" bonus="base" />
+			<stat name="religion:misc" value="theological studies:bonus" />
+			<select type="Spell" name="Cantrip (Holy Icon)" supports="Cleric,0" number="2" spellcasting="Holy Icon" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Minor Miracle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_MINOR_MIRACLE">
+		<description>
+			<p>Your Rally maneuver also restores HP equal to two rolls of your Battle Die + your Charisma modifier, and works on a creature with 0 HP. From Captain level 10, it is four rolls.</p>
+		</description>
+		<sheet alt="Minor Miracle">
+			<description>Rally also restores 2d{{battle dice:die}}+{{charisma:modifier}} HP, even at 0 HP.</description>
+			<description level="10">Rally also restores 4d{{battle dice:die}}+{{charisma:modifier}} HP, even at 0 HP.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Zealous Fervor" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_ZEALOUS_FERVOR">
+		<description>
+			<p><b><i>Strength of Spirit.</i></b> When your Blitz commands a Charmed or Frightened ally, it can repeat its save, ending the condition on a success.</p>
+			<p class="indent"><b><i>Radiant Strike.</i></b> Attacks you command with Blitz deal an extra 1d6 Radiant damage.</p>
+		</description>
+		<sheet alt="Zealous Fervor">
+			<description>Strength of Spirit. When your Blitz commands a Charmed or Frightened ally, it can repeat its save, ending the condition on a success. Radiant Strike. Attacks you command with Blitz deal an extra 1d6 Radiant damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Aura of Reprieve" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_AURA_OF_REPRIEVE">
+		<description>
+			<p>Create a 15-foot Emanation around you for 1 minute, or until you are Incapacitated. When you or an ally starts its turn there, it picks one benefit: 2d8 Temporary HP; Resistance to one damage type other than Bludgeoning, Piercing or Slashing until its next turn starts; or ending Blinded, Deafened, Paralyzed or Poisoned on itself.</p>
+			<p class="indent">Once per Short or Long Rest, or spend two Battle Dice to use it again.</p>
+		</description>
+		<sheet action="Magic Action" usage="1/Short Rest" alt="Aura of Reprieve">
+			<description>Create a 15-foot Emanation around you for 1 minute, or until you are Incapacitated. When you or an ally starts its turn there, it picks one benefit: 2d8 Temporary HP; Resistance to one damage type other than Bludgeoning, Piercing or Slashing until its next turn starts; or ending Blinded, Deafened, Paralyzed or Poisoned on itself. Once per Short or Long Rest, or spend two Battle Dice to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Raise Cohort" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_HOLY_ICON_RAISE_COHORT">
+		<description>
+			<p>Cast <i>Raise Dead</i> without a slot. If the target was your Cohort, you need no Material components, and it rejoins you as your Cohort at once.</p>
+		</description>
+		<sheet usage="1/Long Rest" alt="Raise Cohort">
+			<description>Cast Raise Dead without a slot. If the target was your Cohort, you need no Material components, and it rejoins you as your Cohort at once.</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" level="14" />
+		</rules>
+	</element>
+
+</elements>

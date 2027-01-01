@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Daggermark</name>
+		<description>The Daggermark Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-daggermark.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-daggermark.xml" />
+		</update>
+	</info>
+
+	<element name="Daggermark" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_DAGGERMARK">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>Your crew knows the sign of the dagger, and your enemies rarely live to learn it. (Class Update, p. 43)</p>
+			<p class="flavor">Use stealth and subterfuge to achieve victory</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_COVERT_TACTICS" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_EFFORTLESS_DODGE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_FLANKING_STRIKE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_EVASION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_PREEMPTIVE_STRIKE" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_COVERT_TACTICS" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_EFFORTLESS_DODGE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_FLANKING_STRIKE" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_EVASION" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_PREEMPTIVE_STRIKE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Covert Tactics" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_COVERT_TACTICS">
+		<description>
+			<p>You gain proficiency in Sleight of Hand and Stealth, add your Charisma modifier (minimum +1) to Initiative, and can Hide as a Bonus Action.</p>
+		</description>
+		<sheet action="Bonus Action" alt="Covert Tactics">
+			<description>You can take the Hide action as a Bonus Action.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<stat name="covert tactics:initiative" value="1" bonus="base" />
+			<stat name="covert tactics:initiative" value="charisma:modifier" bonus="base" />
+			<stat name="initiative" value="covert tactics:initiative" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Effortless Dodge [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_EFFORTLESS_DODGE">
+		<description>
+			<p>Take the Disengage or Dodge action. You can’t be wearing Medium or Heavy armor.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Effortless Dodge">
+			<description>Take the Disengage or Dodge action. You can’t be wearing Medium or Heavy armor.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Flanking Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_FLANKING_STRIKE">
+		<description>
+			<p>When you hit a creature with a weapon, the next attack an ally makes against it before the end of your next turn has Advantage.</p>
+		</description>
+		<sheet alt="Flanking Strike">
+			<description>When you hit a creature with a weapon, the next attack an ally makes against it before the end of your next turn has Advantage.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Evasion" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_EVASION">
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated. Your Cohort gains this too.</p>
+		</description>
+		<sheet alt="Evasion">
+			<description>When an effect allows a Dexterity save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated. Your Cohort gains this too.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Preemptive Strike" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_DAGGERMARK_PREEMPTIVE_STRIKE">
+		<description>
+			<p>When a creature within 30 feet attacks you, make one weapon attack against it first. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Preemptive Strike">
+			<description>When a creature within 30 feet attacks you, make one weapon attack against it first. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+</elements>

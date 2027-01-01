@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mage Hand Press Classes: Weapons</name>
+		<description>The Bomb used by the Alchemist.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="dark-matter-classes-weapons.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-classes-weapons.xml" />
+		</update>
+	</info>
+
+	<element name="Destructible" type="Weapon Property" source="Mage Hand Press Classes" id="ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE">
+		<description>
+			<p>It is destroyed after you attack with it. (Dark Matter, p. 161)</p>
+		</description>
+	</element>
+
+	<element name="Explode" type="Weapon Property" source="Mage Hand Press Classes" id="ID_MHP_DM_WEAPON_PROPERTY_EXPLODE">
+		<description>
+			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success. (Dark Matter, p. 163)</p>
+		</description>
+	</element>
+
+	<element name="Bomb" type="Weapon" source="Mage Hand Press Classes" id="ID_MHP_DM_WEAPON_BOMB">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
+		<description>
+			<p>An apple-sized sphere of reactive chemicals. (Dark Matter, p. 159)</p>
+			<p class="indent"><b>Mastery: Explode.</b> Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="fire">1d10</set>
+			<set name="range">30/90</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="cost" currency="gp">2</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB</set>
+		</setters>
+	</element>
+
+	<element name="Bomb (Explode)" type="Class Feature" source="Mage Hand Press Classes" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BOMB_EXPLODE">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB</requirements>
+		<compendium display="false" />
+		<description>
+			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
+		</description>
+		<sheet>
+			<description>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</description>
+		</sheet>
+	</element>
+
+	<element name="Weapon Proficiency (Bomb)" type="Proficiency" source="Mage Hand Press Classes" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
+	</element>
+
+</elements>

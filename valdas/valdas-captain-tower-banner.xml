@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Tower Banner</name>
+		<description>The Tower Banner Captain subclass from Valda’s Class Update.</description>
+		<author url="https://magehandpress.com">Mage Hand Press</author>
+		<update version="1.0.0">
+			<file name="valdas-captain-tower-banner.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/valdas/valdas-captain-tower-banner.xml" />
+		</update>
+	</info>
+
+	<element name="Tower Banner" type="Archetype" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_CAPTAIN_TOWER_BANNER">
+		<supports>MHP Captain Subclass</supports>
+		<description>
+			<p>Walls fall. You don’t. (Class Update, p. 47)</p>
+			<p class="flavor">Fortify yourself and your allies</p>
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_IRON_WALL" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_SIEGE_DEFENSE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_ARMORED_REDIRECTION" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_METTLE" />
+			<div element="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_IRON_RETRIBUTION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_IRON_WALL" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_SIEGE_DEFENSE" level="3" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_ARMORED_REDIRECTION" level="6" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_METTLE" level="10" />
+			<grant type="Archetype Feature" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_IRON_RETRIBUTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Iron Wall [Maneuver]" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_IRON_WALL">
+		<description>
+			<p>While wearing Heavy armor, brace yourself. The next time an attack hits you within 1 minute, add a Battle Die to your AC against it. This ends early if you are Incapacitated.</p>
+		</description>
+		<sheet action="Bonus Action" usage="Battle Die" alt="Iron Wall">
+			<description>While wearing Heavy armor, brace yourself. The next time an attack hits you within 1 minute, add a 1d{{battle dice:die}} to your AC against it. This ends early if you are Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Siege Defense" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_SIEGE_DEFENSE">
+		<description>
+			<p><b><i>Defensive Tactics.</i></b> Any Melee weapon you have mastered can use Push or Slow in place of its own mastery property.</p>
+			<p class="indent"><b><i>Shooting from Cover.</i></b> You have +2 to ranged attacks while you have Half or Three-Quarters Cover.</p>
+		</description>
+		<sheet alt="Siege Defense">
+			<description>Defensive Tactics. Any Melee weapon you have mastered can use Push or Slow in place of its own mastery property. Shooting from Cover. You have +2 to ranged attacks while you have Half or Three-Quarters Cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Armored Redirection" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_ARMORED_REDIRECTION">
+		<description>
+			<p>Step in front of an ally within 5 feet who has just been hit by an attacker you can see. The attack is checked against your AC instead. Once per Short or Long Rest, or spend a Battle Die to use it again.</p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest" alt="Armored Redirection">
+			<description>Step in front of an ally within 5 feet who has just been hit by an attacker you can see. The attack is checked against your AC instead. Once per Short or Long Rest, or spend a Battle Die to use it again.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Mettle" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_METTLE">
+		<description>
+			<p>When an effect allows a Constitution save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated. Your Cohort gains this too.</p>
+		</description>
+		<sheet alt="Mettle">
+			<description>When an effect allows a Constitution save for half damage, you take none on a success and half on a failure. This doesn’t work while Incapacitated. Your Cohort gains this too.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Iron Retribution" type="Archetype Feature" source="Mage Hand Press Classes" id="ID_MHP_CLS_ARCHETYPE_FEATURE_CAPTAIN_TOWER_BANNER_IRON_RETRIBUTION">
+		<description>
+			<p>When a creature within 5 feet misses you with an attack and you are carrying a Shield, you can bash it for 3d6 Bludgeoning damage, no action required.</p>
+		</description>
+		<sheet alt="Iron Retribution">
+			<description>When a creature within 5 feet misses you with an attack and you are carrying a Shield, you can bash it for 3d6 Bludgeoning damage, no action required.</description>
+		</sheet>
+	</element>
+
+</elements>

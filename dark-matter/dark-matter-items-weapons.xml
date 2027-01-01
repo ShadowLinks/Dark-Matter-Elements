@@ -4,7 +4,7 @@
 		<name>Dark Matter: Weapons</name>
 		<description>Blasters, high-tech melee weapons and their mastery properties.</description>
 		<author url="https://magehandpress.com">Mage Hand Press</author>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="dark-matter-items-weapons.xml" url="https://raw.githubusercontent.com/ShadowLinks/Dark-Matter-Elements/main/dark-matter/dark-matter-items-weapons.xml" />
 		</update>
 	</info>
@@ -18,12 +18,6 @@
 	<element name="Cooldown" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_COOLDOWN">
 		<description>
 			<p>You can fire it only once per action, Bonus Action or Reaction, however many attacks you have. This counts as the Loading property. (p. 161)</p>
-		</description>
-	</element>
-
-	<element name="Destructible" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE">
-		<description>
-			<p>It is destroyed after you attack with it. (p. 161)</p>
 		</description>
 	</element>
 
@@ -48,12 +42,6 @@
 	<element name="Bludgeon" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_BLUDGEON">
 		<description>
 			<p>You can use it as a Finesse Melee weapon that deals 1d6 Bludgeoning damage + the ability modifier used, or 1d8 two-handed. (p. 163)</p>
-		</description>
-	</element>
-
-	<element name="Explode" type="Weapon Property" source="Dark Matter" id="ID_MHP_DM_WEAPON_PROPERTY_EXPLODE">
-		<description>
-			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success. (p. 163)</p>
 		</description>
 	</element>
 
@@ -399,23 +387,6 @@
 			<set name="cost" currency="gp">200</set>
 			<set name="slot">onehand</set>
 			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE</set>
-		</setters>
-	</element>
-
-	<element name="Bomb" type="Weapon" source="Dark Matter" id="ID_MHP_DM_WEAPON_BOMB">
-		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
-		<description>
-			<p>An apple-sized sphere of reactive chemicals. (p. 159)</p>
-			<p class="indent"><b>Mastery: Explode.</b> Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
-		</description>
-		<setters>
-			<set name="category">Weapons</set>
-			<set name="damage" type="fire">1d10</set>
-			<set name="range">30/90</set>
-			<set name="weight" lb="1">1 lb.</set>
-			<set name="cost" currency="gp">2</set>
-			<set name="slot">onehand</set>
-			<set name="proficiency">ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB</set>
 		</setters>
 	</element>
 
@@ -986,18 +957,6 @@
 		</sheet>
 	</element>
 
-	<element name="Bomb (Explode)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_BOMB_EXPLODE">
-		<supports>Weapon Mastery, Martial, Ranged</supports>
-		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB</requirements>
-		<compendium display="false" />
-		<description>
-			<p>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</p>
-		</description>
-		<sheet>
-			<description>Once per turn with the Attack action, replace a ranged attack with a blast in a 5-foot-radius Sphere within normal range. Dexterity save (DC 8 + Strength or Dexterity modifier + Proficiency Bonus): the weapon’s damage without your ability modifier, or half on a success.</description>
-		</sheet>
-	</element>
-
 	<element name="Antimatter Pistol (Vex)" type="Class Feature" source="Dark Matter" id="ID_MHP_DM_CLASS_FEATURE_MASTERY_PROPERTY_ANTIMATTER_PISTOL_VEX">
 		<supports>Weapon Mastery, Simple, Ranged</supports>
 		<requirements>ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_PISTOL</requirements>
@@ -1288,10 +1247,6 @@
 
 	<element name="Weapon Proficiency (Void Needle)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_VOID_NEEDLE">
 		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_NECROTIC, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_MHP_DM_WEAPON_PROPERTY_SHIFT</supports>
-	</element>
-
-	<element name="Weapon Proficiency (Bomb)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_BOMB">
-		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_FIRE, ID_MHP_DM_WEAPON_PROPERTY_DESTRUCTIBLE, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_MHP_DM_WEAPON_PROPERTY_EXPLODE</supports>
 	</element>
 
 	<element name="Weapon Proficiency (Antimatter Pistol)" type="Proficiency" source="Dark Matter" id="ID_MHP_DM_PROFICIENCY_WEAPON_PROFICIENCY_ANTIMATTER_PISTOL">
